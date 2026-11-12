@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.nbi
+*.nbc
+.ruff_cache/
+.pytest_cache/
+*.tmp.npz
+experiments/*/smoke/
+experiments/*/report_smoke/
+experiments/*/paper/*.docx
+experiments/*/paper/*.pdf
