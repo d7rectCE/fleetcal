@@ -9,3 +9,8 @@ experiments/*/smoke/
 experiments/*/report_smoke/
 experiments/*/paper/*.docx
 experiments/*/paper/*.pdf
+.env
+.env.*
+secrets/
+docs/review/fulltext/
+docs/review/.verify_cache.json

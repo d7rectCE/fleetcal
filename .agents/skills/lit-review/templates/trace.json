@@ -1,0 +1,13 @@
+{
+  "answer_label": "Ответ на",
+  "policy": {"recent_from": 2024, "min_recent_share": 0.4, "rising_years": [2025, 2020, 2010]},
+  "prototype": "ключ_прототипа",
+  "analogues": ["ключ_аналога_1", "ключ_аналога_2"],
+  "questions": [{"id": "В1", "text": "вопрос"}],
+  "hypotheses": [
+    {"id": "Г1", "type": "improvement", "text": "гипотеза", "consequence": "к чему приводит проблема",
+     "verdict": "не опровергается литературой, требуется проверка", "refs": ["ключ1", "ключ2"]}
+  ],
+  "conclusions": [{"id": "Вы1", "text": "вывод", "answers": ["В1"], "hypotheses": ["Г1"]}],
+  "tasks": [{"id": "З1", "text": "задача", "from": ["Вы1"]}]
+}
