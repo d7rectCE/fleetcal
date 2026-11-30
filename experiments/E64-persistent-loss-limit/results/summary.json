@@ -1,0 +1,390 @@
+[
+  {
+    "seeds": [
+      76401,
+      76402,
+      76403,
+      76404
+    ],
+    "methods": {
+      "mean6": {
+        "threshold": 22.91116841649054,
+        "null": {
+          "count": 214,
+          "total": 12000,
+          "estimate": 0.017833333333333333,
+          "ci95": [
+            0.0,
+            0.019951329999643233
+          ]
+        },
+        "add6": {
+          "timely": {
+            "count": 120,
+            "total": 4000,
+            "estimate": 0.03,
+            "ci95": [
+              0.025695079194449376,
+              1.0
+            ]
+          },
+          "early": 36,
+          "late": 30,
+          "no_alert": 3814,
+          "median_delay_hours": 5.0
+        },
+        "add5": {
+          "timely": {
+            "count": 78,
+            "total": 4000,
+            "estimate": 0.0195,
+            "ci95": [
+              0.01604189977895036,
+              1.0
+            ]
+          },
+          "early": 36,
+          "late": 31,
+          "no_alert": 3855,
+          "median_delay_hours": 5.0
+        },
+        "scale2": {
+          "timely": {
+            "count": 392,
+            "total": 4000,
+            "estimate": 0.098,
+            "ci95": [
+              0.09036171040902936,
+              1.0
+            ]
+          },
+          "early": 36,
+          "late": 40,
+          "no_alert": 3532,
+          "median_delay_hours": 5.0
+        },
+        "primary_passed": false
+      },
+      "min6": {
+        "threshold": 10.775570519617185,
+        "null": {
+          "count": 186,
+          "total": 12000,
+          "estimate": 0.0155,
+          "ci95": [
+            0.0,
+            0.01748632710094994
+          ]
+        },
+        "add6": {
+          "timely": {
+            "count": 694,
+            "total": 4000,
+            "estimate": 0.1735,
+            "ci95": [
+              0.16370510714730646,
+              1.0
+            ]
+          },
+          "early": 43,
+          "late": 99,
+          "no_alert": 3164,
+          "median_delay_hours": 6.0
+        },
+        "add5": {
+          "timely": {
+            "count": 251,
+            "total": 4000,
+            "estimate": 0.06275,
+            "ci95": [
+              0.05655608522266716,
+              1.0
+            ]
+          },
+          "early": 43,
+          "late": 100,
+          "no_alert": 3606,
+          "median_delay_hours": 6.0
+        },
+        "scale2": {
+          "timely": {
+            "count": 168,
+            "total": 4000,
+            "estimate": 0.042,
+            "ci95": [
+              0.03690791098287622,
+              1.0
+            ]
+          },
+          "early": 43,
+          "late": 60,
+          "no_alert": 3729,
+          "median_delay_hours": 5.0
+        },
+        "primary_passed": false
+      },
+      "second6": {
+        "threshold": 14.180337233326284,
+        "null": {
+          "count": 201,
+          "total": 12000,
+          "estimate": 0.01675,
+          "ci95": [
+            0.0,
+            0.018808067805551845
+          ]
+        },
+        "add6": {
+          "timely": {
+            "count": 423,
+            "total": 4000,
+            "estimate": 0.10575,
+            "ci95": [
+              0.09784218915944125,
+              1.0
+            ]
+          },
+          "early": 38,
+          "late": 64,
+          "no_alert": 3475,
+          "median_delay_hours": 5.0
+        },
+        "add5": {
+          "timely": {
+            "count": 247,
+            "total": 4000,
+            "estimate": 0.06175,
+            "ci95": [
+              0.05560375394362391,
+              1.0
+            ]
+          },
+          "early": 38,
+          "late": 67,
+          "no_alert": 3648,
+          "median_delay_hours": 5.0
+        },
+        "scale2": {
+          "timely": {
+            "count": 272,
+            "total": 4000,
+            "estimate": 0.068,
+            "ci95": [
+              0.06156308612740206,
+              1.0
+            ]
+          },
+          "early": 38,
+          "late": 60,
+          "no_alert": 3630,
+          "median_delay_hours": 5.0
+        },
+        "primary_passed": false
+      }
+    },
+    "scale_oracle": {
+      "log_threshold": 1.779728340080438,
+      "null_count": 295,
+      "null_total": 12000,
+      "alt_count": 2071,
+      "alt_total": 4000,
+      "null_lower97_5": 0.02188687175145952,
+      "alt_upper97_5": 0.5333423612200067,
+      "power_upper95": 0.5517977504758937
+    }
+  },
+  {
+    "seeds": [
+      76411,
+      76412,
+      76413,
+      76414
+    ],
+    "methods": {
+      "mean6": {
+        "threshold": 22.97531270977737,
+        "null": {
+          "count": 249,
+          "total": 12000,
+          "estimate": 0.02075,
+          "ci95": [
+            0.0,
+            0.02302036658641606
+          ]
+        },
+        "add6": {
+          "timely": {
+            "count": 105,
+            "total": 4000,
+            "estimate": 0.02625,
+            "ci95": [
+              0.02222583604190307,
+              1.0
+            ]
+          },
+          "early": 33,
+          "late": 39,
+          "no_alert": 3823,
+          "median_delay_hours": 5.0
+        },
+        "add5": {
+          "timely": {
+            "count": 69,
+            "total": 4000,
+            "estimate": 0.01725,
+            "ci95": [
+              0.014003335845741241,
+              1.0
+            ]
+          },
+          "early": 33,
+          "late": 39,
+          "no_alert": 3859,
+          "median_delay_hours": 4.0
+        },
+        "scale2": {
+          "timely": {
+            "count": 362,
+            "total": 4000,
+            "estimate": 0.0905,
+            "ci95": [
+              0.08313669954462972,
+              1.0
+            ]
+          },
+          "early": 33,
+          "late": 57,
+          "no_alert": 3548,
+          "median_delay_hours": 5.0
+        },
+        "primary_passed": false
+      },
+      "min6": {
+        "threshold": 10.362878864941155,
+        "null": {
+          "count": 210,
+          "total": 12000,
+          "estimate": 0.0175,
+          "ci95": [
+            0.0,
+            0.019599766527294258
+          ]
+        },
+        "add6": {
+          "timely": {
+            "count": 974,
+            "total": 4000,
+            "estimate": 0.2435,
+            "ci95": [
+              0.2323538294194092,
+              1.0
+            ]
+          },
+          "early": 33,
+          "late": 101,
+          "no_alert": 2892,
+          "median_delay_hours": 6.0
+        },
+        "add5": {
+          "timely": {
+            "count": 365,
+            "total": 4000,
+            "estimate": 0.09125,
+            "ci95": [
+              0.08385853054658407,
+              1.0
+            ]
+          },
+          "early": 33,
+          "late": 96,
+          "no_alert": 3506,
+          "median_delay_hours": 6.0
+        },
+        "scale2": {
+          "timely": {
+            "count": 213,
+            "total": 4000,
+            "estimate": 0.05325,
+            "ci95": [
+              0.04752895390631646,
+              1.0
+            ]
+          },
+          "early": 33,
+          "late": 55,
+          "no_alert": 3699,
+          "median_delay_hours": 5.0
+        },
+        "primary_passed": false
+      },
+      "second6": {
+        "threshold": 13.936805314657729,
+        "null": {
+          "count": 223,
+          "total": 12000,
+          "estimate": 0.018583333333333334,
+          "ci95": [
+            0.0,
+            0.02074170062920676
+          ]
+        },
+        "add6": {
+          "timely": {
+            "count": 519,
+            "total": 4000,
+            "estimate": 0.12975,
+            "ci95": [
+              0.12108779912431113,
+              1.0
+            ]
+          },
+          "early": 25,
+          "late": 79,
+          "no_alert": 3377,
+          "median_delay_hours": 5.0
+        },
+        "add5": {
+          "timely": {
+            "count": 301,
+            "total": 4000,
+            "estimate": 0.07525,
+            "ci95": [
+              0.06849579238690875,
+              1.0
+            ]
+          },
+          "early": 25,
+          "late": 62,
+          "no_alert": 3612,
+          "median_delay_hours": 5.0
+        },
+        "scale2": {
+          "timely": {
+            "count": 309,
+            "total": 4000,
+            "estimate": 0.07725,
+            "ci95": [
+              0.07041165441138268,
+              1.0
+            ]
+          },
+          "early": 25,
+          "late": 64,
+          "no_alert": 3602,
+          "median_delay_hours": 5.0
+        },
+        "primary_passed": false
+      }
+    },
+    "scale_oracle": {
+      "log_threshold": 1.8210978405798857,
+      "null_count": 272,
+      "null_total": 12000,
+      "alt_count": 2068,
+      "alt_total": 4000,
+      "null_lower97_5": 0.02007827308510684,
+      "alt_upper97_5": 0.5325937171525087,
+      "power_upper95": 0.5630032855394818
+    }
+  }
+]

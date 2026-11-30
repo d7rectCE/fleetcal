@@ -1,0 +1,2194 @@
+{
+  "winner": "knn5",
+  "development": {
+    "lda": {
+      "by_model_class": [
+        [
+          0.009817067974059209,
+          0.06510771315804992,
+          0.06554657020727594,
+          0.1283170439754643,
+          0.08524504331107545
+        ],
+        [
+          0.01174882330708115,
+          0.04453587486365213,
+          0.0659224418441739,
+          0.14429973053968764,
+          0.08509548428505198
+        ]
+      ],
+      "mean": 0.07056357934655717
+    },
+    "knn5": {
+      "by_model_class": [
+        [
+          0.060148148148148166,
+          0.045079365079365094,
+          0.0706827309236948,
+          0.11881481481481479,
+          0.05892063492063492
+        ],
+        [
+          0.060148148148148166,
+          0.045079365079365094,
+          0.07271753681392239,
+          0.11318518518518518,
+          0.060571428571428575
+        ]
+      ],
+      "mean": 0.07053473576847072
+    },
+    "knn15": {
+      "by_model_class": [
+        [
+          0.040072562358276644,
+          0.035585172844648065,
+          0.05037619867223998,
+          0.2531156462585034,
+          0.07449562682215743
+        ],
+        [
+          0.04228571428571428,
+          0.036501457725947525,
+          0.05255962626014262,
+          0.26595918367346943,
+          0.07060058309037899
+        ]
+      ],
+      "mean": 0.09215517719914784
+    }
+  },
+  "evaluation": [
+    {
+      "seed": 77601,
+      "predictions": {
+        "brier": {
+          "odd": {
+            "baseline": 0.19022222222222224,
+            "magnitude": 0.3402222222222222,
+            "modes": {
+              "live": {
+                "null_releases": 1,
+                "nonnull_mixed_target": 33,
+                "nonnull_mixed_hits": 26,
+                "threshold": 0.4088888888888889,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.20236444444444449,
+                    "median": 0.19022222222222224,
+                    "change_vs_reference": 0.012142222222222249,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 1,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.31227160493827166,
+                    "median": 0.30044444444444446,
+                    "change_vs_reference": 0.12204938271604943,
+                    "target": 64,
+                    "hits": 51,
+                    "all_alerts": 84,
+                    "median_measurement": 3.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.38325925925925924,
+                    "median": 0.368,
+                    "change_vs_reference": 0.193037037037037,
+                    "target": 11,
+                    "hits": 7,
+                    "all_alerts": 7,
+                    "median_measurement": 3.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.357688888888889,
+                    "median": 0.3608888888888889,
+                    "change_vs_reference": 0.16746666666666676,
+                    "target": 16,
+                    "hits": 9,
+                    "all_alerts": 10,
+                    "median_measurement": 3.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.38792337164750973,
+                    "median": 0.39644444444444443,
+                    "change_vs_reference": 0.1977011494252875,
+                    "target": 22,
+                    "hits": 18,
+                    "all_alerts": 21,
+                    "median_measurement": 2.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.36930370370370375,
+                    "median": 0.36800000000000005,
+                    "change_vs_reference": 0.1790814814814815,
+                    "target": 278,
+                    "hits": 186,
+                    "all_alerts": 215,
+                    "median_measurement": 2.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.4375111111111112,
+                    "median": 0.4337777777777778,
+                    "change_vs_reference": 0.24728888888888895,
+                    "target": 30,
+                    "hits": 30,
+                    "all_alerts": 30,
+                    "median_measurement": 2.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.4397575757575759,
+                    "median": 0.4373333333333334,
+                    "change_vs_reference": 0.24953535353535367,
+                    "target": 55,
+                    "hits": 55,
+                    "all_alerts": 55,
+                    "median_measurement": 3.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.3099140740740741,
+                    "median": 0.3022222222222223,
+                    "change_vs_reference": 0.11969185185185188,
+                    "target": 195,
+                    "hits": 150,
+                    "all_alerts": 225,
+                    "median_measurement": 2.0
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 0,
+                "nonnull_mixed_target": 33,
+                "nonnull_mixed_hits": 33,
+                "threshold": 0.3111111111111111,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.20236444444444449,
+                    "median": 0.19022222222222224,
+                    "change_vs_reference": 0.012142222222222249,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.31227160493827166,
+                    "median": 0.30044444444444446,
+                    "change_vs_reference": 0.12204938271604943,
+                    "target": 64,
+                    "hits": 64,
+                    "all_alerts": 90,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.38325925925925924,
+                    "median": 0.368,
+                    "change_vs_reference": 0.193037037037037,
+                    "target": 11,
+                    "hits": 11,
+                    "all_alerts": 12,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.357688888888889,
+                    "median": 0.3608888888888889,
+                    "change_vs_reference": 0.16746666666666676,
+                    "target": 16,
+                    "hits": 16,
+                    "all_alerts": 18,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.38792337164750973,
+                    "median": 0.39644444444444443,
+                    "change_vs_reference": 0.1977011494252875,
+                    "target": 22,
+                    "hits": 22,
+                    "all_alerts": 25,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.36930370370370375,
+                    "median": 0.36800000000000005,
+                    "change_vs_reference": 0.1790814814814815,
+                    "target": 278,
+                    "hits": 278,
+                    "all_alerts": 326,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.4375111111111112,
+                    "median": 0.4337777777777778,
+                    "change_vs_reference": 0.24728888888888895,
+                    "target": 30,
+                    "hits": 30,
+                    "all_alerts": 30,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.4397575757575759,
+                    "median": 0.4373333333333334,
+                    "change_vs_reference": 0.24953535353535367,
+                    "target": 55,
+                    "hits": 55,
+                    "all_alerts": 55,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.3099140740740741,
+                    "median": 0.3022222222222223,
+                    "change_vs_reference": 0.11969185185185188,
+                    "target": 195,
+                    "hits": 195,
+                    "all_alerts": 262,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          },
+          "even": {
+            "baseline": 0.17777777777777784,
+            "magnitude": 0.32777777777777783,
+            "modes": {
+              "live": {
+                "null_releases": 1,
+                "nonnull_mixed_target": 41,
+                "nonnull_mixed_hits": 25,
+                "threshold": 0.4088888888888889,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.19152000000000002,
+                    "median": 0.17777777777777784,
+                    "change_vs_reference": 0.013742222222222183,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 1,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.30656790123456795,
+                    "median": 0.3004444444444445,
+                    "change_vs_reference": 0.1287901234567901,
+                    "target": 64,
+                    "hits": 42,
+                    "all_alerts": 74,
+                    "median_measurement": 2.5
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.36711111111111117,
+                    "median": 0.3502222222222223,
+                    "change_vs_reference": 0.18933333333333333,
+                    "target": 11,
+                    "hits": 6,
+                    "all_alerts": 6,
+                    "median_measurement": 2.5
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.37111111111111117,
+                    "median": 0.368,
+                    "change_vs_reference": 0.19333333333333333,
+                    "target": 17,
+                    "hits": 10,
+                    "all_alerts": 10,
+                    "median_measurement": 3.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.4269731800766284,
+                    "median": 0.4355555555555556,
+                    "change_vs_reference": 0.24919540229885054,
+                    "target": 28,
+                    "hits": 28,
+                    "all_alerts": 28,
+                    "median_measurement": 3.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.40333827160493835,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2255604938271605,
+                    "target": 347,
+                    "hits": 277,
+                    "all_alerts": 281,
+                    "median_measurement": 2.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.4466962962962963,
+                    "median": 0.4471111111111111,
+                    "change_vs_reference": 0.26891851851851845,
+                    "target": 30,
+                    "hits": 26,
+                    "all_alerts": 26,
+                    "median_measurement": 2.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.36402424242424253,
+                    "median": 0.3608888888888889,
+                    "change_vs_reference": 0.1862464646464647,
+                    "target": 54,
+                    "hits": 37,
+                    "all_alerts": 37,
+                    "median_measurement": 3.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.3138666666666667,
+                    "median": 0.31111111111111117,
+                    "change_vs_reference": 0.13608888888888884,
+                    "target": 238,
+                    "hits": 170,
+                    "all_alerts": 232,
+                    "median_measurement": 2.0
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 2,
+                "nonnull_mixed_target": 41,
+                "nonnull_mixed_hits": 41,
+                "threshold": 0.3022222222222222,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.19152000000000002,
+                    "median": 0.17777777777777784,
+                    "change_vs_reference": 0.013742222222222183,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 1,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.30656790123456795,
+                    "median": 0.3004444444444445,
+                    "change_vs_reference": 0.1287901234567901,
+                    "target": 64,
+                    "hits": 64,
+                    "all_alerts": 102,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.36711111111111117,
+                    "median": 0.3502222222222223,
+                    "change_vs_reference": 0.18933333333333333,
+                    "target": 11,
+                    "hits": 11,
+                    "all_alerts": 12,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.37111111111111117,
+                    "median": 0.368,
+                    "change_vs_reference": 0.19333333333333333,
+                    "target": 17,
+                    "hits": 17,
+                    "all_alerts": 19,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.4269731800766284,
+                    "median": 0.4355555555555556,
+                    "change_vs_reference": 0.24919540229885054,
+                    "target": 28,
+                    "hits": 28,
+                    "all_alerts": 29,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.40333827160493835,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2255604938271605,
+                    "target": 347,
+                    "hits": 347,
+                    "all_alerts": 358,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.4466962962962963,
+                    "median": 0.4471111111111111,
+                    "change_vs_reference": 0.26891851851851845,
+                    "target": 30,
+                    "hits": 30,
+                    "all_alerts": 30,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.36402424242424253,
+                    "median": 0.3608888888888889,
+                    "change_vs_reference": 0.1862464646464647,
+                    "target": 54,
+                    "hits": 54,
+                    "all_alerts": 55,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.3138666666666667,
+                    "median": 0.31111111111111117,
+                    "change_vs_reference": 0.13608888888888884,
+                    "target": 238,
+                    "hits": 238,
+                    "all_alerts": 329,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "zero_one": {
+          "odd": {
+            "baseline": 0.2,
+            "magnitude": 0.35,
+            "modes": {
+              "live": {
+                "null_releases": 2,
+                "nonnull_mixed_target": 78,
+                "nonnull_mixed_hits": 19,
+                "threshold": 0.75,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.244,
+                    "median": 0.2,
+                    "change_vs_reference": 0.043999999999999984,
+                    "target": 21,
+                    "hits": 1,
+                    "all_alerts": 1,
+                    "median_measurement": 2.0
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.4703703703703704,
+                    "median": 0.4,
+                    "change_vs_reference": 0.27037037037037037,
+                    "target": 186,
+                    "hits": 44,
+                    "all_alerts": 44,
+                    "median_measurement": 2.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.5166666666666666,
+                    "median": 0.5,
+                    "change_vs_reference": 0.3166666666666666,
+                    "target": 12,
+                    "hits": 2,
+                    "all_alerts": 2,
+                    "median_measurement": 2.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.5199999999999999,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3199999999999999,
+                    "target": 19,
+                    "hits": 5,
+                    "all_alerts": 5,
+                    "median_measurement": 2.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.5517241379310345,
+                    "median": 0.6,
+                    "change_vs_reference": 0.35172413793103446,
+                    "target": 29,
+                    "hits": 9,
+                    "all_alerts": 9,
+                    "median_measurement": 2.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.5522222222222223,
+                    "median": 0.6,
+                    "change_vs_reference": 0.35222222222222227,
+                    "target": 360,
+                    "hits": 98,
+                    "all_alerts": 98,
+                    "median_measurement": 2.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.7866666666666668,
+                    "median": 0.8,
+                    "change_vs_reference": 0.5866666666666669,
+                    "target": 30,
+                    "hits": 26,
+                    "all_alerts": 26,
+                    "median_measurement": 2.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.6000000000000001,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4000000000000001,
+                    "target": 55,
+                    "hits": 15,
+                    "all_alerts": 15,
+                    "median_measurement": 2.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.424,
+                    "median": 0.4,
+                    "change_vs_reference": 0.22399999999999998,
+                    "target": 474,
+                    "hits": 103,
+                    "all_alerts": 103,
+                    "median_measurement": 2.0
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 1,
+                "nonnull_mixed_target": 78,
+                "nonnull_mixed_hits": 33,
+                "threshold": 0.4,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.244,
+                    "median": 0.2,
+                    "change_vs_reference": 0.043999999999999984,
+                    "target": 21,
+                    "hits": 1,
+                    "all_alerts": 1,
+                    "median_measurement": 5.0
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.4703703703703704,
+                    "median": 0.4,
+                    "change_vs_reference": 0.27037037037037037,
+                    "target": 186,
+                    "hits": 85,
+                    "all_alerts": 85,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.5166666666666666,
+                    "median": 0.5,
+                    "change_vs_reference": 0.3166666666666666,
+                    "target": 12,
+                    "hits": 6,
+                    "all_alerts": 6,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.5199999999999999,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3199999999999999,
+                    "target": 19,
+                    "hits": 11,
+                    "all_alerts": 11,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.5517241379310345,
+                    "median": 0.6,
+                    "change_vs_reference": 0.35172413793103446,
+                    "target": 29,
+                    "hits": 19,
+                    "all_alerts": 19,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.5522222222222223,
+                    "median": 0.6,
+                    "change_vs_reference": 0.35222222222222227,
+                    "target": 360,
+                    "hits": 250,
+                    "all_alerts": 250,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.7866666666666668,
+                    "median": 0.8,
+                    "change_vs_reference": 0.5866666666666669,
+                    "target": 30,
+                    "hits": 30,
+                    "all_alerts": 30,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.6000000000000001,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4000000000000001,
+                    "target": 55,
+                    "hits": 55,
+                    "all_alerts": 55,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.424,
+                    "median": 0.4,
+                    "change_vs_reference": 0.22399999999999998,
+                    "target": 474,
+                    "hits": 175,
+                    "all_alerts": 175,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          },
+          "even": {
+            "baseline": 0.2,
+            "magnitude": 0.35,
+            "modes": {
+              "live": {
+                "null_releases": 1,
+                "nonnull_mixed_target": 81,
+                "nonnull_mixed_hits": 51,
+                "threshold": 0.5,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.218,
+                    "median": 0.2,
+                    "change_vs_reference": 0.017999999999999988,
+                    "target": 9,
+                    "hits": 1,
+                    "all_alerts": 1,
+                    "median_measurement": 3.0
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.5314814814814816,
+                    "median": 0.6,
+                    "change_vs_reference": 0.33148148148148154,
+                    "target": 203,
+                    "hits": 144,
+                    "all_alerts": 144,
+                    "median_measurement": 3.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.5333333333333333,
+                    "median": 0.5,
+                    "change_vs_reference": 0.3333333333333333,
+                    "target": 12,
+                    "hits": 8,
+                    "all_alerts": 8,
+                    "median_measurement": 3.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.58,
+                    "median": 0.6,
+                    "change_vs_reference": 0.37999999999999995,
+                    "target": 20,
+                    "hits": 17,
+                    "all_alerts": 17,
+                    "median_measurement": 3.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.6206896551724138,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4206896551724138,
+                    "target": 29,
+                    "hits": 28,
+                    "all_alerts": 28,
+                    "median_measurement": 3.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.6366666666666666,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4366666666666666,
+                    "target": 360,
+                    "hits": 329,
+                    "all_alerts": 329,
+                    "median_measurement": 3.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.56,
+                    "median": 0.6,
+                    "change_vs_reference": 0.36000000000000004,
+                    "target": 30,
+                    "hits": 24,
+                    "all_alerts": 24,
+                    "median_measurement": 3.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.43999999999999984,
+                    "median": 0.4,
+                    "change_vs_reference": 0.23999999999999982,
+                    "target": 55,
+                    "hits": 26,
+                    "all_alerts": 26,
+                    "median_measurement": 3.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.4453333333333334,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2453333333333334,
+                    "target": 473,
+                    "hits": 294,
+                    "all_alerts": 294,
+                    "median_measurement": 3.0
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 0,
+                "nonnull_mixed_target": 81,
+                "nonnull_mixed_hits": 40,
+                "threshold": 0.4,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.218,
+                    "median": 0.2,
+                    "change_vs_reference": 0.017999999999999988,
+                    "target": 9,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.5314814814814816,
+                    "median": 0.6,
+                    "change_vs_reference": 0.33148148148148154,
+                    "target": 203,
+                    "hits": 121,
+                    "all_alerts": 121,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.5333333333333333,
+                    "median": 0.5,
+                    "change_vs_reference": 0.3333333333333333,
+                    "target": 12,
+                    "hits": 6,
+                    "all_alerts": 6,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.58,
+                    "median": 0.6,
+                    "change_vs_reference": 0.37999999999999995,
+                    "target": 20,
+                    "hits": 16,
+                    "all_alerts": 16,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.6206896551724138,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4206896551724138,
+                    "target": 29,
+                    "hits": 26,
+                    "all_alerts": 26,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.6366666666666666,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4366666666666666,
+                    "target": 360,
+                    "hits": 313,
+                    "all_alerts": 313,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.56,
+                    "median": 0.6,
+                    "change_vs_reference": 0.36000000000000004,
+                    "target": 30,
+                    "hits": 23,
+                    "all_alerts": 23,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.43999999999999984,
+                    "median": 0.4,
+                    "change_vs_reference": 0.23999999999999982,
+                    "target": 55,
+                    "hits": 11,
+                    "all_alerts": 11,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.4453333333333334,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2453333333333334,
+                    "target": 473,
+                    "hits": 226,
+                    "all_alerts": 226,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "concentration": {
+        "2": [
+          {
+            "available": 164,
+            "median": 100.0
+          },
+          {
+            "available": 334,
+            "median": 150.0
+          },
+          {
+            "available": 100,
+            "median": 300.0
+          },
+          {
+            "available": 109,
+            "median": 150.0
+          },
+          {
+            "available": 532,
+            "median": 200.0
+          }
+        ],
+        "3": [
+          {
+            "available": 365,
+            "median": 150.0
+          },
+          {
+            "available": 490,
+            "median": 150.0
+          },
+          {
+            "available": 216,
+            "median": 200.0
+          },
+          {
+            "available": 240,
+            "median": 150.0
+          },
+          {
+            "available": 275,
+            "median": 175.0
+          }
+        ],
+        "4": [
+          {
+            "available": 64,
+            "median": 175.0
+          },
+          {
+            "available": 43,
+            "median": 100.0
+          },
+          {
+            "available": 12,
+            "median": 250.0
+          },
+          {
+            "available": 30,
+            "median": 100.0
+          },
+          {
+            "available": 12,
+            "median": 250.0
+          }
+        ],
+        "5": [
+          {
+            "available": 28,
+            "median": 175.0
+          },
+          {
+            "available": 40,
+            "median": 137.5
+          },
+          {
+            "available": 20,
+            "median": 250.0
+          },
+          {
+            "available": 46,
+            "median": 200.0
+          },
+          {
+            "available": 63,
+            "median": 200.0
+          }
+        ],
+        "6": [
+          {
+            "available": 514,
+            "median": 50.0
+          },
+          {
+            "available": 574,
+            "median": 50.0
+          },
+          {
+            "available": 110,
+            "median": 250.0
+          },
+          {
+            "available": 29,
+            "median": 200.0
+          },
+          {
+            "available": 606,
+            "median": 50.0
+          }
+        ],
+        "7": [
+          {
+            "available": 649,
+            "median": 110.0
+          },
+          {
+            "available": 662,
+            "median": 120.0
+          },
+          {
+            "available": 360,
+            "median": 180.0
+          },
+          {
+            "available": 744,
+            "median": 100.0
+          },
+          {
+            "available": 630,
+            "median": 170.0
+          }
+        ],
+        "8": [
+          {
+            "available": 30,
+            "median": 10.0
+          },
+          {
+            "available": 30,
+            "median": 10.0
+          },
+          {
+            "available": 40,
+            "median": 120.0
+          },
+          {
+            "available": 33,
+            "median": 100.0
+          },
+          {
+            "available": 143,
+            "median": 100.0
+          }
+        ],
+        "9": [
+          {
+            "available": 61,
+            "median": 10.0
+          },
+          {
+            "available": 55,
+            "median": 10.0
+          },
+          {
+            "available": 100,
+            "median": 120.0
+          },
+          {
+            "available": 75,
+            "median": 100.0
+          },
+          {
+            "available": 78,
+            "median": 100.0
+          }
+        ],
+        "10": [
+          {
+            "available": 600,
+            "median": 125.0
+          },
+          {
+            "available": 600,
+            "median": 125.0
+          },
+          {
+            "available": 600,
+            "median": 500.0
+          },
+          {
+            "available": 600,
+            "median": 125.0
+          },
+          {
+            "available": 600,
+            "median": 500.0
+          }
+        ]
+      }
+    },
+    {
+      "seed": 77602,
+      "predictions": {
+        "brier": {
+          "odd": {
+            "baseline": 0.19022222222222224,
+            "magnitude": 0.3402222222222222,
+            "modes": {
+              "live": {
+                "null_releases": 2,
+                "nonnull_mixed_target": 36,
+                "nonnull_mixed_hits": 8,
+                "threshold": 0.6088888888888889,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.20577777777777784,
+                    "median": 0.19022222222222224,
+                    "change_vs_reference": 0.0155555555555556,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.31287242798353915,
+                    "median": 0.3022222222222223,
+                    "change_vs_reference": 0.12265020576131691,
+                    "target": 66,
+                    "hits": 8,
+                    "all_alerts": 8,
+                    "median_measurement": 2.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.40251851851851855,
+                    "median": 0.3822222222222223,
+                    "change_vs_reference": 0.21229629629629632,
+                    "target": 12,
+                    "hits": 2,
+                    "all_alerts": 2,
+                    "median_measurement": 2.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.3617777777777778,
+                    "median": 0.368,
+                    "change_vs_reference": 0.17155555555555557,
+                    "target": 15,
+                    "hits": 1,
+                    "all_alerts": 1,
+                    "median_measurement": 2.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.3918467432950191,
+                    "median": 0.3964444444444445,
+                    "change_vs_reference": 0.20162452107279688,
+                    "target": 22,
+                    "hits": 5,
+                    "all_alerts": 5,
+                    "median_measurement": 2.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.3729975308641976,
+                    "median": 0.36977777777777787,
+                    "change_vs_reference": 0.1827753086419754,
+                    "target": 280,
+                    "hits": 31,
+                    "all_alerts": 36,
+                    "median_measurement": 2.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.43573333333333336,
+                    "median": 0.4337777777777778,
+                    "change_vs_reference": 0.24551111111111112,
+                    "target": 30,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.4405333333333334,
+                    "median": 0.4444444444444445,
+                    "change_vs_reference": 0.25031111111111115,
+                    "target": 55,
+                    "hits": 19,
+                    "all_alerts": 19,
+                    "median_measurement": 2.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.3099140740740741,
+                    "median": 0.3075555555555556,
+                    "change_vs_reference": 0.11969185185185188,
+                    "target": 204,
+                    "hits": 38,
+                    "all_alerts": 60,
+                    "median_measurement": 2.0
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 1,
+                "nonnull_mixed_target": 36,
+                "nonnull_mixed_hits": 36,
+                "threshold": 0.3111111111111111,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.20577777777777784,
+                    "median": 0.19022222222222224,
+                    "change_vs_reference": 0.0155555555555556,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 1,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.31287242798353915,
+                    "median": 0.3022222222222223,
+                    "change_vs_reference": 0.12265020576131691,
+                    "target": 66,
+                    "hits": 66,
+                    "all_alerts": 98,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.40251851851851855,
+                    "median": 0.3822222222222223,
+                    "change_vs_reference": 0.21229629629629632,
+                    "target": 12,
+                    "hits": 12,
+                    "all_alerts": 12,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.3617777777777778,
+                    "median": 0.368,
+                    "change_vs_reference": 0.17155555555555557,
+                    "target": 15,
+                    "hits": 15,
+                    "all_alerts": 17,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.3918467432950191,
+                    "median": 0.3964444444444445,
+                    "change_vs_reference": 0.20162452107279688,
+                    "target": 22,
+                    "hits": 22,
+                    "all_alerts": 27,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.3729975308641976,
+                    "median": 0.36977777777777787,
+                    "change_vs_reference": 0.1827753086419754,
+                    "target": 280,
+                    "hits": 280,
+                    "all_alerts": 339,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.43573333333333336,
+                    "median": 0.4337777777777778,
+                    "change_vs_reference": 0.24551111111111112,
+                    "target": 30,
+                    "hits": 30,
+                    "all_alerts": 30,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.4405333333333334,
+                    "median": 0.4444444444444445,
+                    "change_vs_reference": 0.25031111111111115,
+                    "target": 55,
+                    "hits": 55,
+                    "all_alerts": 55,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.3099140740740741,
+                    "median": 0.3075555555555556,
+                    "change_vs_reference": 0.11969185185185188,
+                    "target": 204,
+                    "hits": 204,
+                    "all_alerts": 261,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          },
+          "even": {
+            "baseline": 0.17777777777777784,
+            "magnitude": 0.32777777777777783,
+            "modes": {
+              "live": {
+                "null_releases": 2,
+                "nonnull_mixed_target": 39,
+                "nonnull_mixed_hits": 17,
+                "threshold": 0.4888888888888889,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.1896888888888889,
+                    "median": 0.17777777777777784,
+                    "change_vs_reference": 0.011911111111111067,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.3077942386831276,
+                    "median": 0.30044444444444446,
+                    "change_vs_reference": 0.13001646090534977,
+                    "target": 66,
+                    "hits": 27,
+                    "all_alerts": 53,
+                    "median_measurement": 2.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.3921481481481482,
+                    "median": 0.3813333333333334,
+                    "change_vs_reference": 0.21437037037037035,
+                    "target": 11,
+                    "hits": 6,
+                    "all_alerts": 6,
+                    "median_measurement": 2.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.3788444444444445,
+                    "median": 0.3706666666666667,
+                    "change_vs_reference": 0.20106666666666664,
+                    "target": 17,
+                    "hits": 8,
+                    "all_alerts": 9,
+                    "median_measurement": 2.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.4256245210727969,
+                    "median": 0.4355555555555556,
+                    "change_vs_reference": 0.24784674329501907,
+                    "target": 28,
+                    "hits": 16,
+                    "all_alerts": 16,
+                    "median_measurement": 2.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.405683950617284,
+                    "median": 0.4000000000000001,
+                    "change_vs_reference": 0.22790617283950618,
+                    "target": 346,
+                    "hits": 156,
+                    "all_alerts": 158,
+                    "median_measurement": 2.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.447525925925926,
+                    "median": 0.42488888888888887,
+                    "change_vs_reference": 0.2697481481481482,
+                    "target": 30,
+                    "hits": 20,
+                    "all_alerts": 20,
+                    "median_measurement": 2.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.3637333333333334,
+                    "median": 0.3608888888888889,
+                    "change_vs_reference": 0.18595555555555557,
+                    "target": 54,
+                    "hits": 17,
+                    "all_alerts": 17,
+                    "median_measurement": 2.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.31386666666666674,
+                    "median": 0.31111111111111117,
+                    "change_vs_reference": 0.1360888888888889,
+                    "target": 229,
+                    "hits": 97,
+                    "all_alerts": 134,
+                    "median_measurement": 2.0
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 2,
+                "nonnull_mixed_target": 39,
+                "nonnull_mixed_hits": 39,
+                "threshold": 0.3111111111111111,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.1896888888888889,
+                    "median": 0.17777777777777784,
+                    "change_vs_reference": 0.011911111111111067,
+                    "target": 0,
+                    "hits": 0,
+                    "all_alerts": 1,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.3077942386831276,
+                    "median": 0.30044444444444446,
+                    "change_vs_reference": 0.13001646090534977,
+                    "target": 66,
+                    "hits": 66,
+                    "all_alerts": 94,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.3921481481481482,
+                    "median": 0.3813333333333334,
+                    "change_vs_reference": 0.21437037037037035,
+                    "target": 11,
+                    "hits": 11,
+                    "all_alerts": 12,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.3788444444444445,
+                    "median": 0.3706666666666667,
+                    "change_vs_reference": 0.20106666666666664,
+                    "target": 17,
+                    "hits": 17,
+                    "all_alerts": 19,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.4256245210727969,
+                    "median": 0.4355555555555556,
+                    "change_vs_reference": 0.24784674329501907,
+                    "target": 28,
+                    "hits": 28,
+                    "all_alerts": 29,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.405683950617284,
+                    "median": 0.4000000000000001,
+                    "change_vs_reference": 0.22790617283950618,
+                    "target": 346,
+                    "hits": 346,
+                    "all_alerts": 357,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.447525925925926,
+                    "median": 0.42488888888888887,
+                    "change_vs_reference": 0.2697481481481482,
+                    "target": 30,
+                    "hits": 30,
+                    "all_alerts": 30,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.3637333333333334,
+                    "median": 0.3608888888888889,
+                    "change_vs_reference": 0.18595555555555557,
+                    "target": 54,
+                    "hits": 54,
+                    "all_alerts": 55,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.31386666666666674,
+                    "median": 0.31111111111111117,
+                    "change_vs_reference": 0.1360888888888889,
+                    "target": 229,
+                    "hits": 229,
+                    "all_alerts": 268,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          }
+        },
+        "zero_one": {
+          "odd": {
+            "baseline": 0.2,
+            "magnitude": 0.35,
+            "modes": {
+              "live": {
+                "null_releases": 0,
+                "nonnull_mixed_target": 81,
+                "nonnull_mixed_hits": 0,
+                "threshold": 1.0,
+                "bounded_threshold_reachable": false,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.256,
+                    "median": 0.2,
+                    "change_vs_reference": 0.055999999999999994,
+                    "target": 28,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.4703703703703703,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2703703703703703,
+                    "target": 183,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.6166666666666666,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4166666666666666,
+                    "target": 12,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.53,
+                    "median": 0.6,
+                    "change_vs_reference": 0.33,
+                    "target": 19,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.5586206896551724,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3586206896551724,
+                    "target": 29,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.5627777777777777,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3627777777777777,
+                    "target": 360,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.8000000000000003,
+                    "median": 0.8,
+                    "change_vs_reference": 0.6000000000000003,
+                    "target": 30,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.6000000000000001,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4000000000000001,
+                    "target": 55,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.424,
+                    "median": 0.4,
+                    "change_vs_reference": 0.22399999999999998,
+                    "target": 469,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 0,
+                "nonnull_mixed_target": 81,
+                "nonnull_mixed_hits": 30,
+                "threshold": 0.4,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.256,
+                    "median": 0.2,
+                    "change_vs_reference": 0.055999999999999994,
+                    "target": 28,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.4703703703703703,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2703703703703703,
+                    "target": 183,
+                    "hits": 92,
+                    "all_alerts": 92,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.6166666666666666,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4166666666666666,
+                    "target": 12,
+                    "hits": 11,
+                    "all_alerts": 11,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.53,
+                    "median": 0.6,
+                    "change_vs_reference": 0.33,
+                    "target": 19,
+                    "hits": 12,
+                    "all_alerts": 12,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.5586206896551724,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3586206896551724,
+                    "target": 29,
+                    "hits": 20,
+                    "all_alerts": 20,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.5627777777777777,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3627777777777777,
+                    "target": 360,
+                    "hits": 255,
+                    "all_alerts": 255,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.8000000000000003,
+                    "median": 0.8,
+                    "change_vs_reference": 0.6000000000000003,
+                    "target": 30,
+                    "hits": 29,
+                    "all_alerts": 29,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.6000000000000001,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4000000000000001,
+                    "target": 55,
+                    "hits": 55,
+                    "all_alerts": 55,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.424,
+                    "median": 0.4,
+                    "change_vs_reference": 0.22399999999999998,
+                    "target": 469,
+                    "hits": 183,
+                    "all_alerts": 183,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          },
+          "even": {
+            "baseline": 0.2,
+            "magnitude": 0.35,
+            "modes": {
+              "live": {
+                "null_releases": 2,
+                "nonnull_mixed_target": 83,
+                "nonnull_mixed_hits": 34,
+                "threshold": 0.6666666666666666,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.212,
+                    "median": 0.2,
+                    "change_vs_reference": 0.011999999999999983,
+                    "target": 6,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.5305555555555556,
+                    "median": 0.6,
+                    "change_vs_reference": 0.33055555555555555,
+                    "target": 201,
+                    "hits": 93,
+                    "all_alerts": 93,
+                    "median_measurement": 2.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.6166666666666666,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4166666666666666,
+                    "target": 12,
+                    "hits": 7,
+                    "all_alerts": 7,
+                    "median_measurement": 2.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.5999999999999999,
+                    "median": 0.6,
+                    "change_vs_reference": 0.39999999999999986,
+                    "target": 20,
+                    "hits": 13,
+                    "all_alerts": 13,
+                    "median_measurement": 4.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.6206896551724138,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4206896551724138,
+                    "target": 29,
+                    "hits": 16,
+                    "all_alerts": 16,
+                    "median_measurement": 2.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.6422222222222221,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4422222222222221,
+                    "target": 360,
+                    "hits": 229,
+                    "all_alerts": 229,
+                    "median_measurement": 2.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.5533333333333332,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3533333333333332,
+                    "target": 30,
+                    "hits": 13,
+                    "all_alerts": 13,
+                    "median_measurement": 2.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.44363636363636366,
+                    "median": 0.4,
+                    "change_vs_reference": 0.24363636363636365,
+                    "target": 55,
+                    "hits": 11,
+                    "all_alerts": 11,
+                    "median_measurement": 2.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.4453333333333333,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2453333333333333,
+                    "target": 478,
+                    "hits": 172,
+                    "all_alerts": 172,
+                    "median_measurement": 2.0
+                  }
+                }
+              },
+              "end": {
+                "null_releases": 0,
+                "nonnull_mixed_target": 83,
+                "nonnull_mixed_hits": 39,
+                "threshold": 0.4,
+                "bounded_threshold_reachable": true,
+                "late": {
+                  "2": {
+                    "cards": 100,
+                    "mean": 0.212,
+                    "median": 0.2,
+                    "change_vs_reference": 0.011999999999999983,
+                    "target": 6,
+                    "hits": 0,
+                    "all_alerts": 0,
+                    "median_measurement": null
+                  },
+                  "3": {
+                    "cards": 216,
+                    "mean": 0.5305555555555556,
+                    "median": 0.6,
+                    "change_vs_reference": 0.33055555555555555,
+                    "target": 201,
+                    "hits": 124,
+                    "all_alerts": 124,
+                    "median_measurement": 5.0
+                  },
+                  "4": {
+                    "cards": 12,
+                    "mean": 0.6166666666666666,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4166666666666666,
+                    "target": 12,
+                    "hits": 11,
+                    "all_alerts": 11,
+                    "median_measurement": 5.0
+                  },
+                  "5": {
+                    "cards": 20,
+                    "mean": 0.5999999999999999,
+                    "median": 0.6,
+                    "change_vs_reference": 0.39999999999999986,
+                    "target": 20,
+                    "hits": 17,
+                    "all_alerts": 17,
+                    "median_measurement": 5.0
+                  },
+                  "6": {
+                    "cards": 29,
+                    "mean": 0.6206896551724138,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4206896551724138,
+                    "target": 29,
+                    "hits": 27,
+                    "all_alerts": 27,
+                    "median_measurement": 5.0
+                  },
+                  "7": {
+                    "cards": 360,
+                    "mean": 0.6422222222222221,
+                    "median": 0.6,
+                    "change_vs_reference": 0.4422222222222221,
+                    "target": 360,
+                    "hits": 303,
+                    "all_alerts": 303,
+                    "median_measurement": 5.0
+                  },
+                  "8": {
+                    "cards": 30,
+                    "mean": 0.5533333333333332,
+                    "median": 0.6,
+                    "change_vs_reference": 0.3533333333333332,
+                    "target": 30,
+                    "hits": 20,
+                    "all_alerts": 20,
+                    "median_measurement": 5.0
+                  },
+                  "9": {
+                    "cards": 55,
+                    "mean": 0.44363636363636366,
+                    "median": 0.4,
+                    "change_vs_reference": 0.24363636363636365,
+                    "target": 55,
+                    "hits": 12,
+                    "all_alerts": 12,
+                    "median_measurement": 5.0
+                  },
+                  "10": {
+                    "cards": 600,
+                    "mean": 0.4453333333333333,
+                    "median": 0.4,
+                    "change_vs_reference": 0.2453333333333333,
+                    "target": 478,
+                    "hits": 223,
+                    "all_alerts": 223,
+                    "median_measurement": 5.0
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "concentration": {
+        "2": [
+          {
+            "available": 164,
+            "median": 112.5
+          },
+          {
+            "available": 334,
+            "median": 150.0
+          },
+          {
+            "available": 100,
+            "median": 300.0
+          },
+          {
+            "available": 109,
+            "median": 150.0
+          },
+          {
+            "available": 532,
+            "median": 200.0
+          }
+        ],
+        "3": [
+          {
+            "available": 365,
+            "median": 150.0
+          },
+          {
+            "available": 490,
+            "median": 137.5
+          },
+          {
+            "available": 216,
+            "median": 200.0
+          },
+          {
+            "available": 240,
+            "median": 150.0
+          },
+          {
+            "available": 275,
+            "median": 175.0
+          }
+        ],
+        "4": [
+          {
+            "available": 64,
+            "median": 250.0
+          },
+          {
+            "available": 43,
+            "median": 100.0
+          },
+          {
+            "available": 12,
+            "median": 250.0
+          },
+          {
+            "available": 30,
+            "median": 100.0
+          },
+          {
+            "available": 12,
+            "median": 250.0
+          }
+        ],
+        "5": [
+          {
+            "available": 28,
+            "median": 100.0
+          },
+          {
+            "available": 40,
+            "median": 137.5
+          },
+          {
+            "available": 20,
+            "median": 250.0
+          },
+          {
+            "available": 46,
+            "median": 200.0
+          },
+          {
+            "available": 63,
+            "median": 200.0
+          }
+        ],
+        "6": [
+          {
+            "available": 514,
+            "median": 50.0
+          },
+          {
+            "available": 574,
+            "median": 50.0
+          },
+          {
+            "available": 110,
+            "median": 250.0
+          },
+          {
+            "available": 29,
+            "median": 200.0
+          },
+          {
+            "available": 606,
+            "median": 50.0
+          }
+        ],
+        "7": [
+          {
+            "available": 649,
+            "median": 130.0
+          },
+          {
+            "available": 662,
+            "median": 115.0
+          },
+          {
+            "available": 360,
+            "median": 180.0
+          },
+          {
+            "available": 744,
+            "median": 100.0
+          },
+          {
+            "available": 630,
+            "median": 170.0
+          }
+        ],
+        "8": [
+          {
+            "available": 30,
+            "median": 10.0
+          },
+          {
+            "available": 30,
+            "median": 10.0
+          },
+          {
+            "available": 40,
+            "median": 120.0
+          },
+          {
+            "available": 33,
+            "median": 100.0
+          },
+          {
+            "available": 143,
+            "median": 100.0
+          }
+        ],
+        "9": [
+          {
+            "available": 61,
+            "median": 10.0
+          },
+          {
+            "available": 55,
+            "median": 10.0
+          },
+          {
+            "available": 100,
+            "median": 120.0
+          },
+          {
+            "available": 75,
+            "median": 100.0
+          },
+          {
+            "available": 78,
+            "median": 100.0
+          }
+        ],
+        "10": [
+          {
+            "available": 600,
+            "median": 125.0
+          },
+          {
+            "available": 600,
+            "median": 125.0
+          },
+          {
+            "available": 600,
+            "median": 500.0
+          },
+          {
+            "available": 600,
+            "median": 125.0
+          },
+          {
+            "available": 600,
+            "median": 500.0
+          }
+        ]
+      }
+    }
+  ],
+  "paired_vs_e76": [
+    {
+      "seed": 77601,
+      "addresses": {
+        "odd": {
+          "common_targets": 164,
+          "old_only_targets": 114,
+          "new_only_targets": 31,
+          "live": {
+            "old_hits": 48,
+            "new_hits": 128,
+            "paired_hits": 47,
+            "median_old_minus_new": 0.0
+          },
+          "end": {
+            "old_hits": 62,
+            "new_hits": 164,
+            "paired_hits": 62,
+            "median_old_minus_new": 0.0
+          }
+        },
+        "even": {
+          "common_targets": 191,
+          "old_only_targets": 66,
+          "new_only_targets": 47,
+          "live": {
+            "old_hits": 66,
+            "new_hits": 139,
+            "paired_hits": 65,
+            "median_old_minus_new": 0.0
+          },
+          "end": {
+            "old_hits": 103,
+            "new_hits": 191,
+            "paired_hits": 103,
+            "median_old_minus_new": 0.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 77602,
+      "addresses": {
+        "odd": {
+          "common_targets": 175,
+          "old_only_targets": 101,
+          "new_only_targets": 29,
+          "live": {
+            "old_hits": 60,
+            "new_hits": 34,
+            "paired_hits": 33,
+            "median_old_minus_new": 0.0
+          },
+          "end": {
+            "old_hits": 108,
+            "new_hits": 175,
+            "paired_hits": 108,
+            "median_old_minus_new": 0.0
+          }
+        },
+        "even": {
+          "common_targets": 183,
+          "old_only_targets": 71,
+          "new_only_targets": 46,
+          "live": {
+            "old_hits": 80,
+            "new_hits": 82,
+            "paired_hits": 65,
+            "median_old_minus_new": 0.0
+          },
+          "end": {
+            "old_hits": 160,
+            "new_hits": 183,
+            "paired_hits": 160,
+            "median_old_minus_new": 0.0
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1136 @@
+[
+  {
+    "seed": 77601,
+    "models": {
+      "odd": {
+        "target_loss": 0.3402222222222222,
+        "terminal_threshold": 0.3111111111111111,
+        "old_live_10": {
+          "cards": 600,
+          "mean": 0.3099140740740741,
+          "median": 0.3022222222222223,
+          "change_vs_reference": 0.11969185185185188,
+          "target": 195,
+          "hits": 150,
+          "all_alerts": 225,
+          "median_measurement": 2.0
+        },
+        "schedules": {
+          "dense": {
+            "reference_alarms": 0,
+            "reference_cumulative": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "changed_mixed": {
+              "target": 33,
+              "cumulative_hits": [
+                0,
+                0,
+                5,
+                20,
+                33
+              ],
+              "median_tick": 4.0,
+              "all_alarms": 48
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 0
+              },
+              "3": {
+                "target": 64,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  39,
+                  64
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 90
+              },
+              "4": {
+                "target": 11,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  6,
+                  11
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 16,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  1,
+                  9,
+                  16
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 18
+              },
+              "6": {
+                "target": 22,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  1,
+                  10,
+                  22
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 25
+              },
+              "7": {
+                "target": 278,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  26,
+                  134,
+                  278
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 326
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  4,
+                  23,
+                  30
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 55,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  43,
+                  55
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 195,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  24,
+                  108,
+                  195
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 262
+              }
+            }
+          },
+          "sparse": {
+            "reference_alarms": 0,
+            "reference_cumulative": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "changed_mixed": {
+              "target": 33,
+              "cumulative_hits": [
+                0,
+                0,
+                5,
+                5,
+                33
+              ],
+              "median_tick": 5.0,
+              "all_alarms": 48
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 0
+              },
+              "3": {
+                "target": 64,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  8,
+                  64
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 90
+              },
+              "4": {
+                "target": 11,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  2,
+                  11
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 16,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  16
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 18
+              },
+              "6": {
+                "target": 22,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  22
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 25
+              },
+              "7": {
+                "target": 278,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  26,
+                  26,
+                  278
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 326
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  4,
+                  4,
+                  30
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 55,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  8,
+                  55
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 195,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  24,
+                  24,
+                  195
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 262
+              }
+            }
+          }
+        }
+      },
+      "even": {
+        "target_loss": 0.32777777777777783,
+        "terminal_threshold": 0.3022222222222222,
+        "old_live_10": {
+          "cards": 600,
+          "mean": 0.3138666666666667,
+          "median": 0.31111111111111117,
+          "change_vs_reference": 0.13608888888888884,
+          "target": 238,
+          "hits": 170,
+          "all_alerts": 232,
+          "median_measurement": 2.0
+        },
+        "schedules": {
+          "dense": {
+            "reference_alarms": 2,
+            "reference_cumulative": [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "changed_mixed": {
+              "target": 41,
+              "cumulative_hits": [
+                0,
+                0,
+                8,
+                20,
+                41
+              ],
+              "median_tick": 5.0,
+              "all_alarms": 57
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 1
+              },
+              "3": {
+                "target": 64,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  40,
+                  64
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 102
+              },
+              "4": {
+                "target": 11,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  6,
+                  11
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 17,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  1,
+                  10,
+                  17
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 19
+              },
+              "6": {
+                "target": 28,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  4,
+                  18,
+                  28
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 29
+              },
+              "7": {
+                "target": 347,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  74,
+                  226,
+                  347
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 358
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  9,
+                  23,
+                  30
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 54,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  33,
+                  54
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 238,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  35,
+                  123,
+                  238
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 329
+              }
+            }
+          },
+          "sparse": {
+            "reference_alarms": 2,
+            "reference_cumulative": [
+              0,
+              0,
+              0,
+              0,
+              2
+            ],
+            "changed_mixed": {
+              "target": 41,
+              "cumulative_hits": [
+                0,
+                0,
+                8,
+                8,
+                41
+              ],
+              "median_tick": 5.0,
+              "all_alarms": 57
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 1
+              },
+              "3": {
+                "target": 64,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  8,
+                  64
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 102
+              },
+              "4": {
+                "target": 11,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  2,
+                  11
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 17,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  1,
+                  1,
+                  17
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 19
+              },
+              "6": {
+                "target": 28,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  4,
+                  4,
+                  28
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 29
+              },
+              "7": {
+                "target": 347,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  74,
+                  74,
+                  347
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 358
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  9,
+                  9,
+                  30
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 54,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  8,
+                  8,
+                  54
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 238,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  35,
+                  35,
+                  238
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 329
+              }
+            }
+          }
+        }
+      }
+    },
+    "park_reference_alarms": 2,
+    "passes": false
+  },
+  {
+    "seed": 77602,
+    "models": {
+      "odd": {
+        "target_loss": 0.3402222222222222,
+        "terminal_threshold": 0.3111111111111111,
+        "old_live_10": {
+          "cards": 600,
+          "mean": 0.3099140740740741,
+          "median": 0.3075555555555556,
+          "change_vs_reference": 0.11969185185185188,
+          "target": 204,
+          "hits": 38,
+          "all_alerts": 60,
+          "median_measurement": 2.0
+        },
+        "schedules": {
+          "dense": {
+            "reference_alarms": 1,
+            "reference_cumulative": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "changed_mixed": {
+              "target": 36,
+              "cumulative_hits": [
+                0,
+                0,
+                8,
+                20,
+                36
+              ],
+              "median_tick": 4.0,
+              "all_alarms": 43
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 1
+              },
+              "3": {
+                "target": 66,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  15,
+                  37,
+                  66
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 98
+              },
+              "4": {
+                "target": 12,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  3,
+                  5,
+                  12
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 15,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  10,
+                  15
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 17
+              },
+              "6": {
+                "target": 22,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  5,
+                  11,
+                  22
+                ],
+                "median_tick": 4.5,
+                "all_alarms": 27
+              },
+              "7": {
+                "target": 280,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  33,
+                  144,
+                  280
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 339
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  4,
+                  25,
+                  30
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 55,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  13,
+                  35,
+                  55
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 204,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  30,
+                  109,
+                  204
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 261
+              }
+            }
+          },
+          "sparse": {
+            "reference_alarms": 1,
+            "reference_cumulative": [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            "changed_mixed": {
+              "target": 36,
+              "cumulative_hits": [
+                0,
+                0,
+                8,
+                8,
+                36
+              ],
+              "median_tick": 5.0,
+              "all_alarms": 43
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 1
+              },
+              "3": {
+                "target": 66,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  15,
+                  15,
+                  66
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 98
+              },
+              "4": {
+                "target": 12,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  3,
+                  3,
+                  12
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 15,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  2,
+                  15
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 17
+              },
+              "6": {
+                "target": 22,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  5,
+                  5,
+                  22
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 27
+              },
+              "7": {
+                "target": 280,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  33,
+                  33,
+                  280
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 339
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  4,
+                  4,
+                  30
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 55,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  13,
+                  13,
+                  55
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 204,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  30,
+                  30,
+                  204
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 261
+              }
+            }
+          }
+        }
+      },
+      "even": {
+        "target_loss": 0.32777777777777783,
+        "terminal_threshold": 0.3111111111111111,
+        "old_live_10": {
+          "cards": 600,
+          "mean": 0.31386666666666674,
+          "median": 0.31111111111111117,
+          "change_vs_reference": 0.1360888888888889,
+          "target": 229,
+          "hits": 97,
+          "all_alerts": 134,
+          "median_measurement": 2.0
+        },
+        "schedules": {
+          "dense": {
+            "reference_alarms": 2,
+            "reference_cumulative": [
+              0,
+              0,
+              2,
+              2,
+              2
+            ],
+            "changed_mixed": {
+              "target": 39,
+              "cumulative_hits": [
+                0,
+                0,
+                7,
+                23,
+                39
+              ],
+              "median_tick": 4.0,
+              "all_alarms": 50
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 1
+              },
+              "3": {
+                "target": 66,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  10,
+                  33,
+                  66
+                ],
+                "median_tick": 4.5,
+                "all_alarms": 94
+              },
+              "4": {
+                "target": 11,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  3,
+                  4,
+                  11
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 17,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  11,
+                  17
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 19
+              },
+              "6": {
+                "target": 28,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  5,
+                  14,
+                  28
+                ],
+                "median_tick": 4.5,
+                "all_alarms": 29
+              },
+              "7": {
+                "target": 346,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  58,
+                  204,
+                  346
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 357
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  10,
+                  24,
+                  30
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 54,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  5,
+                  26,
+                  54
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 229,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  32,
+                  131,
+                  229
+                ],
+                "median_tick": 4.0,
+                "all_alarms": 268
+              }
+            }
+          },
+          "sparse": {
+            "reference_alarms": 2,
+            "reference_cumulative": [
+              0,
+              0,
+              2,
+              2,
+              2
+            ],
+            "changed_mixed": {
+              "target": 39,
+              "cumulative_hits": [
+                0,
+                0,
+                7,
+                7,
+                39
+              ],
+              "median_tick": 5.0,
+              "all_alarms": 50
+            },
+            "fixed": {
+              "2": {
+                "target": 0,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "median_tick": null,
+                "all_alarms": 1
+              },
+              "3": {
+                "target": 66,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  10,
+                  10,
+                  66
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 94
+              },
+              "4": {
+                "target": 11,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  3,
+                  3,
+                  11
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 12
+              },
+              "5": {
+                "target": 17,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  2,
+                  2,
+                  17
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 19
+              },
+              "6": {
+                "target": 28,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  5,
+                  5,
+                  28
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 29
+              },
+              "7": {
+                "target": 346,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  58,
+                  58,
+                  346
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 357
+              },
+              "8": {
+                "target": 30,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  10,
+                  10,
+                  30
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 30
+              },
+              "9": {
+                "target": 54,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  5,
+                  5,
+                  54
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 55
+              },
+              "10": {
+                "target": 229,
+                "cumulative_hits": [
+                  0,
+                  0,
+                  32,
+                  32,
+                  229
+                ],
+                "median_tick": 5.0,
+                "all_alarms": 268
+              }
+            }
+          }
+        }
+      }
+    },
+    "park_reference_alarms": 3,
+    "passes": false
+  }
+]

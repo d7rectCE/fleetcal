@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\preflight.py",
+    "--smoke-child"
+  ],
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds_including_startup": 3.199693600006867,
+  "limit_seconds": 290,
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1"
+  }
+}

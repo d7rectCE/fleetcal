@@ -1,0 +1,660 @@
+[
+  {
+    "seed": 76901,
+    "sequential": [
+      {
+        "repeat": "first",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.19134166666666746,
+                "typical_mae_changed": 20.098625000000006,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.23113333333333336,
+                "typical_mae_changed": 18.638241666666666,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.19134166666666746,
+                "typical_mae_changed": 8.246533333333332,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.23113333333333336,
+                "typical_mae_changed": 7.607191666666667,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": "last",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.16551666666666753,
+                "typical_mae_changed": 20.294974999999997,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.17146666666666655,
+                "typical_mae_changed": 18.656150000000004,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.16551666666666753,
+                "typical_mae_changed": 8.249591666666667,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.17146666666666655,
+                "typical_mae_changed": 7.643175000000001,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "end_only": [
+      {
+        "repeat": "first",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.19134166666666746,
+                "typical_mae_changed": 20.098625000000006,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.23113333333333336,
+                "typical_mae_changed": 18.638241666666666,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.19134166666666746,
+                "typical_mae_changed": 8.246533333333332,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.23113333333333336,
+                "typical_mae_changed": 7.607191666666667,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": "last",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.16551666666666753,
+                "typical_mae_changed": 20.294974999999997,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.17146666666666655,
+                "typical_mae_changed": 18.656150000000004,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.16551666666666753,
+                "typical_mae_changed": 8.249591666666667,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.17146666666666655,
+                "typical_mae_changed": 7.643175000000001,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "paired_vs_end": [
+      {
+        "repeat": "first",
+        "sensor": "TS1",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      },
+      {
+        "repeat": "first",
+        "sensor": "TS2",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      },
+      {
+        "repeat": "last",
+        "sensor": "TS1",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      },
+      {
+        "repeat": "last",
+        "sensor": "TS2",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      }
+    ]
+  },
+  {
+    "seed": 76902,
+    "sequential": [
+      {
+        "repeat": "first",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.17662499999999975,
+                "typical_mae_changed": 20.419449999999998,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.16184999999999908,
+                "typical_mae_changed": 18.599341666666664,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.17662499999999975,
+                "typical_mae_changed": 8.382758333333333,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.16184999999999908,
+                "typical_mae_changed": 7.762449999999998,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": "last",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.16521666666666607,
+                "typical_mae_changed": 20.445449999999994,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.15998333333333215,
+                "typical_mae_changed": 18.82468333333334,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.16521666666666607,
+                "typical_mae_changed": 8.34975833333333,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 10.0,
+                "min_s": 10,
+                "max_s": 10,
+                "typical_mae_normal": 0.15998333333333215,
+                "typical_mae_changed": 7.753941666666665,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "end_only": [
+      {
+        "repeat": "first",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.17662499999999975,
+                "typical_mae_changed": 20.419449999999998,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.16184999999999908,
+                "typical_mae_changed": 18.599341666666664,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.17662499999999975,
+                "typical_mae_changed": 8.382758333333333,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.16184999999999908,
+                "typical_mae_changed": 7.762449999999998,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "repeat": "last",
+        "total": 40,
+        "healthy_by_model": [
+          1,
+          1
+        ],
+        "global_ev": 0.05,
+        "mixed_ev": [
+          0.025,
+          0.025
+        ],
+        "risk_passes": true,
+        "cases": [
+          {
+            "cooling": 3,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.16521666666666607,
+                "typical_mae_changed": 20.445449999999994,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.15998333333333215,
+                "typical_mae_changed": 18.82468333333334,
+                "passes": true
+              }
+            ]
+          },
+          {
+            "cooling": 20,
+            "models": [
+              {
+                "sensor": "TS1",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.16521666666666607,
+                "typical_mae_changed": 8.34975833333333,
+                "passes": true
+              },
+              {
+                "sensor": "TS2",
+                "eligible": 40,
+                "timely": 40,
+                "all_physical": 40,
+                "median_s": 60.0,
+                "min_s": 60,
+                "max_s": 60,
+                "typical_mae_normal": 0.15998333333333215,
+                "typical_mae_changed": 7.753941666666665,
+                "passes": true
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "paired_vs_end": [
+      {
+        "repeat": "first",
+        "sensor": "TS1",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      },
+      {
+        "repeat": "first",
+        "sensor": "TS2",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      },
+      {
+        "repeat": "last",
+        "sensor": "TS1",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      },
+      {
+        "repeat": "last",
+        "sensor": "TS2",
+        "common": 40,
+        "median_seconds_saved": 50.0
+      }
+    ]
+  }
+]

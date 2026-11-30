@@ -1,0 +1,43 @@
+{
+  "task": "task_7de867c4fa1c",
+  "dispatch": "ctx_3fc2cb08a67a",
+  "damaged_files": {
+    "PREFLIGHT_REPORT.md": {
+      "sha256": "8e51b7290bec194baa81dd2ab9ad294cfd106882a8d265bc02abeffcded03cd5",
+      "characters": 8860,
+      "ascii_question_marks": 3796,
+      "bytes": 8860
+    },
+    "SELF_REVIEW.md": {
+      "sha256": "8621a0ac575ff589b298b39bf4bfc6f34397dc9f912bd6a656d95ee6009592a3",
+      "characters": 2502,
+      "ascii_question_marks": 470,
+      "bytes": 3565
+    }
+  },
+  "protected_files": {
+    "code\\docs\\project\\briefs\\2026-11-16-E01P-preparation.md": "d1bb85dd6340fe8d6dadf28b87fa0d3e0cba4fc5fa9e2dac13ec2600f3f9c9aa",
+    "code\\experiments\\confirmation_queue\\budget_decision.md": "6c1814e6c7a6d379a2baf4c655f24665b5e5f8afe7bbe4cd090d9568e1701adb",
+    "code\\experiments\\confirmation_queue\\confirmation_engine.py": "daff9bdf749d52314ecac95aae1c87be7e460db2689fee973520179339eccc08",
+    "code\\experiments\\confirmation_queue\\confirmation_runner.py": "0cc9c17b5cb75513813eb626cc131dd2b2dca7d676979ccabfa3a2f605ad4f99",
+    "code\\experiments\\confirmation_queue\\confirmation_summary.py": "0d153365e037d3f60ecaf016108b60a2cf3118d305e728ab9d9f5dd23622086e",
+    "code\\experiments\\confirmation_queue\\preflight.py": "b14a52290eac97cac504c82f9ab17c63fce7519750ae32c1dc48a2c6a3d7ff2b",
+    "code\\experiments\\confirmation_queue\\README.md": "4299e74cec9b2e4dd649f97cab96d7516b6e4ff838f14a154a414fe80bdb0789",
+    "code\\experiments\\E01P-latent-calibration\\README.md": "5ea5737f90dd68d38732c4dea9c1f21a8e9f15e807021a7fcec28d31659f6b57",
+    "code\\experiments\\mechanism_queue\\mechanism_engine.py": "3387c3eac9083d36b850fade0d6c5a115cbcd142cc7da98f23f702c638848ad0",
+    "code\\fleetcal\\__init__.py": "2656bf5a3704d6f6f6cc82207c055f75bf28135f970ba9d95926bb209797782f",
+    "code\\fleetcal\\calib.py": "df9bd06f49b2b1f6c33f3d2d649b5c16f1ef7250993f715ce66976bd27718d88",
+    "code\\fleetcal\\detectors.py": "036e77ea7620833726841643715859e40451bca7702e894c8983b85ef875e449",
+    "code\\fleetcal\\fleet.py": "dce4d7cf3b0d9474dedbd5ec67cc2bc57fa1f59078e73ea3b4588468eaf8a39b",
+    "code\\fleetcal\\pagehinkley.py": "36004d6714bf2e67ef0725683f035a800246b8082d40d6b3ca2202870300968a",
+    "code\\fleetcal\\sim.py": "a31dbdb07d28754c8d804eaaae28b19ef00cdbacfc394ff93e22d17bcc1654f7",
+    "code\\pyproject.toml": "6210a030de5fdddbea656543decd02e4f9f0379dc837114842aeca051b7538c8",
+    "code\\tests\\test_confirmation_queue.py": "b1ba10aaa2d31eb84caaa8a0f0535ddd8a1fb642c31587b7e72c42ea9f8ad81b",
+    "code\\uv.lock": "64b70cc2f8bc59c986a7224c691a20ab8c0ab7aeea4ec1e5c9ca2bf9c86bfcdd",
+    "code\\experiments\\confirmation_queue\\manifest.json": "89c21d1ec83b9032dcf9a44ae4b24b4c594a7df879e50d2590e757c7f6d4bebd",
+    "code\\experiments\\confirmation_queue\\source_snapshot.zip": "8f7f63bf198a8945f8b3195c5a624250e1d1fd5854af0538032dd738d29cc2bd",
+    "code\\experiments\\confirmation_queue\\preparation.json": "8eb0dda1eefcfac6c71c52ee92298fa4078caf05ca4fffac365c5a6ba861ba80",
+    "code\\experiments\\confirmation_queue\\preflight\\pilot.json": "30c82dace1ebf38ec54c8840ec19bf798a1a8528573f9f0c910f71902bfe2d37",
+    "code\\experiments\\confirmation_queue\\preflight\\pilot_execution.json": "703c4427b1a19c9242edd3b2306119795134fe10461229d4b5eeff530489b2b2"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "outcome": "PASS_APPEND_LOG_VARIANT",
+  "NOT_RESUMED": true,
+  "checkpoint_validation": {
+    "checked_local": "2026-11-16T19:20:23.685165+05:00",
+    "planned": 2400,
+    "present": 458,
+    "valid": 458,
+    "present_repeats": 4580,
+    "expected_pending_not_corruption": 1942,
+    "errors": [],
+    "validator": "frozen confirmation_runner.valid_result",
+    "simulation_calls": 0,
+    "manifest_digest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+    "pinned_sources": 18,
+    "NOT_RESUMED": true
+  },
+  "integrity": {
+    "checked_local": "2026-11-16T19:29:13.634878+05:00",
+    "all_458_raw_unchanged": true,
+    "pinned_sources_unchanged": 18,
+    "archive_approval_manifest_status_progress_unchanged": true,
+    "frozen_hashes": {
+      "docs/project/briefs/2026-11-16-E01P-preparation.md": "d1bb85dd6340fe8d6dadf28b87fa0d3e0cba4fc5fa9e2dac13ec2600f3f9c9aa",
+      "experiments/confirmation_queue/budget_decision.md": "6c1814e6c7a6d379a2baf4c655f24665b5e5f8afe7bbe4cd090d9568e1701adb",
+      "experiments/confirmation_queue/confirmation_engine.py": "daff9bdf749d52314ecac95aae1c87be7e460db2689fee973520179339eccc08",
+      "experiments/confirmation_queue/confirmation_runner.py": "0cc9c17b5cb75513813eb626cc131dd2b2dca7d676979ccabfa3a2f605ad4f99",
+      "experiments/confirmation_queue/confirmation_summary.py": "0d153365e037d3f60ecaf016108b60a2cf3118d305e728ab9d9f5dd23622086e",
+      "experiments/confirmation_queue/preflight.py": "b14a52290eac97cac504c82f9ab17c63fce7519750ae32c1dc48a2c6a3d7ff2b",
+      "experiments/confirmation_queue/README.md": "4299e74cec9b2e4dd649f97cab96d7516b6e4ff838f14a154a414fe80bdb0789",
+      "experiments/E01P-latent-calibration/README.md": "5ea5737f90dd68d38732c4dea9c1f21a8e9f15e807021a7fcec28d31659f6b57",
+      "experiments/mechanism_queue/mechanism_engine.py": "3387c3eac9083d36b850fade0d6c5a115cbcd142cc7da98f23f702c638848ad0",
+      "fleetcal/__init__.py": "2656bf5a3704d6f6f6cc82207c055f75bf28135f970ba9d95926bb209797782f",
+      "fleetcal/calib.py": "df9bd06f49b2b1f6c33f3d2d649b5c16f1ef7250993f715ce66976bd27718d88",
+      "fleetcal/detectors.py": "036e77ea7620833726841643715859e40451bca7702e894c8983b85ef875e449",
+      "fleetcal/fleet.py": "dce4d7cf3b0d9474dedbd5ec67cc2bc57fa1f59078e73ea3b4588468eaf8a39b",
+      "fleetcal/pagehinkley.py": "36004d6714bf2e67ef0725683f035a800246b8082d40d6b3ca2202870300968a",
+      "fleetcal/sim.py": "a31dbdb07d28754c8d804eaaae28b19ef00cdbacfc394ff93e22d17bcc1654f7",
+      "pyproject.toml": "6210a030de5fdddbea656543decd02e4f9f0379dc837114842aeca051b7538c8",
+      "tests/test_confirmation_queue.py": "b1ba10aaa2d31eb84caaa8a0f0535ddd8a1fb642c31587b7e72c42ea9f8ad81b",
+      "uv.lock": "64b70cc2f8bc59c986a7224c691a20ab8c0ab7aeea4ec1e5c9ca2bf9c86bfcdd",
+      "experiments/confirmation_queue/manifest.json": "89c21d1ec83b9032dcf9a44ae4b24b4c594a7df879e50d2590e757c7f6d4bebd",
+      "experiments/confirmation_queue/source_snapshot.zip": "8f7f63bf198a8945f8b3195c5a624250e1d1fd5854af0538032dd738d29cc2bd",
+      "experiments/confirmation_queue/approval.json": "059da37fb5fa4feac0730ec5df1bd60e04ba71b55e666c4d2846a025371c2981",
+      "experiments/confirmation_queue/status.json": "7623b233add4b845ea7c5e6af7f1b9c118f757e634666ff2e25b7d11072f7f45",
+      "experiments/confirmation_queue/progress.log": "4a4a92cf5b31546db5a97e206beff3cc3e427ac8962e8814c156c5bd6213bed1"
+    },
+    "manifest_digest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+    "new_raw": 0,
+    "NOT_RESUMED": true
+  },
+  "log_viewer_test": {
+    "started_local": "2026-11-16T19:28:33.181807+05:00",
+    "variant": "append-only-log",
+    "NOT_RESUMED": true,
+    "sharedelete_status_control": "FAILED; preserved separately",
+    "static": {
+      "no_production_atomic_status_read": true,
+      "no_compute_or_process_control": true,
+      "cmd_ascii_and_quoted_unchanged": true
+    },
+    "integration": {
+      "writer": {
+        "atomic_replacements": 221,
+        "complete_json_lines_appended": 221,
+        "final_completed": 221,
+        "writer_winerrors": 0,
+        "success": true
+      },
+      "viewer_exit": 0,
+      "viewer_records": 222,
+      "initial_history_suppressed": true,
+      "split_utf8_held_until_newline": true,
+      "complete_json_without_newline_deferred": true,
+      "parse_errors": 0,
+      "final_counts_agree": 221,
+      "rough_eta_displayed": true
+    },
+    "once": [
+      {
+        "state": "computing",
+        "exit_code": 0,
+        "last_record_only": true
+      },
+      {
+        "state": "failed",
+        "exit_code": 0,
+        "last_record_only": true
+      },
+      {
+        "state": "complete",
+        "exit_code": 0,
+        "last_record_only": true
+      }
+    ],
+    "viewer_sha256": {
+      "progress_reader.ps1": "1b2e194243ca3362c2abe2dda433bea2a07bcbbe255df8edf491ae8204c41bb4",
+      "shared_read.ps1": "5b3e78650d94b30ed717b0097117c88fe61f1148d1dafcd6e857bf07a132d7fc",
+      "watch.cmd": "b72a3c282f93558fa5f497fa4c8a498705060396f4da67e2b77abf0eebadbf53",
+      "watch.ps1": "36de14400a12af8baba61bbae931124654513573ff07d65b5ca81f23b5e3733b"
+    },
+    "finished_local": "2026-11-16T19:28:36.774955+05:00",
+    "PASS": true
+  },
+  "held_status_sharedelete_control": "FAILED, retained in failed-sharedelete-attempt/FAILED.json",
+  "syntax_exit_code": 0,
+  "lint_exit_codes": [
+    0,
+    0
+  ],
+  "scratch_handle_cleanup_passed": true,
+  "no_real_viewer_window_opened": true,
+  "no_independent_scientific_acceptance_claimed": true
+}

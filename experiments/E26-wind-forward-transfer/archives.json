@@ -1,0 +1,18 @@
+{
+  "Kelmarsh": {
+    "record": 16807551,
+    "turbines": [1, 2, 3, 4, 5, 6],
+    "files": {
+      "2023": ["Kelmarsh_SCADA_2023_5961.zip", 716099870, "685d9589347d1866f6f2cfe45b9af4f4"],
+      "2024": ["Kelmarsh_SCADA_2024_5962.zip", 704598245, "e9e3318f5b393d8596ff1801f8da0414"]
+    }
+  },
+  "Penmanshiel": {
+    "record": 16807304,
+    "turbines": [11, 12, 13, 14, 15],
+    "files": {
+      "2023": ["Penmanshiel_SCADA_2023_WT_11-15_5964.zip", 633272988, "813ad4635cf50b9d96b253ee53175086"],
+      "2024": ["Penmanshiel_SCADA_2024_WT_11-15_5966.zip", 653879317, "e0a700cad1d45f4130272feaef244b12"]
+    }
+  }
+}

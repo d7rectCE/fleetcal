@@ -1,0 +1,721 @@
+{
+  "date": "2026-11-14",
+  "scope": "Все работы, содержательно обсуждённые в поиске, 22 индексные записи цитирований и выбранные предшественники из основного обзора. Не исчерпывающий обзор.",
+  "records": [
+    {
+      "id": "capizzi2009",
+      "title": "Bootstrap-based design of residual control charts",
+      "authors": "Giovanna Capizzi; Guido Masarotto",
+      "year": 2009,
+      "doi": "10.1080/07408170802120059",
+      "primary_url": "https://www.research.unipd.it/handle/11577/2450625",
+      "read_depth": "primary_abstract",
+      "method": "AR-sieve; бутстреп распределения времени до тревоги с учётом оценённых параметров; стохастическая аппроксимация порогов для GLR/CUSUM/EWMA.",
+      "assumptions": "AR(infinity) представление процесса; детали алгоритма и предположений полного текста ещё не проверены.",
+      "evidence_and_limits": "Не только ARL: использование квантилей RL подтверждено цитирующими Zago2024 (§3.3 / PDF p.17) и Zago2025jss (PDF p.13). Это косвенное свидетельство о статье 2009, не чтение её алгоритма.",
+      "fleetcal_role": "Главный предшественник. Получить законно доступный полный текст; воспроизвести процедуру до заявления отличий.",
+      "relation": "anchor"
+    },
+    {
+      "id": "mancenido2012",
+      "title": "An AR-Sieve Bootstrap Control Chart for Autocorrelated Process Data",
+      "authors": "Michelle Mancenido; Erniel Barrios",
+      "year": 2012,
+      "doi": "10.1002/qre.1253",
+      "primary_url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/qre.1253",
+      "read_depth": "primary_abstract",
+      "method": "AR-sieve карта для исходных наблюдений, а не только модельных остатков; сравнение RL и false alarm rate.",
+      "assumptions": "Distribution-free заявлено для определённого класса линейных моделей, не произвольной зависимости; near-nonstationarity — исследованные авторами условия.",
+      "evidence_and_limits": "Не проверены точные параметры экспериментов, редкие уровни и соответствие slow-null fleetcal.",
+      "fleetcal_role": "Приоритетное чтение для E01D/E; online 2011, выпуск 2012.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2104309786"
+      ]
+    },
+    {
+      "id": "gandy2013",
+      "title": "Guaranteed Conditional Performance of Control Charts via Bootstrap Methods",
+      "authors": "Axel Gandy; Jan Terje Kvaløy",
+      "year": 2013,
+      "doi": "10.1002/sjos.12006",
+      "primary_url": "https://arxiv.org/pdf/1111.4180",
+      "read_depth": "primary_sections",
+      "method": "Перевыборка Phase I с переоценкой параметров; односторонняя корректировка порога для условного качества с высокой вероятностью; критерии ARL и hitting probability.",
+      "assumptions": "Базовая постановка — независимые наблюдения; асимптотические условия. Вероятность плохой опоры не равна целевому E[V].",
+      "evidence_and_limits": "PDF pp.2–3: среднее по опорам не защищает отдельную опору; Algorithm 1: учёт оценивания. Не установлена валидность при нашей зависимости и q=.0005.",
+      "fleetcal_role": "Сильная базовая линия для E/G; уже есть в основном обзоре, требуется углубить чтение.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2949789378",
+        "https://openalex.org/W3123612990"
+      ]
+    },
+    {
+      "id": "spcadjust2017",
+      "title": "spcadjust: An R Package for Adjusting for Estimation Error in Control Charts",
+      "authors": "Axel Gandy; Jan Terje Kvaløy",
+      "year": 2017,
+      "doi": "10.32614/RJ-2017-014",
+      "primary_url": "https://journal.r-project.org/articles/RJ-2017-014/",
+      "read_depth": "primary_sections",
+      "method": "Реализация условной bootstrap-коррекции: Shewhart/CUSUM/EWMA, линейная и логистическая регрессия, параметрическая и непараметрическая перевыборка.",
+      "assumptions": "Применимость наследует предположения выбранной карты и схемы перевыборки.",
+      "evidence_and_limits": "Наличие пакета не означает поддержку зависимых ошибок или гарантию E[V] fleetcal.",
+      "fleetcal_role": "Использовать как воспроизводимый baseline, не переизобретать общую коррекцию.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2758587168"
+      ]
+    },
+    {
+      "id": "weiss2018",
+      "title": "Guaranteed conditional ARL performance in the presence of autocorrelation",
+      "authors": "Christian H. Weiß; Detlef Steuer; Carsten Jentsch; Murat Caner Testik",
+      "year": 2018,
+      "doi": "10.1016/j.csda.2018.07.013",
+      "primary_url": "https://www.sciencedirect.com/science/article/abs/pii/S0167947318301798",
+      "read_depth": "primary_abstract",
+      "method": "Bootstrap-коррекция условного ARL при оценивании параметров автокоррелированного процесса; пример AR(1), карта индивидуальных наблюдений; обсуждается AR(p).",
+      "assumptions": "Критерий conditional ARL, не непосредственно вероятность максимума CUSUM за 720 ч.",
+      "evidence_and_limits": "Проверены аннотация и авторские слайды; полный журнальный алгоритм не разобран.",
+      "fleetcal_role": "Обязательный baseline по неопределённости зависимой опоры.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2886973048"
+      ]
+    },
+    {
+      "id": "capizzi2016",
+      "title": "Efficient control chart calibration by simulated stochastic approximation",
+      "authors": "Giovanna Capizzi; Guido Masarotto",
+      "year": 2016,
+      "doi": "10.1080/0740817X.2015.1055392",
+      "primary_url": "https://www.tandfonline.com/doi/full/10.1080/0740817X.2015.1055392",
+      "read_depth": "primary_abstract",
+      "method": "Стохастическая аппроксимация порогов; инициализация, адаптивный шаг, остановка, несколько карт, параллельные вычисления; R-код.",
+      "assumptions": "Нужен механизм симуляции нулевого процесса; оптимизация сама не исправляет неверный генератор.",
+      "evidence_and_limits": "Не подтверждены применимость к q=.0005 при оценённой опоре и стоимость такого режима.",
+      "fleetcal_role": "Вычислительный baseline; online 2015, выпуск 2016.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2175537758"
+      ]
+    },
+    {
+      "id": "zago2024",
+      "title": "Optimal constrained design of control charts using stochastic approximations",
+      "authors": "Daniele Zago; Giovanna Capizzi; Peihua Qiu",
+      "year": 2024,
+      "doi": "10.1080/00224065.2024.2323585",
+      "primary_url": "https://users.phhp.ufl.edu/pqiu/research/ZagoCQ24.pdf",
+      "read_depth": "primary_sections",
+      "method": "Двухэтапная стохастическая оптимизация настройки и порога под целевой сдвиг с ограничением на нулевой RL; SPSA и SA; Julia.",
+      "assumptions": "Цель задаётся сценарием изменения и распределением симулируемых данных.",
+      "evidence_and_limits": "PDF p.17: квантили RL у Capizzi2009; p.34: несколько карт не рассмотрены, оставлены на будущее. Не приписывать статье joint fleet design.",
+      "fleetcal_role": "Baseline выбора k при одинаковом фактическом уровне, не готовая fleet-гарантия.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W4393997870"
+      ]
+    },
+    {
+      "id": "zago2025_bisection",
+      "title": "An improved bisection-type algorithm for control chart calibration",
+      "authors": "Daniele Zago; Giovanna Capizzi; Peihua Qiu",
+      "year": 2025,
+      "doi": "10.1007/s11222-025-10609-7",
+      "primary_url": "https://users.phhp.ufl.edu/pqiu/research/ZagoCQ25.pdf",
+      "read_depth": "primary_sections",
+      "method": "Модифицированный поиск бисекцией без заранее заданного интервала; расширение на несколько карт; сравнение с SA; Julia.",
+      "assumptions": "Ускорение расчёта характеристик RL при доступном генераторе; не доказательство корректности неизвестной модели ошибок.",
+      "evidence_and_limits": "Введение и экспериментальные разделы: алгоритмическая калибровка, не подтверждение редких хвостов fleetcal.",
+      "fleetcal_role": "Baseline вычислительной стоимости, если выберем ускорение.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W4409755733"
+      ]
+    },
+    {
+      "id": "zago2025_jss",
+      "title": "StatisticalProcessMonitoring.jl: A General Framework for Statistical Process Monitoring in Julia",
+      "authors": "Daniele Zago",
+      "year": 2025,
+      "doi": "10.18637/jss.v113.i07",
+      "primary_url": "https://www.jstatsoft.org/article/download/v113i07/4706",
+      "read_depth": "primary_sections",
+      "method": "Расширяемый пакет карт, автоматическая настройка порогов и гиперпараметров, joint design, разные характеристики RL.",
+      "assumptions": "Генератор и критерий должны соответствовать задаче; наличие кода не даёт универсальной гарантии на неизвестном DGP.",
+      "evidence_and_limits": "PDF pp.5–7 и 13: критерии и joint design; p.13 ссылается на Capizzi2009 для квантилей RL.",
+      "fleetcal_role": "Программный предшественник; 28.07.2025 по странице издателя (индекс хранит 01.01).",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W4412679950"
+      ]
+    },
+    {
+      "id": "zago2025_mixed",
+      "title": "A general framework for monitoring mixed data",
+      "authors": "Daniele Zago; Zibo Tian; Giovanna Capizzi; Peihua Qiu",
+      "year": 2025,
+      "doi": "10.1080/00224065.2025.2512164",
+      "primary_url": "https://users.phhp.ufl.edu/pqiu/research/ZagoTCQ25.pdf",
+      "read_depth": "primary_sections",
+      "method": "Преобразование категориальных и порядковых признаков в числовые, преобразование распределения и декорреляция; мониторинг смешанных данных.",
+      "assumptions": "Иная целевая постановка: смешанные многомерные наблюдения.",
+      "evidence_and_limits": "Просмотрены аннотация/введение и ссылка на Capizzi2009 как свидетельство проблем нарушенных предположений.",
+      "fleetcal_role": "Контекст, не первоочередной baseline для абсолютной ошибки.",
+      "relation": "direct_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W4411058468"
+      ]
+    },
+    {
+      "id": "kreiss2011",
+      "title": "On the range of validity of the autoregressive sieve bootstrap",
+      "authors": "Jens-Peter Kreiss; Efstathios Paparoditis; Dimitris N. Politis",
+      "year": 2011,
+      "doi": "10.1214/11-AOS900",
+      "primary_url": "https://arxiv.org/abs/1201.6211",
+      "read_depth": "primary_abstract",
+      "method": "Теория границ валидности AR-sieve; зависимость применимости от статистики и моментов процесса.",
+      "assumptions": "Не универсальная валидность для любой статистики стационарного ряда.",
+      "evidence_and_limits": "Не выводить из невалидности отдельных статистик доказательство провала именно нашего конечногоризонтного максимума.",
+      "fleetcal_role": "Обосновывает необходимость отдельных проверок abs/GARCH; журнальный 2011, arXiv 2012.",
+      "relation": "thematic"
+    },
+    {
+      "id": "volterra2020",
+      "title": "Volterra bootstrap: Resampling higher-order statistics for strictly stationary univariate time series",
+      "authors": "Natalia Sirotko-Sibirskaya; Matthias O. Franz; Thorsten Dickhaus",
+      "year": 2020,
+      "doi": "",
+      "primary_url": "https://arxiv.org/html/2010.10071",
+      "read_depth": "primary_sections",
+      "method": "Нелинейное Volterra-представление и оценивание через полиномиальные ядра для воспроизведения зависимостей высших порядков.",
+      "assumptions": "Предположения о представимости процесса; одной стационарности недостаточно.",
+      "evidence_and_limits": "В рассмотренных симуляциях n=100, R=200, B=250; не валидация уровня .0005. Не обещает автоматически исправить GARCH.",
+      "fleetcal_role": "Запасное направление после F, слишком широкий новый метод для текущего закрытия этапа.",
+      "relation": "thematic"
+    },
+    {
+      "id": "cavaliere2024",
+      "title": "Bootstrap Inference in the Presence of Bias",
+      "authors": "Giuseppe Cavaliere; Sílvia Gonçalves; Morten Ørregaard Nielsen; Edoardo Zanelli",
+      "year": 2024,
+      "doi": "10.1080/01621459.2023.2284980",
+      "primary_url": "https://arxiv.org/html/2208.02028",
+      "read_depth": "primary_sections",
+      "method": "Prepivoting: оценивание распределения bootstrap p и повторная калибровка, включая двойной bootstrap.",
+      "assumptions": "Теоремы требуют конкретных предположений на предельные распределения и совместную ошибку смещения.",
+      "evidence_and_limits": "§3, Assumptions 1–2, Theorems 3.1–3.2. Не доказано, что предположения выполнены для fleetcal; асимптотика не равна точности редкого хвоста.",
+      "fleetcal_role": "Теоретический родственник E01G, не гарантия его успеха.",
+      "relation": "thematic"
+    },
+    {
+      "id": "berkes2006",
+      "title": "On discriminating between long-range dependence and changes in mean",
+      "authors": "István Berkes; Lajos Horváth; Piotr Kokoszka; Qi-Man Shao",
+      "year": 2006,
+      "doi": "10.1214/009053606000000254",
+      "primary_url": "https://arxiv.org/abs/math/0607803",
+      "read_depth": "primary_sections",
+      "method": "Оценка точки изменения CUSUM, разделение ряда и анализ статистик частей для различения сдвига и long-range dependence.",
+      "assumptions": "Ретроспективная процедура и специальные предположения.",
+      "evidence_and_limits": "Наша медленная AR-компонента short-memory при фиксированном phi<1; не называть её LRD.",
+      "fleetcal_role": "Ориентир диагностики; не объявлять slow и drift принципиально неразличимыми.",
+      "relation": "thematic"
+    },
+    {
+      "id": "chatterjee2009",
+      "title": "Distribution-free cumulative sum control charts using bootstrap-based control limits",
+      "authors": "Snigdhansu Chatterjee; Peihua Qiu",
+      "year": 2009,
+      "doi": "10.1214/08-AOAS197",
+      "primary_url": "https://users.phhp.ufl.edu/pqiu/research/bootstrap.pdf",
+      "read_depth": "primary_sections",
+      "method": "Последовательность CUSUM-порогов, зависящих от времени с последнего обнуления; bootstrap для неизвестного распределения.",
+      "assumptions": "Независимые наблюдения; distribution-free не означает устойчивость к автокорреляции.",
+      "evidence_and_limits": "Просмотрены аннотация и постановка; уже есть в основном обзоре.",
+      "fleetcal_role": "Предшественник общей bootstrap-калибровки CUSUM, не решение зависимого fleet-хвоста.",
+      "relation": "thematic"
+    },
+    {
+      "id": "bastian2025",
+      "title": "Monitoring Time Series for Relevant Changes",
+      "authors": "Patrick Bastian; Tim Kutta; Rupsa Basu; Holger Dette",
+      "year": 2025,
+      "doi": "",
+      "primary_url": "https://arxiv.org/html/2509.01756v1",
+      "read_depth": "primary_sections",
+      "method": "Гипотеза о среднем внутри коридора ±Delta относительно опоры; последовательный Hölder-type мониторинг с локализацией изменений и bootstrap-границами.",
+      "assumptions": "Assumption 2.1: стационарный центрированный шум, конечная long-run variance и сильная аппроксимация; асимптотика по опоре.",
+      "evidence_and_limits": "§2: составной H0(Delta); §3: alpha=.05, 600 выборок, 100 bootstrap-повторов. Это не проверка .0005.",
+      "fleetcal_role": "Формализация допуска; обещание <=10 п.п. потери мощности отсюда не следует.",
+      "relation": "thematic"
+    },
+    {
+      "id": "does2020",
+      "title": "On the design of control charts with guaranteed conditional performance under estimated parameters",
+      "authors": "Ronald J. M. M. Does; Rob Goedhart; William H. Woodall",
+      "year": 2020,
+      "doi": "10.1002/qre.2658",
+      "primary_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/qre.2658",
+      "read_depth": "primary_sections",
+      "method": "Обзор bias/exceedance probability критериев, параметрических и непараметрических коррекций conditional performance.",
+      "assumptions": "Разделяет ошибки модели и оценки параметров; преимущественно Shewhart/EWMA/CUSUM.",
+      "evidence_and_limits": "§1: practitioner-to-practitioner variability; §6: зависимость и обновление опоры. Обзорная работа, не первичное доказательство методов других авторов.",
+      "fleetcal_role": "Навигация по предшественникам для направления неопределённости.",
+      "relation": "thematic"
+    },
+    {
+      "id": "berger1994",
+      "title": "P Values Maximized Over a Confidence Set for the Nuisance Parameter",
+      "authors": "Roger L. Berger; Dennis D. Boos",
+      "year": 1994,
+      "doi": "10.1080/01621459.1994.10476836",
+      "primary_url": "https://www.tandfonline.com/doi/abs/10.1080/01621459.1994.10476836",
+      "read_depth": "primary_abstract",
+      "method": "Максимизация p по доверительному множеству мешающих параметров с поправкой на непокрытие.",
+      "assumptions": "Нужны валидное доверительное множество и p при фиксированном параметре; полный текст в этом поиске недоступен.",
+      "evidence_and_limits": "Предшественник общей идеи защиты от неопределённости; точные условия переноса на нашу процедуру ещё не установлены.",
+      "fleetcal_role": "Не объявлять max-over-parameters новой идеей; до реализации прочитать полный текст.",
+      "relation": "new_theoretical_lead"
+    },
+    {
+      "id": "goedhart2019",
+      "title": "Nonparametric control of the conditional performance in statistical process monitoring",
+      "authors": "",
+      "year": 2019,
+      "doi": "10.1080/00224065.2019.1611352",
+      "primary_url": "https://www.tandfonline.com/doi/full/10.1080/00224065.2019.1611352",
+      "read_depth": "primary_excerpt",
+      "method": "Непараметрический контроль условного качества; рассмотрение необходимой опоры и ошибки оценки распределения.",
+      "assumptions": "Полная постановка и авторский список ещё не сверены.",
+      "evidence_and_limits": "Доступен индексированный издательский фрагмент; не использовать для точных гарантий.",
+      "fleetcal_role": "Проверить прежде заявления новизны диагностики достаточности опоры.",
+      "relation": "new_theoretical_lead"
+    },
+    {
+      "id": "dandapanthula2025",
+      "title": "Multiple testing in multi-stream sequential change detection",
+      "authors": "Sanjit Dandapanthula; Aaditya Ramdas",
+      "year": 2025,
+      "doi": "",
+      "primary_url": "https://arxiv.org/html/2501.04130v1",
+      "read_depth": "primary_sections",
+      "method": "e-detectors + e-d-Bonferroni/e-d-BH/e-d-Holm, меры EOP и отдельные режимы Type-I контроля.",
+      "assumptions": "См. ограничение чтения и первичный источник.",
+      "evidence_and_limits": "§7 и §9: EOP требует e-detector относительно общей фильтрации; не заменяет наш E[V] за календарный период.",
+      "fleetcal_role": "Предшественник из уже существующего обзора; добавлен для сравнения всей системы.",
+      "relation": "existing_project_reference"
+    },
+    {
+      "id": "hu2025",
+      "title": "MLOps Monitoring at Scale for Digital Platforms",
+      "authors": "Yu Jeffrey Hu; Jeroen Rombouts; Ines Wilms",
+      "year": 2025,
+      "doi": "",
+      "primary_url": "https://arxiv.org/html/2504.16789v1",
+      "read_depth": "primary_sections",
+      "method": "MLMA: тест потерь, адаптивная опорная пачка, автоматизированное переобучение и инженер в цикле.",
+      "assumptions": "См. ограничение чтения и первичный источник.",
+      "evidence_and_limits": "Просмотрены постановка/описание framework. Бюджет E[V] по парку в просмотренных разделах не установлен; не объявлять доказанным отсутствие всех форм коррекции.",
+      "fleetcal_role": "Предшественник из уже существующего обзора; добавлен для сравнения всей системы.",
+      "relation": "existing_project_reference"
+    },
+    {
+      "id": "kojadinovic2020",
+      "title": "Nonparametric sequential change-point detection for multivariate time series based on empirical distribution functions",
+      "authors": "Ivan Kojadinovic; Ghislain Verdier",
+      "year": 2020,
+      "doi": "",
+      "primary_url": "https://arxiv.org/abs/2004.12322",
+      "read_depth": "existing_project_evidence",
+      "method": "Последовательная непараметрическая статистика для многомерных временных рядов на основе эмпирических функций распределения; зависимый bootstrap.",
+      "assumptions": "См. ограничение чтения и первичный источник.",
+      "evidence_and_limits": "В основном реестре partial; не универсальная теорема для произвольного готового детектора. Алгоритм заново не прочитан.",
+      "fleetcal_role": "Предшественник из уже существующего обзора; добавлен для сравнения всей системы.",
+      "relation": "existing_project_reference"
+    },
+    {
+      "id": "mathieu2020panel",
+      "title": "Nonparametric robust monitoring of time series panel data",
+      "authors": "Sophie Mathieu; Rainer von Sachs; Véronique Delouille; Laure Lefèvre; Christian Ritter",
+      "year": 2020,
+      "doi": "",
+      "primary_url": "https://arxiv.org/pdf/2010.11826",
+      "read_depth": "primary_sections",
+      "method": "Панель зависимых рядов; медиана общего сигнала, IC-pool, оценка регулярных компонент; блочный bootstrap и CUSUM.",
+      "assumptions": "См. ограничение чтения и первичный источник.",
+      "evidence_and_limits": "PDF pp.7–10: общая компонента; Appendix A / Algorithm 1: калибровка под ARL. Прямой технический предшественник панели, не исключать из сравнения из-за иной предметной области.",
+      "fleetcal_role": "Предшественник из уже существующего обзора; добавлен для сравнения всей системы.",
+      "relation": "existing_project_reference"
+    },
+    {
+      "id": "podkopaev2022",
+      "title": "Tracking the risk of a deployed model and detecting harmful distribution shifts",
+      "authors": "Aleksandr Podkopaev; Aaditya Ramdas",
+      "year": 2022,
+      "doi": "",
+      "primary_url": "https://arxiv.org/abs/2110.06177",
+      "read_depth": "existing_project_evidence",
+      "method": "Мониторинг риска модели и существенного ухудшения через последовательные границы для ограниченных потерь.",
+      "assumptions": "См. ограничение чтения и первичный источник.",
+      "evidence_and_limits": "Карточка и evidence основного обзора; полный текст в этом проходе не перечитан. Проверить условия и детали перед новым сравнением.",
+      "fleetcal_role": "Предшественник из уже существующего обзора; добавлен для сравнения всей системы.",
+      "relation": "existing_project_reference"
+    },
+    {
+      "id": "rombouts2024",
+      "title": "Monitoring Machine Learning Forecasts for Platform Data Streams",
+      "authors": "Jeroen Rombouts; Ines Wilms",
+      "year": 2024,
+      "doi": "",
+      "primary_url": "https://arxiv.org/abs/2401.09144",
+      "read_depth": "existing_project_evidence",
+      "method": "Тест потерь прогнозов на потоках платформы; мониторинг относительно опорного режима.",
+      "assumptions": "См. ограничение чтения и первичный источник.",
+      "evidence_and_limits": "Перенесено из существующего обзора; числовые результаты и отсутствие fleet-коррекции в этом проходе заново не проверены.",
+      "fleetcal_role": "Предшественник из уже существующего обзора; добавлен для сравнения всей системы.",
+      "relation": "existing_project_reference"
+    },
+    {
+      "id": "timans2025",
+      "title": "On Continuous Monitoring of Risk Violations under Unknown Shift",
+      "authors": "Alexander Timans; Rajeev Verma; Eric Nalisnick; Christian A. Naesseth",
+      "year": 2025,
+      "doi": "",
+      "primary_url": "https://arxiv.org/html/2506.16416v1",
+      "read_depth": "primary_sections",
+      "method": "Betting/test-supermartingale для условного риска ограниченной потери, вероятность когда-либо поднять ложную тревогу.",
+      "assumptions": "См. ограничение чтения и первичный источник.",
+      "evidence_and_limits": "Eq.3 и Lemma 4.2; условие на риск дано относительно истории. Наша безусловная гипотеза и конечный период отличаются.",
+      "fleetcal_role": "Предшественник из уже существующего обзора; добавлен для сравнения всей системы.",
+      "relation": "existing_project_reference"
+    },
+    {
+      "id": "oa_w1897511241",
+      "title": "Some Recent Developments on the Effects of Parameter Estimation on Control Charts",
+      "authors": "Stelios Psarakis; Angeliki K. Vyniou; Philippe Castagliola",
+      "year": 2013,
+      "doi": "10.1002/qre.1556",
+      "primary_url": "https://doi.org/10.1002/qre.1556",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W1897511241"
+      ]
+    },
+    {
+      "id": "oa_w2089265596",
+      "title": "Recent Advances in Process Monitoring: Nonparametric and Variable-Selection Methods for Phase I and Phase II",
+      "authors": "Giovanna Capizzi",
+      "year": 2014,
+      "doi": "10.1080/08982112.2015.968046",
+      "primary_url": "https://doi.org/10.1080/08982112.2015.968046",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2089265596"
+      ]
+    },
+    {
+      "id": "oa_w3011642118",
+      "title": "Recent Advances on Univariate Distribution-Free Shewhart-Type Control Charts",
+      "authors": "Markos V. Koutras; Ioannis S. Triantafyllou",
+      "year": 2020,
+      "doi": "10.1007/978-3-030-25081-2_1",
+      "primary_url": "https://doi.org/10.1007/978-3-030-25081-2_1",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W3011642118"
+      ]
+    },
+    {
+      "id": "oa_w2341935953",
+      "title": "Optimal design of a distribution-free quality control scheme for cost-efficient monitoring of unknown location",
+      "authors": "Chenglong Li; Amitava Mukherjee; Qin Su; Min Xie",
+      "year": 2016,
+      "doi": "10.1080/00207543.2016.1173254",
+      "primary_url": "https://doi.org/10.1080/00207543.2016.1173254",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2341935953"
+      ]
+    },
+    {
+      "id": "oa_w4407213208",
+      "title": "A parametric bootstrap control chart for Lindley Geometric percentiles",
+      "authors": "Muthanna Ali Hussein Al-Lami; Hossein Jabbari Khamnei; Ali Akbar Heydari",
+      "year": 2025,
+      "doi": "10.1371/journal.pone.0316449",
+      "primary_url": "https://doi.org/10.1371/journal.pone.0316449",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W4407213208"
+      ]
+    },
+    {
+      "id": "oa_w2052808095",
+      "title": "An Empirical-Likelihood-Based Multivariate EWMA Control Scheme",
+      "authors": "Guohong Sun; Xuemin Zi",
+      "year": 2012,
+      "doi": "10.1080/03610926.2011.579381",
+      "primary_url": "https://doi.org/10.1080/03610926.2011.579381",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2052808095"
+      ]
+    },
+    {
+      "id": "oa_w4414773532",
+      "title": "Developing Average Run Length for EWMA Control Chart for Stationary Auto-regressive Moving Average Model with Factor Model",
+      "authors": "Wannaphon Suriyakat; Kanita Petcharat",
+      "year": 2025,
+      "doi": "10.37394/23206.2025.24.60",
+      "primary_url": "https://doi.org/10.37394/23206.2025.24.60",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W4414773532"
+      ]
+    },
+    {
+      "id": "oa_w2067868278",
+      "title": "Control Chart for Monitoring Autocorrelated Process with Multiple Exogenous Inputs",
+      "authors": "Ma. Sofia Criselda A. Poblador; Erniel B. Barrios",
+      "year": 2014,
+      "doi": "10.1080/03610918.2014.944656",
+      "primary_url": "https://doi.org/10.1080/03610918.2014.944656",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2067868278"
+      ]
+    },
+    {
+      "id": "oa_w2583659722",
+      "title": "A control chart based on weighted bootstrap with strata",
+      "authors": "Shih‐Chou Kao",
+      "year": 2017,
+      "doi": "10.1080/03610918.2017.1288243",
+      "primary_url": "https://doi.org/10.1080/03610918.2017.1288243",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2583659722"
+      ]
+    },
+    {
+      "id": "oa_w2003079696",
+      "title": "An enhanced residual MEWMA control chart for monitoring autocorrelated data",
+      "authors": "Giovanna Capizzi; Guido Masarotto",
+      "year": 2009,
+      "doi": "10.1109/ieem.2009.5373310",
+      "primary_url": "https://doi.org/10.1109/ieem.2009.5373310",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2003079696"
+      ]
+    },
+    {
+      "id": "oa_w2244513428",
+      "title": "ON THE APPLICATION OF NON-ZERO-SLOPING ANALYSIS TO COMPLEX SYSTEMS: A CASE STUDY INVOLVING MUTUAL FUNDS",
+      "authors": "Daniel Andrew McGrath",
+      "year": 2009,
+      "doi": "",
+      "primary_url": "https://ttu-ir.tdl.org/bitstreams/b01ca0d2-afdb-45ad-8dc1-79c23cca43cc/download",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W2244513428"
+      ]
+    },
+    {
+      "id": "oa_w7160845027",
+      "title": "Bootstrap EWMA and CUSUM Charts for Monitoring Mean Shifts in Poisson INAR Processes",
+      "authors": "Wandee Wanishsakpong; Jeeraporn Thaithanan; Sawaporn Hinsheranan",
+      "year": 2026,
+      "doi": "10.28924/2291-8639-24-2026-145",
+      "primary_url": "https://doi.org/10.28924/2291-8639-24-2026-145",
+      "read_depth": "metadata_only",
+      "method": "Не установлен по первичному тексту: сохранён библиографический след для последующего чтения.",
+      "assumptions": "Не проверены.",
+      "evidence_and_limits": "Цитирование найдено в OpenAlex; библиография и метод первичного документа ещё не проверены. Год — индексный, может отличаться от года выпуска.",
+      "fleetcal_role": "Очередь чтения; не использовать как доказательство метода или его преимуществ.",
+      "relation": "indexed_citer",
+      "openalex_citing_records": [
+        "https://openalex.org/W7160845027"
+      ]
+    }
+  ],
+  "citation_edges": [
+    {
+      "openalex_id": "https://openalex.org/W1897511241",
+      "canonical_id": "oa_w1897511241",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2949789378",
+      "canonical_id": "gandy2013",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2089265596",
+      "canonical_id": "oa_w2089265596",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W3011642118",
+      "canonical_id": "oa_w3011642118",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2175537758",
+      "canonical_id": "capizzi2016",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2341935953",
+      "canonical_id": "oa_w2341935953",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2758587168",
+      "canonical_id": "spcadjust2017",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W4409755733",
+      "canonical_id": "zago2025_bisection",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2886973048",
+      "canonical_id": "weiss2018",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W4407213208",
+      "canonical_id": "oa_w4407213208",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2052808095",
+      "canonical_id": "oa_w2052808095",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W4393997870",
+      "canonical_id": "zago2024",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W4411058468",
+      "canonical_id": "zago2025_mixed",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W4412679950",
+      "canonical_id": "zago2025_jss",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W4414773532",
+      "canonical_id": "oa_w4414773532",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2104309786",
+      "canonical_id": "mancenido2012",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2067868278",
+      "canonical_id": "oa_w2067868278",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2583659722",
+      "canonical_id": "oa_w2583659722",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W2003079696",
+      "canonical_id": "oa_w2003079696",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W3123612990",
+      "canonical_id": "gandy2013",
+      "duplicate_version_in_snapshot": true
+    },
+    {
+      "openalex_id": "https://openalex.org/W2244513428",
+      "canonical_id": "oa_w2244513428",
+      "duplicate_version_in_snapshot": false
+    },
+    {
+      "openalex_id": "https://openalex.org/W7160845027",
+      "canonical_id": "oa_w7160845027",
+      "duplicate_version_in_snapshot": false
+    }
+  ],
+  "read_depth_legend": {
+    "primary_sections": "Проверены указанные части доступного первичного текста; это НЕ полное чтение всех доказательств.",
+    "primary_abstract": "Проверена первичная аннотация; полный алгоритм не прочитан.",
+    "primary_excerpt": "Проверен только доступный фрагмент первичного источника.",
+    "existing_project_evidence": "Источник уже есть в основном обзоре; в этом проходе полный текст не перечитан.",
+    "metadata_only": "Только индексный библиографический след, метод не утверждается."
+  }
+}

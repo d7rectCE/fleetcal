@@ -1,0 +1,11 @@
+{
+  "cmd_pid": 53612,
+  "launched": "2026-11-14 23:18:38 +05:00",
+  "command": "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\breadth_queue\\run.cmd",
+  "workers": 4,
+  "priority": "BelowNormal",
+  "old_queue_pid": 47296,
+  "timing_wall_hours_ideal": 1.209,
+  "planning_range_hours": "2-4",
+  "permission": "Explicit user request for another parallel broad queue"
+}

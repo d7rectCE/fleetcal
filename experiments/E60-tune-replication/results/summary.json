@@ -1,0 +1,207 @@
+{
+  "cohorts": [
+    {
+      "seeds": [
+        76001,
+        76002,
+        76003
+      ],
+      "bank_size": 4999,
+      "threshold": 3.7617386786539364,
+      "mixed": {
+        "paths": 200,
+        "tune_fwer": {
+          "count": 1,
+          "total": 200,
+          "rate": 0.005,
+          "ci95": [
+            0.00012658102786701836,
+            0.02754189845720563
+          ]
+        },
+        "bs_fwer": {
+          "count": 17,
+          "total": 200,
+          "rate": 0.085,
+          "ci95": [
+            0.05029591863025729,
+            0.13260516582955234
+          ]
+        },
+        "out_of_grid": 1,
+        "author_power": {
+          "total_paths": 200,
+          "mean": 0.7535833333333332,
+          "ci95": [
+            0.726040469546818,
+            0.7811261971198483
+          ],
+          "interval_method": "path_t"
+        },
+        "detected_changes": {
+          "total_paths": 200,
+          "mean": 0.99625,
+          "ci95": [
+            0.9920020973491556,
+            1.0
+          ],
+          "interval_method": "path_t",
+          "count": 797,
+          "total_changes": 800
+        },
+        "confirmed_changes": {
+          "total_paths": 200,
+          "mean": 0.7575,
+          "ci95": [
+            0.7300026265053526,
+            0.7849973734946473
+          ],
+          "interval_method": "path_t",
+          "count": 606,
+          "total_changes": 800
+        }
+      },
+      "null": {
+        "paths": 1000,
+        "tune_fwer": {
+          "count": 1,
+          "total": 1000,
+          "rate": 0.001,
+          "ci95": [
+            2.5317487491294062e-05,
+            0.0055589242798266825
+          ]
+        },
+        "bs_fwer": {
+          "count": 19,
+          "total": 1000,
+          "rate": 0.019,
+          "ci95": [
+            0.011477036993100945,
+            0.02951240162509778
+          ]
+        },
+        "out_of_grid": 5,
+        "full_scan": {
+          "count": 53,
+          "total": 1000,
+          "rate": 0.053,
+          "ci95": [
+            0.03994925236001939,
+            0.0687551832899632
+          ]
+        },
+        "subset_violations": 0
+      },
+      "checks": {
+        "figure_fwer": true,
+        "figure_author_power": true,
+        "full_scan_nominal": true,
+        "global_null_subset": true
+      },
+      "elapsed_s": 0.18460989999584854
+    },
+    {
+      "seeds": [
+        76011,
+        76012,
+        76013
+      ],
+      "bank_size": 4999,
+      "threshold": 3.7696236986952205,
+      "mixed": {
+        "paths": 200,
+        "tune_fwer": {
+          "count": 2,
+          "total": 200,
+          "rate": 0.01,
+          "ci95": [
+            0.001213349013736031,
+            0.03565466839723978
+          ]
+        },
+        "bs_fwer": {
+          "count": 22,
+          "total": 200,
+          "rate": 0.11,
+          "ci95": [
+            0.07023316352921175,
+            0.16179621556950016
+          ]
+        },
+        "out_of_grid": 1,
+        "author_power": {
+          "total_paths": 200,
+          "mean": 0.755,
+          "ci95": [
+            0.727616119163715,
+            0.782383880836285
+          ],
+          "interval_method": "path_t"
+        },
+        "detected_changes": {
+          "total_paths": 200,
+          "mean": 1.0,
+          "ci95": [
+            0.9817246596448638,
+            1.0
+          ],
+          "interval_method": "endpoint_binomial_bound",
+          "count": 800,
+          "total_changes": 800
+        },
+        "confirmed_changes": {
+          "total_paths": 200,
+          "mean": 0.7625,
+          "ci95": [
+            0.7352614520742363,
+            0.7897385479257636
+          ],
+          "interval_method": "path_t",
+          "count": 610,
+          "total_changes": 800
+        }
+      },
+      "null": {
+        "paths": 1000,
+        "tune_fwer": {
+          "count": 0,
+          "total": 1000,
+          "rate": 0.0,
+          "ci95": [
+            0.0,
+            0.0036820838968656716
+          ]
+        },
+        "bs_fwer": {
+          "count": 18,
+          "total": 1000,
+          "rate": 0.018,
+          "ci95": [
+            0.01070194792941471,
+            0.028299041249019215
+          ]
+        },
+        "out_of_grid": 4,
+        "full_scan": {
+          "count": 58,
+          "total": 1000,
+          "rate": 0.058,
+          "ci95": [
+            0.044332860252820724,
+            0.07433649538235163
+          ]
+        },
+        "subset_violations": 0
+      },
+      "checks": {
+        "figure_fwer": true,
+        "figure_author_power": true,
+        "full_scan_nominal": true,
+        "global_null_subset": true
+      },
+      "elapsed_s": 0.21167990000685677
+    }
+  ],
+  "replication_passed": true
+}

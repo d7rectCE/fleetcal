@@ -1,0 +1,27 @@
+{
+  "elapsed_relation": ">180 seconds at registered checkpoint",
+  "exception": "TimeoutError: E140 exceeded the registered 180 second deadline",
+  "full_run_attempts": 1,
+  "parameters": {
+    "audit_size": 3000,
+    "bank_size": 3999,
+    "d": 20,
+    "deadline_seconds": 180.0,
+    "grid_start": 10,
+    "grid_stop": 110,
+    "k_changed": 3,
+    "n": 120,
+    "nominal_alpha": 0.05,
+    "permutations": 199,
+    "phi": 0.8,
+    "rho": 0.4,
+    "root_seed": 81400,
+    "shift": 1.8,
+    "split": 60,
+    "working_alpha": 0.04
+  },
+  "raw_written": false,
+  "schema_version": 1,
+  "scientific_gate": "not_evaluated",
+  "status": "timeout"
+}

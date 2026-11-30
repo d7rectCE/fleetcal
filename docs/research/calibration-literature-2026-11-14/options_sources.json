@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-14",
+  "scope": "Дополнение к 38-карточной карте: ориентиры для разнообразия методик, не полный разбор статей.",
+  "records": [
+    {
+      "id": "mstl2021",
+      "title": "MSTL: A Seasonal-Trend Decomposition Algorithm for Time Series with Multiple Seasonal Patterns",
+      "authors": "Kasun Bandara; Rob J Hyndman; Christoph Bergmeir",
+      "url": "https://arxiv.org/abs/2107.13462",
+      "read_depth": "primary_abstract",
+      "method": "STL-расширение для нескольких сезонных компонент.",
+      "limitation": "Не установлена корректность применения к our rare-tail monitoring; алгоритм поточного переноса профиля требует отдельной проверки."
+    },
+    {
+      "id": "str2020",
+      "title": "STR: Seasonal-Trend Decomposition Using Regression",
+      "authors": "Alexander Dokumentov; Rob J. Hyndman",
+      "url": "https://arxiv.org/abs/2009.05894",
+      "read_depth": "primary_abstract",
+      "method": "Регуляризованная регрессионная декомпозиция с несколькими циклами, ковариатами и нецелыми периодами.",
+      "limitation": "Из способности декомпозиции не следует идентифицируемость годового профиля по короткой опоре и контроль тревог."
+    },
+    {
+      "id": "fpp3_dynamic",
+      "title": "Forecasting: Principles and Practice — Dynamic regression models",
+      "url": "https://otexts.com/fpp3/dynamic-regression.html",
+      "read_depth": "primary_sections",
+      "method": "Регрессия с ARIMA-ошибками; гармоническая регрессия для сезонностей.",
+      "limitation": "Метод прогнозирования — кандидат для нормальной ошибки, не готовая гарантия fleetcal."
+    },
+    {
+      "id": "glr_unknown2013",
+      "title": "Sequential Change Detection in the Presence of Unknown Parameters",
+      "url": "https://arxiv.org/abs/1309.5264",
+      "read_depth": "primary_search_excerpt",
+      "method": "Ориентир для sequential GLR с неизвестными параметрами; в доступном фрагменте обсуждается гауссовская постановка.",
+      "limitation": "Полный алгоритм и условия не прочитаны; в программе GLR является кандидатом, не воспроизведённой реализацией этой статьи."
+    },
+    {
+      "id": "mosum_package",
+      "title": "Moving Sum Based Procedures for Changes in the Mean — mosum",
+      "url": "https://cran.r-project.org/web/packages/mosum/index.html",
+      "read_depth": "official_package_description",
+      "method": "MOSUM, многомасштабная локализация изменений среднего и ссылки на первичные статьи.",
+      "limitation": "Ретроспективная процедура не равна потоковой карте; брать как источник алгоритмов для дальнейшего чтения."
+    }
+  ]
+}

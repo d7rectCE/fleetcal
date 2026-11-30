@@ -1,0 +1,1 @@
+PASS: final artifact consistency; 9000 raw hashes; 16 byte-identical exports; all 16 H delta=.5 main-q loss CI lower >.1; exporter differs only by omitted plot block.

@@ -1,0 +1,2383 @@
+{
+  "sites": {
+    "A": {
+      "hourly": {
+        "baseline": {
+          "partial_days": {
+            "all": {
+              "days": 10,
+              "with_6_pairs": 9,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                1
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 7,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 10,
+          "normal_with_rank": 10,
+          "normal_listed_days": 177,
+          "normal_covered_days": 174,
+          "normal_scored_days": 174,
+          "normal_scored_assets": 5,
+          "anomalous_episodes": 12,
+          "anomalous_measured": 11,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                null,
+                null
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.005494505494505495,
+                  0.06598984771573604
+                ],
+                [
+                  0.005554029304029305,
+                  0.06598984771573604
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.0111731843575419,
+                  0.06965174129353234
+                ],
+                [
+                  0.011428571428571429,
+                  0.06965174129353234
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 4,
+              "target_assets": 3,
+              "hits": 1,
+              "end_hits": 1,
+              "median_delay": 6.0,
+              "paired": 1,
+              "paired_median_advantage": 18.0,
+              "false": 0,
+              "end_false": 6,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 0,
+                "no_alert": 3
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 2,
+                "only_late_among_misses": 1,
+                "no_alert": 2
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 1,
+              "end_false": 1,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "directional": {
+          "partial_days": {
+            "all": {
+              "days": 10,
+              "with_6_pairs": 9,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                1
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 7,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 10,
+          "normal_with_rank": 10,
+          "normal_listed_days": 177,
+          "normal_covered_days": 174,
+          "normal_scored_days": 174,
+          "normal_scored_assets": 5,
+          "anomalous_episodes": 12,
+          "anomalous_measured": 11,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.0,
+                  0.02030456852791878
+                ],
+                [
+                  0.0,
+                  0.02030456852791878
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.006666666666666667,
+                  0.025252525252525252
+                ],
+                [
+                  0.006666666666666667,
+                  0.025252525252525252
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.012422360248447204,
+                  0.06763285024154589
+                ],
+                [
+                  0.012738853503184714,
+                  0.06896551724137931
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.027472527472527472,
+                  0.06965174129353234
+                ],
+                [
+                  0.027777777777777776,
+                  0.06965174129353234
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 4,
+              "target_assets": 3,
+              "hits": 1,
+              "end_hits": 1,
+              "median_delay": 6.0,
+              "paired": 1,
+              "paired_median_advantage": 18.0,
+              "false": 2,
+              "end_false": 7,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 0,
+                "no_alert": 3
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 0,
+                "no_alert": 3
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 1,
+              "end_false": 1,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "paired_false": {
+          "power_alert": {
+            "both": 0,
+            "raw_only": 0,
+            "scaled_only": 2
+          },
+          "gearbox_oil_alert": {
+            "both": 1,
+            "raw_only": 0,
+            "scaled_only": 0
+          },
+          "power_end": {
+            "both": 6,
+            "raw_only": 0,
+            "scaled_only": 1
+          },
+          "gearbox_oil_end": {
+            "both": 1,
+            "raw_only": 0,
+            "scaled_only": 0
+          }
+        },
+        "paired_targets": {
+          "power": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {
+              "45": [
+                6.0,
+                6.0
+              ]
+            }
+          },
+          "gearbox_oil": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {}
+          }
+        },
+        "observed_screen": true
+      },
+      "six_hourly": {
+        "baseline": {
+          "partial_days": {
+            "all": {
+              "days": 10,
+              "with_6_pairs": 9,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                1
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 7,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 10,
+          "normal_with_rank": 10,
+          "normal_listed_days": 177,
+          "normal_covered_days": 174,
+          "normal_scored_days": 174,
+          "normal_scored_assets": 5,
+          "anomalous_episodes": 12,
+          "anomalous_measured": 11,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.0,
+                  0.02030456852791878
+                ],
+                [
+                  0.0,
+                  0.02030456852791878
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.006666666666666667,
+                  0.025252525252525252
+                ],
+                [
+                  0.006666666666666667,
+                  0.025252525252525252
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.005494505494505495,
+                  0.06598984771573604
+                ],
+                [
+                  0.005554029304029305,
+                  0.06598984771573604
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.0111731843575419,
+                  0.06965174129353234
+                ],
+                [
+                  0.011428571428571429,
+                  0.06965174129353234
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 4,
+              "target_assets": 3,
+              "hits": 1,
+              "end_hits": 1,
+              "median_delay": 6.0,
+              "paired": 1,
+              "paired_median_advantage": 18.0,
+              "false": 2,
+              "end_false": 6,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 2,
+                "only_late_among_misses": 1,
+                "no_alert": 2
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 2,
+                "only_late_among_misses": 1,
+                "no_alert": 2
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 1,
+              "end_false": 1,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "directional": {
+          "partial_days": {
+            "all": {
+              "days": 10,
+              "with_6_pairs": 9,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                1
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 7,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 10,
+          "normal_with_rank": 10,
+          "normal_listed_days": 177,
+          "normal_covered_days": 174,
+          "normal_scored_days": 174,
+          "normal_scored_assets": 5,
+          "anomalous_episodes": 12,
+          "anomalous_measured": 11,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.006666666666666667,
+                  0.045454545454545456
+                ],
+                [
+                  0.006666666666666667,
+                  0.045454545454545456
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.01818181818181818,
+                  0.045454545454545456
+                ],
+                [
+                  0.018633540372670808,
+                  0.045454545454545456
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.012422360248447204,
+                  0.06763285024154589
+                ],
+                [
+                  0.012738853503184714,
+                  0.06896551724137931
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.01764705882352941
+                ],
+                [
+                  0.0,
+                  0.017241379310344827
+                ]
+              ],
+              "total": [
+                [
+                  0.027472527472527472,
+                  0.06965174129353234
+                ],
+                [
+                  0.027777777777777776,
+                  0.06965174129353234
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 4,
+              "target_assets": 3,
+              "hits": 1,
+              "end_hits": 1,
+              "median_delay": 6.0,
+              "paired": 1,
+              "paired_median_advantage": 18.0,
+              "false": 5,
+              "end_false": 7,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 0,
+                "no_alert": 3
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 0,
+                "no_alert": 3
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 1,
+              "end_false": 1,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "paired_false": {
+          "power_alert": {
+            "both": 2,
+            "raw_only": 0,
+            "scaled_only": 3
+          },
+          "gearbox_oil_alert": {
+            "both": 1,
+            "raw_only": 0,
+            "scaled_only": 0
+          },
+          "power_end": {
+            "both": 6,
+            "raw_only": 0,
+            "scaled_only": 1
+          },
+          "gearbox_oil_end": {
+            "both": 1,
+            "raw_only": 0,
+            "scaled_only": 0
+          }
+        },
+        "paired_targets": {
+          "power": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {
+              "45": [
+                6.0,
+                6.0
+              ]
+            }
+          },
+          "gearbox_oil": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {}
+          }
+        },
+        "observed_screen": false
+      }
+    },
+    "B": {
+      "hourly": {
+        "baseline": {
+          "partial_days": {
+            "all": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            },
+            "normal": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 9,
+          "normal_with_rank": 9,
+          "normal_listed_days": 233,
+          "normal_covered_days": 233,
+          "normal_scored_days": 233,
+          "normal_scored_assets": 9,
+          "anomalous_episodes": 6,
+          "anomalous_measured": 6,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.018292682926829267,
+                  0.1
+                ],
+                [
+                  0.021274341868012983,
+                  0.1023672521704018
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.004,
+                  0.08163265306122448
+                ],
+                [
+                  0.004081217852994857,
+                  0.08148526077097508
+                ]
+              ],
+              "total": [
+                [
+                  0.039470448662640205,
+                  0.15924028431644052
+                ],
+                [
+                  0.04098203429625592,
+                  0.16084117032392894
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.0,
+                  0.028688524590163935
+                ],
+                [
+                  0.005917159763313609,
+                  0.029166666666666667
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.07586206896551724
+                ],
+                [
+                  0.0,
+                  0.07534966041211007
+                ]
+              ],
+              "total": [
+                [
+                  0.008968609865470852,
+                  0.09286129568106315
+                ],
+                [
+                  0.01183373712901272,
+                  0.09600384615384618
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 2,
+              "target_assets": 2,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 13,
+              "end_false": 4,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 6,
+              "end_false": 5,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "directional": {
+          "partial_days": {
+            "all": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            },
+            "normal": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 9,
+          "normal_with_rank": 9,
+          "normal_listed_days": 233,
+          "normal_covered_days": 233,
+          "normal_scored_days": 233,
+          "normal_scored_assets": 9,
+          "anomalous_episodes": 6,
+          "anomalous_measured": 6,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.018292682926829267,
+                  0.1
+                ],
+                [
+                  0.021274341868012983,
+                  0.1023672521704018
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.004,
+                  0.08163265306122448
+                ],
+                [
+                  0.004081217852994857,
+                  0.08148526077097508
+                ]
+              ],
+              "total": [
+                [
+                  0.039470448662640205,
+                  0.15924028431644052
+                ],
+                [
+                  0.04098203429625592,
+                  0.16084117032392894
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.0,
+                  0.017857142857142856
+                ],
+                [
+                  0.0,
+                  0.018633540372670808
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.047627201565557754
+                ],
+                [
+                  0.0,
+                  0.0472972972972973
+                ]
+              ],
+              "total": [
+                [
+                  0.006170957542908763,
+                  0.05442176870748299
+                ],
+                [
+                  0.006369426751592357,
+                  0.053896261530992084
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 2,
+              "target_assets": 2,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 13,
+              "end_false": 2,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 6,
+              "end_false": 3,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "paired_false": {
+          "power_alert": {
+            "both": 13,
+            "raw_only": 0,
+            "scaled_only": 0
+          },
+          "gearbox_oil_alert": {
+            "both": 6,
+            "raw_only": 0,
+            "scaled_only": 0
+          },
+          "power_end": {
+            "both": 2,
+            "raw_only": 2,
+            "scaled_only": 0
+          },
+          "gearbox_oil_end": {
+            "both": 3,
+            "raw_only": 2,
+            "scaled_only": 0
+          }
+        },
+        "paired_targets": {
+          "power": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {}
+          },
+          "gearbox_oil": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {}
+          }
+        },
+        "observed_screen": false
+      },
+      "six_hourly": {
+        "baseline": {
+          "partial_days": {
+            "all": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            },
+            "normal": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 9,
+          "normal_with_rank": 9,
+          "normal_listed_days": 233,
+          "normal_covered_days": 233,
+          "normal_scored_days": 233,
+          "normal_scored_assets": 9,
+          "anomalous_episodes": 6,
+          "anomalous_measured": 6,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.017316017316017316,
+                  0.09937979005484726
+                ],
+                [
+                  0.018867924528301886,
+                  0.10191082802547771
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.004,
+                  0.08163265306122448
+                ],
+                [
+                  0.004081217852994857,
+                  0.08148526077097508
+                ]
+              ],
+              "total": [
+                [
+                  0.03481012658227848,
+                  0.15924028431644052
+                ],
+                [
+                  0.0367337577232728,
+                  0.16083916083916083
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.0,
+                  0.028688524590163935
+                ],
+                [
+                  0.005917159763313609,
+                  0.029166666666666667
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.07586206896551724
+                ],
+                [
+                  0.0,
+                  0.07534966041211007
+                ]
+              ],
+              "total": [
+                [
+                  0.008968609865470852,
+                  0.09286129568106315
+                ],
+                [
+                  0.01183373712901272,
+                  0.09600384615384618
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 2,
+              "target_assets": 2,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 12,
+              "end_false": 4,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 6,
+              "end_false": 5,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "directional": {
+          "partial_days": {
+            "all": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            },
+            "normal": {
+              "days": 4,
+              "with_6_pairs": 4,
+              "with_18_pairs": 1,
+              "live_alerts": [
+                0,
+                0
+              ]
+            }
+          },
+          "normal_episodes": 9,
+          "normal_with_rank": 9,
+          "normal_listed_days": 233,
+          "normal_covered_days": 233,
+          "normal_scored_days": 233,
+          "normal_scored_assets": 9,
+          "anomalous_episodes": 6,
+          "anomalous_measured": 6,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.017316017316017316,
+                  0.09937979005484726
+                ],
+                [
+                  0.018867924528301886,
+                  0.10191082802547771
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.004,
+                  0.08163265306122448
+                ],
+                [
+                  0.004081217852994857,
+                  0.08148526077097508
+                ]
+              ],
+              "total": [
+                [
+                  0.03481012658227848,
+                  0.15924028431644052
+                ],
+                [
+                  0.0367337577232728,
+                  0.16083916083916083
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.0,
+                  0.017857142857142856
+                ],
+                [
+                  0.0,
+                  0.018633540372670808
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.0,
+                  0.047627201565557754
+                ],
+                [
+                  0.0,
+                  0.0472972972972973
+                ]
+              ],
+              "total": [
+                [
+                  0.006170957542908763,
+                  0.05442176870748299
+                ],
+                [
+                  0.006369426751592357,
+                  0.053896261530992084
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 2,
+              "target_assets": 2,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 12,
+              "end_false": 2,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 1,
+                "only_late_among_misses": 1,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 1,
+              "target_assets": 1,
+              "hits": 0,
+              "end_hits": 0,
+              "median_delay": null,
+              "paired": 0,
+              "paired_median_advantage": null,
+              "false": 6,
+              "end_false": 3,
+              "live_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              },
+              "endpoint_timing_counts": {
+                "early": 0,
+                "late": 0,
+                "only_late_among_misses": 0,
+                "no_alert": 1
+              }
+            }
+          ],
+          "pass": false
+        },
+        "paired_false": {
+          "power_alert": {
+            "both": 12,
+            "raw_only": 0,
+            "scaled_only": 0
+          },
+          "gearbox_oil_alert": {
+            "both": 6,
+            "raw_only": 0,
+            "scaled_only": 0
+          },
+          "power_end": {
+            "both": 2,
+            "raw_only": 2,
+            "scaled_only": 0
+          },
+          "gearbox_oil_end": {
+            "both": 3,
+            "raw_only": 2,
+            "scaled_only": 0
+          }
+        },
+        "paired_targets": {
+          "power": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {}
+          },
+          "gearbox_oil": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {}
+          }
+        },
+        "observed_screen": false
+      }
+    },
+    "C": {
+      "hourly": {
+        "baseline": {
+          "partial_days": {
+            "all": {
+              "days": 28,
+              "with_6_pairs": 17,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                2,
+                4
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 6,
+              "with_18_pairs": 2,
+              "live_alerts": [
+                0,
+                2
+              ]
+            }
+          },
+          "normal_episodes": 31,
+          "normal_with_rank": 30,
+          "normal_listed_days": 557,
+          "normal_covered_days": 537,
+          "normal_scored_days": 537,
+          "normal_scored_assets": 22,
+          "anomalous_episodes": 27,
+          "anomalous_measured": 27,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.007677543186180422,
+                  0.0265659499501364
+                ],
+                [
+                  0.007677543186180422,
+                  0.02680451870284789
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.05545608906847784,
+                  0.14882119255759826
+                ],
+                [
+                  0.05502637779677628,
+                  0.14619111870616366
+                ]
+              ],
+              "total": [
+                [
+                  0.07186720071960746,
+                  0.16523605150214593
+                ],
+                [
+                  0.07099109758846067,
+                  0.16205677588428838
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.005928853754940711,
+                  0.029357798165137616
+                ],
+                [
+                  0.0061096691669564355,
+                  0.029357798165137616
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.05321052117899668,
+                  0.12106654228855723
+                ],
+                [
+                  0.05274693080357143,
+                  0.12034013929319587
+                ]
+              ],
+              "total": [
+                [
+                  0.06507295548510299,
+                  0.14035921552931763
+                ],
+                [
+                  0.06517150104213064,
+                  0.14011607194788578
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 8,
+              "target_assets": 7,
+              "hits": 2,
+              "end_hits": 2,
+              "median_delay": 7.0,
+              "paired": 1,
+              "paired_median_advantage": 18.0,
+              "false": 9,
+              "end_false": 9,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 5,
+                "only_late_among_misses": 3,
+                "no_alert": 3
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 6,
+                "only_late_among_misses": 5,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 7,
+              "target_assets": 6,
+              "hits": 3,
+              "end_hits": 2,
+              "median_delay": 10.0,
+              "paired": 2,
+              "paired_median_advantage": 16.0,
+              "false": 52,
+              "end_false": 46,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 7,
+                "only_late_among_misses": 4,
+                "no_alert": 0
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 5,
+                "only_late_among_misses": 3,
+                "no_alert": 2
+              }
+            }
+          ],
+          "pass": false
+        },
+        "directional": {
+          "partial_days": {
+            "all": {
+              "days": 28,
+              "with_6_pairs": 17,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                2,
+                4
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 6,
+              "with_18_pairs": 2,
+              "live_alerts": [
+                0,
+                2
+              ]
+            }
+          },
+          "normal_episodes": 31,
+          "normal_with_rank": 30,
+          "normal_listed_days": 557,
+          "normal_covered_days": 537,
+          "normal_scored_days": 537,
+          "normal_scored_assets": 22,
+          "anomalous_episodes": 27,
+          "anomalous_measured": 27,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.005649452019880209,
+                  0.025098042786722036
+                ],
+                [
+                  0.005780346820809248,
+                  0.02569193047911049
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.05322857431272923,
+                  0.144815468151374
+                ],
+                [
+                  0.05227486675199956,
+                  0.1407697556453897
+                ]
+              ],
+              "total": [
+                [
+                  0.06837565104166668,
+                  0.15913657167244286
+                ],
+                [
+                  0.06772504576289437,
+                  0.15625
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.004246059591924862,
+                  0.02268041237113402
+                ],
+                [
+                  0.0042281067965495404,
+                  0.023166023166023165
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.04963235294117647,
+                  0.11257427937915744
+                ],
+                [
+                  0.04948805460750853,
+                  0.11240488419650926
+                ]
+              ],
+              "total": [
+                [
+                  0.06066037210338681,
+                  0.12710360176630195
+                ],
+                [
+                  0.0602630862432782,
+                  0.12661322009309076
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 8,
+              "target_assets": 7,
+              "hits": 2,
+              "end_hits": 1,
+              "median_delay": 12.0,
+              "paired": 1,
+              "paired_median_advantage": 8.0,
+              "false": 8,
+              "end_false": 7,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 4,
+                "only_late_among_misses": 3,
+                "no_alert": 3
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 6,
+                "only_late_among_misses": 6,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 7,
+              "target_assets": 6,
+              "hits": 3,
+              "end_hits": 2,
+              "median_delay": 10.0,
+              "paired": 2,
+              "paired_median_advantage": 16.0,
+              "false": 50,
+              "end_false": 43,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 7,
+                "only_late_among_misses": 4,
+                "no_alert": 0
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 5,
+                "only_late_among_misses": 3,
+                "no_alert": 2
+              }
+            }
+          ],
+          "pass": false
+        },
+        "paired_false": {
+          "power_alert": {
+            "both": 8,
+            "raw_only": 1,
+            "scaled_only": 0
+          },
+          "gearbox_oil_alert": {
+            "both": 50,
+            "raw_only": 2,
+            "scaled_only": 0
+          },
+          "power_end": {
+            "both": 6,
+            "raw_only": 3,
+            "scaled_only": 1
+          },
+          "gearbox_oil_end": {
+            "both": 41,
+            "raw_only": 5,
+            "scaled_only": 2
+          }
+        },
+        "paired_targets": {
+          "power": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {
+              "55": [
+                8.0,
+                8.0
+              ],
+              "76": [
+                6.0,
+                16.0
+              ]
+            }
+          },
+          "gearbox_oil": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {
+              "11": [
+                10.0,
+                10.0
+              ],
+              "33": [
+                6.0,
+                6.0
+              ],
+              "70": [
+                10.0,
+                10.0
+              ]
+            }
+          }
+        },
+        "observed_screen": false
+      },
+      "six_hourly": {
+        "baseline": {
+          "partial_days": {
+            "all": {
+              "days": 28,
+              "with_6_pairs": 17,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                2,
+                4
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 6,
+              "with_18_pairs": 2,
+              "live_alerts": [
+                0,
+                2
+              ]
+            }
+          },
+          "normal_episodes": 31,
+          "normal_with_rank": 30,
+          "normal_listed_days": 557,
+          "normal_covered_days": 537,
+          "normal_scored_days": 537,
+          "normal_scored_assets": 22,
+          "anomalous_episodes": 27,
+          "anomalous_measured": 27,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.007677543186180422,
+                  0.0265659499501364
+                ],
+                [
+                  0.007677543186180422,
+                  0.02680451870284789
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.05448089404722546,
+                  0.1468411771745716
+                ],
+                [
+                  0.05376292489629125,
+                  0.14369083737864077
+                ]
+              ],
+              "total": [
+                [
+                  0.07060353291689943,
+                  0.16352254829481533
+                ],
+                [
+                  0.0701718669638265,
+                  0.16042830632931598
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.005928853754940711,
+                  0.029357798165137616
+                ],
+                [
+                  0.0061096691669564355,
+                  0.029357798165137616
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.05321052117899668,
+                  0.12106654228855723
+                ],
+                [
+                  0.05274693080357143,
+                  0.12034013929319587
+                ]
+              ],
+              "total": [
+                [
+                  0.06507295548510299,
+                  0.14035921552931763
+                ],
+                [
+                  0.06517150104213064,
+                  0.14011607194788578
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 8,
+              "target_assets": 7,
+              "hits": 2,
+              "end_hits": 2,
+              "median_delay": 9.0,
+              "paired": 1,
+              "paired_median_advantage": 18.0,
+              "false": 9,
+              "end_false": 9,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 5,
+                "only_late_among_misses": 3,
+                "no_alert": 3
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 6,
+                "only_late_among_misses": 5,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 7,
+              "target_assets": 6,
+              "hits": 3,
+              "end_hits": 2,
+              "median_delay": 12.0,
+              "paired": 2,
+              "paired_median_advantage": 15.0,
+              "false": 51,
+              "end_false": 46,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 7,
+                "only_late_among_misses": 4,
+                "no_alert": 0
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 5,
+                "only_late_among_misses": 3,
+                "no_alert": 2
+              }
+            }
+          ],
+          "pass": false
+        },
+        "directional": {
+          "partial_days": {
+            "all": {
+              "days": 28,
+              "with_6_pairs": 17,
+              "with_18_pairs": 4,
+              "live_alerts": [
+                2,
+                4
+              ]
+            },
+            "normal": {
+              "days": 8,
+              "with_6_pairs": 6,
+              "with_18_pairs": 2,
+              "live_alerts": [
+                0,
+                2
+              ]
+            }
+          },
+          "normal_episodes": 31,
+          "normal_with_rank": 30,
+          "normal_listed_days": 557,
+          "normal_covered_days": 537,
+          "normal_scored_days": 537,
+          "normal_scored_assets": 22,
+          "anomalous_episodes": 27,
+          "anomalous_measured": 27,
+          "descriptive_intervals": {
+            "live": {
+              "power": [
+                [
+                  0.0073930345210254525,
+                  0.02718512647777558
+                ],
+                [
+                  0.007379734018334658,
+                  0.027559733912571275
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.05322857431272923,
+                  0.144815468151374
+                ],
+                [
+                  0.05227486675199956,
+                  0.1407697556453897
+                ]
+              ],
+              "total": [
+                [
+                  0.06985190066592675,
+                  0.16136476471870384
+                ],
+                [
+                  0.06851717381281697,
+                  0.15886108884119532
+                ]
+              ]
+            },
+            "terminal": {
+              "power": [
+                [
+                  0.004246059591924862,
+                  0.02268041237113402
+                ],
+                [
+                  0.0042281067965495404,
+                  0.023166023166023165
+                ]
+              ],
+              "gearbox_oil": [
+                [
+                  0.04963235294117647,
+                  0.11257427937915744
+                ],
+                [
+                  0.04948805460750853,
+                  0.11240488419650926
+                ]
+              ],
+              "total": [
+                [
+                  0.06066037210338681,
+                  0.12710360176630195
+                ],
+                [
+                  0.0602630862432782,
+                  0.12661322009309076
+                ]
+              ]
+            }
+          },
+          "models": [
+            {
+              "model": "power",
+              "target": 8,
+              "target_assets": 7,
+              "hits": 1,
+              "end_hits": 1,
+              "median_delay": 18.0,
+              "paired": 1,
+              "paired_median_advantage": 6.0,
+              "false": 9,
+              "end_false": 7,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 4,
+                "only_late_among_misses": 4,
+                "no_alert": 3
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 6,
+                "only_late_among_misses": 6,
+                "no_alert": 1
+              }
+            },
+            {
+              "model": "gearbox_oil",
+              "target": 7,
+              "target_assets": 6,
+              "hits": 3,
+              "end_hits": 2,
+              "median_delay": 12.0,
+              "paired": 2,
+              "paired_median_advantage": 15.0,
+              "false": 50,
+              "end_false": 43,
+              "live_timing_counts": {
+                "early": 1,
+                "late": 7,
+                "only_late_among_misses": 4,
+                "no_alert": 0
+              },
+              "endpoint_timing_counts": {
+                "early": 1,
+                "late": 5,
+                "only_late_among_misses": 3,
+                "no_alert": 2
+              }
+            }
+          ],
+          "pass": false
+        },
+        "paired_false": {
+          "power_alert": {
+            "both": 8,
+            "raw_only": 1,
+            "scaled_only": 1
+          },
+          "gearbox_oil_alert": {
+            "both": 50,
+            "raw_only": 1,
+            "scaled_only": 0
+          },
+          "power_end": {
+            "both": 6,
+            "raw_only": 3,
+            "scaled_only": 1
+          },
+          "gearbox_oil_end": {
+            "both": 41,
+            "raw_only": 5,
+            "scaled_only": 2
+          }
+        },
+        "paired_targets": {
+          "power": {
+            "gained": {},
+            "lost": {
+              "55": 12.0
+            },
+            "common_delay": {
+              "76": [
+                6.0,
+                18.0
+              ]
+            }
+          },
+          "gearbox_oil": {
+            "gained": {},
+            "lost": {},
+            "common_delay": {
+              "11": [
+                12.0,
+                12.0
+              ],
+              "33": [
+                6.0,
+                6.0
+              ],
+              "70": [
+                12.0,
+                12.0
+              ]
+            }
+          }
+        },
+        "observed_screen": false
+      }
+    }
+  },
+  "frontier": {
+    "power": {
+      "A": {
+        "threshold_candidates": 4,
+        "minimum_feasible_multiplier": 1.0,
+        "multiplier": 1.0436878579910298,
+        "nominal_blocked": {
+          "A": 0
+        },
+        "sites": {
+          "A": {
+            "false": 0,
+            "days": 174,
+            "hits": 1,
+            "target": 4,
+            "baseline_hits": 1,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "allows_sixty_percent": false
+      },
+      "B": {
+        "threshold_candidates": 14,
+        "minimum_feasible_multiplier": 1.1082969794508093,
+        "multiplier": 1.2783776515439635,
+        "nominal_blocked": {
+          "B": 0
+        },
+        "sites": {
+          "B": {
+            "false": 0,
+            "days": 233,
+            "hits": 0,
+            "target": 2,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "allows_sixty_percent": false
+      },
+      "C": {
+        "threshold_candidates": 11,
+        "minimum_feasible_multiplier": 1.0,
+        "multiplier": 1.0105170729608586,
+        "nominal_blocked": {
+          "C": 0
+        },
+        "sites": {
+          "C": {
+            "false": 7,
+            "days": 537,
+            "hits": 2,
+            "target": 8,
+            "baseline_hits": 2,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "allows_sixty_percent": false
+      },
+      "common": {
+        "threshold_candidates": 27,
+        "minimum_feasible_multiplier": 1.1082969794508093,
+        "multiplier": 1.1269027313858788,
+        "nominal_blocked": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "sites": {
+          "A": {
+            "false": 0,
+            "days": 174,
+            "hits": 1,
+            "target": 4,
+            "baseline_hits": 1,
+            "gained": [],
+            "lost": []
+          },
+          "B": {
+            "false": 3,
+            "days": 233,
+            "hits": 0,
+            "target": 2,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          },
+          "C": {
+            "false": 5,
+            "days": 537,
+            "hits": 1,
+            "target": 8,
+            "baseline_hits": 2,
+            "gained": [],
+            "lost": [
+              76
+            ]
+          }
+        },
+        "allows_sixty_percent": false
+      }
+    },
+    "gearbox_oil": {
+      "A": {
+        "threshold_candidates": 2,
+        "minimum_feasible_multiplier": 1.0,
+        "multiplier": 1.7268004727325474,
+        "nominal_blocked": {
+          "A": 0
+        },
+        "sites": {
+          "A": {
+            "false": 0,
+            "days": 174,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "allows_sixty_percent": false
+      },
+      "B": {
+        "threshold_candidates": 7,
+        "minimum_feasible_multiplier": 1.010724284389558,
+        "multiplier": 1.9172423190823291,
+        "nominal_blocked": {
+          "B": 0
+        },
+        "sites": {
+          "B": {
+            "false": 0,
+            "days": 233,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "allows_sixty_percent": false
+      },
+      "C": {
+        "threshold_candidates": 54,
+        "minimum_feasible_multiplier": 2.088427887060479,
+        "multiplier": 6.1001421639518325,
+        "nominal_blocked": {
+          "C": 0
+        },
+        "sites": {
+          "C": {
+            "false": 0,
+            "days": 537,
+            "hits": 1,
+            "target": 7,
+            "baseline_hits": 3,
+            "gained": [],
+            "lost": [
+              11,
+              70
+            ]
+          }
+        },
+        "allows_sixty_percent": false
+      },
+      "common": {
+        "threshold_candidates": 61,
+        "minimum_feasible_multiplier": 2.088427887060479,
+        "multiplier": 6.1001421639518325,
+        "nominal_blocked": {
+          "A": 0,
+          "B": 0,
+          "C": 0
+        },
+        "sites": {
+          "A": {
+            "false": 0,
+            "days": 174,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          },
+          "B": {
+            "false": 0,
+            "days": 233,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          },
+          "C": {
+            "false": 0,
+            "days": 537,
+            "hits": 1,
+            "target": 7,
+            "baseline_hits": 3,
+            "gained": [],
+            "lost": [
+              11,
+              70
+            ]
+          }
+        },
+        "allows_sixty_percent": false
+      }
+    }
+  },
+  "transfer": {
+    "A": {
+      "learned_on": [
+        "B",
+        "C"
+      ],
+      "multipliers": [
+        1.1082969794508093,
+        2.088427887060479
+      ],
+      "models": {
+        "power": {
+          "false": 0,
+          "days": 174,
+          "hits": 1,
+          "target": 4,
+          "baseline_hits": 1,
+          "gained": [],
+          "lost": []
+        },
+        "gearbox_oil": {
+          "false": 0,
+          "days": 174,
+          "hits": 0,
+          "target": 1,
+          "baseline_hits": 0,
+          "gained": [],
+          "lost": []
+        }
+      },
+      "interval": [
+        null,
+        null
+      ],
+      "preserves_baseline_within_budget": true,
+      "meets_detection_and_budget": false,
+      "passes": false
+    },
+    "B": {
+      "learned_on": [
+        "A",
+        "C"
+      ],
+      "multipliers": [
+        1.0,
+        2.088427887060479
+      ],
+      "models": {
+        "power": {
+          "false": 13,
+          "days": 233,
+          "hits": 0,
+          "target": 2,
+          "baseline_hits": 0,
+          "gained": [],
+          "lost": []
+        },
+        "gearbox_oil": {
+          "false": 0,
+          "days": 233,
+          "hits": 0,
+          "target": 1,
+          "baseline_hits": 0,
+          "gained": [],
+          "lost": []
+        }
+      },
+      "interval": [
+        [
+          0.018292682926829267,
+          0.1
+        ],
+        [
+          0.021274341868012983,
+          0.1023672521704018
+        ]
+      ],
+      "preserves_baseline_within_budget": false,
+      "meets_detection_and_budget": false,
+      "passes": false
+    },
+    "C": {
+      "learned_on": [
+        "A",
+        "B"
+      ],
+      "multipliers": [
+        1.1082969794508093,
+        1.010724284389558
+      ],
+      "models": {
+        "power": {
+          "false": 5,
+          "days": 537,
+          "hits": 1,
+          "target": 8,
+          "baseline_hits": 2,
+          "gained": [],
+          "lost": [
+            76
+          ]
+        },
+        "gearbox_oil": {
+          "false": 50,
+          "days": 537,
+          "hits": 3,
+          "target": 7,
+          "baseline_hits": 3,
+          "gained": [],
+          "lost": []
+        }
+      },
+      "interval": [
+        [
+          0.06160145671517424,
+          0.15355104344137965
+        ],
+        [
+          0.0617413405411812,
+          0.15036730581338545
+        ]
+      ],
+      "preserves_baseline_within_budget": false,
+      "meets_detection_and_budget": false,
+      "passes": false
+    }
+  }
+}

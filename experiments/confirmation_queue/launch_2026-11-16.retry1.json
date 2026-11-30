@@ -1,0 +1,21 @@
+{
+  "started": "2026-11-16T18:19:26.725489+05:00",
+  "pid": 14072,
+  "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "workers": 3,
+  "threads_per_worker": 1,
+  "detached": true,
+  "command": [
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\confirmation_runner.py",
+    "--run",
+    "--workers",
+    "3",
+    "--approval-file",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\approval.json"
+  ],
+  "previous_attempt": "blocked before computation: coordinator launcher added to source_paths glob; preserved outside frozen source directory; no pinned source or numeric configuration modified"
+}

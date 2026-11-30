@@ -1,0 +1,30 @@
+{
+  "boundaries": {
+    "observed_alarm": 2,
+    "empirical_p_value": null,
+    "no_target": "insufficient_observations",
+    "short_bank": "insufficient_reference",
+    "unavailable_reference": "insufficient_reference"
+  },
+  "E69": {
+    "decisions": 960,
+    "mismatches": [],
+    "thresholds": 160,
+    "threshold_mismatches": [],
+    "max_threshold_error": 1.1102230246251565e-16
+  },
+  "E70": {
+    "decisions": 2880,
+    "mismatches": [],
+    "thresholds": 480,
+    "threshold_mismatches": [],
+    "max_threshold_error": 1.7763568394002505e-15
+  },
+  "E71": {
+    "decisions": 6368,
+    "mismatches": [],
+    "thresholds": 2,
+    "threshold_mismatches": [],
+    "max_threshold_error": 2.220446049250313e-16
+  }
+}

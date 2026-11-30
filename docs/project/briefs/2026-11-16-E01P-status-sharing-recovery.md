@@ -1,0 +1,25 @@
+# Recovery brief: E01P status-file sharing failure, preserve 458 checkpoints
+
+16.11.2026. User pasted the failed log and expects assistance; this is a continuation of authorized E01P, not a new numerical experiment. Coordinator has NOT restarted calculation. Fix/validate only, report before restart. No new workers, dependencies, commits or changes to scientific method.
+
+Root C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект. Read AGENTS. E01P approved canonical digest remains `01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb`. Coordinator verified all18pinned source hashes still match. Keep exact protocol/manifest/source_snapshot/approval/engine/runner/summary/venv/fleetcal untouched. No repinning. User duration >8h permitted;3workers/thread1.
+
+## Observed failure
+
+status.json state failed, completed458/2400,2026-11-16 19:16:10 +0500, runnerpid68036. Error PermissionErrorWinError5 at confirmation_runner.atomic_json os.replace(status.68036.tmp,status.json). It occurred in bookkeeping after saving/returning a raw chunk. Exactly458NPZcurrently exist. CIMinspection found no runner68036orchildren; oldviewer cmd78532/conhost45156 remain but powershell child exited. User's cmd said failed/Do not automatically restart. Treat log as evidence; don't set status success manually or rerun data.
+
+Likely contributor: coordinator-added code/experiments/confirmation_viewer/watch.ps1 reads status via Get-Content -Raw every2sec, opening without explicit FILE_SHARE_DELETE. That can prevent atomic replace onWindows. Historical attribution cannot be proven from traceback alone; demonstrate mechanism in a scratch test, don't overclaim exact culprit. Runnerwritepermission is not an indication to grant admin privileges/changeACL/disableAV.
+
+## Allowed writes and task
+
+Only code/experiments/confirmation_viewer/** and NEW code/experiments/confirmation_recovery/2026-11-16-status-sharing/**. Do NOT write any old raw or live status/manifest/approval/protocol; no MC or run_queue--run. No changes outside allowed dirs, even operationalplans; coordinatorwillrecordfacts.
+
+1. Archive currentfailedstatus, progress.log, actual launchreceipt/stdout/stderr, vieweroldscript/cmd, with timestamps/SHA. Atstart/end record source+archive+approvalhashes. Hash+validate ALL458 existing NPZ using frozen runner.valid_result or equivalentmetadata/shape/grid validators; never invoke engine.run_task/bootstrap/generate. Make a map of planned2400tasks to exactpresentfiles, account4580repeatsifall10. Store perfileSHA and scopes; extra/missing/invalid =>block. Snapshot processliveness once ifneeded,don'tpollrun.
+2. Fix viewer ONLY. Readstatus using explicit .NET FileStream(Open,Read,FileShare.ReadWrite|FileShare.Delete), wrapStreamReaderUTF8andcloseinfinally/Dispose; doNOTreplace GetContent withReadAllText(defaultshare maystillblockdelete). Receipt static canusesamereader. Prefer streamactualappendlogwithcorrectshareifsimplerbutexplicitdeleteshareisrequiredwhereatomicstatusread. No writes/statusmanipulation/autorun from viewer. Ensure closingcmddoesnotkillindependentcalculation. RetainASCIIcmdandcorrectUnicodepaths.
+3. Cursorresume behavior: viewerfailedstatecurrentlybreaksandcmdstays. Fornewviewerafterresume showstatusupdated/progressandETA; noautomaticcomputationrestart. Improve ETA toexclude downtime ifcheap, notmandatory; labelrough. Ifsafe--once/checkoptionfortestwouldhelp, implementwithoutintroducingbackgroundcompute.
+4. Test Windows file-sharing mechanism in NEW recoverytestscratch: holdteststatusopenusingnewreader-compatibleFileShare and atomicallyreplacefromseparatePython/OSwriterwhilehandleopen; mustsucceed. Negativecontrol oldread-onlysharewithoutDelete mustfail underWindows, makingexplanationfalsifiable. Shortboundedstress read/update,e.g.200writes,JSON parse and cleanup; NOwriteactualrunnerstatus. TestPowerShellsyntax,displayonce,cmdstartupquoteandsideeffectstatically. Don'tspawnarealviewerrunwithoutcoordinator, don'tstopusercmdorunrelatedprocesses.
+5. Technical report: exactcausevsinference,commands/exits,changedfiles,minimaldiff,all458checkpointsunchanged,all18sourcehashes+snapshot+approvalunchanged, no new raw, computation NOT resumed. Showcorrectsingle resumecommandfromcode usingexistingapproval and3workers; frozenrunner skipvalidcheckpoints automatically. No launcher *.py/md/ps1 addedinside confirmation_queue root (sourceglobwouldinvalidate!). Place anyhelper outside frozenroots. Preserve firstfailedlaunchandstatusfailurelogs, newattemptnamesunique. Resumeauthorizationcomesfromcoordinatoraftercheckingyourreport.
+
+## Done
+
+Viewerreplacementdoesnotblockatomicstatusreplace; controltestandcheckpointauditpassed; oldnumeric/sourcehashesunchanged; factualreportatREADMEmd/validationjsonunderrecovery. Ifanycheckpointinvalidorprocessalive,stopandsendblocker; don'tdeleteoroverwrite it. No independent scientific acceptance claimed. Return worker_done with evidence/checkpointcount/digest/changes/resumecommand and explicit NOT RESUMED. Do not spawnworkers.

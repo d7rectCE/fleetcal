@@ -1,0 +1,82 @@
+{
+  "created_before_audit": true,
+  "development_sha256": "0400462609f25ef278a4c1917eeb4cb23c39590e27359acab37285bd98b2ee6e",
+  "protocol": {
+    "experiment": "E141-arm-path-audit",
+    "interpretation": {
+      "bonferroni": "E[V] theory marginal over random bank; fixed-bank E[V] descriptive",
+      "marginal_theory": "whole-panel exchangeability over random bank and new panel",
+      "primary": "fixed-bank conditional maxT FWER audit",
+      "scope": "offline known Gaussian AR(1) DGP only"
+    },
+    "parameters": {
+      "audit_size": 3000,
+      "bank_size": 3999,
+      "d": 20,
+      "deadline_seconds": 180.0,
+      "forecast_limit_seconds": 120.0,
+      "grid_start": 10,
+      "grid_stop": 110,
+      "k_changed": 3,
+      "n": 120,
+      "nominal_alpha": 0.05,
+      "permutations": 199,
+      "phi": 0.8,
+      "rho": 0.4,
+      "rng": "numpy PCG64 via default_rng/SeedSequence",
+      "root_seed": 141291106,
+      "score": "integer-centered ARM Wilcoxon/Mood, max over splits and channels",
+      "seed_recipe": {
+        "audit": [
+          141291106,
+          2
+        ],
+        "bank": [
+          141291106,
+          1
+        ],
+        "block10_full": [
+          141291106,
+          5
+        ],
+        "block10_mixed": [
+          141291106,
+          6
+        ],
+        "development": [
+          141291106,
+          0,
+          "subbranch"
+        ],
+        "row_full": [
+          141291106,
+          3
+        ],
+        "row_mixed": [
+          141291106,
+          4
+        ]
+      },
+      "shift": 1.8,
+      "split": 60,
+      "ties": "upper-tail comparisons use >= without epsilon",
+      "working_alpha": 0.04
+    },
+    "primary_gate": {
+      "cell_cp_one_sided_confidence": 0.975,
+      "joint_confidence_by_union_bound": 0.95,
+      "nonzero_altered_detection_required": true,
+      "nonzero_full_false_required": true,
+      "two_cells": [
+        "global maxT FWER",
+        "mixed healthy-coordinate maxT FWER"
+      ],
+      "upper_limit": 0.05,
+      "working_alpha": 0.04
+    },
+    "schema_version": 1
+  },
+  "protocol_sha256": "86f12e81800cbc78cde514db1c8e57cab8a79d8738a47cedd20b56dd29397b9d",
+  "replay_sha256": "5660b6176f8e13cb0a96fe65e6104b655d40c05eb9c57394c30c75f5d152d84e",
+  "schema_version": 1
+}

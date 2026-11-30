@@ -1,0 +1,55 @@
+{
+  "cppcoad": {
+    "formal_domain": [
+      "arbitrary fixed context sequence",
+      "test points independent conditional on the full context sequence",
+      "fresh exchangeable real calibration data at every time step",
+      "independent valid active p-values Z_t",
+      "LORD assumptions from the cited result"
+    ],
+    "guarantee": "smoothed decaying-memory FDR, equation (6)",
+    "local_pdf_sha256": "65F5EC0C6108511F03AA7DAFEA0C65438C469782C53BBF5984E0E6450C192EC5",
+    "not_guaranteed": [
+      "ordinary FDR",
+      "sFWER",
+      "fleet E[V]"
+    ],
+    "paper_real_bank_size": "not numerically specified",
+    "paper_real_bank_source": "fresh iid nominal samples from P(X|C_t); experiment text says the last data third is evenly partitioned across time steps",
+    "public_code_commit": "be5ae84d96179eb2e0f6dc35ec519decbca269b3",
+    "released_code_deviations": [
+      "PDF Eq. (10) omits the +1 numerator correction used in methods.py",
+      "runner.py reuses one remaining normal calibration pool at every step",
+      "runner.py computes P_t before U_t even when U_t=0",
+      "methods.py contains a cycling chunk implementation but run_experiment does not call it",
+      "gamma is capped at 0.50 in runner.py although the paper allows context values in (0,1]"
+    ],
+    "released_synthetic_bank_size": 50,
+    "version": "arXiv:2505.01783v2, 2026-08-19"
+  },
+  "environment": {
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  },
+  "martin": {
+    "blocker": "Main PDF omits the VC* formula and exact permutation implementation; the cited supplementary sections are not in the local artifact or the main arXiv HTML; code and seeds are not supplied.",
+    "local_pdf_sha256": "F558FF41F73B668B86C7C695127E420D2A0A114818B36EDC99552F8AAE39D055",
+    "replication_status_before_run": "critical_blocker",
+    "reported_simulation": {
+      "calibration_paths": 1000,
+      "days_back": 7,
+      "evaluation_paths": 1000,
+      "permutation_resamples": 5000,
+      "run_in": 30
+    },
+    "target_table_cell": {
+      "alpha_delta": 0.1,
+      "delta": 7,
+      "p": 1,
+      "reported_rejection_rate": 0.08,
+      "tau": 0.0
+    },
+    "version": "arXiv:2607.15423v1, 2026-07-16"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "state": "summary_failed",
+  "pid": 47296,
+  "workers": 6,
+  "total": 9000,
+  "completed": 9000,
+  "failed": 0,
+  "updated": "2026-11-16 16:47:34 +0500",
+  "manifest": "3932df9c84d816375cf1fd17c39c9c83af951c000dddadeada9bf5f21da281be"
+}

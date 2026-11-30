@@ -1,0 +1,80 @@
+Validated 1500/9000
+Validated 3000/9000
+Validated 4500/9000
+Validated 6000/9000
+Validated 7500/9000
+Validated 9000/9000
+Rechecking raw/protected hashes
+{
+  "outcome": "passed",
+  "started": "2026-11-16T17:04:09.585711+05:00",
+  "finished": "2026-11-16T17:04:36.591112+05:00",
+  "manifest": "3932df9c84d816375cf1fd17c39c9c83af951c000dddadeada9bf5f21da281be",
+  "manifest_file_sha256": "7ddd4fa6ab3d67b5d365702c7f218dbe24bd41d8663f596ac66d615b9dec7d9c",
+  "snapshot_sha256": "b04a3a0a589afb245c4f0517be8dd047790b30d869d37d73ee60a51bc993882d",
+  "source_files_verified": 20,
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "river": "0.26.1",
+    "matplotlib": "3.11.2"
+  },
+  "parts": {
+    "E": 800,
+    "F": 1200,
+    "G": 5000,
+    "H": 2000
+  },
+  "repeats": {
+    "E": 20000,
+    "F": 24000,
+    "G": 5000,
+    "H": 20000
+  },
+  "configurations": 18,
+  "schemas_validated": {
+    "E": [
+      "oracle",
+      "ar1_gauss",
+      "arp_gauss",
+      "arp_t"
+    ],
+    "F": [
+      "direct_abs_t",
+      "latent_t_then_abs",
+      "oracle_abs"
+    ],
+    "G": [
+      "base_same_inner",
+      "double_conservative"
+    ],
+    "H": [
+      "fitted_zero",
+      "fitted_tol",
+      "oracle_zero",
+      "oracle_tol"
+    ]
+  },
+  "detectors": [
+    "cusum_0.25",
+    "winmean_168"
+  ],
+  "original_status": {
+    "state": "summary_failed",
+    "pid": 47296,
+    "workers": 6,
+    "total": 9000,
+    "completed": 9000,
+    "failed": 0,
+    "updated": "2026-11-16 16:47:34 +0500",
+    "manifest": "3932df9c84d816375cf1fd17c39c9c83af951c000dddadeada9bf5f21da281be"
+  },
+  "process_observed_at": "2026-11-16T17:04:10.203577+05:00",
+  "raw_unchanged_at_end": true,
+  "protected_unchanged_at_end": true,
+  "evidence_rows": 364,
+  "paired_rows": 212,
+  "scientific_acceptance": "pending independent review; technical pass does not close stage 1"
+}

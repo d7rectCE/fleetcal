@@ -1,0 +1,35 @@
+{
+  "authorized_at": "2026-11-16T19:34:11.190558+05:00",
+  "coordinator_authorized_single_resume": true,
+  "reason": "Append-only viewer tested; all458 checkpoints and approved sources unchanged; continue the already authorized fixed experiment",
+  "pid": 15724,
+  "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "preserved_chunks": 458,
+  "planned_chunks": 2400,
+  "workers": 3,
+  "threads_per_worker": 1,
+  "command": [
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\confirmation_runner.py",
+    "--run",
+    "--workers",
+    "3",
+    "--approval-file",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\approval.json"
+  ],
+  "detached": true,
+  "startup_confirmed": true,
+  "confirmed_progress": {
+    "completed": 461,
+    "error": null,
+    "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+    "pid": 43104,
+    "state": "computing",
+    "total": 2400,
+    "updated": "2026-11-16 19:34:35 +0500",
+    "workers": 3
+  }
+}

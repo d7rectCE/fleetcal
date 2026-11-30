@@ -1,0 +1,10 @@
+{
+  "old_files_verified_unchanged": 181,
+  "mismatches": [],
+  "smoke_parts_revalidated": 12,
+  "pilot_compute_hashes_current": true,
+  "null_acceptance_max_count_of_10000": 36,
+  "power_acceptance_min_count_of_1000": 532,
+  "evaluation_results_exist": false,
+  "approval_exists": false
+}

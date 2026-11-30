@@ -1,0 +1,51 @@
+id,question,priority,title,access,origin,local,detail
+01,1,A,Predictive inference for time series: why is split conformal effective despite temporal dependence?,pdf_for_reading,https://arxiv.org/pdf/2510.02471,01.pdf,
+02,1,A,Conformal Coverage of Time Series: Validity and Inference,pdf_for_reading,https://arxiv.org/pdf/2609.33868,02.pdf,
+03,1,A,Valid and Efficient Split Conformal Regression for Time Series,pdf_for_reading,https://arxiv.org/pdf/2609.33866,03.pdf,
+04,1,A,Extending Conformal Prediction to Hidden Markov Models with Exact Validity via de Finetti’s Theorem for Markov Chains,pdf_for_reading,https://proceedings.mlr.press/v202/nettasinghe23a/nettasinghe23a.pdf,04.pdf,
+05,1,B,Permutation testing for dependence in time series,needs_access_check,,,HTTP Error 403: Forbidden | HTTP Error 403: Forbidden
+06,1,B,Least Squares-Based Permutation Tests in Time Series,pdf_for_reading,https://arxiv.org/pdf/2404.06238,06.pdf,
+07,1,A,Sequential Predictive Conformal Inference for Time Series,pdf_for_reading,https://proceedings.mlr.press/v202/xu23r/xu23r.pdf,07.pdf,
+08,1,B,Conformal Prediction for Time Series,pdf_for_reading,https://arxiv.org/pdf/2010.09107,08.pdf,
+09,1,B,Conformal multistep-ahead multivariate time-series forecasting,needs_access_check,,,page does not identify the expected title | page does not identify the expected title
+10,1,B,Adaptive Conformal Predictions for Time Series,pdf_for_reading,https://proceedings.mlr.press/v162/zaffran22a/zaffran22a.pdf,10.pdf,
+11,2,A,Extreme conformal prediction: Reliable intervals for high-impact events,pdf_for_reading,https://arxiv.org/pdf/2505.08578,11.pdf,
+12,2,A,Tail Calibration of Probabilistic Forecasts,pdf_for_reading,https://arxiv.org/pdf/2407.03167,12.pdf,
+13,2,A,Extremal index: estimation and resampling,needs_access_check,,,page does not identify the expected title | page does not identify the expected title
+14,2,B,Statistical inference on the local dependence condition of extreme values in a stationary sequence,needs_access_check,,,page does not identify the expected title | page does not identify the expected title
+15,2,B,Inference for clusters of extreme values,pdf_for_reading,https://mistis.inrialpes.fr/docs/EXTREMES/Ferro2003.pdf,15.pdf,
+16,2,B,The extremogram: A correlogram for extreme events,pdf_for_reading,https://arxiv.org/pdf/1001.1821,16.pdf,
+17,2,B,Towards estimating extremal serial dependence via the bootstrapped extremogram,pdf_for_reading,https://arxiv.org/pdf/1107.5592,17.pdf,
+18,2,B,Automated Threshold Selection for Extreme Value Analysis via Ordered Goodness-of-Fit Tests with Adjustment for False Discovery Rate,pdf_for_reading,https://arxiv.org/pdf/1604.02024,18.pdf,
+19,2,B,"Fewer permutations, more accurate P-values",html_for_manual_review,https://pmc.ncbi.nlm.nih.gov/articles/PMC2687965/,19.html,
+20,2,B,Exact testing with random permutations,html_for_manual_review,https://pmc.ncbi.nlm.nih.gov/articles/PMC6405018/,20.html,
+21,3,A,"Finding distributions that differ, with false discovery rate control",pdf_for_reading,https://arxiv.org/pdf/2505.13769,21.pdf,
+22,3,A,The only admissible way of merging arbitrary e-values,pdf_for_reading,https://sas.uwaterloo.ca/~wang/papers/2025Wang-Biom.pdf,22.pdf,
+23,3,A,Merging sequential e-values via martingales,pdf_for_reading,https://www.math.uwaterloo.ca/~wang/papers/2024Vovk-Wang-EJS.pdf,23.pdf,
+24,3,B,Sequential Predictive Two-Sample and Independence Testing,pdf_for_reading,https://arxiv.org/pdf/2305.00143,24.pdf,
+25,3,B,Testing exchangeability by pairwise betting,pdf_for_reading,https://proceedings.mlr.press/v238/saha24b/saha24b.pdf,25.pdf,
+26,3,B,Cauchy combination test: a powerful test with analytic p-value calculation under arbitrary dependency structures,pdf_for_reading,https://arxiv.org/pdf/1808.09011,26.pdf,
+27,3,B,Aggregating dependent signals with heavy-tailed combination tests,landing_page,https://pmc.ncbi.nlm.nih.gov/articles/PMC12570179/,27.html,
+28,3,B,Generalized mean p-values for combining dependent tests: comparison of generalized central limit theorem and robust risk analysis,needs_access_check,,,page does not identify the expected title
+29,3,A,False discovery rate approach to dynamic change detection,needs_access_check,,,HTTP Error 403: Forbidden
+30,3,B,Exact and Approximate Stepdown Methods for Multiple Hypothesis Testing,pdf_for_reading,https://www.econ.uzh.ch/dam/jcr%3Affffffff-935a-b0d6-ffff-ffffd823d949/jasa.pdf,30.pdf,
+31,4,A,Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control,landing_page,https://arxiv.org/abs/2110.01052,31.html,HTTP Error 403: Forbidden
+32,4,A,Conformal Risk Control,pdf_for_reading,https://arxiv.org/pdf/2208.02814,32.pdf,
+33,4,A,Robust Validation: Confident Predictions Even When Distributions Shift,needs_access_check,,,response exceeds the 20 MiB reading limit | HTTP Error 403: Forbidden
+34,4,B,Not all distributional shifts are equal: Fine-grained robust conformal inference,pdf_for_reading,https://arxiv.org/pdf/2402.13042,34.pdf,
+35,4,B,Generalization and Informativeness of Weighted Conformal Risk Control Under Covariate Shift,pdf_for_reading,https://arxiv.org/pdf/2501.11413,35.pdf,
+36,4,B,Conformal prediction with local weights: randomization enables robust guarantees,needs_access_check,,,HTTP Error 403: Forbidden
+37,4,B,Empirical Non-Parametric Control Charts: Estimation Effects and Corrections,needs_access_check,,,page does not identify the expected title
+38,4,A,Nonparametric control of the conditional performance in statistical process monitoring,needs_access_check,,,HTTP Error 403: Forbidden | HTTP Error 403: Forbidden
+39,4,B,Exceedance probabilities for parametric control charts,pdf_check_identity,https://ris.utwente.nl/ws/files/282999960/Albers2005exceedance.pdf,39.pdf,PDF title differs or text has poor extraction
+40,4,B,Doubly robust calibration of prediction sets under covariate shift,html_for_manual_review,https://pmc.ncbi.nlm.nih.gov/articles/PMC11398884/,40.html,
+41,5,A,Context-Aware Drift Detection,pdf_for_reading,https://proceedings.mlr.press/v162/cobb22a/cobb22a.pdf,41.pdf,
+42,5,A,Sequential Multivariate Change Detection with Calibrated and Memoryless False Detection Rates,pdf_for_reading,https://proceedings.mlr.press/v151/cobb22a/cobb22a.pdf,42.pdf,
+43,5,A,A Two-Sample Conditional Distribution Test Using Conformal Prediction and Weighted Rank Sum,needs_access_check,,,HTTP Error 403: Forbidden | HTTP Error 403: Forbidden
+44,5,B,A kernel conditional two-sample test,pdf_for_reading,https://arxiv.org/pdf/2506.03898,44.pdf,
+45,5,B,"A Kernel-Based Conditional Two-Sample Test Using Nearest Neighbors (with Applications to Calibration, Regression Curves, and Simulation-Based Inference)",pdf_for_reading,https://arxiv.org/pdf/2407.16550,45.pdf,
+46,5,B,Statistical testing under distributional shifts,needs_access_check,,,HTTP Error 403: Forbidden
+47,5,A,A general methodology for fast online changepoint detection,pdf_for_reading,https://arxiv.org/pdf/2504.09573,47.pdf,
+48,5,A,SCAN: Sequentially Detecting Change-points via Adaptive Nonparametric Inference,pdf_for_reading,https://arxiv.org/pdf/2608.28110,48.pdf,
+49,5,B,Conformal PID Control for Time Series Prediction,pdf_for_reading,https://papers.nips.cc/paper_files/paper/2023/file/47f2fad8c1111d07f83c91be7870f8db-Paper-Conference.pdf,49.pdf,
+50,5,B,Online Conformal Prediction for Non-Exchangeable Panel Data,pdf_for_reading,https://arxiv.org/pdf/2605.17705,50.pdf,

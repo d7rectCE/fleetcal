@@ -1,0 +1,10 @@
+{
+  "state": "failed",
+  "pid": 68036,
+  "workers": 3,
+  "completed": 458,
+  "total": 2400,
+  "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "updated": "2026-11-16 19:16:10 +0500",
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\confirmation_runner.py\", line 303, in run\n    status(\"computing\")\n  File \"C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\confirmation_runner.py\", line 294, in status\n    atomic_json(HERE / \"status.json\", record)\n  File \"C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\confirmation_runner.py\", line 37, in atomic_json\n    os.replace(temporary, path)\nPermissionError: [WinError 5] Отказано в доступе: 'C:\\\\Users\\\\Артём\\\\Desktop\\\\WorkSpace\\\\University\\\\Магистратура\\\\1 семестр\\\\Исследование проект\\\\code\\\\experiments\\\\confirmation_queue\\\\status.68036.tmp' -> 'C:\\\\Users\\\\Артём\\\\Desktop\\\\WorkSpace\\\\University\\\\Магистратура\\\\1 семестр\\\\Исследование проект\\\\code\\\\experiments\\\\confirmation_queue\\\\status.json'\n"
+}

@@ -1,0 +1,44 @@
+{
+  "changed_at": "2026-11-16T18:41:58.854470+05:00",
+  "reason": "User requested explicit classification of E01P as stage-two groundwork before document assembly",
+  "changes": [
+    {
+      "path": "PROJECT_PLAN.md",
+      "before_sha256": "ad1aba76f26054004ace292c9eb756fc62836630cc3b01579a84fdca8822e913",
+      "after_sha256": "2ee8b021e8327b82657ba87390eb8a33926ed6b2770088f1bbd78c30d76ffed3",
+      "archive": "code/docs/project/archive/2026-11-16_184158_stage2-groundwork/PROJECT_PLAN.md"
+    },
+    {
+      "path": "code/PROJECT_PLAN.md",
+      "before_sha256": "7cfa848b8476eecb02cfdea5da177674b4e5417499f354dea9da0ccf429b2f52",
+      "after_sha256": "1e9fc891294e0c3be8d330b8773952e265b6b3d0641d820144655da884553d32",
+      "archive": "code/docs/project/archive/2026-11-16_184158_stage2-groundwork/code/PROJECT_PLAN.md"
+    },
+    {
+      "path": "PLAN.md",
+      "before_sha256": "6ea798fd29b4f9a56f2043f9688bbba6ce514f4e65522639ca7e73a0392ecc86",
+      "after_sha256": "9fb5e3bfe7f5f3ebeea9be4bbb6b95eebc89545048870df3af382973e9e392ea",
+      "archive": "code/docs/project/archive/2026-11-16_184158_stage2-groundwork/PLAN.md"
+    },
+    {
+      "path": "CURRENT_CONTEXT.md",
+      "before_sha256": "be3c026dc6d8adadcebee470e5b9fefd292af77fca1ae29ada9199e35b6cfb7c",
+      "after_sha256": "592bf447fd375cb65c2af7ce136424643f00dd3cd3c65d694e0920762ec5c546",
+      "archive": "code/docs/project/archive/2026-11-16_184158_stage2-groundwork/CURRENT_CONTEXT.md"
+    },
+    {
+      "path": "code/README.md",
+      "before_sha256": "d30e3f57fa72a835b33c1239c1d0816c44095d7bfb51cc044ee6eccbe0a49ca1",
+      "after_sha256": "797407e1c7c92470aea173791266f55aef0a6d4bb32bc936ed774b8dcabc8238",
+      "archive": "code/docs/project/archive/2026-11-16_184158_stage2-groundwork/code/README.md"
+    },
+    {
+      "path": "code/experiments/README.md",
+      "before_sha256": "6775258436392741c94ab3adb4f516bc6d256be131a7e74ff2f6eccbaf5141e1",
+      "after_sha256": "22aadbe4a2f7a2264a4c74e9206014f1636cc2a377aac0a8ff0e413f72d142b3",
+      "archive": "code/docs/project/archive/2026-11-16_184158_stage2-groundwork/code/experiments/README.md"
+    }
+  ],
+  "scope": "Documentation only; no queue edits or report builds",
+  "all_18_pinned_files_unchanged": true
+}

@@ -1,0 +1,432 @@
+[
+  {
+    "path": "experiments/confirmation_queue/confirmation_engine.py",
+    "category": "deliverable_or_log",
+    "bytes": 8900
+  },
+  {
+    "path": "experiments/confirmation_queue/confirmation_runner.py",
+    "category": "deliverable_or_log",
+    "bytes": 13141
+  },
+  {
+    "path": "experiments/confirmation_queue/confirmation_summary.py",
+    "category": "deliverable_or_log",
+    "bytes": 9678
+  },
+  {
+    "path": "experiments/confirmation_queue/manifest.json",
+    "category": "deliverable_or_log",
+    "bytes": 1031502
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight.py",
+    "category": "deliverable_or_log",
+    "bytes": 7319
+  },
+  {
+    "path": "experiments/confirmation_queue/preparation.json",
+    "category": "deliverable_or_log",
+    "bytes": 434
+  },
+  {
+    "path": "experiments/confirmation_queue/README.md",
+    "category": "deliverable_or_log",
+    "bytes": 2514
+  },
+  {
+    "path": "experiments/confirmation_queue/source_snapshot.zip",
+    "category": "deliverable_or_log",
+    "bytes": 58900
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/final_checks.json",
+    "category": "deliverable_or_log",
+    "bytes": 297
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/lint.log",
+    "category": "deliverable_or_log",
+    "bytes": 628
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pilot.json",
+    "category": "deliverable_or_log",
+    "bytes": 6465
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pilot.parent.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pilot.parent.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 1064
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pilot.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pilot.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 6467
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pilot_execution.json",
+    "category": "deliverable_or_log",
+    "bytes": 726
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/PREFLIGHT_REPORT.md",
+    "category": "deliverable_or_log",
+    "bytes": 11843
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/protected_before.json",
+    "category": "deliverable_or_log",
+    "bytes": 22828
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/SELF_REVIEW.md",
+    "category": "deliverable_or_log",
+    "bytes": 2774
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke.json",
+    "category": "deliverable_or_log",
+    "bytes": 95
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke.parent.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke.parent.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 1063
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 78
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke_execution.json",
+    "category": "deliverable_or_log",
+    "bytes": 725
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke_manifest.json",
+    "category": "deliverable_or_log",
+    "bytes": 7689
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/targeted_tests.parent.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/targeted_tests.parent.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 1184
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/targeted_tests.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/targeted_tests.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 101
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/targeted_tests_execution.json",
+    "category": "deliverable_or_log",
+    "bytes": 846
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/targeted_tests_initial.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 101
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/targeted_tests_initial_execution.json",
+    "category": "deliverable_or_log",
+    "bytes": 845
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/tests.parent.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/tests.parent.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 1157
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/tests.stderr.log",
+    "category": "deliverable_or_log",
+    "bytes": 0
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/tests.stdout.log",
+    "category": "deliverable_or_log",
+    "bytes": 8106
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/tests_execution.json",
+    "category": "deliverable_or_log",
+    "bytes": 819
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/matplotlib_cache/fontlist-v3.11.0.json",
+    "category": "cache_or_test_tmp",
+    "bytes": 146725
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/1de3d3156d6011c5_c0_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4610
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/1de3d3156d6011c5_c1_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4596
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/32ee4b042dd62c2b_c0_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4585
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/32ee4b042dd62c2b_c1_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4578
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/4de59efe5dacfdbf_c0_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4594
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/4de59efe5dacfdbf_c1_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4595
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/6d4fd3fe874933c9_c0_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4587
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/6d4fd3fe874933c9_c1_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4588
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/eafacccf81c7062d_c0_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4594
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/eafacccf81c7062d_c1_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4596
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/f81abf503663d970_c0_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4597
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke/f81abf503663d970_c1_0000.npz",
+    "category": "deliverable_or_log",
+    "bytes": 4588
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke_report/decisions.json",
+    "category": "deliverable_or_log",
+    "bytes": 3893
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke_report/diagnostics.json",
+    "category": "deliverable_or_log",
+    "bytes": 31908
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke_report/paired.csv",
+    "category": "deliverable_or_log",
+    "bytes": 87871
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke_report/REPORT.md",
+    "category": "deliverable_or_log",
+    "bytes": 23097
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/smoke_report/summary.csv",
+    "category": "deliverable_or_log",
+    "bytes": 62721
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sieve_t-126.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 188939
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sieve_t-126.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1721
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._first_cross_row-95.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 68508
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._first_cross_row-95.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1653
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._path_max_row-48.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 74222
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._path_max_row-48.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1648
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/mechanism_queue_98fc09ac2455d7b4ff3d63c57c4805d5bc75f0ad/mechanism_engine._model_boot-86.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 138659
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/nc/mechanism_queue_98fc09ac2455d7b4ff3d63c57c4805d5bc75f0ad/mechanism_engine._model_boot-86.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1713
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_mbb-20.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 182439
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_mbb-20.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1710
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sb-55.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 185907
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sb-55.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1709
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sieve-92.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 172802
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sieve-92.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1716
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sieve_t-126.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 188943
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_sieve_t-126.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1721
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_smbb-160.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 181792
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/calib._boot_smbb-160.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1714
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._first_cross_row-95.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 68508
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._first_cross_row-95.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1653
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._path_max_row-48.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 74222
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/fleetcal_af2e527d85899197bb644c3ea2d80b285ad91544/detectors._path_max_row-48.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1648
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/stage1_queue_cabd46e3ede04960da9b01285c823c8900e57e50/engine.oracle_slow-145.py312.1.nbc",
+    "category": "cache_or_test_tmp",
+    "bytes": 103798
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/numba_cache/stage1_queue_cabd46e3ede04960da9b01285c823c8900e57e50/engine.oracle_slow-145.py312.nbi",
+    "category": "cache_or_test_tmp",
+    "bytes": 1648
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pytest_tmp/test_hard_budget_gate0/approval.json",
+    "category": "cache_or_test_tmp",
+    "bytes": 141
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pytest_tmp/test_payload_and_restart0/complete.npz",
+    "category": "cache_or_test_tmp",
+    "bytes": 4719
+  },
+  {
+    "path": "experiments/confirmation_queue/preflight/pytest_tmp/test_hard_budget_gate0/preflight/pilot.json",
+    "category": "cache_or_test_tmp",
+    "bytes": 107
+  },
+  {
+    "path": "experiments/E01P-latent-calibration/README.md",
+    "category": "deliverable_or_log",
+    "bytes": 14074
+  },
+  {
+    "path": "tests/test_confirmation_queue.py",
+    "category": "source_or_gap_audit",
+    "bytes": 10417
+  },
+  {
+    "path": "docs/project/stage1-gap-audit-2026-11-16.md",
+    "category": "source_or_gap_audit",
+    "bytes": 14438
+  }
+]

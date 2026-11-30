@@ -1,0 +1,134 @@
+{
+  "h": 720,
+  "b": 8191,
+  "seeds": [
+    202611210601,
+    202611210602
+  ],
+  "null_repeats": 1200,
+  "power_repeats": 256,
+  "batch_size": 32,
+  "levels": [
+    0.0005,
+    0.005,
+    0.01,
+    0.025
+  ],
+  "calibrators": [
+    {
+      "name": "direct_t_n2000",
+      "method": "direct",
+      "profile": "none",
+      "n": 2000,
+      "margins": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "signed_t_n2000",
+      "method": "sieve_t",
+      "profile": "none",
+      "n": 2000,
+      "margins": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "signed_emp_n2000",
+      "method": "sieve_empirical",
+      "profile": "none",
+      "n": 2000,
+      "margins": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "signed_garch_n2000",
+      "method": "garch_t",
+      "profile": "none",
+      "n": 2000,
+      "margins": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "signed_garch_daily_n2000",
+      "method": "garch_t",
+      "profile": "daily",
+      "n": 2000,
+      "margins": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "name": "signed_garch_n8000",
+      "method": "garch_t",
+      "profile": "none",
+      "n": 8000,
+      "margins": [
+        1,
+        2,
+        3
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "t5_ar_control",
+      "df": 5,
+      "phi": 0.05,
+      "location": 0.096,
+      "unit_sd": 0.108,
+      "mask_bank": "../E03-scada-residuals/results/Kelmarsh_01.csv.gz"
+    },
+    {
+      "name": "kel_garch",
+      "df": 4,
+      "phi": 0.05,
+      "location": 0.096,
+      "unit_sd": 0.108,
+      "mask_bank": "../E03-scada-residuals/results/Kelmarsh_01.csv.gz",
+      "garch_alpha": 0.2,
+      "garch_beta": 0.7
+    },
+    {
+      "name": "pen_garch",
+      "df": 4,
+      "phi": 0.185,
+      "location": 0.011,
+      "unit_sd": 0.137,
+      "mask_bank": "../E03-scada-residuals/results/Penmanshiel_11.csv.gz",
+      "garch_alpha": 0.25,
+      "garch_beta": 0.65
+    },
+    {
+      "name": "pen_daily_regime_stress",
+      "df": 5,
+      "phi": 0.185,
+      "location": 0.011,
+      "unit_sd": 0.137,
+      "mask_bank": "../E03-scada-residuals/results/Penmanshiel_11.csv.gz",
+      "daily_log_scale": 0.2,
+      "volatility_ratio": 2.5,
+      "volatility_transition": 0.010416666666666666
+    }
+  ],
+  "alternatives": [
+    {
+      "id": "scale_1.5",
+      "kind": "scale",
+      "magnitude": 1.5,
+      "tau": 72
+    }
+  ]
+}

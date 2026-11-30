@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code\experiments\confirmation_queue\confirmation_runner.py", line 336, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code\experiments\confirmation_queue\confirmation_runner.py", line 331, in main
+    return run(pinned, args.workers, args.approval_file)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code\experiments\confirmation_queue\confirmation_runner.py", line 253, in run
+    verify_snapshot(pinned)
+  File "C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code\experiments\confirmation_queue\confirmation_runner.py", line 129, in verify_snapshot
+    require(manifest() == pinned, "Current sources/environment/tasks differ from pinned manifest")
+  File "C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code\experiments\confirmation_queue\confirmation_runner.py", line 26, in require
+    raise ValueError(message)
+ValueError: Current sources/environment/tasks differ from pinned manifest

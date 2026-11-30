@@ -1,0 +1,192 @@
+{
+  "recorded": "2026-11-15T11:14:05+05:00",
+  "rows": [
+    {
+      "base": "2f24d511150011c3",
+      "group": "M",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.004430499975569546,
+      "planned_repeats": 124000,
+      "serial_hours": 0.0050868703423205906,
+      "shape": [
+        30,
+        1,
+        1,
+        8
+      ]
+    },
+    {
+      "base": "cbbda7cd6e58293e",
+      "group": "M",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.008653700002469122,
+      "planned_repeats": 124000,
+      "serial_hours": 0.009935729632464549,
+      "shape": [
+        30,
+        1,
+        1,
+        8
+      ]
+    },
+    {
+      "base": "814b5498ae79d1a4",
+      "group": "M",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.01142180000897497,
+      "planned_repeats": 124000,
+      "serial_hours": 0.013113918528823112,
+      "shape": [
+        30,
+        1,
+        1,
+        8
+      ]
+    },
+    {
+      "base": "ab81c415a82af603",
+      "group": "M",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.018345599994063377,
+      "planned_repeats": 124000,
+      "serial_hours": 0.021063466659850545,
+      "shape": [
+        30,
+        1,
+        1,
+        8
+      ]
+    },
+    {
+      "base": "925aa12105a69df8",
+      "group": "N",
+      "k": 10,
+      "pilot_reps": 30,
+      "seconds": 0.12257469998439774,
+      "planned_repeats": 112000,
+      "serial_hours": 0.12711450368752358,
+      "shape": [
+        30,
+        3,
+        11,
+        3
+      ]
+    },
+    {
+      "base": "53552ade092c4153",
+      "group": "N",
+      "k": 10,
+      "pilot_reps": 30,
+      "seconds": 0.11656220001168549,
+      "planned_repeats": 112000,
+      "serial_hours": 0.12087931853063681,
+      "shape": [
+        30,
+        3,
+        11,
+        3
+      ]
+    },
+    {
+      "base": "c8e7477b979853e7",
+      "group": "N",
+      "k": 30,
+      "pilot_reps": 30,
+      "seconds": 0.3556912000058219,
+      "planned_repeats": 112000,
+      "serial_hours": 0.3688649481541857,
+      "shape": [
+        30,
+        3,
+        31,
+        3
+      ]
+    },
+    {
+      "base": "eb7774150c8e2b96",
+      "group": "N",
+      "k": 30,
+      "pilot_reps": 30,
+      "seconds": 0.362853400001768,
+      "planned_repeats": 112000,
+      "serial_hours": 0.3762924148166484,
+      "shape": [
+        30,
+        3,
+        31,
+        3
+      ]
+    },
+    {
+      "base": "06b03e28142787b7",
+      "group": "O",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.030856500030495226,
+      "planned_repeats": 125000,
+      "serial_hours": 0.03571354170196206,
+      "shape": [
+        30,
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "base": "155ff0ae61c09d68",
+      "group": "O",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.029908400028944016,
+      "planned_repeats": 125000,
+      "serial_hours": 0.03461620373720372,
+      "shape": [
+        30,
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "base": "a51edf59b7ed0a4c",
+      "group": "O",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.033277600014116615,
+      "planned_repeats": 125000,
+      "serial_hours": 0.03851574075707942,
+      "shape": [
+        30,
+        5,
+        1,
+        3
+      ]
+    },
+    {
+      "base": "a5ee41e5e212fcc0",
+      "group": "O",
+      "k": 1,
+      "pilot_reps": 30,
+      "seconds": 0.03339999995660037,
+      "planned_repeats": 125000,
+      "serial_hours": 0.03865740735717635,
+      "shape": [
+        30,
+        5,
+        1,
+        3
+      ]
+    }
+  ],
+  "serial_hours": 1.1898540639058748,
+  "ideal_four_worker_hours": 0.2974635159764687,
+  "planning_hours_with_overhead": [
+    0.44619527396470304,
+    0.8923905479294061
+  ],
+  "note": "30 training replicates per base, no IO/summary/evaluation-threshold cost; concurrent E-H and thermal/IO limits can change duration. Grid fixed before timing. Numerical pilot results discarded."
+}

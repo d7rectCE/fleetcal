@@ -1,0 +1,498 @@
+[
+  {
+    "seed": 78601,
+    "models": 2,
+    "schedules": {
+      "1": {
+        "cutoffs": [
+          0.9550416571787416,
+          0.9683621261519781
+        ],
+        "limiting_null_cases": [
+          "long_1",
+          "long_0"
+        ],
+        "max_healthy_upper": 0.024980992982090968,
+        "worst_in_time": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15901,
+            "lower": 0.9924720141955644,
+            "optimistic": 0.9997694716098716
+          },
+          "long": {
+            "case": "long_all",
+            "model": 0,
+            "count": 14392,
+            "lower": 0.8947370980750268,
+            "optimistic": 0.8997132697309451
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15900,
+            "lower": 0.9924034683666769,
+            "optimistic": 0.9997694716098716
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15901,
+            "lower": 0.9924720141955644,
+            "optimistic": 0.9997694716098716
+          },
+          "long": {
+            "case": "long_all",
+            "model": 0,
+            "count": 14392,
+            "lower": 0.8947370980750268,
+            "optimistic": 0.8997132697309451
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15900,
+            "lower": 0.9924034683666769,
+            "optimistic": 0.9997694716098716
+          }
+        }
+      },
+      "2": {
+        "cutoffs": [
+          0.9537521734436454,
+          0.960860014893449
+        ],
+        "limiting_null_cases": [
+          "long_1",
+          "long_0"
+        ],
+        "max_healthy_upper": 0.024980992982090968,
+        "worst_in_time": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15899,
+            "lower": 0.9923349530809099,
+            "optimistic": 0.9997694716098716
+          },
+          "long": {
+            "case": "long_all",
+            "model": 0,
+            "count": 14353,
+            "lower": 0.8922502957076414,
+            "optimistic": 0.8972885439247827
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15891,
+            "lower": 0.9917878789952318,
+            "optimistic": 0.9997694716098716
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_all",
+            "model": 1,
+            "count": 15907,
+            "lower": 0.9928839570183422,
+            "optimistic": 0.999651822033146
+          },
+          "long": {
+            "case": "long_all",
+            "model": 0,
+            "count": 14353,
+            "lower": 0.8922502957076414,
+            "optimistic": 0.8972885439247827
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15891,
+            "lower": 0.9917878789952318,
+            "optimistic": 0.9997694716098716
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 78601,
+    "models": 4,
+    "schedules": {
+      "1": {
+        "cutoffs": [
+          0.9956336342518499,
+          1.0347386080598358,
+          0.9829252897545405,
+          1.011409272782964
+        ],
+        "limiting_null_cases": [
+          "spike_2",
+          "short_3",
+          "long_0",
+          "spike_2"
+        ],
+        "max_healthy_upper": 0.012487779375737714,
+        "worst_in_time": {
+          "short": {
+            "case": "short_all",
+            "model": 3,
+            "count": 15952,
+            "lower": 0.9958766158442456,
+            "optimistic": 0.999726160836123
+          },
+          "long": {
+            "case": "long_all",
+            "model": 3,
+            "count": 12068,
+            "lower": 0.7465315651806665,
+            "optimistic": 0.7494362078402068
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 1,
+            "count": 13965,
+            "lower": 0.8667910890207229,
+            "optimistic": 0.8692766948035212
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15965,
+            "lower": 0.9968286752494656,
+            "optimistic": 0.999726160836123
+          },
+          "long": {
+            "case": "long_all",
+            "model": 3,
+            "count": 12068,
+            "lower": 0.7465315651806665,
+            "optimistic": 0.7494362078402068
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 1,
+            "count": 13965,
+            "lower": 0.8667910890207229,
+            "optimistic": 0.8692766948035212
+          }
+        }
+      },
+      "2": {
+        "cutoffs": [
+          1.0029580890071657,
+          1.0184492691021074,
+          0.9900754524689916,
+          1.0128438765837795
+        ],
+        "limiting_null_cases": [
+          "short_1",
+          "short_3",
+          "long_0",
+          "spike_2"
+        ],
+        "max_healthy_upper": 0.012487779375737714,
+        "worst_in_time": {
+          "short": {
+            "case": "short_2",
+            "model": 2,
+            "count": 15835,
+            "lower": 0.988274259932432,
+            "optimistic": 0.9911434336114225
+          },
+          "long": {
+            "case": "long_all",
+            "model": 3,
+            "count": 12062,
+            "lower": 0.7461527326787425,
+            "optimistic": 0.7489310194072968
+          },
+          "spike": {
+            "case": "spike_3",
+            "model": 3,
+            "count": 10312,
+            "lower": 0.638225260001072,
+            "optimistic": 0.6400446792088683
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_2",
+            "model": 2,
+            "count": 15835,
+            "lower": 0.988274259932432,
+            "optimistic": 0.9911434336114225
+          },
+          "long": {
+            "case": "long_all",
+            "model": 3,
+            "count": 12062,
+            "lower": 0.7461527326787425,
+            "optimistic": 0.7489310194072968
+          },
+          "spike": {
+            "case": "spike_3",
+            "model": 3,
+            "count": 10312,
+            "lower": 0.638225260001072,
+            "optimistic": 0.6400446792088683
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 78602,
+    "models": 2,
+    "schedules": {
+      "1": {
+        "cutoffs": [
+          0.9747258167144701,
+          0.954412074188644
+        ],
+        "limiting_null_cases": [
+          "short_1",
+          "healthy"
+        ],
+        "max_healthy_upper": 0.024992993976464373,
+        "worst_in_time": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15889,
+            "lower": 0.9916513870268739,
+            "optimistic": 0.9997694716098716
+          },
+          "long": {
+            "case": "long_0",
+            "model": 0,
+            "count": 14882,
+            "lower": 0.9267203918587418,
+            "optimistic": 0.933046664725908
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15874,
+            "lower": 0.9906308569307022,
+            "optimistic": 0.9997694716098716
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15889,
+            "lower": 0.9916513870268739,
+            "optimistic": 0.9997694716098716
+          },
+          "long": {
+            "case": "long_0",
+            "model": 0,
+            "count": 14882,
+            "lower": 0.9267203918587418,
+            "optimistic": 0.933046664725908
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15874,
+            "lower": 0.9906308569307022,
+            "optimistic": 0.9997694716098716
+          }
+        }
+      },
+      "2": {
+        "cutoffs": [
+          0.9782999059184644,
+          0.9501499108444044
+        ],
+        "limiting_null_cases": [
+          "short_1",
+          "healthy"
+        ],
+        "max_healthy_upper": 0.024992993976464373,
+        "worst_in_time": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15895,
+            "lower": 0.9920611886067685,
+            "optimistic": 0.9997694716098716
+          },
+          "long": {
+            "case": "long_0",
+            "model": 0,
+            "count": 14851,
+            "lower": 0.924741026759168,
+            "optimistic": 0.9303618116110635
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15886,
+            "lower": 0.9914468445457416,
+            "optimistic": 0.9997694716098716
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_1",
+            "model": 1,
+            "count": 15902,
+            "lower": 0.992759398804428,
+            "optimistic": 0.9997035431535946
+          },
+          "long": {
+            "case": "long_0",
+            "model": 0,
+            "count": 14851,
+            "lower": 0.924741026759168,
+            "optimistic": 0.9303618116110635
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15886,
+            "lower": 0.9914468445457416,
+            "optimistic": 0.9997694716098716
+          }
+        }
+      }
+    }
+  },
+  {
+    "seed": 78602,
+    "models": 4,
+    "schedules": {
+      "1": {
+        "cutoffs": [
+          0.9912408257442984,
+          1.0121959869790247,
+          1.0029650759681674,
+          0.9959197210954375
+        ],
+        "limiting_null_cases": [
+          "long_3",
+          "spike_0",
+          "short_3",
+          "long_0"
+        ],
+        "max_healthy_upper": 0.012487779375737714,
+        "worst_in_time": {
+          "short": {
+            "case": "short_1",
+            "model": 1,
+            "count": 15944,
+            "lower": 0.9956293844188414,
+            "optimistic": 0.9998127842599571
+          },
+          "long": {
+            "case": "long_3",
+            "model": 3,
+            "count": 10987,
+            "lower": 0.6805998311621788,
+            "optimistic": 0.6827985622459494
+          },
+          "spike": {
+            "case": "spike_3",
+            "model": 3,
+            "count": 15953,
+            "lower": 0.9962555480396571,
+            "optimistic": 0.9998127842599571
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_all",
+            "model": 0,
+            "count": 15974,
+            "lower": 0.9975035681050481,
+            "optimistic": 0.9996012591983289
+          },
+          "long": {
+            "case": "long_3",
+            "model": 3,
+            "count": 10987,
+            "lower": 0.6805998311621788,
+            "optimistic": 0.6827985622459494
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 0,
+            "count": 15979,
+            "lower": 0.9978868857452988,
+            "optimistic": 0.999726160836123
+          }
+        }
+      },
+      "2": {
+        "cutoffs": [
+          0.9862917423546883,
+          1.015321531476159,
+          0.9932956965044395,
+          0.9909293475673021
+        ],
+        "limiting_null_cases": [
+          "spike_3",
+          "spike_0",
+          "short_3",
+          "long_0"
+        ],
+        "max_healthy_upper": 0.012487779375737714,
+        "worst_in_time": {
+          "short": {
+            "case": "short_all",
+            "model": 1,
+            "count": 15838,
+            "lower": 0.9879524787933874,
+            "optimistic": 0.991096568535775
+          },
+          "long": {
+            "case": "long_1",
+            "model": 1,
+            "count": 11013,
+            "lower": 0.6822331593182906,
+            "optimistic": 0.6853744180808681
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 1,
+            "count": 15636,
+            "lower": 0.9744639761713537,
+            "optimistic": 0.9774407301038842
+          }
+        },
+        "worst_optimistic": {
+          "short": {
+            "case": "short_all",
+            "model": 1,
+            "count": 15838,
+            "lower": 0.9879524787933874,
+            "optimistic": 0.991096568535775
+          },
+          "long": {
+            "case": "long_1",
+            "model": 1,
+            "count": 11013,
+            "lower": 0.6822331593182906,
+            "optimistic": 0.6853744180808681
+          },
+          "spike": {
+            "case": "spike_all",
+            "model": 1,
+            "count": 15636,
+            "lower": 0.9744639761713537,
+            "optimistic": 0.9774407301038842
+          }
+        }
+      }
+    }
+  }
+]

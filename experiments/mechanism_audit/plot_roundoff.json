@@ -1,0 +1,263 @@
+{
+  "plot_created": false,
+  "negative_lengths": [
+    {
+      "group": "H",
+      "config": "abfbb1c51d6fd77a",
+      "variant": "fitted_tol",
+      "detector": "cusum_0.25",
+      "q": 0.0005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "abfbb1c51d6fd77a",
+      "variant": "oracle_tol",
+      "detector": "cusum_0.25",
+      "q": 0.0005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "fitted_tol",
+      "detector": "cusum_0.25",
+      "q": 0.005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "fitted_tol",
+      "detector": "cusum_0.25",
+      "q": 0.0005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "fitted_tol",
+      "detector": "winmean_168",
+      "q": 0.05,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "fitted_tol",
+      "detector": "winmean_168",
+      "q": 0.005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "fitted_tol",
+      "detector": "winmean_168",
+      "q": 0.0005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "oracle_tol",
+      "detector": "cusum_0.25",
+      "q": 0.05,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "oracle_tol",
+      "detector": "cusum_0.25",
+      "q": 0.005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "oracle_tol",
+      "detector": "cusum_0.25",
+      "q": 0.0005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "oracle_tol",
+      "detector": "winmean_168",
+      "q": 0.05,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "oracle_tol",
+      "detector": "winmean_168",
+      "q": 0.005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "cee78c4a3de82e08",
+      "variant": "oracle_tol",
+      "detector": "winmean_168",
+      "q": 0.0005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    },
+    {
+      "group": "H",
+      "config": "e5fa48df7bdc0819",
+      "variant": "fitted_tol",
+      "detector": "cusum_0.25",
+      "q": 0.0005,
+      "n": 4000,
+      "count": 0,
+      "rate": 0.0,
+      "ci_low": 5.421010862427522e-20,
+      "ci_high": 0.0009594432897014865,
+      "raw_lower_length": -5.421010862427522e-20,
+      "roundoff_bound": 1.7043136496779114e-18,
+      "safe_lengths": [
+        0.0,
+        0.0009594432897014865
+      ]
+    }
+  ],
+  "q005_negative_count": 4,
+  "wilson_zero_4000": [
+    5.421010862427522e-20,
+    0.0009594432897014865
+  ],
+  "rule": "Reject length < -8*eps*max(abs(rate),abs(lo),abs(hi),tiny); only then max(length,0). No abs."
+}

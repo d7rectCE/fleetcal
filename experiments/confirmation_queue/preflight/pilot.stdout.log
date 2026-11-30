@@ -1,0 +1,244 @@
+{
+  "completed": true,
+  "budget_pass": true,
+  "full_run_started": false,
+  "workers": 3,
+  "full_repeats_measured": 6,
+  "per_dgp": 3,
+  "samples": [
+    {
+      "dgp": "ar1_t3",
+      "scale": 1.0,
+      "task": {
+        "group": "P",
+        "cfg": {
+          "dgp": "ar1_t3",
+          "scale": 1.0,
+          "kind": "null",
+          "n": 2000,
+          "h": 720,
+          "b": 4000,
+          "phi": 0.6,
+          "theta": 0.0,
+          "burn": 300,
+          "tau": 720,
+          "tol": 0.0
+        },
+        "cid": "eafacccf81c7062d",
+        "cohort": 0,
+        "chunk": 0,
+        "reps": 1,
+        "purpose": "pilot"
+      },
+      "direct_seconds": 0.9958994999760762,
+      "latent_seconds": 1.0444087000214495,
+      "repeat_seconds": 2.041740500018932,
+      "task_seconds": 2.0418940000236034,
+      "shape": [
+        1,
+        3,
+        2
+      ],
+      "pid": 43708
+    },
+    {
+      "dgp": "ar1_t3",
+      "scale": 1.25,
+      "task": {
+        "group": "P",
+        "cfg": {
+          "dgp": "ar1_t3",
+          "scale": 1.25,
+          "kind": "power",
+          "n": 2000,
+          "h": 720,
+          "b": 4000,
+          "phi": 0.6,
+          "theta": 0.0,
+          "burn": 300,
+          "tau": 72,
+          "tol": 0.0
+        },
+        "cid": "6d4fd3fe874933c9",
+        "cohort": 0,
+        "chunk": 0,
+        "reps": 1,
+        "purpose": "pilot"
+      },
+      "direct_seconds": 1.0220030999626033,
+      "latent_seconds": 1.0645190000068396,
+      "repeat_seconds": 2.087741900002584,
+      "task_seconds": 2.0878999999840744,
+      "shape": [
+        1,
+        3,
+        2
+      ],
+      "pid": 51372
+    },
+    {
+      "dgp": "ar1_t3",
+      "scale": 1.5,
+      "task": {
+        "group": "P",
+        "cfg": {
+          "dgp": "ar1_t3",
+          "scale": 1.5,
+          "kind": "power",
+          "n": 2000,
+          "h": 720,
+          "b": 4000,
+          "phi": 0.6,
+          "theta": 0.0,
+          "burn": 300,
+          "tau": 72,
+          "tol": 0.0
+        },
+        "cid": "32ee4b042dd62c2b",
+        "cohort": 0,
+        "chunk": 0,
+        "reps": 1,
+        "purpose": "pilot"
+      },
+      "direct_seconds": 1.0117584000108764,
+      "latent_seconds": 1.0863531999639235,
+      "repeat_seconds": 2.0999358000117354,
+      "task_seconds": 2.1001617000438273,
+      "shape": [
+        1,
+        3,
+        2
+      ],
+      "pid": 51372
+    },
+    {
+      "dgp": "arma11_t3",
+      "scale": 1.0,
+      "task": {
+        "group": "P",
+        "cfg": {
+          "dgp": "arma11_t3",
+          "scale": 1.0,
+          "kind": "null",
+          "n": 2000,
+          "h": 720,
+          "b": 4000,
+          "phi": 0.6,
+          "theta": 0.4,
+          "burn": 3000,
+          "tau": 720,
+          "tol": 0.0
+        },
+        "cid": "4de59efe5dacfdbf",
+        "cohort": 0,
+        "chunk": 0,
+        "reps": 1,
+        "purpose": "pilot"
+      },
+      "direct_seconds": 1.0262245000340044,
+      "latent_seconds": 1.1229111999855377,
+      "repeat_seconds": 2.1510559000307694,
+      "task_seconds": 2.1512193999951705,
+      "shape": [
+        1,
+        3,
+        2
+      ],
+      "pid": 76612
+    },
+    {
+      "dgp": "arma11_t3",
+      "scale": 1.25,
+      "task": {
+        "group": "P",
+        "cfg": {
+          "dgp": "arma11_t3",
+          "scale": 1.25,
+          "kind": "power",
+          "n": 2000,
+          "h": 720,
+          "b": 4000,
+          "phi": 0.6,
+          "theta": 0.4,
+          "burn": 3000,
+          "tau": 72,
+          "tol": 0.0
+        },
+        "cid": "1de3d3156d6011c5",
+        "cohort": 0,
+        "chunk": 0,
+        "reps": 1,
+        "purpose": "pilot"
+      },
+      "direct_seconds": 0.9830501999822445,
+      "latent_seconds": 1.1187670000363141,
+      "repeat_seconds": 2.103724399989005,
+      "task_seconds": 2.1039573999587446,
+      "shape": [
+        1,
+        3,
+        2
+      ],
+      "pid": 43708
+    },
+    {
+      "dgp": "arma11_t3",
+      "scale": 1.5,
+      "task": {
+        "group": "P",
+        "cfg": {
+          "dgp": "arma11_t3",
+          "scale": 1.5,
+          "kind": "power",
+          "n": 2000,
+          "h": 720,
+          "b": 4000,
+          "phi": 0.6,
+          "theta": 0.4,
+          "burn": 3000,
+          "tau": 72,
+          "tol": 0.0
+        },
+        "cid": "f81abf503663d970",
+        "cohort": 0,
+        "chunk": 0,
+        "reps": 1,
+        "purpose": "pilot"
+      },
+      "direct_seconds": 0.9971889000153169,
+      "latent_seconds": 1.0523027000017464,
+      "repeat_seconds": 2.050824099977035,
+      "task_seconds": 2.051026900007855,
+      "shape": [
+        1,
+        3,
+        2
+      ],
+      "pid": 76612
+    }
+  ],
+  "compute_hashes": {
+    "experiments/confirmation_queue/confirmation_engine.py": "daff9bdf749d52314ecac95aae1c87be7e460db2689fee973520179339eccc08",
+    "experiments/mechanism_queue/mechanism_engine.py": "3387c3eac9083d36b850fade0d6c5a115cbcd142cc7da98f23f702c638848ad0",
+    "fleetcal/calib.py": "df9bd06f49b2b1f6c33f3d2d649b5c16f1ef7250993f715ce66976bd27718d88",
+    "fleetcal/detectors.py": "036e77ea7620833726841643715859e40451bca7702e894c8983b85ef875e449",
+    "fleetcal/fleet.py": "dce4d7cf3b0d9474dedbd5ec67cc2bc57fa1f59078e73ea3b4588468eaf8a39b",
+    "fleetcal/pagehinkley.py": "36004d6714bf2e67ef0725683f035a800246b8082d40d6b3ca2202870300968a",
+    "fleetcal/sim.py": "a31dbdb07d28754c8d804eaaae28b19ef00cdbacfc394ff93e22d17bcc1654f7",
+    "fleetcal/__init__.py": "2656bf5a3704d6f6f6cc82207c055f75bf28135f970ba9d95926bb209797782f"
+  },
+  "measured_wall_including_JIT": 7.315806099970359,
+  "seconds_per_repeat_max_by_dgp": {
+    "ar1_t3": 2.0999358000117354,
+    "arma11_t3": 2.1510559000307694
+  },
+  "seconds_per_repeat_mean_by_dgp": {
+    "ar1_t3": 2.076472733344417,
+    "arma11_t3": 2.1018681333322697
+  },
+  "predicted_wall_hours_central": 4.642600962974097,
+  "predicted_wall_hours_upper": 5.717988933390006,
+  "prediction_rule": "1.20 * sum_DGP(12000 * max_of_three_full_repeat_seconds) / 3 workers + 180 seconds",
+  "limitation": "Small timing sample with three concurrent workers; conservative engineering estimate, not a probabilistic guarantee.",
+  "scientific_outcomes_saved_or_used": false
+}

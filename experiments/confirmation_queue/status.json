@@ -1,0 +1,10 @@
+{
+  "state": "complete",
+  "pid": 43104,
+  "workers": 3,
+  "completed": 2400,
+  "total": 2400,
+  "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "updated": "2026-11-16 23:38:42 +0500",
+  "error": null
+}

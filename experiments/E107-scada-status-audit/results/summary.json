@@ -1,0 +1,3330 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "fields": [
+    "Data Availability",
+    "Time-based System Avail.",
+    "Available Capacity for Production (kW)",
+    "Lost Production to Curtailment (Total) (kWh)",
+    "Lost Production to Downtime (kWh)"
+  ],
+  "read_audit": {
+    "Kelmarsh_2020_1": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52391,
+        52391,
+        52662,
+        52391
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52391,
+        52391,
+        52662,
+        52391
+      ],
+      "positive_ticks": [
+        52236,
+        51183,
+        51183,
+        52662,
+        51390
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2020_2": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52384,
+        52384,
+        52662,
+        52384
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52384,
+        52384,
+        52662,
+        52384
+      ],
+      "positive_ticks": [
+        52252,
+        51257,
+        51257,
+        52662,
+        51415
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2020_3": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52390,
+        52390,
+        52662,
+        52390
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52390,
+        52390,
+        52662,
+        52390
+      ],
+      "positive_ticks": [
+        52209,
+        50153,
+        50153,
+        52662,
+        50291
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2020_4": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52395,
+        52395,
+        52662,
+        52395
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52395,
+        52395,
+        52662,
+        52395
+      ],
+      "positive_ticks": [
+        52244,
+        50886,
+        50886,
+        52662,
+        51043
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2020_5": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52419,
+        52419,
+        52662,
+        52419
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52419,
+        52419,
+        52662,
+        52419
+      ],
+      "positive_ticks": [
+        52248,
+        51575,
+        51575,
+        52662,
+        51746
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2020_6": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52390,
+        52390,
+        52662,
+        52390
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52390,
+        52390,
+        52662,
+        52390
+      ],
+      "positive_ticks": [
+        52250,
+        51553,
+        51553,
+        52662,
+        51818
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2021_1": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52556,
+        52556,
+        52560,
+        52556
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52556,
+        52556,
+        52560,
+        52556
+      ],
+      "positive_ticks": [
+        52048,
+        50565,
+        50565,
+        52560,
+        50911
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2021_2": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52552,
+        52552,
+        52560,
+        52552
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52552,
+        52552,
+        52560,
+        52552
+      ],
+      "positive_ticks": [
+        52042,
+        51368,
+        51368,
+        52560,
+        51475
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2021_3": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52551,
+        52551,
+        52560,
+        52551
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52551,
+        52551,
+        52560,
+        52551
+      ],
+      "positive_ticks": [
+        51573,
+        50875,
+        50875,
+        52560,
+        51048
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2021_4": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52552,
+        52552,
+        52560,
+        52552
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52552,
+        52552,
+        52560,
+        52552
+      ],
+      "positive_ticks": [
+        52038,
+        51139,
+        51139,
+        52560,
+        51328
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2021_5": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52552,
+        52552,
+        52560,
+        52552
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52552,
+        52552,
+        52560,
+        52552
+      ],
+      "positive_ticks": [
+        51467,
+        47873,
+        47873,
+        52560,
+        48275
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2021_6": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52551,
+        52551,
+        52560,
+        52551
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52551,
+        52551,
+        52560,
+        52551
+      ],
+      "positive_ticks": [
+        52017,
+        47371,
+        47371,
+        52560,
+        47998
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2022_1": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "positive_ticks": [
+        52006,
+        50614,
+        50614,
+        52288,
+        50960
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2022_2": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "positive_ticks": [
+        52488,
+        50113,
+        50113,
+        52246,
+        50417
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2022_3": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52529,
+        52529,
+        52560,
+        52529
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52529,
+        52529,
+        52560,
+        52529
+      ],
+      "positive_ticks": [
+        52448,
+        51426,
+        51426,
+        52332,
+        51607
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2022_4": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "positive_ticks": [
+        52327,
+        46899,
+        46899,
+        52296,
+        47153
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2022_5": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52528,
+        52528,
+        52560,
+        52528
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52528,
+        52528,
+        52560,
+        52528
+      ],
+      "positive_ticks": [
+        52449,
+        51143,
+        51143,
+        52299,
+        51357
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2022_6": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52530,
+        52530,
+        52560,
+        52530
+      ],
+      "positive_ticks": [
+        52300,
+        48725,
+        48725,
+        52314,
+        49510
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2023_1": {
+      "source_rows": 2174760,
+      "export_blocks": 81,
+      "first_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "positive_ticks": [
+        52477,
+        51863,
+        51863,
+        52515,
+        52063
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2023_2": {
+      "source_rows": 2174760,
+      "export_blocks": 81,
+      "first_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "positive_ticks": [
+        52479,
+        51517,
+        51517,
+        52515,
+        51689
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2023_3": {
+      "source_rows": 2174760,
+      "export_blocks": 81,
+      "first_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "positive_ticks": [
+        52306,
+        51650,
+        51650,
+        52516,
+        51812
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2023_4": {
+      "source_rows": 2174760,
+      "export_blocks": 81,
+      "first_known": [
+        52560,
+        52528,
+        52528,
+        52560,
+        52528
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52528,
+        52528,
+        52560,
+        52528
+      ],
+      "positive_ticks": [
+        50429,
+        48619,
+        48619,
+        46865,
+        49074
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2023_5": {
+      "source_rows": 2174760,
+      "export_blocks": 81,
+      "first_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "positive_ticks": [
+        52222,
+        48538,
+        48538,
+        52517,
+        49144
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2023_6": {
+      "source_rows": 2174760,
+      "export_blocks": 81,
+      "first_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52523,
+        52523,
+        52560,
+        52523
+      ],
+      "positive_ticks": [
+        52261,
+        51638,
+        51638,
+        52516,
+        51809
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2024_1": {
+      "source_rows": 2174904,
+      "export_blocks": 81,
+      "first_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "positive_ticks": [
+        52574,
+        52156,
+        52156,
+        52704,
+        52217
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2024_2": {
+      "source_rows": 2174904,
+      "export_blocks": 81,
+      "first_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "positive_ticks": [
+        52604,
+        52201,
+        52201,
+        52704,
+        52264
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2024_3": {
+      "source_rows": 2174904,
+      "export_blocks": 81,
+      "first_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "positive_ticks": [
+        52575,
+        51333,
+        51333,
+        52704,
+        51626
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2024_4": {
+      "source_rows": 2174904,
+      "export_blocks": 81,
+      "first_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52675,
+        52675,
+        52704,
+        52675
+      ],
+      "positive_ticks": [
+        52293,
+        49117,
+        49117,
+        52704,
+        49396
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2024_5": {
+      "source_rows": 2174904,
+      "export_blocks": 81,
+      "first_known": [
+        52704,
+        52672,
+        52672,
+        52704,
+        52672
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52672,
+        52672,
+        52704,
+        52672
+      ],
+      "positive_ticks": [
+        52493,
+        50574,
+        50574,
+        52704,
+        51178
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Kelmarsh_2024_6": {
+      "source_rows": 2174904,
+      "export_blocks": 81,
+      "first_known": [
+        52704,
+        52678,
+        52678,
+        52704,
+        52678
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52678,
+        52678,
+        52704,
+        52678
+      ],
+      "positive_ticks": [
+        51868,
+        48055,
+        48055,
+        52704,
+        48718
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2020_11": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52647,
+        52647,
+        52624,
+        52572
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52647,
+        52647,
+        52624,
+        52572
+      ],
+      "positive_ticks": [
+        49731,
+        48891,
+        48891,
+        52624,
+        49306
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2020_12": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52647,
+        52647,
+        52624,
+        52572
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52647,
+        52647,
+        52624,
+        52572
+      ],
+      "positive_ticks": [
+        49881,
+        48718,
+        48718,
+        52624,
+        49193
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2020_13": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52545,
+        52545,
+        52624,
+        52470
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52545,
+        52545,
+        52624,
+        52470
+      ],
+      "positive_ticks": [
+        49632,
+        48381,
+        48381,
+        52624,
+        48901
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2020_14": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52647,
+        52647,
+        52624,
+        52572
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52647,
+        52647,
+        52624,
+        52572
+      ],
+      "positive_ticks": [
+        49881,
+        48731,
+        48731,
+        52624,
+        49169
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2020_15": {
+      "source_rows": 52704,
+      "export_blocks": 0,
+      "first_known": [
+        52704,
+        52648,
+        52648,
+        52624,
+        52573
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52648,
+        52648,
+        52624,
+        52573
+      ],
+      "positive_ticks": [
+        49738,
+        48862,
+        48862,
+        52624,
+        49351
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2021_11": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "positive_ticks": [
+        52030,
+        50199,
+        50199,
+        52558,
+        50740
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2021_12": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "positive_ticks": [
+        52444,
+        51103,
+        51103,
+        52558,
+        51552
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2021_13": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "positive_ticks": [
+        51497,
+        50776,
+        50776,
+        52558,
+        51093
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2021_14": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52540,
+        52540,
+        52560,
+        52540
+      ],
+      "positive_ticks": [
+        52429,
+        51479,
+        51479,
+        52558,
+        51726
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2021_15": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52494,
+        52494,
+        52560,
+        52494
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52494,
+        52494,
+        52560,
+        52494
+      ],
+      "positive_ticks": [
+        52317,
+        50955,
+        50955,
+        52558,
+        51362
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2022_11": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52550,
+        52550,
+        52560,
+        52550
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52550,
+        52550,
+        52560,
+        52550
+      ],
+      "positive_ticks": [
+        48160,
+        46461,
+        46461,
+        52552,
+        47234
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2022_12": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52543,
+        52543,
+        52560,
+        52543
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52543,
+        52543,
+        52560,
+        52543
+      ],
+      "positive_ticks": [
+        52282,
+        50284,
+        50284,
+        52543,
+        50537
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2022_13": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52542,
+        52542,
+        52560,
+        52542
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52542,
+        52542,
+        52560,
+        52542
+      ],
+      "positive_ticks": [
+        52444,
+        50851,
+        50851,
+        52552,
+        51132
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2022_14": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52543,
+        52543,
+        52560,
+        52543
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52543,
+        52543,
+        52560,
+        52543
+      ],
+      "positive_ticks": [
+        52303,
+        50823,
+        50823,
+        52543,
+        51139
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2022_15": {
+      "source_rows": 52560,
+      "export_blocks": 0,
+      "first_known": [
+        52560,
+        52529,
+        52529,
+        52546,
+        52529
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52529,
+        52529,
+        52546,
+        52529
+      ],
+      "positive_ticks": [
+        52430,
+        50232,
+        50232,
+        52531,
+        50431
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2023_11": {
+      "source_rows": 2451138,
+      "export_blocks": 92,
+      "first_known": [
+        52560,
+        52555,
+        52555,
+        52560,
+        52555
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52555,
+        52555,
+        52560,
+        52555
+      ],
+      "positive_ticks": [
+        52395,
+        51384,
+        51384,
+        52559,
+        51567
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2023_12": {
+      "source_rows": 2451138,
+      "export_blocks": 92,
+      "first_known": [
+        52560,
+        52555,
+        52555,
+        52560,
+        52555
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52555,
+        52555,
+        52560,
+        52555
+      ],
+      "positive_ticks": [
+        52172,
+        51203,
+        51203,
+        52558,
+        51424
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2023_13": {
+      "source_rows": 2451138,
+      "export_blocks": 92,
+      "first_known": [
+        52560,
+        52557,
+        52557,
+        52560,
+        52557
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52557,
+        52557,
+        52560,
+        52557
+      ],
+      "positive_ticks": [
+        52361,
+        51678,
+        51678,
+        52559,
+        51812
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2023_14": {
+      "source_rows": 2451138,
+      "export_blocks": 92,
+      "first_known": [
+        52560,
+        52554,
+        52554,
+        52560,
+        52554
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52554,
+        52554,
+        52560,
+        52554
+      ],
+      "positive_ticks": [
+        52176,
+        51514,
+        51514,
+        52558,
+        51814
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2023_15": {
+      "source_rows": 2451138,
+      "export_blocks": 92,
+      "first_known": [
+        52560,
+        52556,
+        52556,
+        52560,
+        52556
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52560,
+        52556,
+        52556,
+        52560,
+        52556
+      ],
+      "positive_ticks": [
+        52393,
+        50755,
+        50755,
+        52559,
+        51025
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2024_11": {
+      "source_rows": 2451282,
+      "export_blocks": 92,
+      "first_known": [
+        52704,
+        52687,
+        52687,
+        52704,
+        52687
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52687,
+        52687,
+        52704,
+        52687
+      ],
+      "positive_ticks": [
+        52288,
+        50777,
+        50777,
+        52562,
+        51111
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2024_12": {
+      "source_rows": 2451282,
+      "export_blocks": 92,
+      "first_known": [
+        52704,
+        52688,
+        52688,
+        52704,
+        52688
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52688,
+        52688,
+        52704,
+        52688
+      ],
+      "positive_ticks": [
+        51893,
+        50474,
+        50474,
+        52544,
+        50728
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2024_13": {
+      "source_rows": 2451282,
+      "export_blocks": 92,
+      "first_known": [
+        52704,
+        52688,
+        52688,
+        52704,
+        52688
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52688,
+        52688,
+        52704,
+        52688
+      ],
+      "positive_ticks": [
+        52596,
+        51793,
+        51793,
+        52546,
+        51980
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2024_14": {
+      "source_rows": 2451282,
+      "export_blocks": 92,
+      "first_known": [
+        52704,
+        52601,
+        52601,
+        52704,
+        52601
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52601,
+        52601,
+        52704,
+        52601
+      ],
+      "positive_ticks": [
+        52284,
+        51218,
+        51218,
+        52543,
+        51491
+      ],
+      "availability_capacity_disagree": 0
+    },
+    "Penmanshiel_2024_15": {
+      "source_rows": 2451282,
+      "export_blocks": 92,
+      "first_known": [
+        52704,
+        52687,
+        52687,
+        52704,
+        52687
+      ],
+      "later_finite": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "conflicting_ticks": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "usable_known": [
+        52704,
+        52687,
+        52687,
+        52704,
+        52687
+      ],
+      "positive_ticks": [
+        51903,
+        50469,
+        50469,
+        52359,
+        50856
+      ],
+      "availability_capacity_disagree": 0
+    }
+  },
+  "farms": {
+    "Kelmarsh": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "minimum_bank": 119,
+      "eligible_bank": [
+        1033,
+        1046,
+        1039,
+        1018,
+        1026,
+        1003
+      ],
+      "baseline_mae": [
+        0.0674660755255,
+        0.0695444221856884,
+        0.06659673953622727,
+        0.06420172015688405,
+        0.06432438238827083,
+        0.057901660254166674
+      ],
+      "roles": {
+        "2020-2022": {
+          "days": 1096,
+          "strict_before_veto": [
+            1033,
+            1046,
+            1039,
+            1019,
+            1027,
+            1003
+          ],
+          "relaxed_before_veto": [
+            1037,
+            1051,
+            1043,
+            1023,
+            1031,
+            1007
+          ],
+          "strict_with_forced": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "normal_by_asset": [
+            1033,
+            1046,
+            1039,
+            1018,
+            1026,
+            1003
+          ],
+          "all_normal": 852,
+          "mixed": 67,
+          "normal_in_mixed_by_asset": [
+            55,
+            61,
+            59,
+            59,
+            49,
+            42
+          ]
+        },
+        "2023": {
+          "days": 365,
+          "strict_before_veto": [
+            358,
+            355,
+            355,
+            233,
+            328,
+            356
+          ],
+          "relaxed_before_veto": [
+            359,
+            356,
+            356,
+            332,
+            329,
+            357
+          ],
+          "strict_with_forced": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          "normal_by_asset": [
+            358,
+            355,
+            355,
+            232,
+            327,
+            356
+          ],
+          "all_normal": 216,
+          "mixed": 32,
+          "normal_in_mixed_by_asset": [
+            32,
+            30,
+            32,
+            2,
+            7,
+            32
+          ]
+        },
+        "2024": {
+          "days": 366,
+          "strict_before_veto": [
+            361,
+            361,
+            352,
+            340,
+            347,
+            331
+          ],
+          "relaxed_before_veto": [
+            361,
+            361,
+            352,
+            340,
+            347,
+            331
+          ],
+          "strict_with_forced": [
+            0,
+            0,
+            0,
+            1,
+            3,
+            0
+          ],
+          "normal_by_asset": [
+            361,
+            361,
+            352,
+            339,
+            344,
+            331
+          ],
+          "all_normal": 276,
+          "mixed": 60,
+          "normal_in_mixed_by_asset": [
+            59,
+            59,
+            51,
+            35,
+            42,
+            48
+          ]
+        }
+      },
+      "events": [
+        {
+          "turbine": 2,
+          "year": 2023,
+          "start": "2023-01-10T08:24:04+00:00",
+          "end": "2023-01-10T16:35:32+00:00",
+          "ticks": 48,
+          "known_ticks": 48,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.9729681309193019,
+          "target": true
+        },
+        {
+          "turbine": 2,
+          "year": 2023,
+          "start": "2023-06-22T07:44:03+00:00",
+          "end": "2023-06-22T15:11:01+00:00",
+          "ticks": 44,
+          "known_ticks": 44,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.017222449774809603,
+          "target": false
+        },
+        {
+          "turbine": 2,
+          "year": 2024,
+          "start": "2024-11-21T13:28:32+00:00",
+          "end": "2024-11-21T20:40:04+00:00",
+          "ticks": 43,
+          "known_ticks": 43,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.38879223971025434,
+          "target": true
+        },
+        {
+          "turbine": 3,
+          "year": 2024,
+          "start": "2024-07-08T08:57:08+00:00",
+          "end": "2024-07-08T14:57:52+00:00",
+          "ticks": 35,
+          "known_ticks": 35,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 3,
+          "year": 2024,
+          "start": "2024-09-30T12:38:07+00:00",
+          "end": "2024-10-02T10:53:10+00:00",
+          "ticks": 277,
+          "known_ticks": 277,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.6221162368999341,
+          "target": true
+        },
+        {
+          "turbine": 3,
+          "year": 2024,
+          "start": "2024-11-07T13:35:25+00:00",
+          "end": "2024-11-09T15:11:05+00:00",
+          "ticks": 297,
+          "known_ticks": 297,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.08304871164909522,
+          "target": false
+        },
+        {
+          "turbine": 3,
+          "year": 2024,
+          "start": "2024-11-09T15:15:36+00:00",
+          "end": "2024-11-11T13:11:38+00:00",
+          "ticks": 275,
+          "known_ticks": 275,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.023312851929144413,
+          "target": false
+        },
+        {
+          "turbine": 4,
+          "year": 2023,
+          "start": "2023-02-10T20:16:56+00:00",
+          "end": "2023-02-11T09:30:33+00:00",
+          "ticks": 79,
+          "known_ticks": 79,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.4337234522246076,
+          "target": true
+        },
+        {
+          "turbine": 4,
+          "year": 2023,
+          "start": "2023-02-11T09:36:12+00:00",
+          "end": "2023-02-13T11:21:54+00:00",
+          "ticks": 298,
+          "known_ticks": 298,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.02668558146707662,
+          "target": false
+        },
+        {
+          "turbine": 4,
+          "year": 2023,
+          "start": "2023-10-07T11:33:10+00:00",
+          "end": "2023-10-09T12:27:33+00:00",
+          "ticks": 292,
+          "known_ticks": 292,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 4,
+          "year": 2024,
+          "start": "2024-01-30T15:12:46+00:00",
+          "end": "2024-01-31T07:42:13+00:00",
+          "ticks": 98,
+          "known_ticks": 98,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.19739111551238142,
+          "target": true
+        },
+        {
+          "turbine": 4,
+          "year": 2024,
+          "start": "2024-01-31T07:44:27+00:00",
+          "end": "2024-02-16T13:17:55+00:00",
+          "ticks": 2336,
+          "known_ticks": 2336,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.6292044121641721,
+          "target": true
+        },
+        {
+          "turbine": 4,
+          "year": 2024,
+          "start": "2024-03-16T22:06:38+00:00",
+          "end": "2024-03-17T08:48:12+00:00",
+          "ticks": 63,
+          "known_ticks": 63,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.4272526042966755,
+          "target": true
+        },
+        {
+          "turbine": 4,
+          "year": 2024,
+          "start": "2024-03-18T05:44:02+00:00",
+          "end": "2024-03-18T13:47:34+00:00",
+          "ticks": 47,
+          "known_ticks": 47,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.2038465974331915,
+          "target": true
+        },
+        {
+          "turbine": 4,
+          "year": 2024,
+          "start": "2024-07-07T06:47:14+00:00",
+          "end": "2024-07-11T15:18:12+00:00",
+          "ticks": 626,
+          "known_ticks": 626,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.20386809268359493,
+          "target": true
+        },
+        {
+          "turbine": 5,
+          "year": 2023,
+          "start": "2023-03-16T17:30:09+00:00",
+          "end": "2023-03-17T07:43:32+00:00",
+          "ticks": 84,
+          "known_ticks": 84,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 5,
+          "year": 2023,
+          "start": "2023-03-18T05:17:43+00:00",
+          "end": "2023-03-18T14:25:29+00:00",
+          "ticks": 54,
+          "known_ticks": 54,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 5,
+          "year": 2023,
+          "start": "2023-04-27T22:27:42+00:00",
+          "end": "2023-04-28T05:51:34+00:00",
+          "ticks": 44,
+          "known_ticks": 44,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 5,
+          "year": 2023,
+          "start": "2023-06-21T16:37:23+00:00",
+          "end": "2023-06-22T14:14:41+00:00",
+          "ticks": 129,
+          "known_ticks": 129,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.05351945387941461,
+          "target": false
+        },
+        {
+          "turbine": 5,
+          "year": 2023,
+          "start": "2023-07-06T23:50:15+00:00",
+          "end": "2023-07-22T10:06:17+00:00",
+          "ticks": 2220,
+          "known_ticks": 2220,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.2181478793705622,
+          "target": true
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-01-21T21:10:43+00:00",
+          "end": "2024-01-22T05:37:22+00:00",
+          "ticks": 49,
+          "known_ticks": 49,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.9972520280670708,
+          "target": true
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-04-22T14:15:33+00:00",
+          "end": "2024-04-24T10:14:23+00:00",
+          "ticks": 263,
+          "known_ticks": 263,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.1516651659499405,
+          "target": true
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-05-08T04:29:55+00:00",
+          "end": "2024-05-09T14:31:47+00:00",
+          "ticks": 204,
+          "known_ticks": 204,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.03519225889720521,
+          "target": false
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-05-10T04:23:30+00:00",
+          "end": "2024-05-10T13:01:51+00:00",
+          "ticks": 51,
+          "known_ticks": 51,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.01441325470633096,
+          "target": false
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-05-16T14:37:54+00:00",
+          "end": "2024-05-17T11:19:56+00:00",
+          "ticks": 123,
+          "known_ticks": 123,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.04404065966370435,
+          "target": false
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-05-17T11:41:24+00:00",
+          "end": "2024-05-21T10:15:50+00:00",
+          "ticks": 566,
+          "known_ticks": 566,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.04598863864436775,
+          "target": false
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-06-25T02:44:20+00:00",
+          "end": "2024-06-25T13:52:29+00:00",
+          "ticks": 66,
+          "known_ticks": 66,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-06-28T23:30:30+00:00",
+          "end": "2024-06-29T13:45:58+00:00",
+          "ticks": 84,
+          "known_ticks": 84,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 5,
+          "year": 2024,
+          "start": "2024-07-08T08:57:58+00:00",
+          "end": "2024-07-08T14:59:40+00:00",
+          "ticks": 35,
+          "known_ticks": 35,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 6,
+          "year": 2024,
+          "start": "2024-04-15T03:49:27+00:00",
+          "end": "2024-04-23T18:39:22+00:00",
+          "ticks": 1240,
+          "known_ticks": 1240,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.8330437161873097,
+          "target": true
+        },
+        {
+          "turbine": 6,
+          "year": 2024,
+          "start": "2024-05-13T14:30:22+00:00",
+          "end": "2024-05-14T11:16:22+00:00",
+          "ticks": 123,
+          "known_ticks": 123,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.2813671754790624,
+          "target": true
+        },
+        {
+          "turbine": 6,
+          "year": 2024,
+          "start": "2024-07-08T08:58:35+00:00",
+          "end": "2024-07-09T14:32:39+00:00",
+          "ticks": 177,
+          "known_ticks": 177,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        }
+      ],
+      "targets_by_asset": [
+        0,
+        2,
+        1,
+        6,
+        3,
+        2
+      ],
+      "measured_events_by_asset": [
+        0,
+        3,
+        3,
+        7,
+        8,
+        2
+      ]
+    },
+    "Penmanshiel": {
+      "members": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "minimum_bank": 99,
+      "eligible_bank": [
+        993,
+        1018,
+        1019,
+        1031,
+        1022
+      ],
+      "baseline_mae": [
+        0.07112966732841668,
+        0.07514656252416665,
+        0.07578494775504349,
+        0.07548023872272727,
+        0.07499297380685771
+      ],
+      "roles": {
+        "2020-2022": {
+          "days": 1096,
+          "strict_before_veto": [
+            996,
+            1018,
+            1021,
+            1032,
+            1023
+          ],
+          "relaxed_before_veto": [
+            996,
+            1019,
+            1021,
+            1032,
+            1023
+          ],
+          "strict_with_forced": [
+            3,
+            0,
+            2,
+            1,
+            1
+          ],
+          "normal_by_asset": [
+            993,
+            1018,
+            1019,
+            1031,
+            1022
+          ],
+          "all_normal": 909,
+          "mixed": 94,
+          "normal_in_mixed_by_asset": [
+            38,
+            75,
+            75,
+            83,
+            72
+          ]
+        },
+        "2023": {
+          "days": 365,
+          "strict_before_veto": [
+            351,
+            350,
+            353,
+            351,
+            344
+          ],
+          "relaxed_before_veto": [
+            351,
+            350,
+            353,
+            351,
+            344
+          ],
+          "strict_with_forced": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "normal_by_asset": [
+            351,
+            350,
+            353,
+            351,
+            344
+          ],
+          "all_normal": 321,
+          "mixed": 14,
+          "normal_in_mixed_by_asset": [
+            10,
+            9,
+            13,
+            13,
+            8
+          ]
+        },
+        "2024": {
+          "days": 366,
+          "strict_before_veto": [
+            341,
+            339,
+            350,
+            343,
+            337
+          ],
+          "relaxed_before_veto": [
+            345,
+            343,
+            353,
+            346,
+            342
+          ],
+          "strict_with_forced": [
+            2,
+            2,
+            0,
+            0,
+            1
+          ],
+          "normal_by_asset": [
+            339,
+            337,
+            350,
+            343,
+            336
+          ],
+          "all_normal": 303,
+          "mixed": 30,
+          "normal_in_mixed_by_asset": [
+            21,
+            20,
+            30,
+            23,
+            21
+          ]
+        }
+      },
+      "events": [
+        {
+          "turbine": 11,
+          "year": 2023,
+          "start": "2023-02-23T08:57:29+00:00",
+          "end": "2023-02-24T11:17:44+00:00",
+          "ticks": 157,
+          "known_ticks": 157,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.414462039039327,
+          "target": true
+        },
+        {
+          "turbine": 11,
+          "year": 2023,
+          "start": "2023-02-24T20:01:38+00:00",
+          "end": "2023-02-25T07:08:00+00:00",
+          "ticks": 65,
+          "known_ticks": 65,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.84802907590337,
+          "target": true
+        },
+        {
+          "turbine": 11,
+          "year": 2023,
+          "start": "2023-09-19T07:27:43+00:00",
+          "end": "2023-09-19T18:22:35+00:00",
+          "ticks": 65,
+          "known_ticks": 65,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 11,
+          "year": 2024,
+          "start": "2024-04-01T20:17:20+00:00",
+          "end": "2024-04-02T12:57:38+00:00",
+          "ticks": 99,
+          "known_ticks": 99,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 11,
+          "year": 2024,
+          "start": "2024-07-04T06:47:33+00:00",
+          "end": "2024-07-05T12:23:41+00:00",
+          "ticks": 177,
+          "known_ticks": 177,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.7055917768972179,
+          "target": true
+        },
+        {
+          "turbine": 11,
+          "year": 2024,
+          "start": "2024-09-02T18:48:44+00:00",
+          "end": "2024-09-03T12:54:52+00:00",
+          "ticks": 108,
+          "known_ticks": 108,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.08133594162428005,
+          "target": false
+        },
+        {
+          "turbine": 11,
+          "year": 2024,
+          "start": "2024-09-03T21:11:29+00:00",
+          "end": "2024-09-04T05:55:00+00:00",
+          "ticks": 51,
+          "known_ticks": 51,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.04573616734719368,
+          "target": false
+        },
+        {
+          "turbine": 11,
+          "year": 2024,
+          "start": "2024-10-24T00:17:20+00:00",
+          "end": "2024-10-24T20:24:42+00:00",
+          "ticks": 120,
+          "known_ticks": 120,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 11,
+          "year": 2024,
+          "start": "2024-11-03T19:53:57+00:00",
+          "end": "2024-11-04T12:46:03+00:00",
+          "ticks": 100,
+          "known_ticks": 100,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 12,
+          "year": 2023,
+          "start": "2023-04-23T17:38:29+00:00",
+          "end": "2023-04-24T08:02:37+00:00",
+          "ticks": 86,
+          "known_ticks": 86,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.8882423602652956,
+          "target": true
+        },
+        {
+          "turbine": 12,
+          "year": 2023,
+          "start": "2023-04-24T08:33:44+00:00",
+          "end": "2023-04-24T15:29:02+00:00",
+          "ticks": 40,
+          "known_ticks": 40,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.7027756204191956,
+          "target": true
+        },
+        {
+          "turbine": 12,
+          "year": 2023,
+          "start": "2023-04-24T15:51:00+00:00",
+          "end": "2023-04-25T16:15:39+00:00",
+          "ticks": 145,
+          "known_ticks": 145,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.46227281029070055,
+          "target": true
+        },
+        {
+          "turbine": 12,
+          "year": 2023,
+          "start": "2023-07-07T00:57:07+00:00",
+          "end": "2023-07-08T19:13:44+00:00",
+          "ticks": 253,
+          "known_ticks": 253,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 12,
+          "year": 2023,
+          "start": "2023-09-19T07:23:25+00:00",
+          "end": "2023-09-19T17:59:56+00:00",
+          "ticks": 62,
+          "known_ticks": 62,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 12,
+          "year": 2024,
+          "start": "2024-01-20T23:19:27+00:00",
+          "end": "2024-01-22T02:09:29+00:00",
+          "ticks": 160,
+          "known_ticks": 160,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 12,
+          "year": 2024,
+          "start": "2024-01-24T02:50:28+00:00",
+          "end": "2024-01-24T09:43:08+00:00",
+          "ticks": 40,
+          "known_ticks": 40,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.9853044821544682,
+          "target": true
+        },
+        {
+          "turbine": 12,
+          "year": 2024,
+          "start": "2024-10-23T14:14:57+00:00",
+          "end": "2024-10-25T16:31:55+00:00",
+          "ticks": 301,
+          "known_ticks": 301,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 12,
+          "year": 2024,
+          "start": "2024-11-21T20:18:00+00:00",
+          "end": "2024-11-22T17:30:00+00:00",
+          "ticks": 127,
+          "known_ticks": 127,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 12,
+          "year": 2024,
+          "start": "2024-12-01T09:22:46+00:00",
+          "end": "2024-12-04T14:05:24+00:00",
+          "ticks": 459,
+          "known_ticks": 459,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.453557497913673,
+          "target": true
+        },
+        {
+          "turbine": 13,
+          "year": 2023,
+          "start": "2023-07-07T00:57:07+00:00",
+          "end": "2023-07-07T11:49:41+00:00",
+          "ticks": 64,
+          "known_ticks": 64,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 13,
+          "year": 2023,
+          "start": "2023-09-19T07:17:26+00:00",
+          "end": "2023-09-19T18:40:03+00:00",
+          "ticks": 68,
+          "known_ticks": 68,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 14,
+          "year": 2023,
+          "start": "2023-09-19T07:08:42+00:00",
+          "end": "2023-09-19T18:14:46+00:00",
+          "ticks": 66,
+          "known_ticks": 66,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 14,
+          "year": 2023,
+          "start": "2023-09-22T07:27:50+00:00",
+          "end": "2023-09-22T14:02:02+00:00",
+          "ticks": 39,
+          "known_ticks": 39,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.07995464839919578,
+          "target": false
+        },
+        {
+          "turbine": 14,
+          "year": 2024,
+          "start": "2024-12-04T12:19:20+00:00",
+          "end": "2024-12-05T11:49:37+00:00",
+          "ticks": 140,
+          "known_ticks": 140,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 14,
+          "year": 2024,
+          "start": "2024-12-25T16:19:20+00:00",
+          "end": "2024-12-27T15:18:44+00:00",
+          "ticks": 281,
+          "known_ticks": 281,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 15,
+          "year": 2023,
+          "start": "2023-03-05T16:34:07+00:00",
+          "end": "2023-03-06T11:15:01+00:00",
+          "ticks": 111,
+          "known_ticks": 111,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.17583246827479596,
+          "target": true
+        },
+        {
+          "turbine": 15,
+          "year": 2023,
+          "start": "2023-07-15T08:36:25+00:00",
+          "end": "2023-07-17T12:06:21+00:00",
+          "ticks": 308,
+          "known_ticks": 308,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.3003030562924493,
+          "target": true
+        },
+        {
+          "turbine": 15,
+          "year": 2023,
+          "start": "2023-09-19T07:00:38+00:00",
+          "end": "2023-09-19T18:12:11+00:00",
+          "ticks": 66,
+          "known_ticks": 66,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 15,
+          "year": 2023,
+          "start": "2023-09-22T07:25:05+00:00",
+          "end": "2023-09-22T14:08:51+00:00",
+          "ticks": 39,
+          "known_ticks": 39,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        },
+        {
+          "turbine": 15,
+          "year": 2024,
+          "start": "2024-01-20T19:27:22+00:00",
+          "end": "2024-01-22T07:51:56+00:00",
+          "ticks": 218,
+          "known_ticks": 218,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.8246172724624989,
+          "target": true
+        },
+        {
+          "turbine": 15,
+          "year": 2024,
+          "start": "2024-02-25T15:49:20+00:00",
+          "end": "2024-02-26T10:13:06+00:00",
+          "ticks": 110,
+          "known_ticks": 110,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": 0.3499502675877969,
+          "target": true
+        },
+        {
+          "turbine": 15,
+          "year": 2024,
+          "start": "2024-04-17T08:00:00+00:00",
+          "end": "2024-04-22T08:40:43+00:00",
+          "ticks": 724,
+          "known_ticks": 724,
+          "strict_ticks": 0,
+          "loose_ticks": 0,
+          "mae": null,
+          "target": null
+        }
+      ],
+      "targets_by_asset": [
+        3,
+        5,
+        0,
+        0,
+        4
+      ],
+      "measured_events_by_asset": [
+        5,
+        5,
+        0,
+        1,
+        4
+      ]
+    }
+  }
+}

@@ -1,0 +1,6330 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "archives": {
+    "2020": {
+      "role_sizes": [
+        167,
+        588,
+        2369
+      ],
+      "forecast_cells": [
+        15,
+        93
+      ],
+      "target_min": [
+        [
+          0.06071666666666667,
+          0.2702083333333344
+        ],
+        [
+          0.06108333333333324,
+          0.28784722222222114
+        ]
+      ],
+      "schedules": {
+        "minute": {
+          "policies": {
+            "prefix": {
+              "false": [
+                43,
+                35
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.02478797803740158,
+                  0.04134599591867379
+                ],
+                [
+                  0.025040298500360457,
+                  0.04135363978127136
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 13,
+                  "joint": 13
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "recent": {
+              "false": [
+                15,
+                0
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.0012665610070475826,
+                  0.01294785714884594
+                ],
+                [
+                  0.001282558327604292,
+                  0.013174203860218439
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 13,
+                  "joint": 13
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "split": {
+              "false": [
+                29,
+                18
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.013944084276196686,
+                  0.026806606778224544
+                ],
+                [
+                  0.013830625143443432,
+                  0.026871919419976475
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 13,
+                  "joint": 13
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "joint": {
+              "false": [
+                29,
+                18
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.013944084276196686,
+                  0.026806606778224544
+                ],
+                [
+                  0.013830625143443432,
+                  0.026871919419976475
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 13,
+                  "joint": 13
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "held": [
+            {
+              "address_index": 0,
+              "group": 0,
+              "bank_days": 588,
+              "nominal_places": 14,
+              "split_places": 7,
+              "held_false": {
+                "prefix": 14,
+                "recent": 14,
+                "split": 13,
+                "joint": 13
+              },
+              "both_missing": 0
+            },
+            {
+              "address_index": 1,
+              "group": 0,
+              "bank_days": 588,
+              "nominal_places": 14,
+              "split_places": 7,
+              "held_false": {
+                "prefix": 14,
+                "recent": 14,
+                "split": 14,
+                "joint": 14
+              },
+              "both_missing": 0
+            }
+          ],
+          "frontier": {
+            "0": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "five_minutes": {
+          "policies": {
+            "prefix": {
+              "false": [
+                22,
+                24
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.011110561056105611,
+                  0.029528535732851136
+                ],
+                [
+                  0.010930889276951303,
+                  0.029171463436857586
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "recent": {
+              "false": [
+                16,
+                2
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.0012251437327758245,
+                  0.015724703633236983
+                ],
+                [
+                  0.0012375982548790741,
+                  0.01640827529620911
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "split": {
+              "false": [
+                18,
+                12
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.006521739130434782,
+                  0.020235042434307755
+                ],
+                [
+                  0.006451418029698726,
+                  0.02010862898623342
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "joint": {
+              "false": [
+                20,
+                12
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.006870949170999299,
+                  0.02188560718658003
+                ],
+                [
+                  0.006681421522879633,
+                  0.021958858663574065
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        true,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "held": [
+            {
+              "address_index": 0,
+              "group": 0,
+              "bank_days": 588,
+              "nominal_places": 14,
+              "split_places": 7,
+              "held_false": {
+                "prefix": 14,
+                "recent": 14,
+                "split": 12,
+                "joint": 14
+              },
+              "both_missing": 0
+            },
+            {
+              "address_index": 1,
+              "group": 0,
+              "bank_days": 588,
+              "nominal_places": 14,
+              "split_places": 7,
+              "held_false": {
+                "prefix": 14,
+                "recent": 14,
+                "split": 14,
+                "joint": 14
+              },
+              "both_missing": 0
+            }
+          ],
+          "frontier": {
+            "0": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "end": {
+          "policies": {
+            "prefix": {
+              "false": [
+                24,
+                0
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.001181055935225078,
+                  0.022212785520712354
+                ],
+                [
+                  0.0013297725044542274,
+                  0.02276310485590951
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 13
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        30.0,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "recent": {
+              "false": [
+                28,
+                6
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.004657450231327914,
+                  0.029211267832912752
+                ],
+                [
+                  0.004742895826249178,
+                  0.030136932348307565
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 13
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "split": {
+              "false": [
+                25,
+                0
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.0020460305733337237,
+                  0.021569547104469244
+                ],
+                [
+                  0.0022128590899559656,
+                  0.022511501237615892
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 13
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        30.0,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "joint": {
+              "false": [
+                25,
+                0
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.0020460305733337237,
+                  0.021569547104469244
+                ],
+                [
+                  0.0022128590899559656,
+                  0.022511501237615892
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 14,
+                  "joint": 14
+                },
+                {
+                  "prefix": 14,
+                  "recent": 14,
+                  "split": 12,
+                  "joint": 13
+                }
+              ],
+              "events": [
+                {
+                  "start": "2020-04-18T00:00:00",
+                  "end": "2020-04-18T23:59:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        null,
+                        null
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-05-29T23:30:00",
+                  "end": "2020-05-30T06:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.00896666666666676,
+                        0.12374999999999924
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013077777777777843,
+                        0.11583333333333266
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-06-05T10:00:00",
+                  "end": "2020-06-07T14:30:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.011899999999999977,
+                        0.13666666666666483
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.009444444444444441,
+                        0.12736111111111173
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2020-07-15T14:30:00",
+                  "end": "2020-07-15T19:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.03873333333333336,
+                        0.11708333333333343
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.03687777777777769,
+                        0.11499999999999962
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        30.0,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "held": [
+            {
+              "address_index": 0,
+              "group": 0,
+              "bank_days": 588,
+              "nominal_places": 14,
+              "split_places": 7,
+              "held_false": {
+                "prefix": 14,
+                "recent": 14,
+                "split": 14,
+                "joint": 14
+              },
+              "both_missing": 0
+            },
+            {
+              "address_index": 1,
+              "group": 0,
+              "bank_days": 588,
+              "nominal_places": 14,
+              "split_places": 7,
+              "held_false": {
+                "prefix": 14,
+                "recent": 14,
+                "split": 12,
+                "joint": 13
+              },
+              "both_missing": 0
+            }
+          ],
+          "frontier": {
+            "0": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 59,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "2022": {
+      "role_sizes": [
+        321,
+        493,
+        1592
+      ],
+      "forecast_cells": [
+        19,
+        101
+      ],
+      "target_min": [
+        [
+          0.062353434562683115,
+          0.2308543332417815
+        ],
+        [
+          0.062344510820176724,
+          0.23441674126519108
+        ]
+      ],
+      "schedules": {
+        "minute": {
+          "policies": {
+            "prefix": {
+              "false": [
+                31,
+                35
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.028975338397682363,
+                  0.05497503626064791
+                ],
+                [
+                  0.028993804519619734,
+                  0.05427928341473566
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "recent": {
+              "false": [
+                23,
+                17
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.01327126389755787,
+                  0.03860130615228154
+                ],
+                [
+                  0.013063212073345397,
+                  0.038462125839951136
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "split": {
+              "false": [
+                22,
+                23
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.01796810663400221,
+                  0.04037505957939851
+                ],
+                [
+                  0.01766367325586925,
+                  0.04014481504549757
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "joint": {
+              "false": [
+                22,
+                23
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.01796810663400221,
+                  0.04037505957939851
+                ],
+                [
+                  0.01766367325586925,
+                  0.04014481504549757
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 12,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "held": [
+            {
+              "address_index": 0,
+              "group": 0,
+              "bank_days": 493,
+              "nominal_places": 12,
+              "split_places": 6,
+              "held_false": {
+                "prefix": 12,
+                "recent": 12,
+                "split": 12,
+                "joint": 12
+              },
+              "both_missing": 0
+            },
+            {
+              "address_index": 1,
+              "group": 0,
+              "bank_days": 493,
+              "nominal_places": 12,
+              "split_places": 6,
+              "held_false": {
+                "prefix": 12,
+                "recent": 12,
+                "split": 12,
+                "joint": 12
+              },
+              "both_missing": 0
+            }
+          ],
+          "frontier": {
+            "0": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "10": {
+                "targets": [
+                  1,
+                  2
+                ],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 121,
+                      "observed_ticks": [
+                        10,
+                        10
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        6,
+                        8
+                      ],
+                      "allowed": 39,
+                      "best_false": 8,
+                      "best_hits": [
+                        true,
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1959,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.22583338419596308,
+                            0.3516044425964368
+                          ]
+                        },
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.25499890645345386,
+                            0.3293332831064882
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 121,
+                      "observed_ticks": [
+                        10,
+                        10
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        31,
+                        60
+                      ],
+                      "allowed": 39,
+                      "best_false": 31,
+                      "best_hits": [
+                        false,
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 1,
+                          "coordinates": [
+                            0.3932284990946477,
+                            0.35947917620341213
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 121,
+                      "observed_ticks": [
+                        10,
+                        10
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        1,
+                        7
+                      ],
+                      "allowed": 39,
+                      "best_false": 7,
+                      "best_hits": [
+                        true,
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1958,
+                          "tick_index": 54,
+                          "coordinates": [
+                            1.3795833587646484,
+                            0.4172707875569668
+                          ]
+                        },
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 1,
+                          "coordinates": [
+                            0.3932284990946477,
+                            0.35947917620341213
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 121,
+                      "observed_ticks": [
+                        10,
+                        10
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        35,
+                        67
+                      ],
+                      "allowed": 39,
+                      "best_false": 35,
+                      "best_hits": [
+                        false,
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 6,
+                          "coordinates": [
+                            0.3932284990946477,
+                            0.3925830237070732
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [
+                  2
+                ],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 31,
+                      "observed_ticks": [
+                        30
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        7
+                      ],
+                      "allowed": 39,
+                      "best_false": 7,
+                      "best_hits": [
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 1,
+                          "coordinates": [
+                            0.3932284990946477,
+                            0.35947917620341213
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 31,
+                      "observed_ticks": [
+                        30
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        31
+                      ],
+                      "allowed": 39,
+                      "best_false": 31,
+                      "best_hits": [
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 1,
+                          "coordinates": [
+                            0.3932284990946477,
+                            0.35947917620341213
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 31,
+                      "observed_ticks": [
+                        30
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        7
+                      ],
+                      "allowed": 39,
+                      "best_false": 7,
+                      "best_hits": [
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 1,
+                          "coordinates": [
+                            0.3932284990946477,
+                            0.35947917620341213
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 31,
+                      "observed_ticks": [
+                        30
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        35
+                      ],
+                      "allowed": 39,
+                      "best_false": 35,
+                      "best_hits": [
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 6,
+                          "coordinates": [
+                            0.3932284990946477,
+                            0.3925830237070732
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "five_minutes": {
+          "policies": {
+            "prefix": {
+              "false": [
+                31,
+                23
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.02072192513368984,
+                  0.04753346086544203
+                ],
+                [
+                  0.020201720290793927,
+                  0.04774366665336648
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 9,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        true
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "recent": {
+              "false": [
+                21,
+                16
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.0126180348698712,
+                  0.03489823884963388
+                ],
+                [
+                  0.012133920210930954,
+                  0.0349437037842454
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 9,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "split": {
+              "false": [
+                27,
+                21
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.01832620647525962,
+                  0.042416452442159386
+                ],
+                [
+                  0.01788909899278764,
+                  0.042944710165619654
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 9,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "joint": {
+              "false": [
+                36,
+                25
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.025106898736721152,
+                  0.051363217143117416
+                ],
+                [
+                  0.024323803649529793,
+                  0.052052548302048696
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 9,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "held": [
+            {
+              "address_index": 0,
+              "group": 0,
+              "bank_days": 493,
+              "nominal_places": 12,
+              "split_places": 6,
+              "held_false": {
+                "prefix": 12,
+                "recent": 12,
+                "split": 10,
+                "joint": 12
+              },
+              "both_missing": 0
+            },
+            {
+              "address_index": 1,
+              "group": 0,
+              "bank_days": 493,
+              "nominal_places": 12,
+              "split_places": 6,
+              "held_false": {
+                "prefix": 12,
+                "recent": 12,
+                "split": 9,
+                "joint": 12
+              },
+              "both_missing": 0
+            }
+          ],
+          "frontier": {
+            "0": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "10": {
+                "targets": [
+                  1,
+                  2
+                ],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 9,
+                      "observed_ticks": [
+                        2,
+                        2
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        11,
+                        25
+                      ],
+                      "allowed": 39,
+                      "best_false": 25,
+                      "best_hits": [
+                        true,
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1958,
+                          "tick_index": 11,
+                          "coordinates": [
+                            0.21341677347819046,
+                            0.33202108383178824
+                          ]
+                        },
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.3093743260701511,
+                            0.3552287578582773
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 9,
+                      "observed_ticks": [
+                        2,
+                        2
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        42,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false,
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 9,
+                      "observed_ticks": [
+                        2,
+                        2
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        11,
+                        20
+                      ],
+                      "allowed": 39,
+                      "best_false": 20,
+                      "best_hits": [
+                        true,
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1958,
+                          "tick_index": 10,
+                          "coordinates": [
+                            0.4754999987284338,
+                            0.4172707875569668
+                          ]
+                        },
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.3093743260701511,
+                            0.3552287578582773
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 9,
+                      "observed_ticks": [
+                        2,
+                        2
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        46,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false,
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [
+                  2
+                ],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 7,
+                      "observed_ticks": [
+                        6
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        9
+                      ],
+                      "allowed": 39,
+                      "best_false": 9,
+                      "best_hits": [
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 4,
+                          "coordinates": [
+                            0.24535821024576931,
+                            0.32381241480509615
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 7,
+                      "observed_ticks": [
+                        6
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        42
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 7,
+                      "observed_ticks": [
+                        6
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        11
+                      ],
+                      "allowed": 39,
+                      "best_false": 11,
+                      "best_hits": [
+                        true
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 3588,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.3093743260701511,
+                            0.3552287578582773
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 7,
+                      "observed_ticks": [
+                        6
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        46
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "end": {
+          "policies": {
+            "prefix": {
+              "false": [
+                29,
+                57
+              ],
+              "local_budget": [
+                true,
+                false
+              ],
+              "park_budget": false,
+              "intervals": [
+                [
+                  0.036522207727028765,
+                  0.0719188504340764
+                ],
+                [
+                  0.035574223506288874,
+                  0.07182671240691285
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 8,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "recent": {
+              "false": [
+                24,
+                44
+              ],
+              "local_budget": [
+                true,
+                false
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.02923239396012475,
+                  0.05781177070090145
+                ],
+                [
+                  0.029690256037525193,
+                  0.05672354076765842
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 8,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        6.0
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        6.0
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "split": {
+              "false": [
+                26,
+                19
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.017758183190353397,
+                  0.03929900412669458
+                ],
+                [
+                  0.017665151233995174,
+                  0.03926255242780253
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 8,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            },
+            "joint": {
+              "false": [
+                28,
+                27
+              ],
+              "local_budget": [
+                true,
+                true
+              ],
+              "park_budget": true,
+              "intervals": [
+                [
+                  0.02393257089341979,
+                  0.04671677322702854
+                ],
+                [
+                  0.02382508393001624,
+                  0.04648162130860889
+                ]
+              ],
+              "held_veto": [
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 8,
+                  "joint": 12
+                },
+                {
+                  "prefix": 12,
+                  "recent": 12,
+                  "split": 10,
+                  "joint": 12
+                }
+              ],
+              "events": [
+                {
+                  "start": "2022-02-28T21:53:00",
+                  "end": "2022-03-01T02:00:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.005050028165181638,
+                        0.17893756866455052
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.024015621079338887,
+                        0.17945144441392666
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-03-23T14:54:00",
+                  "end": "2022-03-23T15:24:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.018673307100931662,
+                        0.2699169445037858
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        6.0
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.032648846838209546,
+                        0.21622916115654908
+                      ],
+                      "target": [
+                        false,
+                        false
+                      ],
+                      "delay": [
+                        null,
+                        6.0
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                },
+                {
+                  "start": "2022-05-30T12:00:00",
+                  "end": "2022-06-02T06:18:00",
+                  "deadlines": {
+                    "10": {
+                      "mae": [
+                        0.002186757723490551,
+                        0.25252046585083104
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    },
+                    "30": {
+                      "mae": [
+                        0.013919468985663687,
+                        0.26581237157185955
+                      ],
+                      "target": [
+                        false,
+                        true
+                      ],
+                      "delay": [
+                        null,
+                        null
+                      ],
+                      "early": [
+                        false,
+                        false
+                      ]
+                    }
+                  }
+                }
+              ]
+            }
+          },
+          "held": [
+            {
+              "address_index": 0,
+              "group": 0,
+              "bank_days": 493,
+              "nominal_places": 12,
+              "split_places": 6,
+              "held_false": {
+                "prefix": 12,
+                "recent": 12,
+                "split": 8,
+                "joint": 12
+              },
+              "both_missing": 0
+            },
+            {
+              "address_index": 1,
+              "group": 0,
+              "bank_days": 493,
+              "nominal_places": 12,
+              "split_places": 6,
+              "held_false": {
+                "prefix": 12,
+                "recent": 12,
+                "split": 10,
+                "joint": 12
+              },
+              "both_missing": 0
+            }
+          ],
+          "frontier": {
+            "0": {
+              "10": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [],
+                      "min_false_for_hits": [
+                        0
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            },
+            "1": {
+              "10": {
+                "targets": [
+                  1,
+                  2
+                ],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 2,
+                      "observed_ticks": [
+                        1,
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        14,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 14,
+                      "best_hits": [
+                        true,
+                        false
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1958,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.21341677347819046,
+                            0.33202108383178824
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 2,
+                      "observed_ticks": [
+                        1,
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        14,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 14,
+                      "best_hits": [
+                        true,
+                        false
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1958,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.21341677347819046,
+                            0.33202108383178824
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 2,
+                      "observed_ticks": [
+                        1,
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        14,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 14,
+                      "best_hits": [
+                        true,
+                        false
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1958,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.21341677347819046,
+                            0.33202108383178824
+                          ]
+                        }
+                      ]
+                    },
+                    "common": {
+                      "assignments": 2,
+                      "observed_ticks": [
+                        1,
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        14,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 14,
+                      "best_hits": [
+                        true,
+                        false
+                      ],
+                      "best_target_witnesses": [
+                        {
+                          "hour_index": 1958,
+                          "tick_index": 0,
+                          "coordinates": [
+                            0.21341677347819046,
+                            0.33202108383178824
+                          ]
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              "30": {
+                "targets": [
+                  2
+                ],
+                "frontier": {
+                  "current": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    }
+                  },
+                  "maxima": {
+                    "by_minute": {
+                      "assignments": 1,
+                      "observed_ticks": [
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    },
+                    "common": {
+                      "assignments": 1,
+                      "observed_ticks": [
+                        0
+                      ],
+                      "min_false_for_hits": [
+                        0,
+                        null
+                      ],
+                      "allowed": 39,
+                      "best_false": 0,
+                      "best_hits": [
+                        false
+                      ],
+                      "best_target_witnesses": []
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "started": "2026-11-16T18:17:32.504327+05:00",
+  "pid": 41920,
+  "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "command": [
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\confirmation_runner.py",
+    "--run",
+    "--workers",
+    "3",
+    "--approval-file",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\approval.json"
+  ],
+  "workers": 3,
+  "threads_per_worker": 1,
+  "detached": true,
+  "status": "spawned; inspect runner status for computation startup",
+  "stdout": "launch_2026-11-16.stdout.log",
+  "stderr": "launch_2026-11-16.stderr.log"
+}

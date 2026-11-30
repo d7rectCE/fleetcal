@@ -1,0 +1,22 @@
+{
+  "validation_passed": true,
+  "claims": 35,
+  "source_files": 151,
+  "raw_files_targeted": 88,
+  "documents_and_numeric_artifacts": 63,
+  "csv_evidence_rows": 54,
+  "pdf_paths": 5,
+  "unique_pdf_contents": 2,
+  "pdf_pages_checked": 31,
+  "all_quotes_and_local_paths_verified": true,
+  "source_hashes_unchanged": true,
+  "claims_utf8_bom": true,
+  "simulation_calls": 0,
+  "independent_acceptance": false,
+  "limitations": [
+    "No full repeat of old payload audits",
+    "No new primary-literature reading or web search",
+    "No mentor approval inferred",
+    "No new software tests or simulation runs"
+  ]
+}

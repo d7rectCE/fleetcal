@@ -1,0 +1,212 @@
+{
+  "train_days": 243,
+  "reference_days": 125,
+  "reference_median_mae": [
+    10.236466724202527,
+    33.52838399728302
+  ],
+  "target": [
+    15.35470008630379,
+    50.29257599592454
+  ],
+  "decisions": {
+    "live": {
+      "thresholds": [
+        35.9347254004902,
+        104.38065489081613
+      ],
+      "finite_false": [
+        3,
+        3
+      ]
+    },
+    "end": {
+      "thresholds": [
+        32.576021464174985,
+        100.50857795734179
+      ],
+      "finite_false": [
+        3,
+        3
+      ]
+    }
+  },
+  "quarters": {
+    "3": {
+      "normal": 63,
+      "weekend": 27,
+      "roles": {
+        "workday": [
+          63,
+          63
+        ],
+        "weekend": [
+          27,
+          27
+        ],
+        "holiday": [
+          2,
+          2
+        ]
+      },
+      "live": {
+        "models": [
+          {
+            "model": "casual",
+            "false": 0,
+            "holiday_alerts": 2,
+            "targets": 27,
+            "hits": 22,
+            "median_hour": 13.0,
+            "mean_normal": 11.83013738680575,
+            "mean_weekend": 51.709313898322044
+          },
+          {
+            "model": "registered",
+            "false": 1,
+            "holiday_alerts": 2,
+            "targets": 27,
+            "hits": 27,
+            "median_hour": 9.0,
+            "mean_normal": 36.512652118710264,
+            "mean_weekend": 146.18125716284993
+          }
+        ],
+        "interval": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "go": true
+      },
+      "end": {
+        "models": [
+          {
+            "model": "casual",
+            "false": 0,
+            "holiday_alerts": 2,
+            "targets": 27,
+            "hits": 21,
+            "median_hour": 24.0,
+            "mean_normal": 11.83013738680575,
+            "mean_weekend": 51.709313898322044
+          },
+          {
+            "model": "registered",
+            "false": 0,
+            "holiday_alerts": 2,
+            "targets": 27,
+            "hits": 27,
+            "median_hour": 24.0,
+            "mean_normal": 36.512652118710264,
+            "mean_weekend": 146.18125716284993
+          }
+        ],
+        "interval": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "go": true
+      }
+    },
+    "4": {
+      "normal": 59,
+      "weekend": 26,
+      "roles": {
+        "workday": [
+          62,
+          59
+        ],
+        "weekend": [
+          26,
+          26
+        ],
+        "holiday": [
+          4,
+          4
+        ]
+      },
+      "live": {
+        "models": [
+          {
+            "model": "casual",
+            "false": 2,
+            "holiday_alerts": 1,
+            "targets": 18,
+            "hits": 10,
+            "median_hour": 13.5,
+            "mean_normal": 10.656264961401988,
+            "mean_weekend": 36.743881012290586
+          },
+          {
+            "model": "registered",
+            "false": 4,
+            "holiday_alerts": 2,
+            "targets": 24,
+            "hits": 24,
+            "median_hour": 9.0,
+            "mean_normal": 44.677678799438645,
+            "mean_weekend": 126.41747030585154
+          }
+        ],
+        "interval": [
+          [
+            0.0,
+            0.21052631578947367
+          ],
+          [
+            0.0,
+            0.21428571428571427
+          ]
+        ],
+        "go": false
+      },
+      "end": {
+        "models": [
+          {
+            "model": "casual",
+            "false": 2,
+            "holiday_alerts": 0,
+            "targets": 18,
+            "hits": 10,
+            "median_hour": 24.0,
+            "mean_normal": 10.656264961401988,
+            "mean_weekend": 36.743881012290586
+          },
+          {
+            "model": "registered",
+            "false": 3,
+            "holiday_alerts": 2,
+            "targets": 24,
+            "hits": 24,
+            "median_hour": 24.0,
+            "mean_normal": 44.677678799438645,
+            "mean_weekend": 126.41747030585154
+          }
+        ],
+        "interval": [
+          [
+            0.0,
+            0.18518518518518517
+          ],
+          [
+            0.0,
+            0.1833653846153847
+          ]
+        ],
+        "go": false
+      }
+    }
+  }
+}

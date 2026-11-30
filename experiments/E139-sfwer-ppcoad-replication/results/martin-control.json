@@ -1,0 +1,23 @@
+{
+  "alpha_delta": 0.1,
+  "alternative_alerts": 288,
+  "alternative_detection_rate": 0.288,
+  "alternative_paths": 1000,
+  "calibration_paths": 1000,
+  "days_back": 7,
+  "label": "mechanism_control_not_vcstar_replication",
+  "mechanism_control_passed": false,
+  "monitoring_window": 7,
+  "null_alerts": 145,
+  "null_criterion_absolute_difference": false,
+  "null_criterion_ci_contains_nominal": false,
+  "null_paths": 1000,
+  "null_sfwer": 0.145,
+  "null_wilson_95_high": 0.16818206229622523,
+  "null_wilson_95_low": 0.12453493622851891,
+  "permutation_resamples": 199,
+  "published_cell_comparison_allowed": false,
+  "published_target_cell": 0.08,
+  "run_in": 30,
+  "threshold": 0.01
+}

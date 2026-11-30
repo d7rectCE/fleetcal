@@ -1,0 +1,114 @@
+{
+  "Kelmarsh": {
+    "record": 16807551,
+    "turbines": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "rated_kw": 2050,
+    "files": {
+      "2019": [
+        [
+          "Kelmarsh_SCADA_2019_3085.zip",
+          311269947,
+          "14348a1572b722e1be10e53cd145c39a"
+        ]
+      ],
+      "2020": [
+        [
+          "Kelmarsh_SCADA_2020_3086.zip",
+          473677799,
+          "e189e02da98f32e74acc72e8559ef0db"
+        ]
+      ],
+      "2021": [
+        [
+          "Kelmarsh_SCADA_2021_4456.zip",
+          467454435,
+          "4e0ef3d65f067fd3d8f3d30e79ab01ae"
+        ]
+      ],
+      "2022": [
+        [
+          "Kelmarsh_SCADA_2022_4457.zip",
+          485620228,
+          "b695d2b21cd5a236b2e690e0a43df5ab"
+        ]
+      ]
+    }
+  },
+  "Penmanshiel": {
+    "record": 16807304,
+    "turbines": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "rated_kw": 2050,
+    "files": {
+      "2019": [
+        [
+          "Penmanshiel_SCADA_2019_WT01-10_3112.zip",
+          473518587,
+          "78389603cb4ae20a6a9b878f5a84bc7b"
+        ],
+        [
+          "Penmanshiel_SCADA_2019_WT11-15_3117.zip",
+          265354191,
+          "92747a976716c5f35d9ee6462958fd7a"
+        ]
+      ],
+      "2020": [
+        [
+          "Penmanshiel_SCADA_2020_WT01-10_3109.zip",
+          694483651,
+          "46f679f2e4ab3d69c04b31c8dc625106"
+        ],
+        [
+          "Penmanshiel_SCADA_2020_WT11-15_3118.zip",
+          389300869,
+          "c73323f21451c08247dbdb5d1a1434a9"
+        ]
+      ],
+      "2021": [
+        [
+          "Penmanshiel_SCADA_2021_WT01-10_4460.zip",
+          749666360,
+          "7a0839cf3cd5e7044d6ab814fef3c43f"
+        ],
+        [
+          "Penmanshiel_SCADA_2021_WT11-15_4461.zip",
+          418617876,
+          "f5804b90089ce4d50dc5117fda6f675c"
+        ]
+      ],
+      "2022": [
+        [
+          "Penmanshiel_SCADA_2022_WT01-10_4462.zip",
+          710776645,
+          "91351469cdeb3ca95be1a0414dcfec8f"
+        ],
+        [
+          "Penmanshiel_SCADA_2022_WT11-15_4463.zip",
+          396724464,
+          "5f4743133a9cf65ad33de139b43f96b4"
+        ]
+      ]
+    }
+  }
+}

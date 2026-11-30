@@ -1,0 +1,3433 @@
+{
+  "E69": [
+    {
+      "seed": 76901,
+      "methods": {
+        "cumulative": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ],
+        "half": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ],
+        "sixth": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ],
+        "closing": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 76902,
+      "methods": {
+        "cumulative": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ],
+        "half": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ],
+        "sixth": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ],
+        "closing": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "3": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ],
+              "20": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -50.0,
+                    -50.0
+                  ],
+                  "passes": true
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "E70": [
+    {
+      "seed": 77001,
+      "methods": {
+        "cumulative": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    12
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    14
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    11
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    13
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ],
+        "half": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    12
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    22
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.5
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    11
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    23
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    31.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ],
+        "sixth": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    18
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.5
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    2.5
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    18
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.5
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    3.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    19.5,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.5,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    19.5,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.5,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              2,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    19
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    19.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    19
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    19.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    2.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    19.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    19.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ],
+        "closing": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    28
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -40.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -40.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    29
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -40.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -40.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "seed": 77002,
+      "methods": {
+        "cumulative": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    9
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    7,
+                    8
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    9
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ],
+        "half": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    9
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    16
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    25.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    7,
+                    8
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    16
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    30.5
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ],
+        "sixth": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    17
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    17
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    18
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    18
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ],
+        "closing": [
+          {
+            "recording": 0,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    32
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -40.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -39.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          },
+          {
+            "recording": 1,
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "levels": {
+              "2": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    32
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -40.0
+                  ],
+                  "passes": false
+                }
+              ],
+              "1": [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    0,
+                    0
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    null,
+                    null
+                  ],
+                  "pair_median_gain": [
+                    null,
+                    null
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    60.0,
+                    60.0
+                  ],
+                  "pair_median_gain": [
+                    -39.0,
+                    -39.0
+                  ],
+                  "passes": false
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "E78": {
+    "cumulative": {
+      "3": {
+        "periods": 63,
+        "false": [
+          0,
+          1
+        ],
+        "interval": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "deadlines": [
+          {
+            "deadline": 12,
+            "hit": [
+              1,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              12.0,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              22,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              13.0,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": true
+          }
+        ]
+      },
+      "4": {
+        "periods": 59,
+        "false": [
+          2,
+          4
+        ],
+        "interval": [
+          [
+            0.0,
+            0.21052631578947367
+          ],
+          [
+            0.0,
+            0.21428571428571427
+          ]
+        ],
+        "deadlines": [
+          {
+            "deadline": 12,
+            "hit": [
+              1,
+              23
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              12.0,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              10,
+              24
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              13.5,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": false
+          }
+        ]
+      }
+    },
+    "half": {
+      "3": {
+        "periods": 63,
+        "false": [
+          0,
+          1
+        ],
+        "interval": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "deadlines": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              0
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              null,
+              null
+            ],
+            "pair_median_gain": [
+              null,
+              null
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              22,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              15.0,
+              17.0
+            ],
+            "pair_median_gain": [
+              -1.0,
+              -9.0
+            ],
+            "passes": true
+          }
+        ]
+      },
+      "4": {
+        "periods": 59,
+        "false": [
+          2,
+          2
+        ],
+        "interval": [
+          [
+            0.0,
+            0.15
+          ],
+          [
+            0.0,
+            0.1509433962264151
+          ]
+        ],
+        "deadlines": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              1
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              null,
+              10.0
+            ],
+            "pair_median_gain": [
+              null,
+              -1.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              13,
+              23
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              15.0,
+              17.0
+            ],
+            "pair_median_gain": [
+              -1.0,
+              -8.0
+            ],
+            "passes": false
+          }
+        ]
+      }
+    },
+    "sixth": {
+      "status": "unattainable_coverage",
+      "window": 4,
+      "minimum": 6
+    },
+    "closing": {
+      "3": {
+        "periods": 63,
+        "false": [
+          0,
+          0
+        ],
+        "interval": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "deadlines": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              0
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              null,
+              null
+            ],
+            "pair_median_gain": [
+              null,
+              null
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              21,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              24.0,
+              24.0
+            ],
+            "pair_median_gain": [
+              -11.0,
+              -15.0
+            ],
+            "passes": true
+          }
+        ]
+      },
+      "4": {
+        "periods": 59,
+        "false": [
+          2,
+          3
+        ],
+        "interval": [
+          [
+            0.0,
+            0.18518518518518517
+          ],
+          [
+            0.0,
+            0.1833653846153847
+          ]
+        ],
+        "deadlines": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              0
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              null,
+              null
+            ],
+            "pair_median_gain": [
+              null,
+              null
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              10,
+              24
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              24.0,
+              24.0
+            ],
+            "pair_median_gain": [
+              -10.5,
+              -15.0
+            ],
+            "passes": false
+          }
+        ]
+      }
+    }
+  }
+}

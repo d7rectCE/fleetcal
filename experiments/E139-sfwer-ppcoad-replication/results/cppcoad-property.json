@@ -1,0 +1,64 @@
+{
+  "absolute_acquisition_difference": 0.0014100000000001334,
+  "acquisition_criterion": 0.01,
+  "acquisition_passed": true,
+  "bank_size": 49,
+  "context_acquisition": [
+    {
+      "context": 0,
+      "gamma": 0.2,
+      "mean_probability": 0.8944832,
+      "observed_rate": 0.8925
+    },
+    {
+      "context": 1,
+      "gamma": 0.7,
+      "mean_probability": 0.6299968,
+      "observed_rate": 0.6348
+    }
+  ],
+  "corrected_code_property_passed": true,
+  "mean_acquisition_probability": 0.7622399999999999,
+  "observed_acquisition_rate": 0.76365,
+  "printed_equation_10": {
+    "formula": "count/(n+1), without +1 in numerator",
+    "status": "failed",
+    "superuniform_at_u_zero": false,
+    "zero_count": 367,
+    "zero_rate": 0.01835
+  },
+  "proxy_bank_size": 49,
+  "repetitions": 20000,
+  "thresholds": [
+    {
+      "count": 0,
+      "criterion_upper": 0.02,
+      "passed": true,
+      "rate": 0.0,
+      "threshold": 0.01,
+      "total": 20000,
+      "wilson_99_high": 0.00033163481191674236,
+      "wilson_99_low": 0.0
+    },
+    {
+      "count": 400,
+      "criterion_upper": 0.060000000000000005,
+      "passed": true,
+      "rate": 0.02,
+      "threshold": 0.05,
+      "total": 20000,
+      "wilson_99_high": 0.022713667452933777,
+      "wilson_99_low": 0.017604701966506296
+    },
+    {
+      "count": 1011,
+      "criterion_upper": 0.11,
+      "passed": true,
+      "rate": 0.05055,
+      "threshold": 0.1,
+      "total": 20000,
+      "wilson_99_high": 0.05469141213718225,
+      "wilson_99_low": 0.04670669439524971
+    }
+  ]
+}

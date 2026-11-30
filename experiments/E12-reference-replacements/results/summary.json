@@ -1,0 +1,4682 @@
+{
+  "seeds": [
+    202611211201,
+    202611211202
+  ],
+  "repeats": 128,
+  "horizon": 60,
+  "efficiencies": [
+    100,
+    20,
+    3
+  ],
+  "cases": {
+    "clean": 0,
+    "low1": 1,
+    "low2": 2,
+    "physical1": 1,
+    "physical2": 2
+  },
+  "scores": [
+    "joint_max",
+    "PS1_ewma",
+    "TS1_cusum"
+  ],
+  "levels": [
+    0.025,
+    0.05,
+    0.1
+  ],
+  "allowances": [
+    0,
+    1,
+    2
+  ],
+  "test_roles": 40,
+  "python": "3.12.10",
+  "numpy": "2.3.5",
+  "summary": [
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          126,
+          5068,
+          5081
+        ],
+        [
+          125,
+          5012,
+          5041
+        ]
+      ],
+      "median_seconds": [
+        33.0,
+        10.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.022389685131655283,
+        0.025
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          255,
+          5118,
+          5120
+        ],
+        [
+          253,
+          5080,
+          5080
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.045365307763310575,
+        0.05
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          126,
+          5068,
+          5081
+        ],
+        [
+          125,
+          5012,
+          5041
+        ]
+      ],
+      "median_seconds": [
+        33.0,
+        10.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.020267651513310565,
+        0.028755785986689437
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          510,
+          5120,
+          5120
+        ],
+        [
+          510,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        29.0,
+        7.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09112124052662116,
+        0.1
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          381,
+          5120,
+          5120
+        ],
+        [
+          380,
+          5083,
+          5083
+        ]
+      ],
+      "median_seconds": [
+        32.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.0658282717766211,
+        0.08280454072337884
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          255,
+          5118,
+          5120
+        ],
+        [
+          253,
+          5080,
+          5080
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.04112124052662114,
+        0.05809750947337888
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          255,
+          5118,
+          5120
+        ],
+        [
+          253,
+          5080,
+          5080
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.045365307763310575,
+        0.05
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          381,
+          5120,
+          5120
+        ],
+        [
+          380,
+          5083,
+          5083
+        ]
+      ],
+      "median_seconds": [
+        32.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06795030539496581,
+        0.075
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          255,
+          5118,
+          5120
+        ],
+        [
+          253,
+          5080,
+          5080
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.045365307763310575,
+        0.05
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          637,
+          5120,
+          5120
+        ],
+        [
+          635,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        28.0,
+        6.0,
+        2.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.11360858190827641,
+        0.125
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          510,
+          5120,
+          5120
+        ],
+        [
+          510,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        29.0,
+        7.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09112124052662116,
+        0.1
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          381,
+          5120,
+          5120
+        ],
+        [
+          380,
+          5083,
+          5083
+        ]
+      ],
+      "median_seconds": [
+        32.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.0658282717766211,
+        0.08280454072337884
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          381,
+          5120,
+          5120
+        ],
+        [
+          380,
+          5083,
+          5083
+        ]
+      ],
+      "median_seconds": [
+        32.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        -1.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06795030539496581,
+        0.075
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          510,
+          5120,
+          5120
+        ],
+        [
+          510,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        29.0,
+        7.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09112124052662116,
+        0.1
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          381,
+          5120,
+          5120
+        ],
+        [
+          380,
+          5083,
+          5083
+        ]
+      ],
+      "median_seconds": [
+        32.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06795030539496581,
+        0.075
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          764,
+          5120,
+          5120
+        ],
+        [
+          761,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        29.0,
+        6.0,
+        2.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.13619357953993164,
+        0.15
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          637,
+          5120,
+          5120
+        ],
+        [
+          635,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        28.0,
+        6.0,
+        2.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.11360858190827641,
+        0.125
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          510,
+          5120,
+          5120
+        ],
+        [
+          510,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        29.0,
+        7.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09112124052662116,
+        0.1
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          2452,
+          4987
+        ],
+        [
+          1,
+          2415,
+          4934
+        ]
+      ],
+      "median_seconds": [
+        41.0,
+        26.0,
+        13.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        17.0,
+        8.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.004341723486689436
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          128,
+          5068,
+          5081
+        ],
+        [
+          129,
+          5030,
+          5041
+        ]
+      ],
+      "median_seconds": [
+        34.0,
+        10.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.01873155539496585,
+        0.03146375710503416
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          2452,
+          4987
+        ],
+        [
+          1,
+          2415,
+          4934
+        ]
+      ],
+      "median_seconds": [
+        41.0,
+        26.0,
+        13.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        18.0,
+        9.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.004341723486689436
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          393,
+          5120,
+          5120
+        ],
+        [
+          389,
+          5083,
+          5083
+        ]
+      ],
+      "median_seconds": [
+        32.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.0657570194082764,
+        0.08697735559172358
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          262,
+          5118,
+          5120
+        ],
+        [
+          257,
+          5080,
+          5080
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.04219545927662113,
+        0.05917172822337888
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          128,
+          5068,
+          5081
+        ],
+        [
+          129,
+          5030,
+          5041
+        ]
+      ],
+      "median_seconds": [
+        34.0,
+        10.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        1.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.01660952177662113,
+        0.033585790723378875
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          1537,
+          4969
+        ],
+        [
+          1,
+          1565,
+          4922
+        ]
+      ],
+      "median_seconds": [
+        41.0,
+        29.0,
+        14.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        20.0,
+        10.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.006463757105034154
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          3327,
+          5015
+        ],
+        [
+          1,
+          3273,
+          4941
+        ]
+      ],
+      "median_seconds": [
+        41.0,
+        25.0,
+        12.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        17.0,
+        8.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.008585790723378872
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          1537,
+          4969
+        ],
+        [
+          1,
+          1565,
+          4922
+        ]
+      ],
+      "median_seconds": [
+        41.0,
+        29.0,
+        14.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        22.0,
+        10.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.006463757105034154
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          272,
+          5118,
+          5120
+        ],
+        [
+          266,
+          5080,
+          5080
+        ]
+      ],
+      "median_seconds": [
+        35.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.0398068607899317,
+        0.06527126421006832
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          135,
+          5068,
+          5081
+        ],
+        [
+          133,
+          5030,
+          5041
+        ]
+      ],
+      "median_seconds": [
+        34.0,
+        10.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        1.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.015561706908276414,
+        0.036782043091723594
+      ]
+    },
+    {
+      "score": "joint_max",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          3327,
+          5015
+        ],
+        [
+          1,
+          3273,
+          4941
+        ]
+      ],
+      "median_seconds": [
+        41.0,
+        25.0,
+        12.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        18.0,
+        8.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.008585790723378872
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          128,
+          5120,
+          5120
+        ],
+        [
+          128,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        38.0,
+        10.0,
+        4.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.022877966381655287,
+        0.025
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          256,
+          5120,
+          5120
+        ],
+        [
+          256,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.045755932763310574,
+        0.05
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          128,
+          5120,
+          5120
+        ],
+        [
+          128,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        38.0,
+        10.0,
+        4.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.02075593276331057,
+        0.02924406723668944
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          512,
+          5120,
+          5120
+        ],
+        [
+          512,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09151186552662115,
+        0.1
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          384,
+          5120,
+          5120
+        ],
+        [
+          384,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06651186552662111,
+        0.08348813447337886
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          256,
+          5120,
+          5120
+        ],
+        [
+          256,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.04151186552662114,
+        0.05848813447337888
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          256,
+          5120,
+          5120
+        ],
+        [
+          256,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.045755932763310574,
+        0.05
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          384,
+          5120,
+          5120
+        ],
+        [
+          384,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06863389914496583,
+        0.075
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          256,
+          5120,
+          5120
+        ],
+        [
+          256,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.045755932763310574,
+        0.05
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          640,
+          5120,
+          5120
+        ],
+        [
+          640,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        29.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.11438983190827641,
+        0.125
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          512,
+          5120,
+          5120
+        ],
+        [
+          512,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09151186552662115,
+        0.1
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          384,
+          5120,
+          5120
+        ],
+        [
+          384,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06651186552662111,
+        0.08348813447337886
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          384,
+          5120,
+          5120
+        ],
+        [
+          384,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06863389914496583,
+        0.075
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          512,
+          5120,
+          5120
+        ],
+        [
+          512,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -2.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09151186552662115,
+        0.1
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          384,
+          5120,
+          5120
+        ],
+        [
+          384,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.06863389914496583,
+        0.075
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          768,
+          5120,
+          5120
+        ],
+        [
+          768,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        27.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -1.5,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.13726779828993166,
+        0.15
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          640,
+          5120,
+          5120
+        ],
+        [
+          640,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        29.0,
+        8.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.11438983190827641,
+        0.125
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          512,
+          5120,
+          5120
+        ],
+        [
+          512,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.09151186552662115,
+        0.1
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          2549,
+          5120
+        ],
+        [
+          0,
+          2418,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        null,
+        20.0,
+        13.0
+      ],
+      "paired_median_change_seconds": [
+        null,
+        14.0,
+        10.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.004244067236689436
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          133,
+          5120,
+          5120
+        ],
+        [
+          132,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        38.0,
+        10.0,
+        4.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.019512805394965853,
+        0.03224500710503416
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          2549,
+          5120
+        ],
+        [
+          0,
+          2418,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        null,
+        20.0,
+        13.0
+      ],
+      "paired_median_change_seconds": [
+        null,
+        14.0,
+        10.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.004244067236689436
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          396,
+          5120,
+          5120
+        ],
+        [
+          396,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        30.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.0667335819082764,
+        0.08795391809172358
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          263,
+          5120,
+          5120
+        ],
+        [
+          264,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        36.0,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.04297670927662114,
+        0.05995297822337888
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          133,
+          5120,
+          5120
+        ],
+        [
+          132,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        38.0,
+        10.0,
+        4.0
+      ],
+      "paired_median_change_seconds": [
+        4.0,
+        1.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.017390771776621135,
+        0.03436704072337888
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          1620,
+          5120
+        ],
+        [
+          0,
+          1518,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        null,
+        27.0,
+        14.0
+      ],
+      "paired_median_change_seconds": [
+        null,
+        21.0,
+        10.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.006366100855034154
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          3550,
+          5120
+        ],
+        [
+          0,
+          3270,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        null,
+        20.0,
+        13.0
+      ],
+      "paired_median_change_seconds": [
+        null,
+        14.0,
+        9.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.008488134473378872
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          1620,
+          5120
+        ],
+        [
+          0,
+          1518,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        null,
+        27.0,
+        14.0
+      ],
+      "paired_median_change_seconds": [
+        null,
+        21.0,
+        10.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.006366100855034154
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          269,
+          5120,
+          5120
+        ],
+        [
+          269,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        34.5,
+        9.0,
+        3.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.0398068607899317,
+        0.06527126421006832
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          134,
+          5120,
+          5120
+        ],
+        [
+          134,
+          5120,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        38.0,
+        10.0,
+        4.0
+      ],
+      "paired_median_change_seconds": [
+        3.5,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.015561706908276414,
+        0.036782043091723594
+      ]
+    },
+    {
+      "score": "PS1_ewma",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          3550,
+          5120
+        ],
+        [
+          0,
+          3270,
+          5120
+        ]
+      ],
+      "median_seconds": [
+        null,
+        20.0,
+        13.0
+      ],
+      "paired_median_change_seconds": [
+        null,
+        14.0,
+        9.0
+      ],
+      "null_interval_95": [
+        0.0,
+        0.008488134473378872
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          105,
+          3421,
+          3421
+        ],
+        [
+          94,
+          3293,
+          3293
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        59.0,
+        59.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.01731156013165528,
+        0.021555627368344717
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          217,
+          4248,
+          4248
+        ],
+        [
+          199,
+          3810,
+          3810
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        56.0,
+        56.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.03638093276331057,
+        0.044869067236689444
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          105,
+          3421,
+          3421
+        ],
+        [
+          94,
+          3293,
+          3293
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        59.0,
+        59.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        2.0,
+        2.0
+      ],
+      "null_interval_95": [
+        0.015189526513310563,
+        0.023677660986689435
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          437,
+          4404,
+          4404
+        ],
+        [
+          414,
+          4164,
+          4164
+        ]
+      ],
+      "median_seconds": [
+        58.0,
+        54.0,
+        54.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.07461733427662112,
+        0.09159360322337887
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          325,
+          4400,
+          4400
+        ],
+        [
+          304,
+          4012,
+          4012
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        55.0,
+        55.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "null_interval_95": [
+        0.05293764677662111,
+        0.06991391572337885
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "clean",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          217,
+          4248,
+          4248
+        ],
+        [
+          199,
+          3810,
+          3810
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        56.0,
+        56.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "null_interval_95": [
+        0.032136865526621136,
+        0.04911313447337888
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          217,
+          4248,
+          4248
+        ],
+        [
+          199,
+          3810,
+          3810
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        56.0,
+        56.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        -2.0,
+        -2.0
+      ],
+      "null_interval_95": [
+        0.03638093276331057,
+        0.044869067236689444
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          325,
+          4400,
+          4400
+        ],
+        [
+          304,
+          4012,
+          4012
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        55.0,
+        55.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "null_interval_95": [
+        0.05505968039496583,
+        0.06779188210503415
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          217,
+          4248,
+          4248
+        ],
+        [
+          199,
+          3810,
+          3810
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        56.0,
+        56.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.03638093276331057,
+        0.044869067236689444
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          563,
+          4455,
+          4455
+        ],
+        [
+          543,
+          4220,
+          4220
+        ]
+      ],
+      "median_seconds": [
+        57.0,
+        53.0,
+        53.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "null_interval_95": [
+        0.0973976444082764,
+        0.11861798059172358
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          437,
+          4404,
+          4404
+        ],
+        [
+          414,
+          4164,
+          4164
+        ]
+      ],
+      "median_seconds": [
+        58.0,
+        54.0,
+        54.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.07461733427662112,
+        0.09159360322337887
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low1",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          325,
+          4400,
+          4400
+        ],
+        [
+          304,
+          4012,
+          4012
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        55.0,
+        55.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "null_interval_95": [
+        0.05293764677662111,
+        0.06991391572337885
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          325,
+          4400,
+          4400
+        ],
+        [
+          304,
+          4012,
+          4012
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        55.0,
+        55.0
+      ],
+      "paired_median_change_seconds": [
+        -2.0,
+        -3.0,
+        -3.0
+      ],
+      "null_interval_95": [
+        0.05505968039496583,
+        0.06779188210503415
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          437,
+          4404,
+          4404
+        ],
+        [
+          414,
+          4164,
+          4164
+        ]
+      ],
+      "median_seconds": [
+        58.0,
+        54.0,
+        54.0
+      ],
+      "paired_median_change_seconds": [
+        -2.0,
+        -2.0,
+        -2.0
+      ],
+      "null_interval_95": [
+        0.07461733427662112,
+        0.09159360322337887
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          325,
+          4400,
+          4400
+        ],
+        [
+          304,
+          4012,
+          4012
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        55.0,
+        55.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "null_interval_95": [
+        0.05505968039496583,
+        0.06779188210503415
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          707,
+          4584,
+          4584
+        ],
+        [
+          689,
+          4396,
+          4396
+        ]
+      ],
+      "median_seconds": [
+        56.0,
+        52.0,
+        52.0
+      ],
+      "paired_median_change_seconds": [
+        -3.0,
+        -2.0,
+        -2.0
+      ],
+      "null_interval_95": [
+        0.12359592328993166,
+        0.14906032671006827
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          563,
+          4455,
+          4455
+        ],
+        [
+          543,
+          4220,
+          4220
+        ]
+      ],
+      "median_seconds": [
+        57.0,
+        53.0,
+        53.0
+      ],
+      "paired_median_change_seconds": [
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "null_interval_95": [
+        0.0973976444082764,
+        0.11861798059172358
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "low2",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          437,
+          4404,
+          4404
+        ],
+        [
+          414,
+          4164,
+          4164
+        ]
+      ],
+      "median_seconds": [
+        58.0,
+        54.0,
+        54.0
+      ],
+      "paired_median_change_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "null_interval_95": [
+        0.07461733427662112,
+        0.09159360322337887
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.004244067236689436
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          107,
+          3499,
+          3499
+        ],
+        [
+          97,
+          3293,
+          3293
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        59.0,
+        59.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        2.0,
+        2.0
+      ],
+      "null_interval_95": [
+        0.013555774144965844,
+        0.026287975855034153
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.004244067236689436
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          333,
+          4400,
+          4400
+        ],
+        [
+          314,
+          4049,
+          4049
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        55.0,
+        55.0
+      ],
+      "paired_median_change_seconds": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "null_interval_95": [
+        0.0525734256582764,
+        0.07379376184172358
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          222,
+          4249,
+          4249
+        ],
+        [
+          208,
+          3812,
+          3812
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        56.0,
+        56.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "null_interval_95": [
+        0.03350405302662113,
+        0.05048032197337887
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical1",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          107,
+          3499,
+          3499
+        ],
+        [
+          97,
+          3293,
+          3293
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        59.0,
+        59.0
+      ],
+      "paired_median_change_seconds": [
+        3.0,
+        4.0,
+        4.0
+      ],
+      "null_interval_95": [
+        0.011433740526621126,
+        0.02841000947337887
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.006366100855034154
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 1,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.025,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.008488134473378872
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.006366100855034154
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.05,
+      "allowance": 2,
+      "reachable": false,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 0,
+      "reachable": true,
+      "flags": [
+        [
+          227,
+          4286,
+          4286
+        ],
+        [
+          212,
+          3812,
+          3812
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        56.0,
+        56.0
+      ],
+      "paired_median_change_seconds": [
+        2.0,
+        2.0,
+        2.0
+      ],
+      "null_interval_95": [
+        0.030138892039931697,
+        0.055603295460068314
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 1,
+      "reachable": true,
+      "flags": [
+        [
+          110,
+          3500,
+          3500
+        ],
+        [
+          100,
+          3293,
+          3293
+        ]
+      ],
+      "median_seconds": [
+        59.0,
+        59.0,
+        59.0
+      ],
+      "paired_median_change_seconds": [
+        3.0,
+        4.0,
+        4.0
+      ],
+      "null_interval_95": [
+        0.00989764440827641,
+        0.03111798059172359
+      ]
+    },
+    {
+      "score": "TS1_cusum",
+      "case": "physical2",
+      "level": 0.1,
+      "allowance": 2,
+      "reachable": true,
+      "flags": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "median_seconds": [
+        null,
+        null,
+        null
+      ],
+      "paired_median_change_seconds": [
+        null,
+        null,
+        null
+      ],
+      "null_interval_95": [
+        0.0,
+        0.008488134473378872
+      ]
+    }
+  ],
+  "local_fleet": [
+    {
+      "case": "clean",
+      "allowance": 0,
+      "false_count": [
+        233,
+        222
+      ],
+      "interval_95": [
+        0.04018952651331057,
+        0.04867766098668944
+      ]
+    },
+    {
+      "case": "clean",
+      "allowance": 1,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "clean",
+      "allowance": 2,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "low1",
+      "allowance": 0,
+      "false_count": [
+        473,
+        455
+      ],
+      "interval_95": [
+        0.08213686552662114,
+        0.09911313447337888
+      ]
+    },
+    {
+      "case": "low1",
+      "allowance": 1,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "low1",
+      "allowance": 2,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "low2",
+      "allowance": 0,
+      "false_count": [
+        709,
+        688
+      ],
+      "interval_95": [
+        0.12369357953993165,
+        0.14915798296006827
+      ]
+    },
+    {
+      "case": "low2",
+      "allowance": 1,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "low2",
+      "allowance": 2,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "physical1",
+      "allowance": 0,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.008488134473378872
+      ]
+    },
+    {
+      "case": "physical1",
+      "allowance": 1,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "physical1",
+      "allowance": 2,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "physical2",
+      "allowance": 0,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.012732201710068308
+      ]
+    },
+    {
+      "case": "physical2",
+      "allowance": 1,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "case": "physical2",
+      "allowance": 2,
+      "false_count": [
+        0,
+        0
+      ],
+      "interval_95": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "seconds": {
+    "read": 2.243695700002718,
+    "scores": 1.0638733000087086,
+    "rank": 3.325491299969144
+  }
+}

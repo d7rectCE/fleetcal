@@ -1,0 +1,7 @@
+uvx --offline ruff format --no-cache --check experiments/confirmation_queue/confirmation_engine.py experiments/confirmation_queue/confirmation_runner.py experiments/confirmation_queue/confirmation_summary.py experiments/confirmation_queue/preflight.py tests/test_confirmation_queue.py
+5 files already formatted
+exit=0
+
+uvx --offline ruff check --no-cache experiments/confirmation_queue/confirmation_engine.py experiments/confirmation_queue/confirmation_runner.py experiments/confirmation_queue/confirmation_summary.py experiments/confirmation_queue/preflight.py tests/test_confirmation_queue.py
+All checks passed!
+exit=0

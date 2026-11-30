@@ -1,0 +1,77 @@
+{
+  "cohorts": [
+    {
+      "seeds": [
+        76101,
+        76102
+      ],
+      "bank_size": 2499,
+      "threshold": 45.08739519353986,
+      "max_absolute_null_difference": 6.0538241086760536e-12,
+      "full_scan": {
+        "count": 15,
+        "total": 500,
+        "rate": 0.03,
+        "ci95": [
+          0.016885984203873244,
+          0.048998225708819
+        ]
+      },
+      "locally_false_in_mixed": {
+        "count": 11,
+        "total": 500,
+        "rate": 0.022,
+        "ci95": [
+          0.011032276361257523,
+          0.03902255084480872
+        ]
+      },
+      "mixed_subset_violations": 0,
+      "true_changes_crossing": 826,
+      "true_changes_total": 2000,
+      "diagnostic_passed": true,
+      "elapsed_s": 0.4204153999889968
+    },
+    {
+      "seeds": [
+        76111,
+        76112
+      ],
+      "bank_size": 2499,
+      "threshold": 44.54293910858444,
+      "max_absolute_null_difference": 8.199663170671556e-12,
+      "full_scan": {
+        "count": 27,
+        "total": 500,
+        "rate": 0.054,
+        "ci95": [
+          0.03588425972193366,
+          0.0775974684949371
+        ]
+      },
+      "locally_false_in_mixed": {
+        "count": 23,
+        "total": 500,
+        "rate": 0.046,
+        "ci95": [
+          0.02938017539240279,
+          0.06822542788123803
+        ]
+      },
+      "mixed_subset_violations": 0,
+      "true_changes_crossing": 867,
+      "true_changes_total": 2000,
+      "diagnostic_passed": true,
+      "elapsed_s": 0.4477820000029169
+    }
+  ],
+  "field_support": {
+    "source": "E03-scada-residuals/results/Kelmarsh_01.csv.gz",
+    "year": 2022,
+    "proxy_days": 134,
+    "full_proxy_days": 132,
+    "longest_proxy_run_days": 7,
+    "upper_bound_on_disjoint_proxy_720h": 0,
+    "minimum_for_rank_at_0_05": 19
+  }
+}

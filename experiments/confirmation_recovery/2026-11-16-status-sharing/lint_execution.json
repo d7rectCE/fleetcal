@@ -1,0 +1,35 @@
+[
+  {
+    "command": [
+      "uvx",
+      "--offline",
+      "ruff",
+      "format",
+      "--check",
+      "--no-cache",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\audit_checkpoints.py",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\scratch_writer.py",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\log_stress_writer.py",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\test_log_viewer.py"
+    ],
+    "exit_code": 0,
+    "stdout": "4 files already formatted\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "uvx",
+      "--offline",
+      "ruff",
+      "check",
+      "--no-cache",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\audit_checkpoints.py",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\scratch_writer.py",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\log_stress_writer.py",
+      "code\\experiments\\confirmation_recovery\\2026-11-16-status-sharing\\test_log_viewer.py"
+    ],
+    "exit_code": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  }
+]

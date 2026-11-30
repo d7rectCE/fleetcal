@@ -1,0 +1,2315 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "farms": {
+    "Kelmarsh": {
+      "members": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "budget": 0.008333333333333333,
+      "support": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_mae": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "journal": [
+        {
+          "unique_rows": 55295,
+          "mains_rows": 6033,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 6033,
+          "forced_valid_rows": 178,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 318,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 50106,
+          "mains_rows": 5548,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 5548,
+          "forced_valid_rows": 137,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 209,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 72315,
+          "mains_rows": 8247,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 8247,
+          "forced_valid_rows": 60,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 276,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 54550,
+          "mains_rows": 5841,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 5841,
+          "forced_valid_rows": 114,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 850,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 61068,
+          "mains_rows": 6616,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 6616,
+          "forced_valid_rows": 332,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 1306,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 77201,
+          "mains_rows": 9147,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 9147,
+          "forced_valid_rows": 104,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 890,
+          "hours_mains_and_forced": 0
+        }
+      ],
+      "metrics": {
+        "hourly": {
+          "thresholds": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "years": {
+            "2023": {
+              "days": 365,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 365,
+              "targets": [
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            },
+            "2024": {
+              "days": 366,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 366,
+              "targets": [
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 1,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 4,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 9,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            }
+          },
+          "pooled": {
+            "days": 731,
+            "global_days": 0,
+            "mixed_days": 0,
+            "global_count": 0,
+            "mixed_count": 0,
+            "park_observed": [
+              null,
+              null
+            ],
+            "park_intervals": {
+              "78801": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "78802": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "healthy_days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "healthy_mixed_days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_false": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_mixed_false": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unknown_mixed_status": 0,
+            "all_unclassified_days": 731
+          },
+          "targets": [
+            {
+              "events": 0,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 3,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 4,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 8,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 14,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 3,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            }
+          ],
+          "criteria": {
+            "attainable_ranks": false,
+            "enough_normal": false,
+            "within_risk": false,
+            "enough_targets": false,
+            "within_deadline": false,
+            "passes": false
+          }
+        },
+        "three_hours": {
+          "thresholds": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "years": {
+            "2023": {
+              "days": 365,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 365,
+              "targets": [
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            },
+            "2024": {
+              "days": 366,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 366,
+              "targets": [
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 1,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 4,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 9,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            }
+          },
+          "pooled": {
+            "days": 731,
+            "global_days": 0,
+            "mixed_days": 0,
+            "global_count": 0,
+            "mixed_count": 0,
+            "park_observed": [
+              null,
+              null
+            ],
+            "park_intervals": {
+              "78801": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "78802": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "healthy_days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "healthy_mixed_days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_false": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_mixed_false": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unknown_mixed_status": 0,
+            "all_unclassified_days": 731
+          },
+          "targets": [
+            {
+              "events": 0,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 3,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 4,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 8,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 14,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 3,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            }
+          ],
+          "criteria": {
+            "attainable_ranks": false,
+            "enough_normal": false,
+            "within_risk": false,
+            "enough_targets": false,
+            "within_deadline": false,
+            "passes": false
+          }
+        },
+        "closing": {
+          "thresholds": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "years": {
+            "2023": {
+              "days": 365,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 365,
+              "targets": [
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            },
+            "2024": {
+              "days": 366,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 366,
+              "targets": [
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 1,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 4,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 9,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            }
+          },
+          "pooled": {
+            "days": 731,
+            "global_days": 0,
+            "mixed_days": 0,
+            "global_count": 0,
+            "mixed_count": 0,
+            "park_observed": [
+              null,
+              null
+            ],
+            "park_intervals": {
+              "78801": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "78802": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "healthy_days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "healthy_mixed_days": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_false": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_mixed_false": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unknown_mixed_status": 0,
+            "all_unclassified_days": 731
+          },
+          "targets": [
+            {
+              "events": 0,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 3,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 4,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 8,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 14,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 3,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            }
+          ],
+          "criteria": {
+            "attainable_ranks": false,
+            "enough_normal": false,
+            "within_risk": false,
+            "enough_targets": false,
+            "within_deadline": false,
+            "passes": false
+          }
+        }
+      }
+    },
+    "Penmanshiel": {
+      "members": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "budget": 0.01,
+      "support": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "reference_mae": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "journal": [
+        {
+          "unique_rows": 65618,
+          "mains_rows": 7291,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 7291,
+          "forced_valid_rows": 356,
+          "forced_uncertain_duration": 1,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 1657,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 55032,
+          "mains_rows": 6381,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 6381,
+          "forced_valid_rows": 423,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 1078,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 66100,
+          "mains_rows": 7407,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 7407,
+          "forced_valid_rows": 184,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 608,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 66623,
+          "mains_rows": 7491,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 7491,
+          "forced_valid_rows": 143,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 443,
+          "hours_mains_and_forced": 0
+        },
+        {
+          "unique_rows": 56816,
+          "mains_rows": 6676,
+          "mains_valid_rows": 0,
+          "mains_missing_end": 6676,
+          "forced_valid_rows": 279,
+          "forced_uncertain_duration": 0,
+          "forced_missing_start": 0,
+          "hours_mains": 0,
+          "hours_forced": 929,
+          "hours_mains_and_forced": 0
+        }
+      ],
+      "metrics": {
+        "hourly": {
+          "thresholds": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "years": {
+            "2023": {
+              "days": 365,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 365,
+              "targets": [
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 4,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            },
+            "2024": {
+              "days": 366,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 366,
+              "targets": [
+                {
+                  "events": 6,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            }
+          },
+          "pooled": {
+            "days": 731,
+            "global_days": 0,
+            "mixed_days": 0,
+            "global_count": 0,
+            "mixed_count": 0,
+            "park_observed": [
+              null,
+              null
+            ],
+            "park_intervals": {
+              "78801": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "78802": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "healthy_days": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "healthy_mixed_days": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_false": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_mixed_false": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unknown_mixed_status": 0,
+            "all_unclassified_days": 731
+          },
+          "targets": [
+            {
+              "events": 9,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 10,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 2,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 4,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 7,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            }
+          ],
+          "criteria": {
+            "attainable_ranks": false,
+            "enough_normal": false,
+            "within_risk": false,
+            "enough_targets": false,
+            "within_deadline": false,
+            "passes": false
+          }
+        },
+        "three_hours": {
+          "thresholds": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "years": {
+            "2023": {
+              "days": 365,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 365,
+              "targets": [
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 4,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            },
+            "2024": {
+              "days": 366,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 366,
+              "targets": [
+                {
+                  "events": 6,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            }
+          },
+          "pooled": {
+            "days": 731,
+            "global_days": 0,
+            "mixed_days": 0,
+            "global_count": 0,
+            "mixed_count": 0,
+            "park_observed": [
+              null,
+              null
+            ],
+            "park_intervals": {
+              "78801": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "78802": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "healthy_days": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "healthy_mixed_days": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_false": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_mixed_false": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unknown_mixed_status": 0,
+            "all_unclassified_days": 731
+          },
+          "targets": [
+            {
+              "events": 9,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 10,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 2,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 4,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 7,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            }
+          ],
+          "criteria": {
+            "attainable_ranks": false,
+            "enough_normal": false,
+            "within_risk": false,
+            "enough_targets": false,
+            "within_deadline": false,
+            "passes": false
+          }
+        },
+        "closing": {
+          "thresholds": [
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "years": {
+            "2023": {
+              "days": 365,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 365,
+              "targets": [
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 4,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            },
+            "2024": {
+              "days": 366,
+              "global_days": 0,
+              "mixed_days": 0,
+              "global_count": 0,
+              "mixed_count": 0,
+              "park_observed": [
+                null,
+                null
+              ],
+              "park_intervals": {
+                "78801": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ],
+                "78802": [
+                  [
+                    null,
+                    null
+                  ],
+                  [
+                    null,
+                    null
+                  ]
+                ]
+              },
+              "healthy_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "healthy_mixed_days": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "local_mixed_false": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "unknown_mixed_status": 0,
+              "all_unclassified_days": 366,
+              "targets": [
+                {
+                  "events": 6,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 5,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 0,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 2,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                },
+                {
+                  "events": 3,
+                  "assessable": 0,
+                  "eligible": 0,
+                  "hit_12h": 0,
+                  "hit_24h": 0,
+                  "median_delay_h": null
+                }
+              ]
+            }
+          },
+          "pooled": {
+            "days": 731,
+            "global_days": 0,
+            "mixed_days": 0,
+            "global_count": 0,
+            "mixed_count": 0,
+            "park_observed": [
+              null,
+              null
+            ],
+            "park_intervals": {
+              "78801": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "78802": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "healthy_days": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "healthy_mixed_days": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_false": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "local_mixed_false": [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "unknown_mixed_status": 0,
+            "all_unclassified_days": 731
+          },
+          "targets": [
+            {
+              "events": 9,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 10,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 2,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 4,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            },
+            {
+              "events": 7,
+              "assessable": 0,
+              "eligible": 0,
+              "hit_12h": 0,
+              "hit_24h": 0,
+              "median_delay_h": null
+            }
+          ],
+          "criteria": {
+            "attainable_ranks": false,
+            "enough_normal": false,
+            "within_risk": false,
+            "enough_targets": false,
+            "within_deadline": false,
+            "passes": false
+          }
+        }
+      }
+    }
+  }
+}

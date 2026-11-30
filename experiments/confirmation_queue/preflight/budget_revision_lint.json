@@ -1,0 +1,35 @@
+[
+  {
+    "command": [
+      "uvx",
+      "--offline",
+      "ruff",
+      "format",
+      "--no-cache",
+      "--check",
+      "code/experiments/confirmation_queue/confirmation_runner.py",
+      "code/experiments/confirmation_queue/preflight.py",
+      "code/experiments/confirmation_queue/preflight/verify_budget_revision.py",
+      "code/tests/test_confirmation_queue.py"
+    ],
+    "exit_code": 0,
+    "stdout": "4 files already formatted\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "uvx",
+      "--offline",
+      "ruff",
+      "check",
+      "--no-cache",
+      "code/experiments/confirmation_queue/confirmation_runner.py",
+      "code/experiments/confirmation_queue/preflight.py",
+      "code/experiments/confirmation_queue/preflight/verify_budget_revision.py",
+      "code/tests/test_confirmation_queue.py"
+    ],
+    "exit_code": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  }
+]

@@ -1,0 +1,274 @@
+{
+  "rows": [
+    {
+      "base": "86744767f5c4bf7b",
+      "group": "I",
+      "seconds_per_repeat": 0.0008168333442881703,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 12.252500164322555
+    },
+    {
+      "base": "e35220f6a70b61be",
+      "group": "I",
+      "seconds_per_repeat": 0.0007811666582711041,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 11.717499874066561
+    },
+    {
+      "base": "f9a24f2cbc322ad3",
+      "group": "I",
+      "seconds_per_repeat": 0.0002136999974027276,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 3.205499961040914
+    },
+    {
+      "base": "02b7ff05f2975dd8",
+      "group": "I",
+      "seconds_per_repeat": 0.0007056999990406135,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 10.585499985609204
+    },
+    {
+      "base": "9114580ba2a12d8d",
+      "group": "I",
+      "seconds_per_repeat": 0.0009450999981102844,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 14.176499971654266
+    },
+    {
+      "base": "7d879bd6ab7922df",
+      "group": "I",
+      "seconds_per_repeat": 0.0011084333333807688,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 16.62650000071153
+    },
+    {
+      "base": "3f1b1c5761618ec5",
+      "group": "I",
+      "seconds_per_repeat": 0.0016469666734337807,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 24.70450010150671
+    },
+    {
+      "base": "2f28e102d5ad0a11",
+      "group": "I",
+      "seconds_per_repeat": 0.0005848333433580896,
+      "full_repeats": 15000,
+      "estimated_cpu_seconds": 8.772500150371343
+    },
+    {
+      "base": "5e2a722e582cd0ac",
+      "group": "J",
+      "seconds_per_repeat": 0.002551366672075043,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 19.390386707770325
+    },
+    {
+      "base": "7818e05889fc4c86",
+      "group": "J",
+      "seconds_per_repeat": 0.01235613333604609,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 93.90661335395029
+    },
+    {
+      "base": "e87fa226db955da5",
+      "group": "J",
+      "seconds_per_repeat": 0.0033811999989363053,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 25.69711999191592
+    },
+    {
+      "base": "257339a27aa72c62",
+      "group": "J",
+      "seconds_per_repeat": 0.010510366662250211,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 79.87878663310161
+    },
+    {
+      "base": "00096f41b8f6dc64",
+      "group": "J",
+      "seconds_per_repeat": 0.003404500001731018,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 25.874200013155736
+    },
+    {
+      "base": "cec57ede9f9356c6",
+      "group": "J",
+      "seconds_per_repeat": 0.010395933330679933,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 79.00909331316748
+    },
+    {
+      "base": "124ba5a1fdb52791",
+      "group": "J",
+      "seconds_per_repeat": 0.0031083999977757535,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 23.623839983095728
+    },
+    {
+      "base": "d900c9a34aee539f",
+      "group": "J",
+      "seconds_per_repeat": 0.01973303333700945,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 149.9710533612718
+    },
+    {
+      "base": "28d5073d4122af15",
+      "group": "J",
+      "seconds_per_repeat": 0.005231666669715196,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 39.76066668983549
+    },
+    {
+      "base": "b842623a7d93bbf6",
+      "group": "J",
+      "seconds_per_repeat": 0.015493966658444455,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 117.75414660417786
+    },
+    {
+      "base": "55508c78f6ce637e",
+      "group": "J",
+      "seconds_per_repeat": 0.005607333325315267,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 42.61573327239603
+    },
+    {
+      "base": "8e4da04a54a3f033",
+      "group": "J",
+      "seconds_per_repeat": 0.01783763333999862,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 135.5660133839895
+    },
+    {
+      "base": "9a9b727c8df8c35a",
+      "group": "J",
+      "seconds_per_repeat": 0.003639566673276325,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 27.660706716900073
+    },
+    {
+      "base": "b6e9cbe06d1926db",
+      "group": "J",
+      "seconds_per_repeat": 0.015541133335015426,
+      "full_repeats": 7600,
+      "estimated_cpu_seconds": 118.11261334611723
+    },
+    {
+      "base": "d8e77e7286619d40",
+      "group": "K",
+      "seconds_per_repeat": 0.0349671333290947,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 195.81594664293033
+    },
+    {
+      "base": "9bcd06795b05ba17",
+      "group": "K",
+      "seconds_per_repeat": 0.017610566671161603,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 98.61917335850498
+    },
+    {
+      "base": "8734d80d40798f99",
+      "group": "K",
+      "seconds_per_repeat": 0.022940800001379102,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 128.46848000772297
+    },
+    {
+      "base": "c55fd493bcd26662",
+      "group": "K",
+      "seconds_per_repeat": 0.009660133335273713,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 54.09674667753279
+    },
+    {
+      "base": "f98193bacafe2bb5",
+      "group": "K",
+      "seconds_per_repeat": 0.15530736666793624,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 869.7212533404429
+    },
+    {
+      "base": "95b8284725cf1201",
+      "group": "K",
+      "seconds_per_repeat": 0.2692585333328073,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 1507.8477866637209
+    },
+    {
+      "base": "1c13cb964572ee40",
+      "group": "K",
+      "seconds_per_repeat": 0.06294389998462672,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 352.4858399139097
+    },
+    {
+      "base": "5d8d1a9efe536431",
+      "group": "K",
+      "seconds_per_repeat": 0.06546986665731917,
+      "full_repeats": 5600,
+      "estimated_cpu_seconds": 366.6312532809874
+    },
+    {
+      "base": "7177cf4e1331624d",
+      "group": "L",
+      "seconds_per_repeat": 0.49540136667201295,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 1188.963280012831
+    },
+    {
+      "base": "b58b1aef6d0aa08f",
+      "group": "L",
+      "seconds_per_repeat": 1.0245810333290137,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 2458.994479989633
+    },
+    {
+      "base": "55671e5894780c5e",
+      "group": "L",
+      "seconds_per_repeat": 0.7536461666653244,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 1808.7507999967784
+    },
+    {
+      "base": "3a907b4307d70a48",
+      "group": "L",
+      "seconds_per_repeat": 0.599899266671855,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 1439.758240012452
+    },
+    {
+      "base": "390de7a34f2a5039",
+      "group": "L",
+      "seconds_per_repeat": 0.634238166656966,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 1522.1715999767184
+    },
+    {
+      "base": "501b26e0b369c897",
+      "group": "L",
+      "seconds_per_repeat": 0.6075832666829228,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 1458.1998400390148
+    },
+    {
+      "base": "292889a9b6964ff3",
+      "group": "L",
+      "seconds_per_repeat": 0.5563312000012957,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 1335.1948800031096
+    },
+    {
+      "base": "c713d427cfd6ba86",
+      "group": "L",
+      "seconds_per_repeat": 0.6420277999908043,
+      "full_repeats": 2400,
+      "estimated_cpu_seconds": 1540.8667199779302
+    }
+  ],
+  "workers": 4,
+  "estimated_worker_hours": 4.835402303742874,
+  "estimated_wall_hours_four_workers": 1.2088505759357184,
+  "caveat": "Short warmed timing pilot under competing E-H load; ignores worker startup, disk, and parameter-fit variability. Not a deadline."
+}

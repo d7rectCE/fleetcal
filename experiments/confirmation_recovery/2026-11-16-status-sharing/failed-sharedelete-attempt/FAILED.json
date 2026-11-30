@@ -1,0 +1,25 @@
+{
+  "outcome": "FAILED",
+  "negative_control": {
+    "share": "Read only",
+    "os_replace": "WinError 5",
+    "expected_failure": true
+  },
+  "positive_control": {
+    "share": "ReadWrite|Delete",
+    "separate_python_os_replace": "WinError 5",
+    "required_success": false
+  },
+  "test_exit_code": 1,
+  "script_hashes": {
+    "watch.ps1": "c9ce0c7034494fe15bee00a82467249b0217ee579e37a8e11fb84d046f9d6ae8",
+    "shared_read.ps1": "5b3e78650d94b30ed717b0097117c88fe61f1148d1dafcd6e857bf07a132d7fc",
+    "test_sharing.ps1": "ba9447d11919eba17f573236c22ee03e135ececdc19aff861a9a97137d83490f",
+    "scratch_writer.py": "10419c57da88309d5cc80fbddf93492e11da4b835662f34f4e7a4a35469ab966"
+  },
+  "native_probes": [
+    "../native_probe.json",
+    "../native_api_probe.json"
+  ],
+  "decision": "Coordinator selected append-only log viewer after failed held-status control; this failure must not be described as PASS."
+}

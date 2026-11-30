@@ -1,0 +1,14 @@
+{
+  "checked_local": "2026-11-16T19:20:23.685165+05:00",
+  "planned": 2400,
+  "present": 458,
+  "valid": 458,
+  "present_repeats": 4580,
+  "expected_pending_not_corruption": 1942,
+  "errors": [],
+  "validator": "frozen confirmation_runner.valid_result",
+  "simulation_calls": 0,
+  "manifest_digest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "pinned_sources": 18,
+  "NOT_RESUMED": true
+}

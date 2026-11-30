@@ -1,0 +1,1734 @@
+[
+  {
+    "seed": 77001,
+    "roles": 40,
+    "policies": [
+      {
+        "horizon": 60,
+        "stride": 1,
+        "collections": [
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 24,
+                    "hits": 10,
+                    "physical_hits": 11,
+                    "median_s": 21.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 1.2490558333333304,
+                    "median_mae_changed": 1.9127591666666737
+                  },
+                  {
+                    "eligible": 28,
+                    "hits": 14,
+                    "physical_hits": 14,
+                    "median_s": 20.0,
+                    "endpoint_hits": 28,
+                    "paired": 14,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.08200333333333334,
+                    "median_mae_changed": 0.34182
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 10,
+                    "hits": 10,
+                    "physical_hits": 11,
+                    "median_s": 21.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 1.2490558333333304,
+                    "median_mae_changed": 1.5452600000000052
+                  },
+                  {
+                    "eligible": 10,
+                    "hits": 10,
+                    "physical_hits": 12,
+                    "median_s": 20.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.08200333333333334,
+                    "median_mae_changed": 0.23660250000000005
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 22,
+                    "hits": 9,
+                    "physical_hits": 11,
+                    "median_s": 21.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 1.2415891666666652,
+                    "median_mae_changed": 1.8685483333333375
+                  },
+                  {
+                    "eligible": 29,
+                    "hits": 13,
+                    "physical_hits": 14,
+                    "median_s": 20.0,
+                    "endpoint_hits": 29,
+                    "paired": 13,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.07332583333333337,
+                    "median_mae_changed": 0.3481699999999999
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 11,
+                    "median_s": 21.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 1.2415891666666652,
+                    "median_mae_changed": 1.525527500000008
+                  },
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.07332583333333337,
+                    "median_mae_changed": 0.2462441666666667
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "horizon": 60,
+        "stride": 10,
+        "collections": [
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 24,
+                    "hits": 10,
+                    "physical_hits": 11,
+                    "median_s": 30.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 1.2490558333333304,
+                    "median_mae_changed": 1.9127591666666737
+                  },
+                  {
+                    "eligible": 28,
+                    "hits": 22,
+                    "physical_hits": 23,
+                    "median_s": 20.0,
+                    "endpoint_hits": 28,
+                    "paired": 22,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.08200333333333334,
+                    "median_mae_changed": 0.34182
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 10,
+                    "hits": 10,
+                    "physical_hits": 11,
+                    "median_s": 30.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 1.2490558333333304,
+                    "median_mae_changed": 1.5452600000000052
+                  },
+                  {
+                    "eligible": 10,
+                    "hits": 10,
+                    "physical_hits": 14,
+                    "median_s": 20.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.08200333333333334,
+                    "median_mae_changed": 0.23660250000000005
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "healthy_by_model": [
+              1,
+              2
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 22,
+                    "hits": 9,
+                    "physical_hits": 11,
+                    "median_s": 30.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 1.2415891666666652,
+                    "median_mae_changed": 1.8685483333333375
+                  },
+                  {
+                    "eligible": 29,
+                    "hits": 23,
+                    "physical_hits": 24,
+                    "median_s": 20.0,
+                    "endpoint_hits": 29,
+                    "paired": 23,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.07332583333333337,
+                    "median_mae_changed": 0.3481699999999999
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 11,
+                    "median_s": 30.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 1.2415891666666652,
+                    "median_mae_changed": 1.525527500000008
+                  },
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 14,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.07332583333333337,
+                    "median_mae_changed": 0.2462441666666667
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "horizon": 30,
+        "stride": 10,
+        "collections": [
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 24,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 1.2490558333333304,
+                    "median_mae_changed": 1.9127591666666737
+                  },
+                  {
+                    "eligible": 28,
+                    "hits": 17,
+                    "physical_hits": 18,
+                    "median_s": 20.0,
+                    "endpoint_hits": 26,
+                    "paired": 17,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.08200333333333334,
+                    "median_mae_changed": 0.34182
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 10,
+                    "hits": 10,
+                    "physical_hits": 11,
+                    "median_s": 20.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 1.2490558333333304,
+                    "median_mae_changed": 1.5452600000000052
+                  },
+                  {
+                    "eligible": 10,
+                    "hits": 10,
+                    "physical_hits": 13,
+                    "median_s": 20.0,
+                    "endpoint_hits": 10,
+                    "paired": 10,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.08200333333333334,
+                    "median_mae_changed": 0.23660250000000005
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "healthy_by_model": [
+              2,
+              2
+            ],
+            "end_by_model": [
+              2,
+              2
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 22,
+                    "hits": 9,
+                    "physical_hits": 12,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 1.2415891666666652,
+                    "median_mae_changed": 1.8685483333333375
+                  },
+                  {
+                    "eligible": 29,
+                    "hits": 17,
+                    "physical_hits": 18,
+                    "median_s": 20.0,
+                    "endpoint_hits": 27,
+                    "paired": 17,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.07332583333333337,
+                    "median_mae_changed": 0.3481699999999999
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 11,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 1.2415891666666652,
+                    "median_mae_changed": 1.525527500000008
+                  },
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 14,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.07332583333333337,
+                    "median_mae_changed": 0.2462441666666667
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "capped": [
+      [
+        {
+          "level": 2,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 1,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                10
+              ],
+              "eligible": [
+                28
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                10,
+                0
+              ],
+              "eligible": [
+                28,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 1,
+              "hits": [
+                10
+              ],
+              "eligible": [
+                24
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                10,
+                0
+              ],
+              "eligible": [
+                24,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                9,
+                10
+              ],
+              "eligible": [
+                24,
+                28
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                10,
+                10,
+                0
+              ],
+              "eligible": [
+                24,
+                28,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 1,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                10
+              ],
+              "eligible": [
+                10
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                10,
+                0
+              ],
+              "eligible": [
+                10,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 1,
+              "hits": [
+                10
+              ],
+              "eligible": [
+                10
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                10,
+                0
+              ],
+              "eligible": [
+                10,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                9,
+                10
+              ],
+              "eligible": [
+                10,
+                10
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                9,
+                10,
+                0
+              ],
+              "eligible": [
+                10,
+                10,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "level": 2,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 3,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 2,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 2,
+              "hits": [
+                9
+              ],
+              "eligible": [
+                29
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 1,
+              "hits": [
+                9,
+                0
+              ],
+              "eligible": [
+                29,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 2,
+              "hits": [
+                9
+              ],
+              "eligible": [
+                22
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 1,
+              "hits": [
+                9,
+                0
+              ],
+              "eligible": [
+                22,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                8,
+                9
+              ],
+              "eligible": [
+                22,
+                29
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                9,
+                9,
+                0
+              ],
+              "eligible": [
+                22,
+                29,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 3,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 2,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 2,
+              "hits": [
+                9
+              ],
+              "eligible": [
+                9
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 1,
+              "hits": [
+                9,
+                0
+              ],
+              "eligible": [
+                9,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 2,
+              "hits": [
+                9
+              ],
+              "eligible": [
+                9
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 1,
+              "hits": [
+                9,
+                0
+              ],
+              "eligible": [
+                9,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                9,
+                9
+              ],
+              "eligible": [
+                9,
+                9
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                8,
+                9,
+                0
+              ],
+              "eligible": [
+                9,
+                9,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    ]
+  },
+  {
+    "seed": 77002,
+    "roles": 40,
+    "policies": [
+      {
+        "horizon": 60,
+        "stride": 1,
+        "collections": [
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 13,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 21.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 2.0357325000000026,
+                    "median_mae_changed": 2.844563333333334
+                  },
+                  {
+                    "eligible": 32,
+                    "hits": 9,
+                    "physical_hits": 9,
+                    "median_s": 20.0,
+                    "endpoint_hits": 32,
+                    "paired": 9,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.09662833333333337,
+                    "median_mae_changed": 0.34395083333333343
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 21.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 2.0357325000000026,
+                    "median_mae_changed": 2.4760408333333324
+                  },
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 9,
+                    "median_s": 21.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 0.09662833333333337,
+                    "median_mae_changed": 0.25779833333333335
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 12,
+                    "hits": 8,
+                    "physical_hits": 10,
+                    "median_s": 21.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 2.034760833333336,
+                    "median_mae_changed": 2.803785
+                  },
+                  {
+                    "eligible": 32,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 20.0,
+                    "endpoint_hits": 32,
+                    "paired": 9,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.08909083333333342,
+                    "median_mae_changed": 0.35250750000000014
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 8,
+                    "hits": 8,
+                    "physical_hits": 10,
+                    "median_s": 21.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 2.034760833333336,
+                    "median_mae_changed": 2.445075
+                  },
+                  {
+                    "eligible": 8,
+                    "hits": 8,
+                    "physical_hits": 8,
+                    "median_s": 21.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 39.0,
+                    "median_mae_normal": 0.08909083333333342,
+                    "median_mae_changed": 0.2520241666666668
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "horizon": 60,
+        "stride": 10,
+        "collections": [
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 13,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 30.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 2.0357325000000026,
+                    "median_mae_changed": 2.844563333333334
+                  },
+                  {
+                    "eligible": 32,
+                    "hits": 16,
+                    "physical_hits": 16,
+                    "median_s": 20.0,
+                    "endpoint_hits": 32,
+                    "paired": 16,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.09662833333333337,
+                    "median_mae_changed": 0.34395083333333343
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 30.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 2.0357325000000026,
+                    "median_mae_changed": 2.4760408333333324
+                  },
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 11,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.09662833333333337,
+                    "median_mae_changed": 0.25779833333333335
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 12,
+                    "hits": 8,
+                    "physical_hits": 10,
+                    "median_s": 30.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 2.034760833333336,
+                    "median_mae_changed": 2.803785
+                  },
+                  {
+                    "eligible": 32,
+                    "hits": 15,
+                    "physical_hits": 16,
+                    "median_s": 20.0,
+                    "endpoint_hits": 32,
+                    "paired": 15,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.08909083333333342,
+                    "median_mae_changed": 0.35250750000000014
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 8,
+                    "hits": 8,
+                    "physical_hits": 10,
+                    "median_s": 30.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 30.0,
+                    "median_mae_normal": 2.034760833333336,
+                    "median_mae_changed": 2.445075
+                  },
+                  {
+                    "eligible": 8,
+                    "hits": 8,
+                    "physical_hits": 11,
+                    "median_s": 20.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 40.0,
+                    "median_mae_normal": 0.08909083333333342,
+                    "median_mae_changed": 0.2520241666666668
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "horizon": 30,
+        "stride": 10,
+        "collections": [
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 13,
+                    "hits": 8,
+                    "physical_hits": 11,
+                    "median_s": 30.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 0.0,
+                    "median_mae_normal": 2.0357325000000026,
+                    "median_mae_changed": 2.844563333333334
+                  },
+                  {
+                    "eligible": 32,
+                    "hits": 15,
+                    "physical_hits": 15,
+                    "median_s": 20.0,
+                    "endpoint_hits": 23,
+                    "paired": 15,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.09662833333333337,
+                    "median_mae_changed": 0.34395083333333343
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 10,
+                    "median_s": 30.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 0.0,
+                    "median_mae_normal": 2.0357325000000026,
+                    "median_mae_changed": 2.4760408333333324
+                  },
+                  {
+                    "eligible": 9,
+                    "hits": 9,
+                    "physical_hits": 11,
+                    "median_s": 20.0,
+                    "endpoint_hits": 9,
+                    "paired": 9,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.09662833333333337,
+                    "median_mae_changed": 0.25779833333333335
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "healthy_by_model": [
+              1,
+              1
+            ],
+            "end_by_model": [
+              1,
+              1
+            ],
+            "cases": [
+              {
+                "level": 2,
+                "models": [
+                  {
+                    "eligible": 12,
+                    "hits": 8,
+                    "physical_hits": 11,
+                    "median_s": 30.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 0.0,
+                    "median_mae_normal": 2.034760833333336,
+                    "median_mae_changed": 2.803785
+                  },
+                  {
+                    "eligible": 32,
+                    "hits": 14,
+                    "physical_hits": 15,
+                    "median_s": 20.0,
+                    "endpoint_hits": 23,
+                    "paired": 14,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.08909083333333342,
+                    "median_mae_changed": 0.35250750000000014
+                  }
+                ]
+              },
+              {
+                "level": 1,
+                "models": [
+                  {
+                    "eligible": 8,
+                    "hits": 8,
+                    "physical_hits": 10,
+                    "median_s": 30.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 0.0,
+                    "median_mae_normal": 2.034760833333336,
+                    "median_mae_changed": 2.445075
+                  },
+                  {
+                    "eligible": 8,
+                    "hits": 8,
+                    "physical_hits": 9,
+                    "median_s": 20.0,
+                    "endpoint_hits": 8,
+                    "paired": 8,
+                    "median_saved": 10.0,
+                    "median_mae_normal": 0.08909083333333342,
+                    "median_mae_changed": 0.2520241666666668
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "capped": [
+      [
+        {
+          "level": 2,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 1,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                32
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                32,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                13
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                13,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                13,
+                32
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0,
+                0
+              ],
+              "eligible": [
+                13,
+                32,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 1,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                9
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                9,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                9
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                9,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                9,
+                9
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0,
+                0
+              ],
+              "eligible": [
+                9,
+                9,
+                0
+              ]
+            }
+          ]
+        }
+      ],
+      [
+        {
+          "level": 2,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 1,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                32
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                32,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                12
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                12,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                12,
+                32
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0,
+                0
+              ],
+              "eligible": [
+                12,
+                32,
+                0
+              ]
+            }
+          ]
+        },
+        {
+          "level": 1,
+          "scenarios": [
+            {
+              "changed": [],
+              "false": 1,
+              "hits": [],
+              "eligible": []
+            },
+            {
+              "changed": [
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                0
+              ]
+            },
+            {
+              "changed": [
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                8
+              ]
+            },
+            {
+              "changed": [
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                8,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1"
+              ],
+              "false": 1,
+              "hits": [
+                0
+              ],
+              "eligible": [
+                8
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                8,
+                0
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1"
+              ],
+              "false": 1,
+              "hits": [
+                0,
+                0
+              ],
+              "eligible": [
+                8,
+                8
+              ]
+            },
+            {
+              "changed": [
+                "PS1",
+                "FS1",
+                "TS1"
+              ],
+              "false": 0,
+              "hits": [
+                0,
+                0,
+                0
+              ],
+              "eligible": [
+                8,
+                8,
+                0
+              ]
+            }
+          ]
+        }
+      ]
+    ]
+  }
+]

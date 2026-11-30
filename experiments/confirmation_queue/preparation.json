@@ -1,0 +1,13 @@
+{
+  "state": "prepared_not_launched",
+  "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "source_snapshot_sha256": "8f7f63bf198a8945f8b3195c5a624250e1d1fd5854af0538032dd738d29cc2bd",
+  "seed_guards": {
+    "tasks": 2400,
+    "seed_configurations": 12,
+    "repeats": 24000,
+    "unique_bootstrap_seeds": 24000
+  },
+  "independent_prelaunch_review": "pending",
+  "full_run_started": false
+}

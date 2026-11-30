@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\\u0410\u0440\u0442\u0451\u043c\\Desktop\\WorkSpace\\University\\\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u0442\u0443\u0440\u0430\\1 \u0441\u0435\u043c\u0435\u0441\u0442\u0440\\\u0418\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435 \u043f\u0440\u043e\u0435\u043a\u0442\\code\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\\u0410\u0440\u0442\u0451\u043c\\Desktop\\WorkSpace\\University\\\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u0442\u0443\u0440\u0430\\1 \u0441\u0435\u043c\u0435\u0441\u0442\u0440\\\u0418\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435 \u043f\u0440\u043e\u0435\u043a\u0442\\code\\experiments\\confirmation_queue\\preflight.py",
+    "--pilot-child"
+  ],
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds_including_startup": 7.500192800012883,
+  "limit_seconds": 1180,
+  "threads": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMBA_NUM_THREADS": "1"
+  }
+}

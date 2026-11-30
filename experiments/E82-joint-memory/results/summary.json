@@ -1,0 +1,7623 @@
+{
+  "known": [
+    {
+      "seed": 78201,
+      "models": 2,
+      "cutoffs": [
+        [
+          2.843042495594766,
+          2.868182470264665
+        ],
+        [
+          3.4500890806225413,
+          3.4628020633444763
+        ],
+        [
+          2.861788470841087,
+          2.88444087432287
+        ],
+        [
+          2.9964819360512283,
+          3.0825450066755473
+        ]
+      ],
+      "cases": {
+        "clean": {
+          "cumulative": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              382,
+              366
+            ],
+            "upper": [
+              0.017580822221173346,
+              0.0168812862594223
+            ],
+            "park_ev": 0.031166666666666665,
+            "park_upper": 0.034462108480595645,
+            "changed": []
+          },
+          "short": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              418,
+              426
+            ],
+            "upper": [
+              0.019152226798403373,
+              0.01950098240471141
+            ],
+            "park_ev": 0.035166666666666666,
+            "park_upper": 0.03865320920311478,
+            "changed": []
+          },
+          "long": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              379,
+              364
+            ],
+            "upper": [
+              0.017449715041292158,
+              0.016793791714563244
+            ],
+            "park_ev": 0.030958333333333334,
+            "park_upper": 0.0342435067558554,
+            "changed": []
+          },
+          "joint": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              380,
+              372
+            ],
+            "upper": [
+              0.017493420244787568,
+              0.01714369890155318
+            ],
+            "park_ev": 0.03133333333333333,
+            "park_upper": 0.03463711914634075,
+            "changed": []
+          }
+        },
+        "short_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 16,
+                "lower": 0.0022880213922723764,
+                "preempted": 61,
+                "delay_median": 7.0
+              },
+              {
+                "model": 1,
+                "hit": 12,
+                "lower": 0.001551074853856556,
+                "preempted": 47,
+                "delay_median": 7.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 2193,
+                "lower": 0.532671897966879,
+                "preempted": 32,
+                "delay_median": 9.0
+              },
+              {
+                "model": 1,
+                "hit": 2185,
+                "lower": 0.5306674805209526,
+                "preempted": 24,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 19,
+                "lower": 0.0028621598060587657,
+                "preempted": 60,
+                "delay_median": 8.0
+              },
+              {
+                "model": 1,
+                "hit": 17,
+                "lower": 0.002477671491900137,
+                "preempted": 46,
+                "delay_median": 8.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 804,
+                "lower": 0.18867778848259292,
+                "preempted": 47,
+                "delay_median": 9.0
+              },
+              {
+                "model": 1,
+                "hit": 375,
+                "lower": 0.08489126849817191,
+                "preempted": 42,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              32
+            ],
+            "upper": [
+              0.02143210541835591
+            ],
+            "park_ev": 0.016,
+            "park_upper": 0.02143210541835591,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 14,
+                "lower": 0.004236780498405857,
+                "preempted": 31,
+                "delay_median": 8.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              40
+            ],
+            "upper": [
+              0.025955913408187734
+            ],
+            "park_ev": 0.02,
+            "park_upper": 0.025955913408187734,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 1089,
+                "lower": 0.5258933272170132,
+                "preempted": 15,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              32
+            ],
+            "upper": [
+              0.02143210541835591
+            ],
+            "park_ev": 0.016,
+            "park_upper": 0.02143210541835591,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 14,
+                "lower": 0.004236780498405857,
+                "preempted": 31,
+                "delay_median": 8.5
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              34
+            ],
+            "upper": [
+              0.022568926635159147
+            ],
+            "park_ev": 0.017,
+            "park_upper": 0.022568926635159147,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 412,
+                "lower": 0.19120074808489979,
+                "preempted": 24,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              31
+            ],
+            "upper": [
+              0.020862032822529773
+            ],
+            "park_ev": 0.0155,
+            "park_upper": 0.020862032822529773,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 9,
+                "lower": 0.002349556759577519,
+                "preempted": 33,
+                "delay_median": 7.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              39
+            ],
+            "upper": [
+              0.02539364165018301
+            ],
+            "park_ev": 0.0195,
+            "park_upper": 0.02539364165018301,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 1086,
+                "lower": 0.5243901156779046,
+                "preempted": 18,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              32
+            ],
+            "upper": [
+              0.02143210541835591
+            ],
+            "park_ev": 0.016,
+            "park_upper": 0.02143210541835591,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 10,
+                "lower": 0.0027151317438211405,
+                "preempted": 31,
+                "delay_median": 8.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              39
+            ],
+            "upper": [
+              0.02539364165018301
+            ],
+            "park_ev": 0.0195,
+            "park_upper": 0.02539364165018301,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 186,
+                "lower": 0.08251505485122367,
+                "preempted": 29,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "long_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 7,
+                "lower": 0.000703871137584504,
+                "preempted": 73,
+                "delay_median": 13.0
+              },
+              {
+                "model": 1,
+                "hit": 8,
+                "lower": 0.0008638411024434883,
+                "preempted": 64,
+                "delay_median": 13.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 356,
+                "lower": 0.08035346829875865,
+                "preempted": 30,
+                "delay_median": 14.0
+              },
+              {
+                "model": 1,
+                "hit": 358,
+                "lower": 0.08083078403613388,
+                "preempted": 27,
+                "delay_median": 14.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 42,
+                "lower": 0.007577663300982256,
+                "preempted": 70,
+                "delay_median": 21.0
+              },
+              {
+                "model": 1,
+                "hit": 49,
+                "lower": 0.009075983203284121,
+                "preempted": 60,
+                "delay_median": 21.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 140,
+                "lower": 0.029521627619041316,
+                "preempted": 52,
+                "delay_median": 15.0
+              },
+              {
+                "model": 1,
+                "hit": 81,
+                "lower": 0.016113138690451098,
+                "preempted": 51,
+                "delay_median": 15.0
+              }
+            ]
+          }
+        },
+        "long_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              32
+            ],
+            "upper": [
+              0.02143210541835591
+            ],
+            "park_ev": 0.016,
+            "park_upper": 0.02143210541835591,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 2,
+                "lower": 0.00017770940067437577,
+                "preempted": 36,
+                "delay_median": 13.5
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              37
+            ],
+            "upper": [
+              0.02426653037719772
+            ],
+            "park_ev": 0.0185,
+            "park_upper": 0.02426653037719772,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 179,
+                "lower": 0.07920158535613384,
+                "preempted": 18,
+                "delay_median": 16.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              33
+            ],
+            "upper": [
+              0.022001053755339266
+            ],
+            "park_ev": 0.0165,
+            "park_upper": 0.022001053755339266,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 28,
+                "lower": 0.009968066356942962,
+                "preempted": 35,
+                "delay_median": 22.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              33
+            ],
+            "upper": [
+              0.022001053755339266
+            ],
+            "park_ev": 0.0165,
+            "park_upper": 0.022001053755339266,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 69,
+                "lower": 0.028049577656546046,
+                "preempted": 23,
+                "delay_median": 17.0
+              }
+            ]
+          }
+        },
+        "long_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              31
+            ],
+            "upper": [
+              0.020862032822529773
+            ],
+            "park_ev": 0.0155,
+            "park_upper": 0.020862032822529773,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 7,
+                "lower": 0.001643774218941084,
+                "preempted": 28,
+                "delay_median": 5.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              35
+            ],
+            "upper": [
+              0.023135769382354676
+            ],
+            "park_ev": 0.0175,
+            "park_upper": 0.023135769382354676,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 170,
+                "lower": 0.07494857328525274,
+                "preempted": 15,
+                "delay_median": 13.5
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              32
+            ],
+            "upper": [
+              0.02143210541835591
+            ],
+            "park_ev": 0.016,
+            "park_upper": 0.02143210541835591,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 28,
+                "lower": 0.009968066356942962,
+                "preempted": 27,
+                "delay_median": 23.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              33
+            ],
+            "upper": [
+              0.022001053755339266
+            ],
+            "park_ev": 0.0165,
+            "park_upper": 0.022001053755339266,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 29,
+                "lower": 0.010391895438423763,
+                "preempted": 20,
+                "delay_median": 15.0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "seed": 78201,
+      "models": 4,
+      "cutoffs": [
+        [
+          3.1328651840604187,
+          3.0914704978917174,
+          3.1655850374533356,
+          3.0946327671990623
+        ],
+        [
+          3.7632714056833017,
+          3.7549533038406167,
+          3.7328694312220905,
+          3.8262741150995487
+        ],
+        [
+          3.154663763512426,
+          3.0932102170299363,
+          3.1711508302755225,
+          3.1212180255842292
+        ],
+        [
+          3.25612457731312,
+          3.253120914056384,
+          3.27353356644352,
+          3.38948341422677
+        ]
+      ],
+      "cases": {
+        "clean": {
+          "cumulative": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              216,
+              246,
+              202,
+              216
+            ],
+            "upper": [
+              0.010465204830916584,
+              0.011805712087979684,
+              0.009837426533600492,
+              0.010465204830916584
+            ],
+            "park_ev": 0.03666666666666667,
+            "park_upper": 0.042573548283413344,
+            "changed": []
+          },
+          "short": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              254,
+              248,
+              238,
+              226
+            ],
+            "upper": [
+              0.012162206860736916,
+              0.011894871737876787,
+              0.01144882597151584,
+              0.010912719634451439
+            ],
+            "park_ev": 0.04025,
+            "park_upper": 0.04641862420458098,
+            "changed": []
+          },
+          "long": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              216,
+              251,
+              203,
+              213
+            ],
+            "upper": [
+              0.010465204830916584,
+              0.012028566001309384,
+              0.009882319160627952,
+              0.010330808132148537
+            ],
+            "park_ev": 0.03679166666666667,
+            "park_upper": 0.04270689812500246,
+            "changed": []
+          },
+          "joint": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              256,
+              256,
+              227,
+              210
+            ],
+            "upper": [
+              0.012251271558632771,
+              0.012251271558632771,
+              0.010957432230041617,
+              0.010196343343629346
+            ],
+            "park_ev": 0.03954166666666667,
+            "park_upper": 0.045656318690936504,
+            "changed": []
+          }
+        },
+        "short_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 6,
+                "lower": 0.0004692431366408888,
+                "preempted": 35,
+                "delay_median": 6.5
+              },
+              {
+                "model": 1,
+                "hit": 3,
+                "lower": 0.00011854731306092626,
+                "preempted": 40,
+                "delay_median": 3.0
+              },
+              {
+                "model": 2,
+                "hit": 1,
+                "lower": 3.1446906071651562e-06,
+                "preempted": 33,
+                "delay_median": 9.0
+              },
+              {
+                "model": 3,
+                "hit": 5,
+                "lower": 0.0003385136064337663,
+                "preempted": 34,
+                "delay_median": 7.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 1039,
+                "lower": 0.24431334102316543,
+                "preempted": 15,
+                "delay_median": 9.0
+              },
+              {
+                "model": 1,
+                "hit": 1100,
+                "lower": 0.25926523042571686,
+                "preempted": 17,
+                "delay_median": 9.0
+              },
+              {
+                "model": 2,
+                "hit": 1126,
+                "lower": 0.26564527151391193,
+                "preempted": 20,
+                "delay_median": 9.0
+              },
+              {
+                "model": 3,
+                "hit": 833,
+                "lower": 0.19401020123603566,
+                "preempted": 9,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 7,
+                "lower": 0.0006094237191664215,
+                "preempted": 35,
+                "delay_median": 8.0
+              },
+              {
+                "model": 1,
+                "hit": 4,
+                "lower": 0.00022009179594271276,
+                "preempted": 40,
+                "delay_median": 5.5
+              },
+              {
+                "model": 2,
+                "hit": 1,
+                "lower": 3.1446906071651562e-06,
+                "preempted": 33,
+                "delay_median": 9.0
+              },
+              {
+                "model": 3,
+                "hit": 4,
+                "lower": 0.00022009179594271276,
+                "preempted": 33,
+                "delay_median": 6.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 193,
+                "lower": 0.040951782983642285,
+                "preempted": 30,
+                "delay_median": 10.0
+              },
+              {
+                "model": 1,
+                "hit": 379,
+                "lower": 0.08462493426259105,
+                "preempted": 27,
+                "delay_median": 10.0
+              },
+              {
+                "model": 2,
+                "hit": 271,
+                "lower": 0.05912204234731973,
+                "preempted": 23,
+                "delay_median": 9.0
+              },
+              {
+                "model": 3,
+                "hit": 177,
+                "lower": 0.037261754805882494,
+                "preempted": 24,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              22,
+              13,
+              13
+            ],
+            "upper": [
+              0.0171208206268323,
+              0.011517649333899703,
+              0.011517649333899703
+            ],
+            "park_ev": 0.024,
+            "park_upper": 0.040156119294631705,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 12,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              20,
+              18,
+              18
+            ],
+            "upper": [
+              0.015898650465105007,
+              0.014665081651696268,
+              0.014665081651696268
+            ],
+            "park_ev": 0.028,
+            "park_upper": 0.04522881376849754,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 530,
+                "lower": 0.24878015894285474,
+                "preempted": 6,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              22,
+              13,
+              13
+            ],
+            "upper": [
+              0.0171208206268323,
+              0.011517649333899703,
+              0.011517649333899703
+            ],
+            "park_ev": 0.024,
+            "park_upper": 0.040156119294631705,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 12,
+                "delay_median": null
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              26,
+              18,
+              17
+            ],
+            "upper": [
+              0.019536499928437142,
+              0.014665081651696268,
+              0.01404346293438741
+            ],
+            "park_ev": 0.0305,
+            "park_upper": 0.04824504451452082,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 93,
+                "lower": 0.0390037892616812,
+                "preempted": 12,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              16,
+              16,
+              13
+            ],
+            "upper": [
+              0.01341825972269585,
+              0.01341825972269585,
+              0.011517649333899703
+            ],
+            "park_ev": 0.0225,
+            "park_upper": 0.0383541687792914,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 26,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              20,
+              27,
+              16
+            ],
+            "upper": [
+              0.015898650465105007,
+              0.020135240156108382,
+              0.01341825972269585
+            ],
+            "park_ev": 0.0315,
+            "park_upper": 0.049452150343909235,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 567,
+                "lower": 0.2669158892815292,
+                "preempted": 5,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              14,
+              16,
+              11
+            ],
+            "upper": [
+              0.012155759116356371,
+              0.01341825972269585,
+              0.01022509154231958
+            ],
+            "park_ev": 0.0205,
+            "park_upper": 0.035799110381371804,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 1,
+                "lower": 2.5646318321330623e-05,
+                "preempted": 26,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              19,
+              23,
+              13
+            ],
+            "upper": [
+              0.015283395813043325,
+              0.01772809838601678,
+              0.011517649333899703
+            ],
+            "park_ev": 0.0275,
+            "park_upper": 0.04452914353295981,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 197,
+                "lower": 0.08773115152616306,
+                "preempted": 15,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_2": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              19,
+              19,
+              16
+            ],
+            "upper": [
+              0.015283395813043325,
+              0.015283395813043325,
+              0.01341825972269585
+            ],
+            "park_ev": 0.027,
+            "park_upper": 0.0439850513487825,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 13,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              18,
+              14,
+              11
+            ],
+            "upper": [
+              0.014665081651696268,
+              0.012155759116356371,
+              0.01022509154231958
+            ],
+            "park_ev": 0.0215,
+            "park_upper": 0.03704593231037222,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 524,
+                "lower": 0.2458426168068041,
+                "preempted": 8,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              18,
+              19,
+              14
+            ],
+            "upper": [
+              0.014665081651696268,
+              0.015283395813043325,
+              0.012155759116356371
+            ],
+            "park_ev": 0.0255,
+            "park_upper": 0.042104236581095966,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 13,
+                "delay_median": null
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              17,
+              16,
+              10
+            ],
+            "upper": [
+              0.01404346293438741,
+              0.01341825972269585,
+              0.009569262454059103
+            ],
+            "park_ev": 0.0215,
+            "park_upper": 0.03703098511114236,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 129,
+                "lower": 0.055693576528830335,
+                "preempted": 8,
+                "delay_median": 10.0
+              }
+            ]
+          }
+        },
+        "short_3": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              15,
+              17,
+              15
+            ],
+            "upper": [
+              0.012789149796034398,
+              0.01404346293438741,
+              0.012789149796034398
+            ],
+            "park_ev": 0.0235,
+            "park_upper": 0.0396217625264562,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 4,
+                "lower": 0.0006834384380457396,
+                "preempted": 17,
+                "delay_median": 5.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              27,
+              21,
+              26
+            ],
+            "upper": [
+              0.020135240156108382,
+              0.016511061570259455,
+              0.019536499928437142
+            ],
+            "park_ev": 0.037,
+            "park_upper": 0.05618280165480498,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 431,
+                "lower": 0.20044272494939971,
+                "preempted": 5,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              14,
+              17,
+              15
+            ],
+            "upper": [
+              0.012155759116356371,
+              0.01404346293438741,
+              0.012789149796034398
+            ],
+            "park_ev": 0.023,
+            "park_upper": 0.03898837184677818,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 3,
+                "lower": 0.00040896664013944766,
+                "preempted": 17,
+                "delay_median": 4.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              18,
+              21,
+              19
+            ],
+            "upper": [
+              0.014665081651696268,
+              0.016511061570259455,
+              0.015283395813043325
+            ],
+            "park_ev": 0.029,
+            "park_upper": 0.046459539034999046,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 86,
+                "lower": 0.0357912926946402,
+                "preempted": 12,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "long_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 39,
+                "delay_median": null
+              },
+              {
+                "model": 1,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 31,
+                "delay_median": null
+              },
+              {
+                "model": 2,
+                "hit": 1,
+                "lower": 3.1446906071651562e-06,
+                "preempted": 29,
+                "delay_median": 4.0
+              },
+              {
+                "model": 3,
+                "hit": 1,
+                "lower": 3.1446906071651562e-06,
+                "preempted": 44,
+                "delay_median": 13.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 156,
+                "lower": 0.032443755018820054,
+                "preempted": 12,
+                "delay_median": 15.0
+              },
+              {
+                "model": 1,
+                "hit": 159,
+                "lower": 0.033130119834726184,
+                "preempted": 13,
+                "delay_median": 16.0
+              },
+              {
+                "model": 2,
+                "hit": 172,
+                "lower": 0.03611187118907817,
+                "preempted": 12,
+                "delay_median": 16.0
+              },
+              {
+                "model": 3,
+                "hit": 114,
+                "lower": 0.022917245289066596,
+                "preempted": 13,
+                "delay_median": 15.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 11,
+                "lower": 0.001233728935602714,
+                "preempted": 37,
+                "delay_median": 24.0
+              },
+              {
+                "model": 1,
+                "hit": 8,
+                "lower": 0.0007571441939421362,
+                "preempted": 31,
+                "delay_median": 21.0
+              },
+              {
+                "model": 2,
+                "hit": 6,
+                "lower": 0.0004692431366408888,
+                "preempted": 29,
+                "delay_median": 20.0
+              },
+              {
+                "model": 3,
+                "hit": 9,
+                "lower": 0.0009110563889144123,
+                "preempted": 41,
+                "delay_median": 21.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 32,
+                "lower": 0.00517661688670425,
+                "preempted": 32,
+                "delay_median": 13.0
+              },
+              {
+                "model": 1,
+                "hit": 47,
+                "lower": 0.008261031485909362,
+                "preempted": 21,
+                "delay_median": 16.0
+              },
+              {
+                "model": 2,
+                "hit": 42,
+                "lower": 0.007218827021873844,
+                "preempted": 17,
+                "delay_median": 15.5
+              },
+              {
+                "model": 3,
+                "hit": 28,
+                "lower": 0.004380084409898808,
+                "preempted": 27,
+                "delay_median": 15.0
+              }
+            ]
+          }
+        },
+        "long_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              21,
+              18,
+              20
+            ],
+            "upper": [
+              0.016511061570259455,
+              0.014665081651696268,
+              0.015898650465105007
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.04707479368706073,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 1,
+                "lower": 2.5646318321330623e-05,
+                "preempted": 22,
+                "delay_median": 7.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              21,
+              18,
+              20
+            ],
+            "upper": [
+              0.016511061570259455,
+              0.014665081651696268,
+              0.015898650465105007
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.04707479368706073,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 69,
+                "lower": 0.028049577656546046,
+                "preempted": 12,
+                "delay_median": 16.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              22,
+              17,
+              19
+            ],
+            "upper": [
+              0.0171208206268323,
+              0.01404346293438741,
+              0.015283395813043325
+            ],
+            "park_ev": 0.029,
+            "park_upper": 0.046447679374263036,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 7,
+                "lower": 0.001643774218941084,
+                "preempted": 20,
+                "delay_median": 24.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              23,
+              17,
+              18
+            ],
+            "upper": [
+              0.01772809838601678,
+              0.01404346293438741,
+              0.014665081651696268
+            ],
+            "park_ev": 0.029,
+            "park_upper": 0.046436642972100456,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 17,
+                "lower": 0.005423089474141601,
+                "preempted": 20,
+                "delay_median": 17.0
+              }
+            ]
+          }
+        },
+        "long_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              29,
+              21,
+              23
+            ],
+            "upper": [
+              0.02132726534359762,
+              0.016511061570259455,
+              0.01772809838601678
+            ],
+            "park_ev": 0.0365,
+            "park_upper": 0.05556642529987385,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 3,
+                "lower": 0.00040896664013944766,
+                "preempted": 22,
+                "delay_median": 3.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              32,
+              22,
+              25
+            ],
+            "upper": [
+              0.023102965516028546,
+              0.0171208206268323,
+              0.018935806861507563
+            ],
+            "park_ev": 0.0395,
+            "park_upper": 0.059159593004368405,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 94,
+                "lower": 0.03946373699367247,
+                "preempted": 13,
+                "delay_median": 13.5
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              29,
+              21,
+              22
+            ],
+            "upper": [
+              0.02132726534359762,
+              0.016511061570259455,
+              0.0171208206268323
+            ],
+            "park_ev": 0.036,
+            "park_upper": 0.054959147540689375,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 13,
+                "lower": 0.003848942498144388,
+                "preempted": 22,
+                "delay_median": 21.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              32,
+              20,
+              21
+            ],
+            "upper": [
+              0.023102965516028546,
+              0.015898650465105007,
+              0.016511061570259455
+            ],
+            "park_ev": 0.0365,
+            "park_upper": 0.05551267755139301,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 40,
+                "lower": 0.015131326336606122,
+                "preempted": 20,
+                "delay_median": 14.0
+              }
+            ]
+          }
+        },
+        "long_2": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              12,
+              20,
+              17
+            ],
+            "upper": [
+              0.010874301127266771,
+              0.015898650465105007,
+              0.01404346293438741
+            ],
+            "park_ev": 0.0245,
+            "park_upper": 0.04081641452675919,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 1,
+                "lower": 2.5646318321330623e-05,
+                "preempted": 13,
+                "delay_median": 1.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              9,
+              20,
+              15
+            ],
+            "upper": [
+              0.008905875489112845,
+              0.015898650465105007,
+              0.012789149796034398
+            ],
+            "park_ev": 0.022,
+            "park_upper": 0.03759367575025225,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 65,
+                "lower": 0.026242695899556846,
+                "preempted": 7,
+                "delay_median": 13.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              11,
+              20,
+              16
+            ],
+            "upper": [
+              0.01022509154231958,
+              0.015898650465105007,
+              0.01341825972269585
+            ],
+            "park_ev": 0.0235,
+            "park_upper": 0.03954200173012044,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 7,
+                "lower": 0.001643774218941084,
+                "preempted": 13,
+                "delay_median": 21.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              11,
+              19,
+              20
+            ],
+            "upper": [
+              0.01022509154231958,
+              0.015283395813043325,
+              0.015898650465105007
+            ],
+            "park_ev": 0.025,
+            "park_upper": 0.04140713782046791,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 19,
+                "lower": 0.006229650152975567,
+                "preempted": 14,
+                "delay_median": 15.0
+              }
+            ]
+          }
+        },
+        "long_3": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              19,
+              15,
+              25
+            ],
+            "upper": [
+              0.015283395813043325,
+              0.012789149796034398,
+              0.018935806861507563
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.04700835247058528,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 1,
+                "lower": 2.5646318321330623e-05,
+                "preempted": 19,
+                "delay_median": 16.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              16,
+              12,
+              17
+            ],
+            "upper": [
+              0.01341825972269585,
+              0.010874301127266771,
+              0.01404346293438741
+            ],
+            "park_ev": 0.0225,
+            "park_upper": 0.03833602378435003,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 66,
+                "lower": 0.026693817469922762,
+                "preempted": 11,
+                "delay_median": 15.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              18,
+              15,
+              24
+            ],
+            "upper": [
+              0.014665081651696268,
+              0.012789149796034398,
+              0.018333047872437613
+            ],
+            "park_ev": 0.0285,
+            "park_upper": 0.04578727932016828,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 5,
+                "lower": 0.000985575174427396,
+                "preempted": 19,
+                "delay_median": 18.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              17,
+              16,
+              22
+            ],
+            "upper": [
+              0.01404346293438741,
+              0.01341825972269585,
+              0.0171208206268323
+            ],
+            "park_ev": 0.0275,
+            "park_upper": 0.04458254328391556,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 18,
+                "lower": 0.0058249812618962555,
+                "preempted": 15,
+                "delay_median": 14.5
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "seed": 78202,
+      "models": 2,
+      "cutoffs": [
+        [
+          2.758441563217374,
+          2.764061061539806
+        ],
+        [
+          3.388979633882015,
+          3.4427105303367656
+        ],
+        [
+          2.7672803336147784,
+          2.7868925401997875
+        ],
+        [
+          2.550804648701724,
+          2.624736106070251
+        ]
+      ],
+      "cases": {
+        "clean": {
+          "cumulative": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              428,
+              419
+            ],
+            "upper": [
+              0.01958814735647118,
+              0.01919582971946875
+            ],
+            "park_ev": 0.035291666666666666,
+            "park_upper": 0.03878397707593993,
+            "changed": []
+          },
+          "short": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              438,
+              404
+            ],
+            "upper": [
+              0.02002383167146844,
+              0.01854152511887293
+            ],
+            "park_ev": 0.035083333333333334,
+            "park_upper": 0.03856535679034137,
+            "changed": []
+          },
+          "long": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              433,
+              413
+            ],
+            "upper": [
+              0.01980601854087593,
+              0.018934175335920858
+            ],
+            "park_ev": 0.03525,
+            "park_upper": 0.03874019387679679,
+            "changed": []
+          },
+          "joint": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1
+            ],
+            "false": [
+              395,
+              420
+            ],
+            "upper": [
+              0.01814866659908358,
+              0.019239430203525677
+            ],
+            "park_ev": 0.03395833333333333,
+            "park_upper": 0.03738809680260925,
+            "changed": []
+          }
+        },
+        "short_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 29,
+                "lower": 0.004860658769457782,
+                "preempted": 74,
+                "delay_median": 7.0
+              },
+              {
+                "model": 1,
+                "hit": 23,
+                "lower": 0.003648394668787123,
+                "preempted": 85,
+                "delay_median": 8.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 2426,
+                "lower": 0.591162377840562,
+                "preempted": 36,
+                "delay_median": 9.0
+              },
+              {
+                "model": 1,
+                "hit": 2218,
+                "lower": 0.5389373232261496,
+                "preempted": 32,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 34,
+                "lower": 0.005893474404454063,
+                "preempted": 73,
+                "delay_median": 8.0
+              },
+              {
+                "model": 1,
+                "hit": 22,
+                "lower": 0.003449934677702845,
+                "preempted": 83,
+                "delay_median": 8.5
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 895,
+                "lower": 0.21091526774514777,
+                "preempted": 56,
+                "delay_median": 9.0
+              },
+              {
+                "model": 1,
+                "hit": 1154,
+                "lower": 0.27449325521819806,
+                "preempted": 60,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              46
+            ],
+            "upper": [
+              0.029313374622674755
+            ],
+            "park_ev": 0.023,
+            "park_upper": 0.029313374622674755,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 14,
+                "lower": 0.004236780498405857,
+                "preempted": 39,
+                "delay_median": 8.5
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              42
+            ],
+            "upper": [
+              0.02707804086363584
+            ],
+            "park_ev": 0.021,
+            "park_upper": 0.02707804086363584,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 1206,
+                "lower": 0.5846508772991006,
+                "preempted": 18,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              41
+            ],
+            "upper": [
+              0.026517370309813455
+            ],
+            "park_ev": 0.0205,
+            "park_upper": 0.026517370309813455,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 15,
+                "lower": 0.0046286748714122585,
+                "preempted": 39,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              38
+            ],
+            "upper": [
+              0.024830524729169235
+            ],
+            "park_ev": 0.019,
+            "park_upper": 0.024830524729169235,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 449,
+                "lower": 0.20920930704394866,
+                "preempted": 27,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              29
+            ],
+            "upper": [
+              0.019718299888409774
+            ],
+            "park_ev": 0.0145,
+            "park_upper": 0.019718299888409774,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 12,
+                "lower": 0.0034656420245230976,
+                "preempted": 30,
+                "delay_median": 7.5
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              36
+            ],
+            "upper": [
+              0.023701624182150972
+            ],
+            "park_ev": 0.018,
+            "park_upper": 0.023701624182150972,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 1119,
+                "lower": 0.5409346686849483,
+                "preempted": 13,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              29
+            ],
+            "upper": [
+              0.019718299888409774
+            ],
+            "park_ev": 0.0145,
+            "park_upper": 0.019718299888409774,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 14,
+                "lower": 0.004236780498405857,
+                "preempted": 29,
+                "delay_median": 8.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              26
+            ],
+            "upper": [
+              0.017992800663733204
+            ],
+            "park_ev": 0.013,
+            "park_upper": 0.017992800663733204,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 590,
+                "lower": 0.27820691222037025,
+                "preempted": 21,
+                "delay_median": 10.0
+              }
+            ]
+          }
+        },
+        "long_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 5,
+                "lower": 0.0004059922299675104,
+                "preempted": 76,
+                "delay_median": 13.0
+              },
+              {
+                "model": 1,
+                "hit": 5,
+                "lower": 0.0004059922299675104,
+                "preempted": 70,
+                "delay_median": 10.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 423,
+                "lower": 0.09638564146403392,
+                "preempted": 30,
+                "delay_median": 14.0
+              },
+              {
+                "model": 1,
+                "hit": 380,
+                "lower": 0.08608662017624928,
+                "preempted": 23,
+                "delay_median": 13.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 84,
+                "lower": 0.016784147855571724,
+                "preempted": 75,
+                "delay_median": 21.5
+              },
+              {
+                "model": 1,
+                "hit": 83,
+                "lower": 0.016560309559737633,
+                "preempted": 68,
+                "delay_median": 22.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 156,
+                "lower": 0.03321448905439842,
+                "preempted": 49,
+                "delay_median": 14.5
+              },
+              {
+                "model": 1,
+                "hit": 197,
+                "lower": 0.04275055719772231,
+                "preempted": 48,
+                "delay_median": 13.0
+              }
+            ]
+          }
+        },
+        "long_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              34
+            ],
+            "upper": [
+              0.022568926635159147
+            ],
+            "park_ev": 0.017,
+            "park_upper": 0.022568926635159147,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 3,
+                "lower": 0.00040896664013944766,
+                "preempted": 36,
+                "delay_median": 11.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              35
+            ],
+            "upper": [
+              0.023135769382354676
+            ],
+            "park_ev": 0.0175,
+            "park_upper": 0.023135769382354676,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 213,
+                "lower": 0.0953367969086636,
+                "preempted": 16,
+                "delay_median": 14.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              34
+            ],
+            "upper": [
+              0.022568926635159147
+            ],
+            "park_ev": 0.017,
+            "park_upper": 0.022568926635159147,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 42,
+                "lower": 0.016005499205075182,
+                "preempted": 36,
+                "delay_median": 22.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1
+            ],
+            "false": [
+              38
+            ],
+            "upper": [
+              0.024830524729169235
+            ],
+            "park_ev": 0.019,
+            "park_upper": 0.024830524729169235,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 70,
+                "lower": 0.028502268072005645,
+                "preempted": 23,
+                "delay_median": 15.0
+              }
+            ]
+          }
+        },
+        "long_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              43
+            ],
+            "upper": [
+              0.027637951926359774
+            ],
+            "park_ev": 0.0215,
+            "park_upper": 0.027637951926359774,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 1,
+                "lower": 2.5646318321330623e-05,
+                "preempted": 33,
+                "delay_median": 21.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              43
+            ],
+            "upper": [
+              0.027637951926359774
+            ],
+            "park_ev": 0.0215,
+            "park_upper": 0.027637951926359774,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 185,
+                "lower": 0.0820414146954147,
+                "preempted": 14,
+                "delay_median": 14.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              41
+            ],
+            "upper": [
+              0.026517370309813455
+            ],
+            "park_ev": 0.0205,
+            "park_upper": 0.026517370309813455,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 42,
+                "lower": 0.016005499205075182,
+                "preempted": 32,
+                "delay_median": 22.5
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0
+            ],
+            "false": [
+              38
+            ],
+            "upper": [
+              0.024830524729169235
+            ],
+            "park_ev": 0.019,
+            "park_upper": 0.024830524729169235,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 89,
+                "lower": 0.0371665067731447,
+                "preempted": 22,
+                "delay_median": 14.0
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "seed": 78202,
+      "models": 4,
+      "cutoffs": [
+        [
+          3.1787333554105497,
+          3.035217268242368,
+          3.115511518846835,
+          3.1730886250544423
+        ],
+        [
+          3.8638140702045645,
+          3.691827452769945,
+          3.8966506023586254,
+          3.8848492457897827
+        ],
+        [
+          3.179887189136355,
+          3.0469658555819055,
+          3.115511518846835,
+          3.1797998623127093
+        ],
+        [
+          3.6926398229509196,
+          3.252511801488751,
+          3.4292647861976806,
+          3.4046009499251584
+        ]
+      ],
+      "cases": {
+        "clean": {
+          "cumulative": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              191,
+              243,
+              225,
+              211
+            ],
+            "upper": [
+              0.009343053894398486,
+              0.011671926673886926,
+              0.010868000108915801,
+              0.010241172593490543
+            ],
+            "park_ev": 0.03625,
+            "park_upper": 0.04212415327069176,
+            "changed": []
+          },
+          "short": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              192,
+              263,
+              195,
+              201
+            ],
+            "upper": [
+              0.009388039983043934,
+              0.012562818183936987,
+              0.009522945586066835,
+              0.009792525723546813
+            ],
+            "park_ev": 0.035458333333333335,
+            "park_upper": 0.04126632947659457,
+            "changed": []
+          },
+          "long": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              193,
+              243,
+              230,
+              210
+            ],
+            "upper": [
+              0.009433017249600478,
+              0.011671926673886926,
+              0.011091528886035157,
+              0.010196343343629346
+            ],
+            "park_ev": 0.0365,
+            "park_upper": 0.04239281615315191,
+            "changed": []
+          },
+          "joint": {
+            "periods": 24000,
+            "healthy_indices": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "false": [
+              194,
+              231,
+              206,
+              205
+            ],
+            "upper": [
+              0.009477985761689393,
+              0.01113621420831102,
+              0.010016948536179675,
+              0.009972080103375509
+            ],
+            "park_ev": 0.034833333333333334,
+            "park_upper": 0.0406032286095556,
+            "changed": []
+          }
+        },
+        "short_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 2,
+                "lower": 4.178078486865267e-05,
+                "preempted": 32,
+                "delay_median": 7.5
+              },
+              {
+                "model": 1,
+                "hit": 5,
+                "lower": 0.0003385136064337663,
+                "preempted": 51,
+                "delay_median": 8.0
+              },
+              {
+                "model": 2,
+                "hit": 6,
+                "lower": 0.0004692431366408888,
+                "preempted": 42,
+                "delay_median": 8.0
+              },
+              {
+                "model": 3,
+                "hit": 6,
+                "lower": 0.0004692431366408888,
+                "preempted": 41,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 813,
+                "lower": 0.18914375852190954,
+                "preempted": 11,
+                "delay_median": 10.0
+              },
+              {
+                "model": 1,
+                "hit": 1250,
+                "lower": 0.2961283626889286,
+                "preempted": 21,
+                "delay_median": 9.0
+              },
+              {
+                "model": 2,
+                "hit": 734,
+                "lower": 0.1699554874064282,
+                "preempted": 18,
+                "delay_median": 10.0
+              },
+              {
+                "model": 3,
+                "hit": 741,
+                "lower": 0.1716534110513785,
+                "preempted": 15,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 3,
+                "lower": 0.00011854731306092626,
+                "preempted": 32,
+                "delay_median": 8.0
+              },
+              {
+                "model": 1,
+                "hit": 6,
+                "lower": 0.0004692431366408888,
+                "preempted": 50,
+                "delay_median": 9.0
+              },
+              {
+                "model": 2,
+                "hit": 6,
+                "lower": 0.0004692431366408888,
+                "preempted": 42,
+                "delay_median": 8.0
+              },
+              {
+                "model": 3,
+                "hit": 7,
+                "lower": 0.0006094237191664215,
+                "preempted": 41,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 298,
+                "lower": 0.06546664464821005,
+                "preempted": 22,
+                "delay_median": 9.0
+              },
+              {
+                "model": 1,
+                "hit": 362,
+                "lower": 0.08059045651228595,
+                "preempted": 38,
+                "delay_median": 9.5
+              },
+              {
+                "model": 2,
+                "hit": 189,
+                "lower": 0.040027854950150835,
+                "preempted": 34,
+                "delay_median": 9.0
+              },
+              {
+                "model": 3,
+                "hit": 379,
+                "lower": 0.08462493426259105,
+                "preempted": 24,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "short_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              13,
+              15,
+              9
+            ],
+            "upper": [
+              0.011517649333899703,
+              0.012789149796034398,
+              0.008905875489112845
+            ],
+            "park_ev": 0.0185,
+            "park_upper": 0.03321267461904694,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 12,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              18,
+              12,
+              14
+            ],
+            "upper": [
+              0.014665081651696268,
+              0.010874301127266771,
+              0.012155759116356371
+            ],
+            "park_ev": 0.022,
+            "park_upper": 0.03769514189531941,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 405,
+                "lower": 0.18779893837807873,
+                "preempted": 9,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              13,
+              15,
+              9
+            ],
+            "upper": [
+              0.011517649333899703,
+              0.012789149796034398,
+              0.008905875489112845
+            ],
+            "park_ev": 0.0185,
+            "park_upper": 0.03321267461904694,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 12,
+                "delay_median": null
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              14,
+              10,
+              14
+            ],
+            "upper": [
+              0.012155759116356371,
+              0.009569262454059103,
+              0.012155759116356371
+            ],
+            "park_ev": 0.019,
+            "park_upper": 0.03388078068677185,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 150,
+                "lower": 0.0655292091898697,
+                "preempted": 10,
+                "delay_median": 10.0
+              }
+            ]
+          }
+        },
+        "short_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              20,
+              17,
+              21
+            ],
+            "upper": [
+              0.015898650465105007,
+              0.01404346293438741,
+              0.016511061570259455
+            ],
+            "park_ev": 0.029,
+            "park_upper": 0.046453174969751876,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 2,
+                "lower": 0.00017770940067437577,
+                "preempted": 25,
+                "delay_median": 10.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              19,
+              20,
+              16
+            ],
+            "upper": [
+              0.015283395813043325,
+              0.015898650465105007,
+              0.01341825972269585
+            ],
+            "park_ev": 0.0275,
+            "park_upper": 0.04460030600084418,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 639,
+                "lower": 0.30230393278923223,
+                "preempted": 12,
+                "delay_median": 9.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              20,
+              18,
+              21
+            ],
+            "upper": [
+              0.015898650465105007,
+              0.014665081651696268,
+              0.016511061570259455
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.04707479368706073,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 2,
+                "lower": 0.00017770940067437577,
+                "preempted": 24,
+                "delay_median": 10.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              22,
+              21,
+              18
+            ],
+            "upper": [
+              0.0171208206268323,
+              0.016511061570259455,
+              0.014665081651696268
+            ],
+            "park_ev": 0.0305,
+            "park_upper": 0.048296963848788024,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 192,
+                "lower": 0.0853588449824705,
+                "preempted": 19,
+                "delay_median": 10.0
+              }
+            ]
+          }
+        },
+        "short_2": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              14,
+              20,
+              17
+            ],
+            "upper": [
+              0.012155759116356371,
+              0.015898650465105007,
+              0.01404346293438741
+            ],
+            "park_ev": 0.0255,
+            "park_upper": 0.04209787251584879,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 18,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              15,
+              16,
+              10
+            ],
+            "upper": [
+              0.012789149796034398,
+              0.01341825972269585,
+              0.009569262454059103
+            ],
+            "park_ev": 0.0205,
+            "park_upper": 0.03577667197278935,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 381,
+                "lower": 0.17614898232302953,
+                "preempted": 6,
+                "delay_median": 10.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              14,
+              20,
+              16
+            ],
+            "upper": [
+              0.012155759116356371,
+              0.015898650465105007,
+              0.01341825972269585
+            ],
+            "park_ev": 0.025,
+            "park_upper": 0.04147266930415723,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 1,
+                "lower": 2.5646318321330623e-05,
+                "preempted": 18,
+                "delay_median": 10.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              14,
+              15,
+              12
+            ],
+            "upper": [
+              0.012155759116356371,
+              0.012789149796034398,
+              0.010874301127266771
+            ],
+            "park_ev": 0.0205,
+            "park_upper": 0.03581921003965754,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 97,
+                "lower": 0.040845024838778346,
+                "preempted": 12,
+                "delay_median": 10.0
+              }
+            ]
+          }
+        },
+        "short_3": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              14,
+              22,
+              13
+            ],
+            "upper": [
+              0.012155759116356371,
+              0.0171208206268323,
+              0.011517649333899703
+            ],
+            "park_ev": 0.0245,
+            "park_upper": 0.04079422907708837,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 12,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              19,
+              23,
+              24
+            ],
+            "upper": [
+              0.015283395813043325,
+              0.01772809838601678,
+              0.018333047872437613
+            ],
+            "park_ev": 0.033,
+            "park_upper": 0.05134454207149772,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 385,
+                "lower": 0.17808916428166902,
+                "preempted": 6,
+                "delay_median": 10.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              16,
+              23,
+              15
+            ],
+            "upper": [
+              0.01341825972269585,
+              0.01772809838601678,
+              0.012789149796034398
+            ],
+            "park_ev": 0.027,
+            "park_upper": 0.043935507904747026,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 1,
+                "lower": 2.5646318321330623e-05,
+                "preempted": 12,
+                "delay_median": 10.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              21,
+              21,
+              20
+            ],
+            "upper": [
+              0.016511061570259455,
+              0.016511061570259455,
+              0.015898650465105007
+            ],
+            "park_ev": 0.031,
+            "park_upper": 0.04892077360562391,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 177,
+                "lower": 0.07825575920614239,
+                "preempted": 9,
+                "delay_median": 9.0
+              }
+            ]
+          }
+        },
+        "long_all": {
+          "cumulative": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 32,
+                "delay_median": null
+              },
+              {
+                "model": 1,
+                "hit": 1,
+                "lower": 3.1446906071651562e-06,
+                "preempted": 52,
+                "delay_median": 8.0
+              },
+              {
+                "model": 2,
+                "hit": 2,
+                "lower": 4.178078486865267e-05,
+                "preempted": 35,
+                "delay_median": 12.5
+              },
+              {
+                "model": 3,
+                "hit": 1,
+                "lower": 3.1446906071651562e-06,
+                "preempted": 33,
+                "delay_median": 18.0
+              }
+            ]
+          },
+          "short": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 118,
+                "lower": 0.023816853035944077,
+                "preempted": 16,
+                "delay_median": 15.0
+              },
+              {
+                "model": 1,
+                "hit": 188,
+                "lower": 0.039797016825780976,
+                "preempted": 25,
+                "delay_median": 14.0
+              },
+              {
+                "model": 2,
+                "hit": 119,
+                "lower": 0.024042044506248958,
+                "preempted": 16,
+                "delay_median": 14.0
+              },
+              {
+                "model": 3,
+                "hit": 134,
+                "lower": 0.027432756021369315,
+                "preempted": 16,
+                "delay_median": 14.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 13,
+                "lower": 0.0015719575491999825,
+                "preempted": 32,
+                "delay_median": 21.0
+              },
+              {
+                "model": 1,
+                "hit": 20,
+                "lower": 0.0028372927077752737,
+                "preempted": 51,
+                "delay_median": 22.0
+              },
+              {
+                "model": 2,
+                "hit": 17,
+                "lower": 0.002282381551425438,
+                "preempted": 35,
+                "delay_median": 23.0
+              },
+              {
+                "model": 3,
+                "hit": 13,
+                "lower": 0.0015719575491999825,
+                "preempted": 33,
+                "delay_median": 22.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 4000,
+            "healthy_indices": [],
+            "false": [],
+            "upper": [],
+            "park_ev": 0.0,
+            "park_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 43,
+                "lower": 0.007426289293427906,
+                "preempted": 21,
+                "delay_median": 14.0
+              },
+              {
+                "model": 1,
+                "hit": 67,
+                "lower": 0.012527079544289998,
+                "preempted": 41,
+                "delay_median": 14.0
+              },
+              {
+                "model": 2,
+                "hit": 41,
+                "lower": 0.007011888567221234,
+                "preempted": 28,
+                "delay_median": 13.0
+              },
+              {
+                "model": 3,
+                "hit": 76,
+                "lower": 0.014484665304805657,
+                "preempted": 23,
+                "delay_median": 15.0
+              }
+            ]
+          }
+        },
+        "long_0": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              23,
+              17,
+              17
+            ],
+            "upper": [
+              0.01772809838601678,
+              0.01404346293438741,
+              0.01404346293438741
+            ],
+            "park_ev": 0.0285,
+            "park_upper": 0.0458150242547916,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 2,
+                "lower": 0.00017770940067437577,
+                "preempted": 14,
+                "delay_median": 6.5
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              23,
+              12,
+              16
+            ],
+            "upper": [
+              0.01772809838601678,
+              0.010874301127266771,
+              0.01341825972269585
+            ],
+            "park_ev": 0.0255,
+            "park_upper": 0.0420206592359794,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 75,
+                "lower": 0.030771150486551362,
+                "preempted": 7,
+                "delay_median": 15.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              23,
+              18,
+              19
+            ],
+            "upper": [
+              0.01772809838601678,
+              0.014665081651696268,
+              0.015283395813043325
+            ],
+            "park_ev": 0.03,
+            "park_upper": 0.047676575850756374,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 9,
+                "lower": 0.002349556759577519,
+                "preempted": 14,
+                "delay_median": 19.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              1,
+              2,
+              3
+            ],
+            "false": [
+              17,
+              17,
+              16
+            ],
+            "upper": [
+              0.01404346293438741,
+              0.01404346293438741,
+              0.01341825972269585
+            ],
+            "park_ev": 0.025,
+            "park_upper": 0.04150518559147067,
+            "changed": [
+              {
+                "model": 0,
+                "hit": 35,
+                "lower": 0.012961268645400358,
+                "preempted": 11,
+                "delay_median": 13.0
+              }
+            ]
+          }
+        },
+        "long_1": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              13,
+              23,
+              18
+            ],
+            "upper": [
+              0.011517649333899703,
+              0.01772809838601678,
+              0.014665081651696268
+            ],
+            "park_ev": 0.027,
+            "park_upper": 0.04391082937161275,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 16,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              11,
+              17,
+              13
+            ],
+            "upper": [
+              0.01022509154231958,
+              0.01404346293438741,
+              0.011517649333899703
+            ],
+            "park_ev": 0.0205,
+            "park_upper": 0.035786203810606695,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 96,
+                "lower": 0.040384358385466036,
+                "preempted": 6,
+                "delay_median": 14.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              13,
+              24,
+              18
+            ],
+            "upper": [
+              0.011517649333899703,
+              0.018333047872437613,
+              0.014665081651696268
+            ],
+            "park_ev": 0.0275,
+            "park_upper": 0.04451577885803358,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 5,
+                "lower": 0.000985575174427396,
+                "preempted": 16,
+                "delay_median": 19.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              2,
+              3
+            ],
+            "false": [
+              11,
+              21,
+              16
+            ],
+            "upper": [
+              0.01022509154231958,
+              0.016511061570259455,
+              0.01341825972269585
+            ],
+            "park_ev": 0.024,
+            "park_upper": 0.040154412835274884,
+            "changed": [
+              {
+                "model": 1,
+                "hit": 40,
+                "lower": 0.015131326336606122,
+                "preempted": 10,
+                "delay_median": 17.0
+              }
+            ]
+          }
+        },
+        "long_2": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              20,
+              20,
+              19
+            ],
+            "upper": [
+              0.015898650465105007,
+              0.015898650465105007,
+              0.015283395813043325
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.04708069674325334,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 19,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              17,
+              23,
+              13
+            ],
+            "upper": [
+              0.01404346293438741,
+              0.01772809838601678,
+              0.011517649333899703
+            ],
+            "park_ev": 0.0265,
+            "park_upper": 0.04328921065430389,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 60,
+                "lower": 0.023993494665175044,
+                "preempted": 5,
+                "delay_median": 15.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              20,
+              20,
+              19
+            ],
+            "upper": [
+              0.015898650465105007,
+              0.015898650465105007,
+              0.015283395813043325
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.04708069674325334,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 12,
+                "lower": 0.0034656420245230976,
+                "preempted": 19,
+                "delay_median": 19.5
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              3
+            ],
+            "false": [
+              17,
+              24,
+              18
+            ],
+            "upper": [
+              0.01404346293438741,
+              0.018333047872437613,
+              0.014665081651696268
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.04704159245852129,
+            "changed": [
+              {
+                "model": 2,
+                "hit": 27,
+                "lower": 0.009545670518005953,
+                "preempted": 18,
+                "delay_median": 13.0
+              }
+            ]
+          }
+        },
+        "long_3": {
+          "cumulative": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              24,
+              30,
+              25
+            ],
+            "upper": [
+              0.018333047872437613,
+              0.021920730840583328,
+              0.018935806861507563
+            ],
+            "park_ev": 0.0395,
+            "park_upper": 0.059189585574528504,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 0,
+                "lower": 0.0,
+                "preempted": 13,
+                "delay_median": null
+              }
+            ]
+          },
+          "short": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              22,
+              15,
+              22
+            ],
+            "upper": [
+              0.0171208206268323,
+              0.012789149796034398,
+              0.0171208206268323
+            ],
+            "park_ev": 0.0295,
+            "park_upper": 0.047030791049699,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 67,
+                "lower": 0.027145344070645897,
+                "preempted": 6,
+                "delay_median": 14.0
+              }
+            ]
+          },
+          "long": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              23,
+              29,
+              26
+            ],
+            "upper": [
+              0.01772809838601678,
+              0.02132726534359762,
+              0.019536499928437142
+            ],
+            "park_ev": 0.039,
+            "park_upper": 0.05859186365805154,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 6,
+                "lower": 0.001307287960529155,
+                "preempted": 13,
+                "delay_median": 21.0
+              }
+            ]
+          },
+          "joint": {
+            "periods": 2000,
+            "healthy_indices": [
+              0,
+              1,
+              2
+            ],
+            "false": [
+              19,
+              22,
+              22
+            ],
+            "upper": [
+              0.015283395813043325,
+              0.0171208206268323,
+              0.0171208206268323
+            ],
+            "park_ev": 0.0315,
+            "park_upper": 0.049525037066707925,
+            "changed": [
+              {
+                "model": 3,
+                "hit": 30,
+                "lower": 0.010817084766546893,
+                "preempted": 9,
+                "delay_median": 13.0
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "E69": [
+    {
+      "seed": 76901,
+      "methods": {
+        "cumulative": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ],
+        "short": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ],
+        "long": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ],
+        "joint": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 76902,
+      "methods": {
+        "cumulative": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ],
+        "short": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ],
+        "long": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ],
+        "joint": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    40,
+                    40
+                  ],
+                  "target": [
+                    40,
+                    40
+                  ],
+                  "delay_median": [
+                    10.0,
+                    10.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": true
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "E70": [
+    {
+      "seed": 77001,
+      "methods": {
+        "cumulative": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    12
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    14
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    11
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    13
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ],
+        "short": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    18
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.5
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    2.5
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    18
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.5
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    3.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    19.5,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.5,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    19.5,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.5,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              2,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    19
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    19.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    19
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    19.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    2.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    19.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    19.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    2.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ],
+        "long": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    12
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    22
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.5
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    11
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    23
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    31.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ],
+        "joint": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    18
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.5
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    2.5
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    21
+                  ],
+                  "target": [
+                    24,
+                    28
+                  ],
+                  "delay_median": [
+                    20.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    3.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    10,
+                    10
+                  ],
+                  "target": [
+                    10,
+                    10
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    19
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    19
+                  ],
+                  "target": [
+                    22,
+                    29
+                  ],
+                  "delay_median": [
+                    21.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    2.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "seed": 77002,
+      "methods": {
+        "cumulative": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    9
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    7,
+                    8
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    9
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    21.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    21.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    0.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ],
+        "short": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    17
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    17
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    18
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    18
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ],
+        "long": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    9
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    16
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    25.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    7,
+                    8
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    16
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    22.0,
+                    30.5
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    22.0,
+                    21.0
+                  ],
+                  "pair_median_gain": [
+                    -1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ],
+        "joint": [
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    17
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    18
+                  ],
+                  "target": [
+                    13,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    17.5
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    9,
+                    9
+                  ],
+                  "target": [
+                    9,
+                    9
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          },
+          {
+            "false": [
+              1,
+              1
+            ],
+            "periods": 40,
+            "effects": [
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    18
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    18
+                  ],
+                  "target": [
+                    12,
+                    32
+                  ],
+                  "delay_median": [
+                    20.0,
+                    18.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    0.0
+                  ],
+                  "passes": false
+                }
+              ],
+              [
+                {
+                  "deadline": 30,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                },
+                {
+                  "deadline": 60,
+                  "hit": [
+                    8,
+                    8
+                  ],
+                  "target": [
+                    8,
+                    8
+                  ],
+                  "delay_median": [
+                    20.0,
+                    20.0
+                  ],
+                  "pair_median_gain": [
+                    1.0,
+                    1.0
+                  ],
+                  "passes": false
+                }
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "E78": {
+    "fit": 241,
+    "cumulative": {
+      "3": {
+        "false": [
+          0,
+          1
+        ],
+        "periods": 63,
+        "bounds_descriptive": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              1,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              12.0,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              22,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              13.0,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": true
+          }
+        ]
+      },
+      "4": {
+        "false": [
+          2,
+          4
+        ],
+        "periods": 59,
+        "bounds_descriptive": [
+          [
+            0.0,
+            0.21052631578947367
+          ],
+          [
+            0.0,
+            0.21428571428571427
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              1,
+              23
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              12.0,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              10,
+              24
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              13.5,
+              9.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              0.0
+            ],
+            "passes": false
+          }
+        ]
+      }
+    },
+    "short": {
+      "3": {
+        "false": [
+          0,
+          1
+        ],
+        "periods": 63,
+        "bounds_descriptive": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              null,
+              11.0
+            ],
+            "pair_median_gain": [
+              null,
+              -2.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              23,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              14.0,
+              11.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              -2.0
+            ],
+            "passes": true
+          }
+        ]
+      },
+      "4": {
+        "false": [
+          2,
+          5
+        ],
+        "periods": 59,
+        "bounds_descriptive": [
+          [
+            0.03076923076923077,
+            0.22807017543859648
+          ],
+          [
+            0.03076923076923077,
+            0.22807017543859648
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              1,
+              20
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              12.0,
+              11.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              -2.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              14,
+              23
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              14.0,
+              11.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              -2.0
+            ],
+            "passes": false
+          }
+        ]
+      }
+    },
+    "long": {
+      "3": {
+        "false": [
+          0,
+          1
+        ],
+        "periods": 63,
+        "bounds_descriptive": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              0
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              null,
+              null
+            ],
+            "pair_median_gain": [
+              null,
+              null
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              22,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              15.0,
+              17.0
+            ],
+            "pair_median_gain": [
+              -1.0,
+              -9.0
+            ],
+            "passes": true
+          }
+        ]
+      },
+      "4": {
+        "false": [
+          2,
+          2
+        ],
+        "periods": 59,
+        "bounds_descriptive": [
+          [
+            0.0,
+            0.15
+          ],
+          [
+            0.0,
+            0.1509433962264151
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              1
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              null,
+              10.0
+            ],
+            "pair_median_gain": [
+              null,
+              -1.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              13,
+              23
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              15.0,
+              17.0
+            ],
+            "pair_median_gain": [
+              -1.0,
+              -8.0
+            ],
+            "passes": false
+          }
+        ]
+      }
+    },
+    "joint": {
+      "3": {
+        "false": [
+          0,
+          1
+        ],
+        "periods": 63,
+        "bounds_descriptive": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              0,
+              19
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              null,
+              12.0
+            ],
+            "pair_median_gain": [
+              null,
+              -3.0
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              23,
+              27
+            ],
+            "target": [
+              27,
+              27
+            ],
+            "delay_median": [
+              14.0,
+              12.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              -3.0
+            ],
+            "passes": true
+          }
+        ]
+      },
+      "4": {
+        "false": [
+          2,
+          3
+        ],
+        "periods": 59,
+        "bounds_descriptive": [
+          [
+            0.0,
+            0.18333333333333332
+          ],
+          [
+            0.0,
+            0.18181818181818182
+          ]
+        ],
+        "effects": [
+          {
+            "deadline": 12,
+            "hit": [
+              1,
+              10
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              12.0,
+              11.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              -2.5
+            ],
+            "passes": false
+          },
+          {
+            "deadline": 24,
+            "hit": [
+              14,
+              23
+            ],
+            "target": [
+              18,
+              24
+            ],
+            "delay_median": [
+              14.0,
+              13.0
+            ],
+            "pair_median_gain": [
+              0.0,
+              -4.0
+            ],
+            "passes": false
+          }
+        ]
+      }
+    }
+  }
+}

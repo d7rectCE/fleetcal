@@ -1,0 +1,1 @@
+[{"hot_seconds":0.013031399983447045,"law":"iid_gaussian","paths":256},{"hot_seconds":0.015144299948588014,"law":"ar_t3","paths":256},{"hot_seconds":0.013923599966801703,"law":"garch","paths":256}]

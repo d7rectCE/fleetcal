@@ -1,0 +1,26 @@
+{
+  "checked": "2026-11-15T00:05:01+05:00",
+  "saved_parts_unchanged": 1654,
+  "changed_parts": [],
+  "status": {
+    "state": "running",
+    "pid": 54644,
+    "workers": 4,
+    "total": 7344,
+    "completed": 1654,
+    "failed": 0,
+    "updated": "2026-11-15 00:04:56 +0500",
+    "manifest": "ce9df7e7e6b8220660f091e29f60a6039f076a4704dc759bca9583911203ab64"
+  },
+  "post_resume_progress": {
+    "state": "running",
+    "pid": 54644,
+    "workers": 4,
+    "total": 7344,
+    "completed": 1978,
+    "failed": 0,
+    "updated": "2026-11-15 00:06:12 +0500",
+    "manifest": "ce9df7e7e6b8220660f091e29f60a6039f076a4704dc759bca9583911203ab64"
+  },
+  "recovery_source_hashes_match": true
+}

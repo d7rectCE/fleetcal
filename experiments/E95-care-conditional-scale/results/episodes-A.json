@@ -1,0 +1,1289 @@
+[
+  {
+    "episode": 0,
+    "asset": 0,
+    "label": "anomaly",
+    "fit_pairs": 1699,
+    "bank": 248,
+    "available": true,
+    "onset": "2023-08-06T06:10:00",
+    "end": "2023-08-20T06:10:00",
+    "test_calendar_days": 20,
+    "test_covered_days": 19,
+    "effect_status": "measured",
+    "targets": [
+      false,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09503645586710563,
+      3.4687607942768732
+    ],
+    "effect_mae": [
+      0.04796643794622323,
+      3.1652965978383087
+    ],
+    "effect_floor": [
+      0.20251831654906527,
+      5.20314119141531
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      }
+    ],
+    "prediction_start": "2023-08-04T06:10:00"
+  },
+  {
+    "episode": 3,
+    "asset": 10,
+    "label": "normal",
+    "fit_pairs": 1733,
+    "bank": 207,
+    "available": true,
+    "onset": "2023-04-27T03:00:00",
+    "end": "2023-05-18T01:10:00",
+    "test_calendar_days": 22,
+    "test_covered_days": 22,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09938465861978386,
+      3.7567267567172054
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.2000547479450251,
+      5.639618336168981
+    ],
+    "prediction_start": "2023-04-27T03:00:00"
+  },
+  {
+    "episode": 10,
+    "asset": 10,
+    "label": "anomaly",
+    "fit_pairs": 1889,
+    "bank": 228,
+    "available": true,
+    "onset": "2023-10-11T08:40:00",
+    "end": "2023-10-18T08:40:00",
+    "test_calendar_days": 9,
+    "test_covered_days": 9,
+    "effect_status": "measured",
+    "targets": [
+      true,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.08894909917546469,
+      3.4558383053547583
+    ],
+    "effect_mae": [
+      0.20774994661413404,
+      3.697103135778766
+    ],
+    "effect_floor": [
+      0.16162416268387203,
+      5.37982091247593
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-10-09T08:40:00"
+  },
+  {
+    "episode": 13,
+    "asset": 21,
+    "label": "normal",
+    "fit_pairs": 1427,
+    "bank": 214,
+    "available": true,
+    "onset": "2023-05-03T13:20:00",
+    "end": "2023-05-24T10:20:00",
+    "test_calendar_days": 24,
+    "test_covered_days": 24,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09602079628262267,
+      3.0726826659488835
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.16254599598990627,
+      4.609023998923325
+    ],
+    "prediction_start": "2023-04-30T13:20:00"
+  },
+  {
+    "episode": 14,
+    "asset": 13,
+    "label": "normal",
+    "fit_pairs": 2069,
+    "bank": 250,
+    "available": true,
+    "onset": "2023-03-05T14:00:00",
+    "end": "2023-03-12T18:40:00",
+    "test_calendar_days": 13,
+    "test_covered_days": 13,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09856949315485941,
+      3.101984823210456
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.15127910449504628,
+      5.019965201180204
+    ],
+    "prediction_start": "2023-03-03T14:00:00"
+  },
+  {
+    "episode": 17,
+    "asset": 10,
+    "label": "normal",
+    "fit_pairs": 1743,
+    "bank": 231,
+    "available": true,
+    "onset": "2023-11-02T15:20:00",
+    "end": "2023-11-16T00:40:00",
+    "test_calendar_days": 19,
+    "test_covered_days": 19,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.102879588140333,
+      3.631627962741368
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.17304286906310262,
+      5.733361734644674
+    ],
+    "prediction_start": "2023-10-31T15:20:00"
+  },
+  {
+    "episode": 22,
+    "asset": 21,
+    "label": "anomaly",
+    "fit_pairs": 872,
+    "bank": 0,
+    "available": false,
+    "onset": "2023-08-12T09:50:00",
+    "end": "2023-08-19T10:00:00",
+    "test_calendar_days": 8,
+    "test_covered_days": 0,
+    "effect_status": "unavailable_reference",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      null,
+      null
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      null,
+      null
+    ],
+    "prediction_start": "2023-08-12T09:50:00"
+  },
+  {
+    "episode": 24,
+    "asset": 0,
+    "label": "normal",
+    "fit_pairs": 1522,
+    "bank": 250,
+    "available": true,
+    "onset": "2023-04-27T15:00:00",
+    "end": "2023-05-11T11:20:00",
+    "test_calendar_days": 18,
+    "test_covered_days": 18,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09796085843431523,
+      3.0217407286890614
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.16683389848541336,
+      4.5326110930335926
+    ],
+    "prediction_start": "2023-04-24T15:00:00"
+  },
+  {
+    "episode": 25,
+    "asset": 11,
+    "label": "normal",
+    "fit_pairs": 1735,
+    "bank": 265,
+    "available": true,
+    "onset": "2023-05-23T06:50:00",
+    "end": "2023-06-05T02:30:00",
+    "test_calendar_days": 16,
+    "test_covered_days": 16,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.08659099555327887,
+      3.7060537930835102
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.17670914812527322,
+      5.559080689625265
+    ],
+    "prediction_start": "2023-05-23T06:50:00"
+  },
+  {
+    "episode": 26,
+    "asset": 0,
+    "label": "anomaly",
+    "fit_pairs": 2146,
+    "bank": 222,
+    "available": true,
+    "onset": "2023-10-12T10:20:00",
+    "end": "2023-10-19T10:20:00",
+    "test_calendar_days": 10,
+    "test_covered_days": 10,
+    "effect_status": "measured",
+    "targets": [
+      false,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09058585098722047,
+      3.280409854206126
+    ],
+    "effect_mae": [
+      0.11379853319906967,
+      3.4231351008791564
+    ],
+    "effect_floor": [
+      0.17130497364138142,
+      5.17231649715167
+    ],
+    "effect_pairs": 20,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-10-12T10:20:00"
+  },
+  {
+    "episode": 38,
+    "asset": 13,
+    "label": "normal",
+    "fit_pairs": 2108,
+    "bank": 234,
+    "available": true,
+    "onset": "2023-07-01T15:40:00",
+    "end": "2023-07-15T07:40:00",
+    "test_calendar_days": 18,
+    "test_covered_days": 15,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09889912898803341,
+      3.8064379984847534
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.19287853494561924,
+      5.70965699772713
+    ],
+    "prediction_start": "2023-06-28T15:40:00"
+  },
+  {
+    "episode": 40,
+    "asset": 10,
+    "label": "anomaly",
+    "fit_pairs": 2152,
+    "bank": 204,
+    "available": true,
+    "onset": "2022-12-26T00:00:00",
+    "end": "2023-01-26T13:00:00",
+    "test_calendar_days": 34,
+    "test_covered_days": 33,
+    "effect_status": "measured",
+    "targets": [
+      true,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.07819354984149884,
+      3.7495684818591366
+    ],
+    "effect_mae": [
+      0.2669405778493851,
+      4.873662614930755
+    ],
+    "effect_floor": [
+      0.12936024704758783,
+      6.021702066095614
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      }
+    ],
+    "prediction_start": "2022-12-25T00:00:00"
+  },
+  {
+    "episode": 42,
+    "asset": 10,
+    "label": "anomaly",
+    "fit_pairs": 1597,
+    "bank": 242,
+    "available": true,
+    "onset": "2023-09-09T15:50:00",
+    "end": "2023-09-16T15:50:00",
+    "test_calendar_days": 11,
+    "test_covered_days": 11,
+    "effect_status": "measured",
+    "targets": [
+      false,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.100782858639175,
+      3.4187666972679773
+    ],
+    "effect_mae": [
+      0.05962174371534511,
+      2.8416765742030177
+    ],
+    "effect_floor": [
+      0.17692494876569537,
+      5.361709498689938
+    ],
+    "effect_pairs": 20,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-09-09T15:50:00"
+  },
+  {
+    "episode": 45,
+    "asset": 13,
+    "label": "anomaly",
+    "fit_pairs": 2145,
+    "bank": 244,
+    "available": true,
+    "onset": "2023-04-19T18:10:00",
+    "end": "2023-04-26T18:10:00",
+    "test_calendar_days": 10,
+    "test_covered_days": 10,
+    "effect_status": "measured",
+    "targets": [
+      true,
+      false
+    ],
+    "timely": [
+      true,
+      false
+    ],
+    "endpoint_timely": [
+      true,
+      false
+    ],
+    "delay": [
+      6.0,
+      null
+    ],
+    "endpoint_delay": [
+      24.0,
+      null
+    ],
+    "baseline_mae": [
+      0.09320121207400761,
+      2.9653614748124193
+    ],
+    "effect_mae": [
+      0.6521926738468414,
+      3.1566463779866343
+    ],
+    "effect_floor": [
+      0.1612411779363248,
+      4.448042212218629
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-04-16T18:10:00"
+  },
+  {
+    "episode": 51,
+    "asset": 21,
+    "label": "anomaly",
+    "fit_pairs": 1656,
+    "bank": 248,
+    "available": true,
+    "onset": "2023-10-06T01:30:00",
+    "end": "2023-10-17T16:10:00",
+    "test_calendar_days": 16,
+    "test_covered_days": 16,
+    "effect_status": "measured",
+    "targets": [
+      false,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.08140682859979728,
+      4.180768181550476
+    ],
+    "effect_mae": [
+      0.05457855049932378,
+      5.600240866976317
+    ],
+    "effect_floor": [
+      0.16459626056179522,
+      6.271152272325713
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-10-04T01:30:00"
+  },
+  {
+    "episode": 68,
+    "asset": 11,
+    "label": "anomaly",
+    "fit_pairs": 2099,
+    "bank": 267,
+    "available": true,
+    "onset": "2023-07-28T13:20:00",
+    "end": "2023-08-11T13:10:00",
+    "test_calendar_days": 16,
+    "test_covered_days": 16,
+    "effect_status": "measured",
+    "targets": [
+      false,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.0886594915942437,
+      3.7708348697691445
+    ],
+    "effect_mae": [
+      0.028093301570908003,
+      1.903464116507883
+    ],
+    "effect_floor": [
+      0.1780830672249214,
+      5.656252304653717
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-07-28T13:20:00"
+  },
+  {
+    "episode": 69,
+    "asset": 11,
+    "label": "normal",
+    "fit_pairs": 2138,
+    "bank": 248,
+    "available": true,
+    "onset": "2023-09-04T00:50:00",
+    "end": "2023-09-18T00:50:00",
+    "test_calendar_days": 18,
+    "test_covered_days": 18,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.09191818708261416,
+      3.363176125898604
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.15735048824009462,
+      5.081482577943584
+    ],
+    "prediction_start": "2023-09-03T00:50:00"
+  },
+  {
+    "episode": 71,
+    "asset": 0,
+    "label": "normal",
+    "fit_pairs": 2152,
+    "bank": 210,
+    "available": true,
+    "onset": "2023-01-02T00:00:00",
+    "end": "2023-01-16T00:00:00",
+    "test_calendar_days": 17,
+    "test_covered_days": 17,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.08998343832728561,
+      3.3197970031533304
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.15272372282430868,
+      5.521462683328504
+    ],
+    "prediction_start": "2023-01-01T00:00:00"
+  },
+  {
+    "episode": 72,
+    "asset": 21,
+    "label": "anomaly",
+    "fit_pairs": 1703,
+    "bank": 246,
+    "available": true,
+    "onset": "2023-10-10T08:40:00",
+    "end": "2023-10-17T08:40:00",
+    "test_calendar_days": 14,
+    "test_covered_days": 14,
+    "effect_status": "measured",
+    "targets": [
+      false,
+      true
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.08115406878031783,
+      4.091231287937214
+    ],
+    "effect_mae": [
+      0.1264668446916384,
+      8.478390920652595
+    ],
+    "effect_floor": [
+      0.16283125833997164,
+      6.256483978100762
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-10-07T08:40:00"
+  },
+  {
+    "episode": 73,
+    "asset": 0,
+    "label": "anomaly",
+    "fit_pairs": 1299,
+    "bank": 265,
+    "available": true,
+    "onset": "2023-06-10T11:40:00",
+    "end": "2023-06-17T11:40:00",
+    "test_calendar_days": 12,
+    "test_covered_days": 12,
+    "effect_status": "measured",
+    "targets": [
+      true,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.10983976009926832,
+      3.460422345633596
+    ],
+    "effect_mae": [
+      0.3384154690319523,
+      1.4048191304807058
+    ],
+    "effect_floor": [
+      0.23726942441590276,
+      5.190633518450394
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": true,
+        "no_alert": false
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-06-07T11:40:00"
+  },
+  {
+    "episode": 84,
+    "asset": 13,
+    "label": "anomaly",
+    "fit_pairs": 1744,
+    "bank": 244,
+    "available": true,
+    "onset": "2023-09-05T15:30:00",
+    "end": "2023-09-12T15:30:00",
+    "test_calendar_days": 10,
+    "test_covered_days": 10,
+    "effect_status": "measured",
+    "targets": [
+      false,
+      false
+    ],
+    "timely": [
+      false,
+      false
+    ],
+    "endpoint_timely": [
+      false,
+      false
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.08819742130664895,
+      2.8447406116935845
+    ],
+    "effect_mae": [
+      0.12038300057588948,
+      2.5194862878372675
+    ],
+    "effect_floor": [
+      0.1624535543153213,
+      4.45859989030227
+    ],
+    "effect_pairs": 24,
+    "live_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "endpoint_pattern": [
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      },
+      {
+        "early": false,
+        "late": false,
+        "no_alert": true
+      }
+    ],
+    "prediction_start": "2023-09-03T15:30:00"
+  },
+  {
+    "episode": 92,
+    "asset": 11,
+    "label": "normal",
+    "fit_pairs": 2148,
+    "bank": 252,
+    "available": true,
+    "onset": "2023-04-05T02:30:00",
+    "end": "2023-04-14T10:00:00",
+    "test_calendar_days": 12,
+    "test_covered_days": 12,
+    "effect_status": "normal_episode",
+    "targets": [
+      null,
+      null
+    ],
+    "timely": [
+      null,
+      null
+    ],
+    "endpoint_timely": [
+      null,
+      null
+    ],
+    "delay": [
+      null,
+      null
+    ],
+    "endpoint_delay": [
+      null,
+      null
+    ],
+    "baseline_mae": [
+      0.07624981945605933,
+      3.430053155465993
+    ],
+    "effect_mae": [
+      null,
+      null
+    ],
+    "effect_floor": [
+      0.13834080002269822,
+      5.161705440047699
+    ],
+    "prediction_start": "2023-04-04T02:30:00"
+  }
+]

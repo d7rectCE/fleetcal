@@ -1,0 +1,10 @@
+{
+  "correlation_difference": 0.01873973127207602,
+  "criterion_difference": 0.01,
+  "fresh_bank_correlation": -0.00043874030799309795,
+  "illustrative_bank_size": 49,
+  "interpretation": "Illustration of dependence induced by bank reuse; not the effect size for the released benchmark.",
+  "mechanism_passed": true,
+  "repetitions": 20000,
+  "shared_bank_correlation": 0.018300990964082924
+}

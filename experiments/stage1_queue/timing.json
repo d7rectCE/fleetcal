@@ -1,0 +1,196 @@
+{
+  "timings": [
+    {
+      "group": "B",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "power",
+        "noise": "gauss",
+        "phi": 0.6,
+        "b": 10000,
+        "delta": 1.0
+      },
+      "seconds": 2.8781284000142477,
+      "shape": [
+        1,
+        5
+      ]
+    },
+    {
+      "group": "B",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "power",
+        "noise": "t3",
+        "phi": 0.6,
+        "b": 10000,
+        "delta": 0.5
+      },
+      "seconds": 3.126149199990323,
+      "shape": [
+        1,
+        5
+      ]
+    },
+    {
+      "group": "B",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "tolerance",
+        "noise": "t3",
+        "phi": 0.6,
+        "b": 10000,
+        "delta": 0.5,
+        "tol": 0.25
+      },
+      "seconds": 5.668382100004237,
+      "shape": [
+        1,
+        5
+      ]
+    },
+    {
+      "group": "B",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "null",
+        "noise": "t3",
+        "phi": 0.6,
+        "b": 10000
+      },
+      "seconds": 3.0263685999962036,
+      "shape": [
+        1,
+        5
+      ]
+    },
+    {
+      "group": "B",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "tolerance",
+        "noise": "gauss",
+        "phi": 0.6,
+        "b": 10000,
+        "delta": 0.25,
+        "tol": 0.25
+      },
+      "seconds": 5.2089171999832615,
+      "shape": [
+        1,
+        5
+      ]
+    },
+    {
+      "group": "B",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "null",
+        "noise": "gauss",
+        "phi": 0.6,
+        "b": 10000
+      },
+      "seconds": 2.7648792999971192,
+      "shape": [
+        1,
+        5
+      ]
+    },
+    {
+      "group": "C",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "fleet",
+        "k": 100,
+        "rho": 0.6,
+        "b": 4000,
+        "normalization": "population"
+      },
+      "seconds": 19.531292799976654,
+      "shape": [
+        1,
+        1,
+        2,
+        100,
+        2
+      ]
+    },
+    {
+      "group": "C",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "fleet",
+        "k": 10,
+        "rho": 0.0,
+        "b": 4000,
+        "normalization": "population"
+      },
+      "seconds": 2.1612767000042368,
+      "shape": [
+        1,
+        1,
+        2,
+        10,
+        2
+      ]
+    },
+    {
+      "group": "C",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "paired",
+        "k": 100,
+        "rho": 0.0,
+        "b": 3000,
+        "normalization": "paired"
+      },
+      "seconds": 26.298192799993558,
+      "shape": [
+        1,
+        2,
+        2,
+        100,
+        2
+      ]
+    },
+    {
+      "group": "D",
+      "cfg": {
+        "n": 2000,
+        "h": 720,
+        "seed": 2026111301,
+        "kind": "slow",
+        "phi": 0.6,
+        "phi_slow": 0.99,
+        "amplitude": 0.5,
+        "b": 4000
+      },
+      "seconds": 1.6848561000078917,
+      "shape": [
+        1,
+        2,
+        2
+      ]
+    }
+  ],
+  "serial_seconds": 333359.4271597045,
+  "hours_at_six": 15.433306812949281
+}

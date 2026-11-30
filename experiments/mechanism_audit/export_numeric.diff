@@ -1,0 +1,35 @@
+--- mechanism_queue/mechanism_summary.py
++++ mechanism_audit/export_numeric.py
+@@ -156,31 +156,7 @@
+             )
+         lines += ["", "![Частоты при q=0,005](rates.png)"]
+         (report / "REPORT.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+-        import matplotlib
+-
+-        matplotlib.use("Agg")
+-        import matplotlib.pyplot as plt
+-
+-        plotted = [v for v in rows if v["q"] == 0.005]
+-        fig, ax = plt.subplots(figsize=(11, max(4, len(plotted) * 0.25)))
+-        ax.errorbar(
+-            [v["rate"] for v in plotted],
+-            np.arange(len(plotted)),
+-            xerr=np.array([[v["rate"] - v["ci_low"] for v in plotted], [v["ci_high"] - v["rate"] for v in plotted]]),
+-            fmt="o",
+-            markersize=3,
+-        )
+-        ax.axvline(0.005, color="red", linestyle="--", label="q=0.005 (null only)")
+-        ax.set_yticks(
+-            np.arange(len(plotted)),
+-            [f"{v['config'][:6]} {v['kind']} {v['variant']} {v['detector']}" for v in plotted],
+-            fontsize=7,
+-        )
+-        ax.set_xlabel("Alarm frequency per period, individual 95% Wilson CI")
+-        ax.legend()
+-        fig.tight_layout()
+-        fig.savefig(report / "rates.png", dpi=140)
+-        plt.close(fig)
++        # Audit export: plotting omitted; numerical outputs above are unchanged.
+ 
+ 
+ if __name__ == "__main__":

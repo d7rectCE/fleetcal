@@ -1,0 +1,1495 @@
+[
+  {
+    "building": "auditorium",
+    "unit": "AHU-01",
+    "bank": 54,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 66,
+    "complete_healthy": 66,
+    "events_labeled": 13,
+    "complete_events": 13,
+    "healthy_scored": 66,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-02",
+    "bank": 85,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 75,
+    "complete_healthy": 75,
+    "events_labeled": 10,
+    "complete_events": 10,
+    "healthy_scored": 75,
+    "false": [
+      2,
+      0
+    ],
+    "terminal_false": [
+      1,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-04",
+    "bank": 78,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 75,
+    "complete_healthy": 75,
+    "events_labeled": 9,
+    "complete_events": 9,
+    "healthy_scored": 75,
+    "false": [
+      2,
+      0
+    ],
+    "terminal_false": [
+      0,
+      3
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-05",
+    "bank": 64,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 65,
+    "complete_healthy": 65,
+    "events_labeled": 10,
+    "complete_events": 10,
+    "healthy_scored": 65,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      2,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-07",
+    "bank": 45,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 58,
+    "complete_healthy": 58,
+    "events_labeled": 8,
+    "complete_events": 8,
+    "healthy_scored": 58,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      1,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-08",
+    "bank": 31,
+    "fitted": true,
+    "available": false,
+    "healthy_labeled": 29,
+    "complete_healthy": 29,
+    "events_labeled": 9,
+    "complete_events": 9,
+    "healthy_scored": 0,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-09",
+    "bank": 50,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 48,
+    "complete_healthy": 48,
+    "events_labeled": 22,
+    "complete_events": 22,
+    "healthy_scored": 48,
+    "false": [
+      11,
+      0
+    ],
+    "terminal_false": [
+      10,
+      3
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-10",
+    "bank": 35,
+    "fitted": true,
+    "available": false,
+    "healthy_labeled": 36,
+    "complete_healthy": 36,
+    "events_labeled": 15,
+    "complete_events": 15,
+    "healthy_scored": 0,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-11",
+    "bank": 51,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 56,
+    "complete_healthy": 56,
+    "events_labeled": 8,
+    "complete_events": 8,
+    "healthy_scored": 56,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      1,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-12",
+    "bank": 48,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 67,
+    "complete_healthy": 67,
+    "events_labeled": 14,
+    "complete_events": 14,
+    "healthy_scored": 67,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-13",
+    "bank": 14,
+    "fitted": true,
+    "available": false,
+    "healthy_labeled": 45,
+    "complete_healthy": 45,
+    "events_labeled": 4,
+    "complete_events": 4,
+    "healthy_scored": 0,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-15",
+    "bank": 47,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 53,
+    "complete_healthy": 53,
+    "events_labeled": 13,
+    "complete_events": 13,
+    "healthy_scored": 53,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      2,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "auditorium",
+    "unit": "AHU-16",
+    "bank": 72,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 69,
+    "complete_healthy": 69,
+    "events_labeled": 3,
+    "complete_events": 3,
+    "healthy_scored": 69,
+    "false": [
+      1,
+      0
+    ],
+    "terminal_false": [
+      1,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N01",
+    "bank": 116,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 118,
+    "complete_healthy": 118,
+    "events_labeled": 2,
+    "complete_events": 2,
+    "healthy_scored": 118,
+    "false": [
+      12,
+      0
+    ],
+    "terminal_false": [
+      5,
+      0
+    ],
+    "eligible": [
+      1,
+      0
+    ],
+    "timely": [
+      1,
+      0
+    ],
+    "timings": [
+      [
+        6
+      ],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N02",
+    "bank": 125,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 111,
+    "complete_healthy": 111,
+    "events_labeled": 5,
+    "complete_events": 5,
+    "healthy_scored": 111,
+    "false": [
+      10,
+      0
+    ],
+    "terminal_false": [
+      8,
+      1
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N03",
+    "bank": 136,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 117,
+    "complete_healthy": 117,
+    "events_labeled": 3,
+    "complete_events": 3,
+    "healthy_scored": 117,
+    "false": [
+      11,
+      0
+    ],
+    "terminal_false": [
+      6,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N04",
+    "bank": 108,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 123,
+    "complete_healthy": 123,
+    "events_labeled": 2,
+    "complete_events": 2,
+    "healthy_scored": 123,
+    "false": [
+      2,
+      0
+    ],
+    "terminal_false": [
+      3,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N05",
+    "bank": 122,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 110,
+    "complete_healthy": 110,
+    "events_labeled": 11,
+    "complete_events": 11,
+    "healthy_scored": 110,
+    "false": [
+      18,
+      0
+    ],
+    "terminal_false": [
+      14,
+      0
+    ],
+    "eligible": [
+      3,
+      0
+    ],
+    "timely": [
+      1,
+      0
+    ],
+    "timings": [
+      [
+        6
+      ],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N06",
+    "bank": 0,
+    "fitted": false,
+    "available": false,
+    "healthy_labeled": 0,
+    "complete_healthy": 0,
+    "events_labeled": 0,
+    "complete_events": 0,
+    "healthy_scored": 0,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N07",
+    "bank": 139,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 135,
+    "complete_healthy": 135,
+    "events_labeled": 0,
+    "complete_events": 0,
+    "healthy_scored": 135,
+    "false": [
+      1,
+      2
+    ],
+    "terminal_false": [
+      0,
+      2
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "hospital",
+    "unit": "AHU-N08",
+    "bank": 108,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 135,
+    "complete_healthy": 135,
+    "events_labeled": 0,
+    "complete_events": 0,
+    "healthy_scored": 135,
+    "false": [
+      30,
+      2
+    ],
+    "terminal_false": [
+      29,
+      2
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-101",
+    "bank": 86,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 78,
+    "complete_healthy": 78,
+    "events_labeled": 7,
+    "complete_events": 7,
+    "healthy_scored": 78,
+    "false": [
+      49,
+      0
+    ],
+    "terminal_false": [
+      45,
+      0
+    ],
+    "eligible": [
+      3,
+      0
+    ],
+    "timely": [
+      3,
+      0
+    ],
+    "timings": [
+      [
+        1,
+        1,
+        1
+      ],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-102",
+    "bank": 95,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 107,
+    "complete_healthy": 107,
+    "events_labeled": 7,
+    "complete_events": 7,
+    "healthy_scored": 107,
+    "false": [
+      20,
+      1
+    ],
+    "terminal_false": [
+      20,
+      1
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-103",
+    "bank": 79,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 96,
+    "complete_healthy": 96,
+    "events_labeled": 3,
+    "complete_events": 3,
+    "healthy_scored": 96,
+    "false": [
+      4,
+      0
+    ],
+    "terminal_false": [
+      13,
+      1
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-104",
+    "bank": 84,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 84,
+    "complete_healthy": 84,
+    "events_labeled": 5,
+    "complete_events": 5,
+    "healthy_scored": 84,
+    "false": [
+      2,
+      0
+    ],
+    "terminal_false": [
+      2,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-105",
+    "bank": 85,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 70,
+    "complete_healthy": 70,
+    "events_labeled": 5,
+    "complete_events": 5,
+    "healthy_scored": 70,
+    "false": [
+      3,
+      41
+    ],
+    "terminal_false": [
+      2,
+      38
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-107",
+    "bank": 86,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 59,
+    "complete_healthy": 59,
+    "events_labeled": 6,
+    "complete_events": 6,
+    "healthy_scored": 59,
+    "false": [
+      21,
+      17
+    ],
+    "terminal_false": [
+      16,
+      18
+    ],
+    "eligible": [
+      1,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-108",
+    "bank": 92,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 71,
+    "complete_healthy": 71,
+    "events_labeled": 8,
+    "complete_events": 8,
+    "healthy_scored": 71,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-109",
+    "bank": 102,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 83,
+    "complete_healthy": 83,
+    "events_labeled": 6,
+    "complete_events": 6,
+    "healthy_scored": 83,
+    "false": [
+      4,
+      21
+    ],
+    "terminal_false": [
+      3,
+      30
+    ],
+    "eligible": [
+      2,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-110",
+    "bank": 87,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 70,
+    "complete_healthy": 70,
+    "events_labeled": 9,
+    "complete_events": 9,
+    "healthy_scored": 70,
+    "false": [
+      6,
+      20
+    ],
+    "terminal_false": [
+      3,
+      6
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-111",
+    "bank": 83,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 45,
+    "complete_healthy": 45,
+    "events_labeled": 7,
+    "complete_events": 7,
+    "healthy_scored": 45,
+    "false": [
+      0,
+      0
+    ],
+    "terminal_false": [
+      0,
+      0
+    ],
+    "eligible": [
+      2,
+      0
+    ],
+    "timely": [
+      1,
+      0
+    ],
+    "timings": [
+      [
+        6
+      ],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-112",
+    "bank": 98,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 70,
+    "complete_healthy": 70,
+    "events_labeled": 3,
+    "complete_events": 3,
+    "healthy_scored": 70,
+    "false": [
+      8,
+      0
+    ],
+    "terminal_false": [
+      8,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-201",
+    "bank": 83,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 52,
+    "complete_healthy": 52,
+    "events_labeled": 12,
+    "complete_events": 12,
+    "healthy_scored": 52,
+    "false": [
+      0,
+      1
+    ],
+    "terminal_false": [
+      0,
+      1
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-202",
+    "bank": 89,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 64,
+    "complete_healthy": 64,
+    "events_labeled": 5,
+    "complete_events": 5,
+    "healthy_scored": 64,
+    "false": [
+      1,
+      0
+    ],
+    "terminal_false": [
+      1,
+      0
+    ],
+    "eligible": [
+      1,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-203",
+    "bank": 95,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 101,
+    "complete_healthy": 101,
+    "events_labeled": 4,
+    "complete_events": 4,
+    "healthy_scored": 101,
+    "false": [
+      15,
+      51
+    ],
+    "terminal_false": [
+      16,
+      4
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-204",
+    "bank": 94,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 59,
+    "complete_healthy": 59,
+    "events_labeled": 2,
+    "complete_events": 2,
+    "healthy_scored": 59,
+    "false": [
+      7,
+      0
+    ],
+    "terminal_false": [
+      8,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-205",
+    "bank": 82,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 80,
+    "complete_healthy": 80,
+    "events_labeled": 4,
+    "complete_events": 4,
+    "healthy_scored": 80,
+    "false": [
+      11,
+      44
+    ],
+    "terminal_false": [
+      14,
+      44
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-206",
+    "bank": 84,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 64,
+    "complete_healthy": 64,
+    "events_labeled": 34,
+    "complete_events": 34,
+    "healthy_scored": 64,
+    "false": [
+      13,
+      1
+    ],
+    "terminal_false": [
+      13,
+      1
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-207",
+    "bank": 87,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 66,
+    "complete_healthy": 66,
+    "events_labeled": 23,
+    "complete_events": 23,
+    "healthy_scored": 66,
+    "false": [
+      12,
+      1
+    ],
+    "terminal_false": [
+      10,
+      1
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-208",
+    "bank": 80,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 56,
+    "complete_healthy": 56,
+    "events_labeled": 29,
+    "complete_events": 29,
+    "healthy_scored": 56,
+    "false": [
+      9,
+      0
+    ],
+    "terminal_false": [
+      9,
+      0
+    ],
+    "eligible": [
+      0,
+      0
+    ],
+    "timely": [
+      0,
+      0
+    ],
+    "timings": [
+      [],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  },
+  {
+    "building": "office",
+    "unit": "AHU-209",
+    "bank": 77,
+    "fitted": true,
+    "available": true,
+    "healthy_labeled": 52,
+    "complete_healthy": 52,
+    "events_labeled": 26,
+    "complete_events": 26,
+    "healthy_scored": 52,
+    "false": [
+      8,
+      0
+    ],
+    "terminal_false": [
+      8,
+      0
+    ],
+    "eligible": [
+      9,
+      0
+    ],
+    "timely": [
+      6,
+      0
+    ],
+    "timings": [
+      [
+        1,
+        3,
+        1,
+        2,
+        2,
+        3
+      ],
+      []
+    ],
+    "terminal_timely": [
+      0,
+      0
+    ]
+  }
+]

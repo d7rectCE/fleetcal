@@ -1,0 +1,92 @@
+{
+  "observed_at": "2026-11-16T17:03:19.165692+05:00",
+  "audit_pid": 78040,
+  "processes": [
+    {
+      "ProcessId": 26900,
+      "ParentProcessId": 26852,
+      "Name": "cmd.exe",
+      "CommandLine": "\"C:\\WINDOWS\\system32\\cmd.exe\" /C \"C:\\Program Files\\AMD\\CNext\\CNext\\AMDRSServ.exe\""
+    },
+    {
+      "ProcessId": 18428,
+      "ParentProcessId": 26564,
+      "Name": "cmd.exe",
+      "CommandLine": "\"C:\\WINDOWS\\system32\\cmd.exe\" /C set PATH=C:\\Users\\����\\AppData\\Local\\AMD\\AI_Bundle\\Ollama;%PATH% & \"C:\\Users\\����\\AppData\\Local\\AMD\\AI_Bundle\\Ollama\\ollama app.exe\""
+    },
+    {
+      "ProcessId": 65336,
+      "ParentProcessId": 76372,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\����\\Desktop\\WorkSpace\\University\\����������\\1 ᥬ����\\��᫥������� �஥��\\code\\.venv\\Scripts\\python.exe\" -B -X utf8 code/experiments/mechanism_audit/validate_completed.py "
+    },
+    {
+      "ProcessId": 78040,
+      "ParentProcessId": 65336,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\����\\AppData\\Local\\Programs\\Python\\Python312\\python.exe\" -B -X utf8 code/experiments/mechanism_audit/validate_completed.py "
+    }
+  ],
+  "other_python_processes": [
+    {
+      "ProcessId": 65336,
+      "ParentProcessId": 76372,
+      "Name": "python.exe",
+      "CommandLine": "\"C:\\Users\\����\\Desktop\\WorkSpace\\University\\����������\\1 ᥬ����\\��᫥������� �஥��\\code\\.venv\\Scripts\\python.exe\" -B -X utf8 code/experiments/mechanism_audit/validate_completed.py "
+    }
+  ],
+  "queues": {
+    "stage1_queue": {
+      "status": {
+        "state": "complete",
+        "pid": 42596,
+        "workers": 6,
+        "total": 3400,
+        "completed": 3400,
+        "failed": 0,
+        "updated": "2026-11-14 10:55:32 +0500",
+        "manifest": "cd0e9a022c93ee7bd191d0712e41757bfdac4563176e14a95f6e5e9e191eec08"
+      },
+      "pid_present": false
+    },
+    "mechanism_queue": {
+      "status": {
+        "state": "summary_failed",
+        "pid": 47296,
+        "workers": 6,
+        "total": 9000,
+        "completed": 9000,
+        "failed": 0,
+        "updated": "2026-11-16 16:47:34 +0500",
+        "manifest": "3932df9c84d816375cf1fd17c39c9c83af951c000dddadeada9bf5f21da281be"
+      },
+      "pid_present": false
+    },
+    "breadth_queue": {
+      "status": {
+        "state": "complete",
+        "pid": 54644,
+        "workers": 4,
+        "total": 7344,
+        "completed": 7344,
+        "failed": 0,
+        "updated": "2026-11-15 01:06:37 +0500",
+        "manifest": "ce9df7e7e6b8220660f091e29f60a6039f076a4704dc759bca9583911203ab64"
+      },
+      "pid_present": false
+    },
+    "independent_queue": {
+      "status": {
+        "state": "complete",
+        "pid": 20992,
+        "workers": 4,
+        "total": 14440,
+        "completed": 14440,
+        "failed": 0,
+        "updated": "2026-11-15 13:04:04 +0500",
+        "manifest": "fe6700a2a7126e6c91767b152f3d1721757848ae3300279e70e85ddbb4adc8d6"
+      },
+      "pid_present": false
+    }
+  }
+}

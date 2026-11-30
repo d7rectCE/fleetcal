@@ -1,0 +1,11 @@
+{
+  "authorized": true,
+  "manifest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "coordinator_message": "2026-11-16: full E01P authorized by coordinator after independent APPROVE from task_7cd78288d8ea/ctx_47befe7e8266; user requested new experiments and explicitly allowed duration beyond 8 hours.",
+  "independent_review": "preflight/INDEPENDENT_PRELAUNCH_REVIEW.md",
+  "review_dispatch": "ctx_47befe7e8266",
+  "workers_max": 3,
+  "threads_per_worker": 1,
+  "duration_policy": "forecast only; no hard 8-hour cutoff; no extension of the fixed experiment grid",
+  "scope": "Exactly 2400 registered chunks and 24000 evaluation repetitions; no automatic retuning, extra experiments, dependency changes, commits or pushes."
+}

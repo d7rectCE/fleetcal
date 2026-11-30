@@ -1,0 +1,22 @@
+[
+  {
+    "mode": "closed_replace",
+    "ok": true,
+    "winerror": 0
+  },
+  {
+    "mode": "held7_move_replace",
+    "ok": false,
+    "winerror": 5
+  },
+  {
+    "mode": "held7_ReplaceFile",
+    "ok": true,
+    "winerror": 0
+  },
+  {
+    "mode": "held7_delete",
+    "ok": true,
+    "winerror": 0
+  }
+]

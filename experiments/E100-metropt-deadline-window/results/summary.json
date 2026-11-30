@@ -1,0 +1,1114 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "bank_hours": 816,
+  "test_hours": 1592,
+  "primary_passes": false,
+  "schedules": {
+    "minute": {
+      "cumulative": {
+        "cutoff": [
+          0.09533336162567145,
+          0.6150000254313154
+        ],
+        "test_false": [
+          37,
+          35
+        ],
+        "finite_false": [
+          20,
+          20
+        ],
+        "interval": [
+          [
+            0.03208889504654713,
+            0.05862888473698871
+          ],
+          [
+            0.031766763534825146,
+            0.0580387694503965
+          ]
+        ],
+        "events": [
+          {
+            "start": "2022-02-28T21:53:00",
+            "target": [
+              false,
+              false
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-03-23T14:54:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              true
+            ]
+          },
+          {
+            "start": "2022-05-30T12:00:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          }
+        ],
+        "frontier_oil": {
+          "assignments": 121,
+          "available_reviews": [
+            10,
+            10
+          ],
+          "minimum_false_for_hits": [
+            0,
+            41,
+            189
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "common_oil": {
+          "assignments": 121,
+          "available_reviews": [
+            10,
+            10
+          ],
+          "minimum_false_for_hits": [
+            0,
+            156,
+            482
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "rolling": {
+        "cutoff": [
+          0.14190333366394042,
+          0.6861041450500481
+        ],
+        "test_false": [
+          35,
+          28
+        ],
+        "finite_false": [
+          20,
+          20
+        ],
+        "interval": [
+          [
+            0.02730547492305706,
+            0.052436190917575454
+          ],
+          [
+            0.026913400346275783,
+            0.052503929950834506
+          ]
+        ],
+        "events": [
+          {
+            "start": "2022-02-28T21:53:00",
+            "target": [
+              false,
+              false
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-03-23T14:54:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-05-30T12:00:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          }
+        ],
+        "frontier_oil": {
+          "assignments": 121,
+          "available_reviews": [
+            10,
+            10
+          ],
+          "minimum_false_for_hits": [
+            0,
+            10,
+            13
+          ],
+          "allowed_false": 39,
+          "best_false": 13,
+          "best_hits": [
+            true,
+            true
+          ],
+          "best_profile": [
+            null,
+            0.3594791762034121,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "common_oil": {
+          "assignments": 121,
+          "available_reviews": [
+            10,
+            10
+          ],
+          "minimum_false_for_hits": [
+            0,
+            78,
+            97
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "reset": {
+        "cutoff": [
+          0.12471001227696732,
+          0.5980208969116211
+        ],
+        "test_false": [
+          39,
+          27
+        ],
+        "finite_false": [
+          20,
+          20
+        ],
+        "interval": [
+          [
+            0.02974392012671607,
+            0.05403889158969374
+          ],
+          [
+            0.029352497753604444,
+            0.05414960836691266
+          ]
+        ],
+        "events": [
+          {
+            "start": "2022-02-28T21:53:00",
+            "target": [
+              false,
+              false
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-03-23T14:54:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-05-30T12:00:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          }
+        ],
+        "frontier_oil": {
+          "assignments": 14,
+          "available_reviews": [
+            6,
+            1
+          ],
+          "minimum_false_for_hits": [
+            0,
+            17,
+            null
+          ],
+          "allowed_false": 39,
+          "best_false": 17,
+          "best_hits": [
+            true,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0.3320210838317882
+          ]
+        },
+        "common_oil": {
+          "assignments": 14,
+          "available_reviews": [
+            6,
+            1
+          ],
+          "minimum_false_for_hits": [
+            0,
+            833,
+            null
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    },
+    "five_minutes": {
+      "cumulative": {
+        "cutoff": [
+          0.05846006552378311,
+          0.427833213806151
+        ],
+        "test_false": [
+          53,
+          30
+        ],
+        "finite_false": [
+          20,
+          20
+        ],
+        "interval": [
+          [
+            0.03527074701359343,
+            0.06878052331664039
+          ],
+          [
+            0.034587692664948995,
+            0.06934470756009233
+          ]
+        ],
+        "events": [
+          {
+            "start": "2022-02-28T21:53:00",
+            "target": [
+              false,
+              false
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-03-23T14:54:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              true
+            ]
+          },
+          {
+            "start": "2022-05-30T12:00:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          }
+        ],
+        "frontier_oil": {
+          "assignments": 9,
+          "available_reviews": [
+            2,
+            2
+          ],
+          "minimum_false_for_hits": [
+            0,
+            81,
+            null
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        "common_oil": {
+          "assignments": 9,
+          "available_reviews": [
+            2,
+            2
+          ],
+          "minimum_false_for_hits": [
+            0,
+            107,
+            null
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "rolling": {
+        "cutoff": [
+          0.13158988793691032,
+          0.6189375432332348
+        ],
+        "test_false": [
+          36,
+          26
+        ],
+        "finite_false": [
+          20,
+          20
+        ],
+        "interval": [
+          [
+            0.027446566309664706,
+            0.05157440380644568
+          ],
+          [
+            0.026753370437065698,
+            0.051628846669426715
+          ]
+        ],
+        "events": [
+          {
+            "start": "2022-02-28T21:53:00",
+            "target": [
+              false,
+              false
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-03-23T14:54:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-05-30T12:00:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          }
+        ],
+        "frontier_oil": {
+          "assignments": 9,
+          "available_reviews": [
+            2,
+            2
+          ],
+          "minimum_false_for_hits": [
+            0,
+            16,
+            32
+          ],
+          "allowed_false": 39,
+          "best_false": 32,
+          "best_hits": [
+            true,
+            true
+          ],
+          "best_profile": [
+            0.35522875785827723,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0.3320210838317882
+          ]
+        },
+        "common_oil": {
+          "assignments": 9,
+          "available_reviews": [
+            2,
+            2
+          ],
+          "minimum_false_for_hits": [
+            0,
+            92,
+            null
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      },
+      "reset": {
+        "cutoff": [
+          0.12024998903274547,
+          0.5980208969116211
+        ],
+        "test_false": [
+          40,
+          27
+        ],
+        "finite_false": [
+          20,
+          20
+        ],
+        "interval": [
+          [
+            0.031186030490431733,
+            0.05349550327091698
+          ],
+          [
+            0.03082840216411799,
+            0.05378302675035198
+          ]
+        ],
+        "events": [
+          {
+            "start": "2022-02-28T21:53:00",
+            "target": [
+              false,
+              false
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-03-23T14:54:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          },
+          {
+            "start": "2022-05-30T12:00:00",
+            "target": [
+              false,
+              true
+            ],
+            "delay": [
+              null,
+              null
+            ],
+            "early": [
+              false,
+              false
+            ]
+          }
+        ],
+        "frontier_oil": {
+          "assignments": 6,
+          "available_reviews": [
+            2,
+            1
+          ],
+          "minimum_false_for_hits": [
+            0,
+            17,
+            null
+          ],
+          "allowed_false": 39,
+          "best_false": 17,
+          "best_hits": [
+            true,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            0.3320210838317882
+          ]
+        },
+        "common_oil": {
+          "assignments": 6,
+          "available_reviews": [
+            2,
+            1
+          ],
+          "minimum_false_for_hits": [
+            0,
+            681,
+            null
+          ],
+          "allowed_false": 39,
+          "best_false": 0,
+          "best_hits": [
+            false,
+            false
+          ],
+          "best_profile": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      }
+    }
+  }
+}

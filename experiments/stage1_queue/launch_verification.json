@@ -1,0 +1,17 @@
+{
+  "status": {
+    "state": "running",
+    "pid": 42596,
+    "workers": 6,
+    "total": 3400,
+    "completed": 4,
+    "failed": 0,
+    "updated": "2026-11-13 18:52:26 +0500",
+    "manifest": "cd0e9a022c93ee7bd191d0712e41757bfdac4563176e14a95f6e5e9e191eec08"
+  },
+  "verified_parts": 4,
+  "source_manifest_matches": true,
+  "priority": "BelowNormal externally set on coordinator and 6 workers",
+  "tests": "34 passed",
+  "smoke": "19/19 passed"
+}

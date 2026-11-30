@@ -1,0 +1,45 @@
+--- archived/SOURCE_SNAPSHOT.json
++++ current/SOURCE_SNAPSHOT.json
+@@ -1,5 +1,5 @@
+ {
+-  "created_local": "2026-11-16T18:18:53.023413+05:00",
++  "created_local": "2026-11-16T18:30:35.939650+05:00",
+   "scope": "Read documents, selected CSV rows, 3 targeted E01 raw cells only",
+   "files": {
+     "code/experiments/E01-feasibility/results/e1/noisegauss_phi0.6__c0000.npz": {
+@@ -451,8 +451,8 @@
+       "bytes": 14438
+     },
+     "PLAN.md": {
+-      "sha256": "f1ad432faeaace608dcd8294a081a346734e23bf94e6a622cb8db8a654482cfe",
+-      "bytes": 13128
++      "sha256": "6ea798fd29b4f9a56f2043f9688bbba6ce514f4e65522639ca7e73a0392ecc86",
++      "bytes": 14338
+     },
+     "Этап 1/review/chapter.md": {
+       "sha256": "7adb4bf85c86ba3525d7304383ecda1ab25996d2421a6534a1b25237670f2fb0",
+@@ -519,8 +519,8 @@
+       "bytes": 8211
+     },
+     "CURRENT_CONTEXT.md": {
+-      "sha256": "0debe4f4d65a5915b722d8fd7fd6b0d316a3e33147e793d6458d9bc864224b29",
+-      "bytes": 6407
++      "sha256": "be3c026dc6d8adadcebee470e5b9fefd292af77fca1ae29ada9199e35b6cfb7c",
++      "bytes": 8666
+     },
+     "PROJECT_PLAN.md": {
+       "sha256": "ad1aba76f26054004ace292c9eb756fc62836630cc3b01579a84fdca8822e913",
+@@ -606,5 +606,12 @@
+       "sha256": "014aad0692d8dca4dda08f2591a5ed067bec3048084667cd3e80fac0065bb829",
+       "bytes": 245
+     }
+-  }
++  },
++  "refresh_reason": "Coordinator updated operational PLAN.md and CURRENT_CONTEXT.md after successful E01P launch at 18:20:37 on 2026-11-16; no calculations, claims, evidence, protocols, or remaining source entries changed.",
++  "previous_snapshot": {
++    "created_local": "2026-11-16T18:18:53.023413+05:00",
++    "archive_path": "revisions/2026-11-16_183035_operational-context-refresh/SOURCE_SNAPSHOT.json",
++    "archive_sha256": "5247ad30d9ed8b33c64fe51515ecc646cce5edf4e331ba82c8a2d8e2f9f5eb8f"
++  },
++  "refresh_task": "task_c0a631d7ad90 / ctx_6728035f6caf"
+ }

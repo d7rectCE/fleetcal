@@ -1,0 +1,116 @@
+{
+  "budget_passed": true,
+  "budget_seconds": 180.0,
+  "cppcoad_active_property": {
+    "absolute_acquisition_difference": 0.0014100000000001334,
+    "acquisition_criterion": 0.01,
+    "acquisition_passed": true,
+    "bank_size": 49,
+    "context_acquisition": [
+      {
+        "context": 0,
+        "gamma": 0.2,
+        "mean_probability": 0.8944832,
+        "observed_rate": 0.8925
+      },
+      {
+        "context": 1,
+        "gamma": 0.7,
+        "mean_probability": 0.6299968,
+        "observed_rate": 0.6348
+      }
+    ],
+    "corrected_code_property_passed": true,
+    "mean_acquisition_probability": 0.7622399999999999,
+    "observed_acquisition_rate": 0.76365,
+    "printed_equation_10": {
+      "formula": "count/(n+1), without +1 in numerator",
+      "status": "failed",
+      "superuniform_at_u_zero": false,
+      "zero_count": 367,
+      "zero_rate": 0.01835
+    },
+    "proxy_bank_size": 49,
+    "repetitions": 20000,
+    "thresholds": [
+      {
+        "count": 0,
+        "criterion_upper": 0.02,
+        "passed": true,
+        "rate": 0.0,
+        "threshold": 0.01,
+        "total": 20000,
+        "wilson_99_high": 0.00033163481191674236,
+        "wilson_99_low": 0.0
+      },
+      {
+        "count": 400,
+        "criterion_upper": 0.060000000000000005,
+        "passed": true,
+        "rate": 0.02,
+        "threshold": 0.05,
+        "total": 20000,
+        "wilson_99_high": 0.022713667452933777,
+        "wilson_99_low": 0.017604701966506296
+      },
+      {
+        "count": 1011,
+        "criterion_upper": 0.11,
+        "passed": true,
+        "rate": 0.05055,
+        "threshold": 0.1,
+        "total": 20000,
+        "wilson_99_high": 0.05469141213718225,
+        "wilson_99_low": 0.04670669439524971
+      }
+    ]
+  },
+  "cppcoad_bank_reuse": {
+    "correlation_difference": 0.01873973127207602,
+    "criterion_difference": 0.01,
+    "fresh_bank_correlation": -0.00043874030799309795,
+    "illustrative_bank_size": 49,
+    "interpretation": "Illustration of dependence induced by bank reuse; not the effect size for the released benchmark.",
+    "mechanism_passed": true,
+    "repetitions": 20000,
+    "shared_bank_correlation": 0.018300990964082924
+  },
+  "elapsed_seconds": 2.3586697000137065,
+  "experiment": "E139-sfwer-ppcoad-replication",
+  "martin": {
+    "alpha_delta": 0.1,
+    "alternative_alerts": 288,
+    "alternative_detection_rate": 0.288,
+    "alternative_paths": 1000,
+    "calibration_paths": 1000,
+    "days_back": 7,
+    "label": "mechanism_control_not_vcstar_replication",
+    "mechanism_control_passed": false,
+    "monitoring_window": 7,
+    "null_alerts": 145,
+    "null_criterion_absolute_difference": false,
+    "null_criterion_ci_contains_nominal": false,
+    "null_paths": 1000,
+    "null_sfwer": 0.145,
+    "null_wilson_95_high": 0.16818206229622523,
+    "null_wilson_95_low": 0.12453493622851891,
+    "permutation_resamples": 199,
+    "published_cell_comparison_allowed": false,
+    "published_target_cell": 0.08,
+    "run_in": 30,
+    "threshold": 0.01
+  },
+  "replication_status": {
+    "cppcoad_proposition": "printed_eq10_invalid_but_corrected_code_property_supported",
+    "cppcoad_released_benchmark": "not_a_replication_of_proposition_conditions_due_to_bank_reuse",
+    "martin_mechanism_control": "failed",
+    "martin_table_1": "not_replicated_critical_method_blocker"
+  },
+  "seeds": {
+    "bank_reuse": 1390502,
+    "cppcoad_property": 1390501,
+    "martin_alternative": 1390403,
+    "martin_calibration": 1390401,
+    "martin_null": 1390402
+  }
+}

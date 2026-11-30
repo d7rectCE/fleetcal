@@ -1,6 +1,6 @@
 [project]
 name = "fleetcal"
-version = "0.1.0"
+version = "0.2.0"
 description = "Калибровка готовых детекторов дрейфа и контроль ложных тревог по парку моделей"
 readme = "README.md"
 license = "Apache-2.0"

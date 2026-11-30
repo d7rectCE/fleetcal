@@ -1,0 +1,218 @@
+{
+  "cohorts": [
+    {
+      "seeds": [
+        76201,
+        76202
+      ],
+      "bank_paths": 2499,
+      "bank_paths_without_candidates": 1897,
+      "threshold_grid": 43.179814272797366,
+      "threshold_replay": 12.458998821191123,
+      "baseline": {
+        "global_null": {
+          "count": 124,
+          "total": 500,
+          "rate": 0.248,
+          "ci95": [
+            0.2107325368389893,
+            0.2882768793963779
+          ]
+        },
+        "mixed_local_fwer": {
+          "count": 208,
+          "total": 500,
+          "rate": 0.416,
+          "ci95": [
+            0.3724048761713199,
+            0.46059418833407223
+          ]
+        },
+        "detected_changes": 1996,
+        "possible_changes": 2000,
+        "retained_baseline_hits": 1.0
+      },
+      "all_positions": {
+        "global_null": {
+          "count": 3,
+          "total": 500,
+          "rate": 0.006,
+          "ci95": [
+            0.0012390575435407508,
+            0.017433673725913486
+          ]
+        },
+        "mixed_local_fwer": {
+          "count": 3,
+          "total": 500,
+          "rate": 0.006,
+          "ci95": [
+            0.0012390575435407508,
+            0.017433673725913486
+          ]
+        },
+        "detected_changes": 649,
+        "possible_changes": 2000,
+        "retained_baseline_hits": 0.3251503006012024
+      },
+      "detector_replay": {
+        "global_null": {
+          "count": 24,
+          "total": 500,
+          "rate": 0.048,
+          "ci95": [
+            0.030993168793505388,
+            0.07058079625732983
+          ]
+        },
+        "mixed_local_fwer": {
+          "count": 37,
+          "total": 500,
+          "rate": 0.074,
+          "ci95": [
+            0.05263510854899525,
+            0.10055887474646995
+          ]
+        },
+        "detected_changes": 1634,
+        "possible_changes": 2000,
+        "retained_baseline_hits": 0.8186372745490982
+      },
+      "paired_detection_gain_replay": {
+        "total_paths": 500,
+        "mean": 0.4925,
+        "ci95": [
+          0.46976465009302126,
+          0.5152353499069787
+        ],
+        "interval_method": "path_t"
+      },
+      "max_selector_with_grid_threshold": {
+        "count": 30,
+        "total": 500,
+        "rate": 0.06,
+        "ci95": [
+          0.040844181762776904,
+          0.0845485537076
+        ]
+      },
+      "max_selector_with_replay_threshold": {
+        "count": 386,
+        "total": 500,
+        "rate": 0.772,
+        "ci95": [
+          0.7326751502036191,
+          0.8080734750942905
+        ]
+      },
+      "elapsed_s": 0.6357959000015398
+    },
+    {
+      "seeds": [
+        76211,
+        76212
+      ],
+      "bank_paths": 2499,
+      "bank_paths_without_candidates": 1880,
+      "threshold_grid": 41.807266188522114,
+      "threshold_replay": 11.411970333167059,
+      "baseline": {
+        "global_null": {
+          "count": 110,
+          "total": 500,
+          "rate": 0.22,
+          "ci95": [
+            0.18443670806164192,
+            0.2589117328373836
+          ]
+        },
+        "mixed_local_fwer": {
+          "count": 192,
+          "total": 500,
+          "rate": 0.384,
+          "ci95": [
+            0.3411654065216625,
+            0.42821479005891633
+          ]
+        },
+        "detected_changes": 1995,
+        "possible_changes": 2000,
+        "retained_baseline_hits": 1.0
+      },
+      "all_positions": {
+        "global_null": {
+          "count": 3,
+          "total": 500,
+          "rate": 0.006,
+          "ci95": [
+            0.0012390575435407508,
+            0.017433673725913486
+          ]
+        },
+        "mixed_local_fwer": {
+          "count": 4,
+          "total": 500,
+          "rate": 0.008,
+          "ci95": [
+            0.0021839081083421846,
+            0.0203556325937439
+          ]
+        },
+        "detected_changes": 666,
+        "possible_changes": 2000,
+        "retained_baseline_hits": 0.33383458646616543
+      },
+      "detector_replay": {
+        "global_null": {
+          "count": 18,
+          "total": 500,
+          "rate": 0.036,
+          "ci95": [
+            0.02147285658609329,
+            0.05630017620179111
+          ]
+        },
+        "mixed_local_fwer": {
+          "count": 40,
+          "total": 500,
+          "rate": 0.08,
+          "ci95": [
+            0.05776611992883432,
+            0.10734546435635237
+          ]
+        },
+        "detected_changes": 1691,
+        "possible_changes": 2000,
+        "retained_baseline_hits": 0.8476190476190476
+      },
+      "paired_detection_gain_replay": {
+        "total_paths": 500,
+        "mean": 0.5125,
+        "ci95": [
+          0.48969670082438926,
+          0.5353032991756106
+        ],
+        "interval_method": "path_t"
+      },
+      "max_selector_with_grid_threshold": {
+        "count": 24,
+        "total": 500,
+        "rate": 0.048,
+        "ci95": [
+          0.030993168793505388,
+          0.07058079625732983
+        ]
+      },
+      "max_selector_with_replay_threshold": {
+        "count": 433,
+        "total": 500,
+        "rate": 0.866,
+        "ci95": [
+          0.8329700763861786,
+          0.8946210357386056
+        ]
+      },
+      "elapsed_s": 0.6486183999950299
+    }
+  ]
+}

@@ -1,0 +1,1168 @@
+{
+  "versions": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "river": "0.26.1"
+  },
+  "WT02": {
+    "checks": {
+      "n_strict": 7149,
+      "forecast_max_error_pu": {
+        "2019": 9.475396245406387e-09,
+        "2022": 9.794622224390537e-09
+      },
+      "2023": "Kelmarsh_SCADA_2023_5961.zip",
+      "2024": "Kelmarsh_SCADA_2024_5962.zip"
+    },
+    "q90": 17.967755016,
+    "episode_cutoff": 14.274032091666667,
+    "fit": {
+      "0": {
+        "count": 587,
+        "q90": 5.490730927599998
+      },
+      "1": {
+        "count": 2996,
+        "q90": 14.07115245
+      },
+      "2": {
+        "count": 2391,
+        "q90": 23.3712286
+      },
+      "3": {
+        "count": 1014,
+        "q90": 14.839081549999998
+      },
+      "4": {
+        "count": 245,
+        "q90": 2.781899800000002
+      }
+    },
+    "bank": 147,
+    "tuning": {
+      "target": 7,
+      "counts": {
+        "50": 61,
+        "100": 37,
+        "200": 15,
+        "400": 4,
+        "800": 2
+      },
+      "threshold": 400
+    },
+    "summaries": {
+      "2023": {
+        "global/baseline": {
+          "normal": 175,
+          "alerts": 10,
+          "baseline_alerts": 8,
+          "hits": 4,
+          "baseline_hits": 0,
+          "episodes": 16,
+          "possible": 6,
+          "delays": [
+            5,
+            3,
+            5,
+            3
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.02499611801242237,
+                0.09090909090909091
+              ],
+              "burden": [
+                -0.025023885350318485,
+                0.049079754601226995
+              ],
+              "gain": [
+                0.07678571428571453,
+                0.4444444444444444
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.02531645569620253,
+                0.0898876404494382
+              ],
+              "burden": [
+                -0.025913482297063906,
+                0.04697986577181208
+              ],
+              "gain": [
+                0.06666666666666667,
+                0.43767361111111014
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/baseline": {
+          "normal": 175,
+          "alerts": 10,
+          "baseline_alerts": 8,
+          "hits": 4,
+          "baseline_hits": 0,
+          "episodes": 16,
+          "possible": 6,
+          "delays": [
+            5,
+            5,
+            5,
+            3
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.024242424242424242,
+                0.08994841269841268
+              ],
+              "burden": [
+                -0.02532451826171088,
+                0.04763171225937182
+              ],
+              "gain": [
+                0.0,
+                0.5
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.02499611801242237,
+                0.09137124065280279
+              ],
+              "burden": [
+                -0.027175761608991423,
+                0.04790419161676647
+              ],
+              "gain": [
+                0.0,
+                0.5
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/global": {
+          "normal": 175,
+          "alerts": 10,
+          "baseline_alerts": 10,
+          "hits": 4,
+          "baseline_hits": 4,
+          "episodes": 16,
+          "possible": 6,
+          "delays": [
+            5,
+            5,
+            5,
+            3
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.024242424242424242,
+                0.08994841269841268
+              ],
+              "burden": [
+                -0.017857142857142856,
+                0.0189873417721519
+              ],
+              "gain": [
+                -0.2,
+                0.17647058823529413
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.02499611801242237,
+                0.09137124065280279
+              ],
+              "burden": [
+                -0.017762108918258163,
+                0.018886066763425236
+              ],
+              "gain": [
+                -0.2,
+                0.17647058823529413
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "mean6/baseline": {
+          "normal": 175,
+          "alerts": 4,
+          "baseline_alerts": 8,
+          "hits": 2,
+          "baseline_hits": 0,
+          "episodes": 16,
+          "possible": 6,
+          "delays": [
+            5,
+            3
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.0,
+                0.05056678834198366
+              ],
+              "burden": [
+                -0.05325443786982249,
+                0.010416666666666666
+              ],
+              "gain": [
+                0.0,
+                0.2857142857142857
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.0,
+                0.04945054945054945
+              ],
+              "burden": [
+                -0.054351523217982846,
+                0.010703906068356188
+              ],
+              "gain": [
+                0.0,
+                0.2727272727272727
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        }
+      },
+      "2024": {
+        "global/baseline": {
+          "normal": 162,
+          "alerts": 17,
+          "baseline_alerts": 8,
+          "hits": 5,
+          "baseline_hits": 1,
+          "episodes": 20,
+          "possible": 6,
+          "delays": [
+            5,
+            2,
+            3,
+            3,
+            5
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.05838591947256889,
+                0.15517241379310345
+              ],
+              "burden": [
+                0.005984480742656697,
+                0.1083010246469122
+              ],
+              "gain": [
+                -0.04767857142857132,
+                0.5263157894736842
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.05625,
+                0.15432325708061
+              ],
+              "burden": [
+                0.006289308176100629,
+                0.1077217050465458
+              ],
+              "gain": [
+                -0.05263157894736842,
+                0.5
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/baseline": {
+          "normal": 162,
+          "alerts": 14,
+          "baseline_alerts": 8,
+          "hits": 4,
+          "baseline_hits": 1,
+          "episodes": 20,
+          "possible": 6,
+          "delays": [
+            5,
+            2,
+            3,
+            5
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.049674198833974795,
+                0.12950574605250859
+              ],
+              "burden": [
+                -0.0065811258278145705,
+                0.0880503144654088
+              ],
+              "gain": [
+                -0.05555555555555555,
+                0.4117647058823529
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.04999309392265195,
+                0.1276625295508274
+              ],
+              "burden": [
+                -0.006412324234904881,
+                0.08289594843462245
+              ],
+              "gain": [
+                -0.058823529411764705,
+                0.4
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/global": {
+          "normal": 162,
+          "alerts": 14,
+          "baseline_alerts": 17,
+          "hits": 4,
+          "baseline_hits": 5,
+          "episodes": 20,
+          "possible": 6,
+          "delays": [
+            5,
+            2,
+            3,
+            5
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.049674198833974795,
+                0.12950574605250859
+              ],
+              "burden": [
+                -0.04294478527607362,
+                0.006713676764012333
+              ],
+              "gain": [
+                -0.16666666666666666,
+                0.0
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.04999309392265195,
+                0.1276625295508274
+              ],
+              "burden": [
+                -0.044585987261146494,
+                0.0073019536281665924
+              ],
+              "gain": [
+                -0.16666666666666666,
+                0.0
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "mean6/baseline": {
+          "normal": 162,
+          "alerts": 4,
+          "baseline_alerts": 8,
+          "hits": 1,
+          "baseline_hits": 1,
+          "episodes": 20,
+          "possible": 6,
+          "delays": [
+            2
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.0,
+                0.05649717514124294
+              ],
+              "burden": [
+                -0.05421686746987952,
+                0.006856499664718836
+              ],
+              "gain": [
+                -0.14285714285714285,
+                0.14285714285714285
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.0,
+                0.057292496019108276
+              ],
+              "burden": [
+                -0.05294312426957538,
+                0.011431855500821014
+              ],
+              "gain": [
+                -0.15384615384615385,
+                0.14285714285714285
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        }
+      }
+    },
+    "diagnosis": {
+      "years": {
+        "2023": {
+          "days": 175,
+          "alerts": 10,
+          "overlap": 2,
+          "contexts": {
+            "single_high": 6,
+            "persistent": 3,
+            "below_cutoff": 1
+          },
+          "median_alert_loss": 34.5281905926077,
+          "groups": {
+            "no_flag": {
+              "days": 62,
+              "alerts": 0
+            },
+            "<4": {
+              "days": 3,
+              "hours": 94,
+              "alerts": 0,
+              "median": 0.5836231187539496,
+              "q90": 1.089661182396631
+            },
+            "4–7": {
+              "days": 45,
+              "hours": 1762,
+              "alerts": 1,
+              "median": 4.4448573797074005,
+              "q90": 14.861043131355247
+            },
+            "7–10": {
+              "days": 48,
+              "hours": 1689,
+              "alerts": 8,
+              "median": 15.870524997053732,
+              "q90": 31.47800785046519
+            },
+            "10–13": {
+              "days": 14,
+              "hours": 534,
+              "alerts": 1,
+              "median": 6.297367754077538,
+              "q90": 22.511320704300847
+            },
+            "≥13": {
+              "days": 3,
+              "hours": 110,
+              "alerts": 0,
+              "median": 0.06564228862542265,
+              "q90": 0.1446068871400108
+            }
+          }
+        },
+        "2024": {
+          "days": 162,
+          "alerts": 17,
+          "overlap": 3,
+          "contexts": {
+            "below_cutoff": 7,
+            "single_high": 6,
+            "persistent": 4
+          },
+          "median_alert_loss": 33.28361564943738,
+          "groups": {
+            "no_flag": {
+              "days": 57,
+              "alerts": 0
+            },
+            "<4": {
+              "days": 1,
+              "hours": 98,
+              "alerts": 0,
+              "median": 0.2857780992240228,
+              "q90": 0.2857780992240228
+            },
+            "4–7": {
+              "days": 37,
+              "hours": 1511,
+              "alerts": 4,
+              "median": 9.862341930300051,
+              "q90": 27.65395262687827
+            },
+            "7–10": {
+              "days": 50,
+              "hours": 1721,
+              "alerts": 13,
+              "median": 20.361713069293053,
+              "q90": 33.547566101003014
+            },
+            "10–13": {
+              "days": 15,
+              "hours": 488,
+              "alerts": 0,
+              "median": 2.6667124158141986,
+              "q90": 7.310506890824819
+            },
+            "≥13": {
+              "days": 2,
+              "hours": 68,
+              "alerts": 0,
+              "median": 1.237862117334254,
+              "q90": 1.4067810092036304
+            }
+          }
+        }
+      },
+      "standardized": 0.09911351351351352
+    }
+  },
+  "WT03": {
+    "checks": {
+      "n_strict": 6725,
+      "forecast_max_error_pu": {
+        "2019": 7.195735785003876e-09,
+        "2022": 8.15122769282084e-09
+      },
+      "2023": "Kelmarsh_SCADA_2023_5961.zip",
+      "2024": "Kelmarsh_SCADA_2024_5962.zip"
+    },
+    "q90": 19.960522619999995,
+    "episode_cutoff": 14.514296088,
+    "fit": {
+      "0": {
+        "count": 509,
+        "q90": 6.45280428468
+      },
+      "1": {
+        "count": 3181,
+        "q90": 14.5588903
+      },
+      "2": {
+        "count": 2028,
+        "q90": 26.304861589999998
+      },
+      "3": {
+        "count": 738,
+        "q90": 17.661901020000002
+      },
+      "4": {
+        "count": 173,
+        "q90": 3.7340434000000027
+      }
+    },
+    "bank": 132,
+    "tuning": {
+      "target": 4,
+      "counts": {
+        "50": 46,
+        "100": 23,
+        "200": 11,
+        "400": 4,
+        "800": 2
+      },
+      "threshold": 400
+    },
+    "summaries": {
+      "2023": {
+        "global/baseline": {
+          "normal": 150,
+          "alerts": 8,
+          "baseline_alerts": 7,
+          "hits": 0,
+          "baseline_hits": 2,
+          "episodes": 25,
+          "possible": 6,
+          "delays": [],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.021123067073771304,
+                0.09090909090909091
+              ],
+              "burden": [
+                -0.027972027972027972,
+                0.04666666666666667
+              ],
+              "gain": [
+                -0.16666666666666666,
+                0.0
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.02221813725490197,
+                0.08759444231015494
+              ],
+              "burden": [
+                -0.027210884353741496,
+                0.045112781954887216
+              ],
+              "gain": [
+                -0.16666666666666666,
+                0.0
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/baseline": {
+          "normal": 150,
+          "alerts": 10,
+          "baseline_alerts": 7,
+          "hits": 1,
+          "baseline_hits": 2,
+          "episodes": 25,
+          "possible": 6,
+          "delays": [
+            4
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.03267443340972754,
+                0.10345353238015136
+              ],
+              "burden": [
+                -0.013518109946681378,
+                0.058823529411764705
+              ],
+              "gain": [
+                -0.16,
+                0.1
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.03424657534246575,
+                0.10205828906905219
+              ],
+              "burden": [
+                -0.01370335380255078,
+                0.057560874377421134
+              ],
+              "gain": [
+                -0.15789473684210525,
+                0.10526315789473684
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/global": {
+          "normal": 150,
+          "alerts": 10,
+          "baseline_alerts": 8,
+          "hits": 1,
+          "baseline_hits": 0,
+          "episodes": 25,
+          "possible": 6,
+          "delays": [
+            4
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.03267443340972754,
+                0.10345353238015136
+              ],
+              "burden": [
+                0.0,
+                0.029199214581465828
+              ],
+              "gain": [
+                0.0,
+                0.125
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.03424657534246575,
+                0.10205828906905219
+              ],
+              "burden": [
+                0.0,
+                0.028901734104046242
+              ],
+              "gain": [
+                0.0,
+                0.125
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "mean6/baseline": {
+          "normal": 150,
+          "alerts": 5,
+          "baseline_alerts": 7,
+          "hits": 1,
+          "baseline_hits": 2,
+          "episodes": 25,
+          "possible": 6,
+          "delays": [
+            5
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.006944444444444444,
+                0.06428675856307434
+              ],
+              "burden": [
+                -0.03424657534246575,
+                0.0070921985815602835
+              ],
+              "gain": [
+                -0.125,
+                0.0
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.006666666666666667,
+                0.06536690433749254
+              ],
+              "burden": [
+                -0.03488372093023256,
+                0.0070921985815602835
+              ],
+              "gain": [
+                -0.12,
+                0.0
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        }
+      },
+      "2024": {
+        "global/baseline": {
+          "normal": 123,
+          "alerts": 9,
+          "baseline_alerts": 11,
+          "hits": 5,
+          "baseline_hits": 3,
+          "episodes": 32,
+          "possible": 11,
+          "delays": [
+            5,
+            0,
+            5,
+            4,
+            2
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.025210084033613446,
+                0.1258754208754209
+              ],
+              "burden": [
+                -0.06781587057010786,
+                0.03305785123966942
+              ],
+              "gain": [
+                -0.10008620689655158,
+                0.21428571428571427
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.02221611721611723,
+                0.12389563373071015
+              ],
+              "burden": [
+                -0.06780483791344413,
+                0.034037063101102494
+              ],
+              "gain": [
+                -0.08571428571428572,
+                0.21052631578947367
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/baseline": {
+          "normal": 123,
+          "alerts": 9,
+          "baseline_alerts": 11,
+          "hits": 5,
+          "baseline_hits": 3,
+          "episodes": 32,
+          "possible": 11,
+          "delays": [
+            5,
+            0,
+            5,
+            4,
+            2
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.02654867256637168,
+                0.12195121951219512
+              ],
+              "burden": [
+                -0.07142857142857142,
+                0.03540136822946086
+              ],
+              "gain": [
+                -0.10008620689655158,
+                0.21428571428571427
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.02631578947368421,
+                0.12057043286867203
+              ],
+              "burden": [
+                -0.07089426321709788,
+                0.03605905175248239
+              ],
+              "gain": [
+                -0.08571428571428572,
+                0.21052631578947367
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "wind/global": {
+          "normal": 123,
+          "alerts": 9,
+          "baseline_alerts": 9,
+          "hits": 5,
+          "baseline_hits": 5,
+          "episodes": 32,
+          "possible": 11,
+          "delays": [
+            5,
+            0,
+            5,
+            4,
+            2
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.02654867256637168,
+                0.12195121951219512
+              ],
+              "burden": [
+                -0.024793388429752067,
+                0.027777777777777776
+              ],
+              "gain": null,
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.02631578947368421,
+                0.12057043286867203
+              ],
+              "burden": [
+                -0.025649296939619523,
+                0.02632743362831857
+              ],
+              "gain": null,
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        },
+        "mean6/baseline": {
+          "normal": 123,
+          "alerts": 8,
+          "baseline_alerts": 11,
+          "hits": 4,
+          "baseline_hits": 3,
+          "episodes": 32,
+          "possible": 11,
+          "delays": [
+            1,
+            5,
+            5,
+            4
+          ],
+          "intervals": [
+            {
+              "seed": 75900,
+              "rate": [
+                0.009898563385750344,
+                0.11864999407372286
+              ],
+              "burden": [
+                -0.07342847434590556,
+                0.023622047244094488
+              ],
+              "gain": [
+                -0.12130681818181802,
+                0.16003225806451596
+              ],
+              "comparable": false,
+              "supported": false
+            },
+            {
+              "seed": 75901,
+              "rate": [
+                0.016129032258064516,
+                0.1150527569775357
+              ],
+              "burden": [
+                -0.07300160227879651,
+                0.021739130434782608
+              ],
+              "gain": [
+                -0.1111111111111111,
+                0.16
+              ],
+              "comparable": false,
+              "supported": false
+            }
+          ]
+        }
+      }
+    },
+    "diagnosis": {
+      "years": {
+        "2023": {
+          "days": 150,
+          "alerts": 8,
+          "overlap": 0,
+          "contexts": {
+            "below_cutoff": 6,
+            "single_high": 2
+          },
+          "median_alert_loss": 35.05799710531315,
+          "groups": {
+            "no_flag": {
+              "days": 49,
+              "alerts": 0
+            },
+            "<4": {
+              "days": 2,
+              "hours": 109,
+              "alerts": 0,
+              "median": 4.809782657907736,
+              "q90": 7.566887339219812
+            },
+            "4–7": {
+              "days": 45,
+              "hours": 1714,
+              "alerts": 3,
+              "median": 5.16877467463692,
+              "q90": 24.992058406968592
+            },
+            "7–10": {
+              "days": 36,
+              "hours": 1252,
+              "alerts": 3,
+              "median": 15.4380602482393,
+              "q90": 26.88900124097929
+            },
+            "10–13": {
+              "days": 15,
+              "hours": 423,
+              "alerts": 1,
+              "median": 10.073121558698151,
+              "q90": 24.892308315484684
+            },
+            "≥13": {
+              "days": 3,
+              "hours": 94,
+              "alerts": 1,
+              "median": 0.8995615789497258,
+              "q90": 30.233201345824064
+            }
+          }
+        },
+        "2024": {
+          "days": 123,
+          "alerts": 9,
+          "overlap": 2,
+          "contexts": {
+            "below_cutoff": 4,
+            "persistent": 3,
+            "single_high": 2
+          },
+          "median_alert_loss": 35.73050256518885,
+          "groups": {
+            "no_flag": {
+              "days": 38,
+              "alerts": 0
+            },
+            "<4": {
+              "days": 3,
+              "hours": 64,
+              "alerts": 0,
+              "median": 1.6559138099793216,
+              "q90": 3.3613401192064876
+            },
+            "4–7": {
+              "days": 29,
+              "hours": 1235,
+              "alerts": 4,
+              "median": 12.395935240236858,
+              "q90": 30.044016939170543
+            },
+            "7–10": {
+              "days": 46,
+              "hours": 1164,
+              "alerts": 5,
+              "median": 17.079159580901468,
+              "q90": 29.191806678443825
+            },
+            "10–13": {
+              "days": 7,
+              "hours": 373,
+              "alerts": 0,
+              "median": 2.9171154634256458,
+              "q90": 12.533495208500153
+            },
+            "≥13": {
+              "days": 0,
+              "hours": 114,
+              "alerts": 0,
+              "median": null,
+              "q90": null
+            }
+          }
+        }
+      },
+      "standardized": null
+    }
+  },
+  "null": {
+    "75900": {
+      "global": {
+        "count": 499,
+        "n": 10000,
+        "reference": 1999,
+        "ci": [
+          0.04571402052971174,
+          0.05435051125529659
+        ]
+      },
+      "wind": {
+        "count": 527,
+        "n": 10000,
+        "reference": 1999,
+        "ci": [
+          0.04840157427579691,
+          0.05726121067805427
+        ]
+      }
+    },
+    "75901": {
+      "global": {
+        "count": 531,
+        "n": 10000,
+        "reference": 1999,
+        "ci": [
+          0.04878579800686083,
+          0.05767673817140896
+        ]
+      },
+      "wind": {
+        "count": 554,
+        "n": 10000,
+        "reference": 1999,
+        "ci": [
+          0.050996412095653,
+          0.060064697058575145
+        ]
+      }
+    }
+  }
+}

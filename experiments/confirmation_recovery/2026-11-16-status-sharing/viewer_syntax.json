@@ -1,0 +1,47 @@
+[
+    {
+        "commands":  [
+                         null,
+                         "Join-Path",
+                         null,
+                         "Join-Path",
+                         "Join-Path",
+                         "Join-Path",
+                         "Join-Path",
+                         "Test-Path",
+                         "Read-SharedUtf8",
+                         "ConvertFrom-Json",
+                         "Write-Host",
+                         "Write-Host",
+                         "Write-Host",
+                         "Write-Host",
+                         "Test-Path",
+                         "Read-ProgressRecords",
+                         "Write-Host",
+                         "Write-Host",
+                         "Write-Host",
+                         "Write-Host",
+                         "Write-Host",
+                         "Write-Host",
+                         "Start-Sleep"
+                     ],
+        "file":  "watch.ps1",
+        "parse_errors":  0
+    },
+    {
+        "commands":  [
+                         "Open-SharedReadStream",
+                         "Where-Object",
+                         "ConvertFrom-Json"
+                     ],
+        "file":  "progress_reader.ps1",
+        "parse_errors":  0
+    },
+    {
+        "commands":  [
+                         "Open-SharedReadStream"
+                     ],
+        "file":  "shared_read.ps1",
+        "parse_errors":  0
+    }
+]

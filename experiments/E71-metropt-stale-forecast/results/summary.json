@@ -1,0 +1,207 @@
+{
+  "finite_roles": {
+    "paths": 816,
+    "models": [
+      {
+        "model": "TP3",
+        "eligible": 811,
+        "timely": 801,
+        "false": 20,
+        "endpoint_false": 20,
+        "end_hits": 811,
+        "median_timing": 1.0,
+        "both": 811,
+        "median_saved": 59.0
+      },
+      {
+        "model": "Oil_temperature",
+        "eligible": 815,
+        "timely": 801,
+        "false": 20,
+        "endpoint_false": 20,
+        "end_hits": 815,
+        "median_timing": 1.0,
+        "both": 812,
+        "median_saved": 59.0
+      }
+    ]
+  },
+  "chronological": {
+    "paths": 1592,
+    "models": [
+      {
+        "model": "TP3",
+        "eligible": 1588,
+        "timely": 1576,
+        "false": 21,
+        "endpoint_false": 74,
+        "end_hits": 1588,
+        "median_timing": 1.0,
+        "both": 1588,
+        "median_saved": 59.0
+      },
+      {
+        "model": "Oil_temperature",
+        "eligible": 1592,
+        "timely": 1586,
+        "false": 74,
+        "endpoint_false": 830,
+        "end_hits": 1592,
+        "median_timing": 1.0,
+        "both": 1592,
+        "median_saved": 59.0
+      }
+    ]
+  },
+  "chronological_months": {
+    "2022-03": {
+      "paths": 483,
+      "models": [
+        {
+          "model": "TP3",
+          "eligible": 482,
+          "timely": 479,
+          "false": 12,
+          "endpoint_false": 23,
+          "end_hits": 482,
+          "median_timing": 1.0,
+          "both": 482,
+          "median_saved": 59.0
+        },
+        {
+          "model": "Oil_temperature",
+          "eligible": 483,
+          "timely": 480,
+          "false": 14,
+          "endpoint_false": 143,
+          "end_hits": 483,
+          "median_timing": 1.0,
+          "both": 483,
+          "median_saved": 59.0
+        }
+      ]
+    },
+    "2022-04": {
+      "paths": 570,
+      "models": [
+        {
+          "model": "TP3",
+          "eligible": 570,
+          "timely": 569,
+          "false": 4,
+          "endpoint_false": 12,
+          "end_hits": 570,
+          "median_timing": 1.0,
+          "both": 570,
+          "median_saved": 59.0
+        },
+        {
+          "model": "Oil_temperature",
+          "eligible": 570,
+          "timely": 570,
+          "false": 25,
+          "endpoint_false": 278,
+          "end_hits": 570,
+          "median_timing": 1.0,
+          "both": 570,
+          "median_saved": 59.0
+        }
+      ]
+    },
+    "2022-05/06": {
+      "paths": 539,
+      "models": [
+        {
+          "model": "TP3",
+          "eligible": 536,
+          "timely": 528,
+          "false": 5,
+          "endpoint_false": 39,
+          "end_hits": 536,
+          "median_timing": 1.0,
+          "both": 536,
+          "median_saved": 59.0
+        },
+        {
+          "model": "Oil_temperature",
+          "eligible": 539,
+          "timely": 536,
+          "false": 35,
+          "endpoint_false": 409,
+          "end_hits": 539,
+          "median_timing": 1.0,
+          "both": 539,
+          "median_saved": 59.0
+        }
+      ]
+    }
+  },
+  "calendar_reference": 1032,
+  "calendar_chronological": 2072,
+  "full_calendar_reference": 1032,
+  "full_calendar_chronological": 2256,
+  "thresholds": [
+    0.2193999767303468,
+    1.1362500508626308
+  ],
+  "end_thresholds": [
+    0.07103778044382725,
+    0.2959930695427788
+  ],
+  "actual_faults": {
+    "median_reference_10min": [
+      0.0456233310699463,
+      0.24264584859212282
+    ],
+    "events": [
+      {
+        "start": "2022-02-28T21:53:00",
+        "complete": true,
+        "short_loss": [
+          0.03670333067576091,
+          0.2716249847412113
+        ],
+        "eligible": [
+          false,
+          false
+        ],
+        "timing": [
+          1,
+          1
+        ]
+      },
+      {
+        "start": "2022-03-23T14:54:00",
+        "complete": true,
+        "short_loss": [
+          0.024839987754821814,
+          0.24329165776570605
+        ],
+        "eligible": [
+          false,
+          false
+        ],
+        "timing": [
+          0,
+          0
+        ]
+      },
+      {
+        "start": "2022-05-30T12:00:00",
+        "complete": true,
+        "short_loss": [
+          0.015723331769307455,
+          0.25762483596801833
+        ],
+        "eligible": [
+          false,
+          false
+        ],
+        "timing": [
+          0,
+          0
+        ]
+      }
+    ]
+  }
+}

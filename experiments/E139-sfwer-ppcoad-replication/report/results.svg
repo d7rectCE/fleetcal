@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="390" viewBox="0 0 900 390">
+<style>text{font-family:Arial,sans-serif;fill:#222} .title{font-size:18px;font-weight:bold} .label{font-size:14px} .small{font-size:12px}</style>
+<rect width="900" height="390" fill="white"/>
+<text x="225" y="28" text-anchor="middle" class="title">A. Martin: простой механизм, не VC*</text>
+<line x1="80" y1="320" x2="400" y2="320" stroke="#444"/>
+<line x1="80" y1="210" x2="400" y2="210" stroke="#d97706" stroke-dasharray="6 4"/>
+<text x="405" y="214" class="small">номинал 0,10</text>
+<rect x="190" y="160.50" width="90" height="159.50" fill="#c2410c"/>
+<text x="235" y="150.50" text-anchor="middle" class="label">0.145</text>
+<text x="235" y="344" text-anchor="middle" class="label">sFWER</text>
+<text x="675" y="28" text-anchor="middle" class="title">B. Зависимость p-value от банка</text>
+<line x1="530" y1="320" x2="850" y2="320" stroke="#444"/>
+<rect x="590" y="320.00" width="80" height="0.00" fill="#2563eb"/>
+<rect x="720" y="158.95" width="80" height="161.05" fill="#7c3aed"/>
+<text x="630" y="310.00" text-anchor="middle" class="label">-0.0004</text>
+<text x="760" y="148.95" text-anchor="middle" class="label">0.0183</text>
+<text x="630" y="344" text-anchor="middle" class="label">свежий</text>
+<text x="760" y="344" text-anchor="middle" class="label">повторный</text>
+<text x="450" y="378" text-anchor="middle" class="small">Источник: сохранённые артефакты E139; разные панели показывают разные свойства.</text>
+</svg>

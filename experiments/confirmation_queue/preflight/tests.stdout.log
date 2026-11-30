@@ -1,0 +1,115 @@
+......FFF.................................................               [100%]
+================================== FAILURES ===================================
+________________ test_two_fits_match_frozen_f_implementations _________________
+
+self = <numba.core.caching.IndexDataCacheFile object at 0x00000226CEDEF950>
+key = ((Array(float64, 1, 'C', False, aligned=True), float64, float64, float64, int64, int64, ...), ('x86_64-pc-windows-msvc...806e993a3460aff0215e040d7af06f1cde1b86b26802edef', 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'))
+data = (('_model_boot', 'object', (b'\x7fELF\x02\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x01\x00>\x00\x01\x00\x00\x00\x00...4, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True)) -> array(float64, 2d, C), False, (), ...)
+
+    def save(self, key, data):
+        """
+        Save a new cache entry with *key* and *data*.
+        """
+        overloads = self._load_index()
+        try:
+            # If key already exists, we will overwrite the file
+>           data_name = overloads[key]
+                        ^^^^^^^^^^^^^^
+E           KeyError: ((Array(float64, 1, 'C', False, aligned=True), float64, float64, float64, int64, int64, int64, int64, bool, float64, int64, Array(int64, 1, 'C', False, aligned=True), Array(float64, 1, 'C', False, aligned=True)), ('x86_64-pc-windows-msvc', 'znver4', '+64bit,+adx,+aes,-amx-avx512,-amx-bf16,-amx-complex,-amx-fp16,-amx-fp8,-amx-int8,-amx-movrs,-amx-tf32,-amx-tile,+avx,-avx10.1,-avx10.2,+avx2,+avx512bf16,+avx512bitalg,+avx512bw,+avx512cd,+avx512dq,+avx512f,-avx512fp16,+avx512ifma,+avx512vbmi,+avx512vbmi2,+avx512vl,+avx512vnni,-avx512vp2intersect,+avx512vpopcntdq,-avxifma,-avxneconvert,-avxvnni,-avxvnniint16,-avxvnniint8,+bmi,+bmi2,-ccmp,-cf,-cldemote,+clflushopt,+clwb,+clzero,+cmov,-cmpccxadd,+crc32,+cx16,+cx8,-egpr,-enqcmd,+f16c,+fma,-fma4,+fsgsbase,+fxsr,+gfni,-hreset,+invpcid,-kl,-lwp,+lzcnt,+mmx,+movbe,-movdir64b,-movdiri,-movrs,+mwaitx,-ndd,-nf,+pclmul,-pconfig,-pku,+popcnt,-prefetchi,+prfchw,-ptwrite,-raoint,+rdpid,+rdpru,+rdrnd,+rdseed,-rtm,+sahf,-serialize,-sgx,+sha,-sha512,+shstk,-sm3,-sm4,+sse,+sse2,+sse3,+sse4.1,+sse4.2,+sse4a,+ssse3,-tbm,-tsxldtrk,-uintr,-usermsr,+vaes,+vpclmulqdq,-waitpkg,+wbnoinvd,-widekl,-xop,+xsave,+xsavec,+xsaveopt,+xsaves,-zu'), ('92b6b62b1e2883e1806e993a3460aff0215e040d7af06f1cde1b86b26802edef', 'e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855'))
+
+.venv\Lib\site-packages\numba\core\caching.py:585: KeyError
+
+During handling of the above exception, another exception occurred:
+
+    def test_two_fits_match_frozen_f_implementations():
+        cfg = small_task()["cfg"]
+        ref = ar1(np.random.default_rng(31), 1, cfg["n"], 0.6, "t3")[0]
+        direct, _ = ce.calibrator(np.abs(ref), cfg, 41, latent=False)
+        expected = calibrate(np.abs(ref), "sieve_t", cfg["h"], cfg["b"], 41, specs=ce.SPECS)
+        assert np.array_equal(direct, expected)
+>       latent, _ = ce.calibrator(ref, cfg, 41, latent=True)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_confirmation_queue.py:115: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+experiments\confirmation_queue\confirmation_engine.py:161: in calibrator
+    out = _model_boot(
+.venv\Lib\site-packages\numba\core\dispatcher.py:441: in _compile_for_args
+    raise e
+.venv\Lib\site-packages\numba\core\dispatcher.py:374: in _compile_for_args
+    return_val = self.compile(tuple(argtypes))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\numba\core\dispatcher.py:926: in compile
+    self._cache.save_overload(sig, cres)
+.venv\Lib\site-packages\numba\core\caching.py:768: in save_overload
+    self._save_overload(sig, data)
+.venv\Lib\site-packages\numba\core\caching.py:778: in _save_overload
+    self._cache_file.save(key, data)
+.venv\Lib\site-packages\numba\core\caching.py:594: in save
+    self._save_index(overloads)
+.venv\Lib\site-packages\numba\core\caching.py:639: in _save_index
+    with self._open_for_write(self._index_path) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\Артём\AppData\Local\Programs\Python\Python312\Lib\contextlib.py:137: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <numba.core.caching.IndexDataCacheFile object at 0x00000226CEDEF950>
+filepath = 'C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\co...ight\\numba_cache\\mechanism_queue_98fc09ac2455d7b4ff3d63c57c4805d5bc75f0ad\\mechanism_engine._model_boot-86.py312.nbi'
+
+    @contextlib.contextmanager
+    def _open_for_write(self, filepath):
+        """
+        Open *filepath* for writing in a race condition-free way (hopefully).
+        uuid4 is used to try and avoid name collisions on a shared filesystem.
+        """
+        uid = uuid.uuid4().hex[:16]  # avoid long paths
+        tmpname = '%s.tmp.%s' % (filepath, uid)
+        try:
+>           with open(tmpname, "wb") as f:
+                 ^^^^^^^^^^^^^^^^^^^
+E           FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\confirmation_queue\\preflight\\numba_cache\\mechanism_queue_98fc09ac2455d7b4ff3d63c57c4805d5bc75f0ad\\mechanism_engine._model_boot-86.py312.nbi.tmp.939afb80c9f6445a'
+
+.venv\Lib\site-packages\numba\core\caching.py:677: FileNotFoundError
+______________ test_margin_threshold_ties_grid_and_endpoints[19] ______________
+
+b = 19
+
+    @pytest.mark.parametrize("b", [19, 39, 4000])
+    def test_margin_threshold_ties_grid_and_endpoints(b):
+        # Deliberate ties, including threshold equality: no interpolation/random tie breaking.
+        boot = np.column_stack((np.arange(b) // 3, np.arange(b) // 4)).astype(float)
+        for q in ce.LEVELS:
+            cut = thresholds(boot, [q / 2])[0]
+            for obs in (np.array([0.0, 0.0]), boot[-1], cut, np.nextafter(cut, -np.inf)):
+                p = np.minimum(1, 2 * pvalues_from_max(boot, obs))
+>               assert np.array_equal(p <= q, obs >= cut)
+E               assert False
+E                +  where False = <function array_equal at 0x00000226CA2EC770>(array([0.1, 0.1]) <= 0.05, array([inf, inf]) >= array([inf, inf]))
+E                +    where <function array_equal at 0x00000226CA2EC770> = np.array_equal
+
+tests\test_confirmation_queue.py:128: AssertionError
+______________ test_margin_threshold_ties_grid_and_endpoints[39] ______________
+
+b = 39
+
+    @pytest.mark.parametrize("b", [19, 39, 4000])
+    def test_margin_threshold_ties_grid_and_endpoints(b):
+        # Deliberate ties, including threshold equality: no interpolation/random tie breaking.
+        boot = np.column_stack((np.arange(b) // 3, np.arange(b) // 4)).astype(float)
+        for q in ce.LEVELS:
+            cut = thresholds(boot, [q / 2])[0]
+            for obs in (np.array([0.0, 0.0]), boot[-1], cut, np.nextafter(cut, -np.inf)):
+                p = np.minimum(1, 2 * pvalues_from_max(boot, obs))
+>               assert np.array_equal(p <= q, obs >= cut)
+E               assert False
+E                +  where False = <function array_equal at 0x00000226CA2EC770>(array([0.05, 0.05]) <= 0.005, array([inf, inf]) >= array([inf, inf]))
+E                +    where <function array_equal at 0x00000226CA2EC770> = np.array_equal
+
+tests\test_confirmation_queue.py:128: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_confirmation_queue.py::test_two_fits_match_frozen_f_implementations
+FAILED tests/test_confirmation_queue.py::test_margin_threshold_ties_grid_and_endpoints[19]
+FAILED tests/test_confirmation_queue.py::test_margin_threshold_ties_grid_and_endpoints[39]
+3 failed, 55 passed in 16.66s

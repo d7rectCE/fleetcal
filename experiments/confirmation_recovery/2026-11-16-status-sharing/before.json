@@ -1,0 +1,91 @@
+{
+  "captured_local": "2026-11-16T19:20:20.667080+05:00",
+  "manifest_digest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "frozen_hashes": {
+    "docs/project/briefs/2026-11-16-E01P-preparation.md": "d1bb85dd6340fe8d6dadf28b87fa0d3e0cba4fc5fa9e2dac13ec2600f3f9c9aa",
+    "experiments/confirmation_queue/budget_decision.md": "6c1814e6c7a6d379a2baf4c655f24665b5e5f8afe7bbe4cd090d9568e1701adb",
+    "experiments/confirmation_queue/confirmation_engine.py": "daff9bdf749d52314ecac95aae1c87be7e460db2689fee973520179339eccc08",
+    "experiments/confirmation_queue/confirmation_runner.py": "0cc9c17b5cb75513813eb626cc131dd2b2dca7d676979ccabfa3a2f605ad4f99",
+    "experiments/confirmation_queue/confirmation_summary.py": "0d153365e037d3f60ecaf016108b60a2cf3118d305e728ab9d9f5dd23622086e",
+    "experiments/confirmation_queue/preflight.py": "b14a52290eac97cac504c82f9ab17c63fce7519750ae32c1dc48a2c6a3d7ff2b",
+    "experiments/confirmation_queue/README.md": "4299e74cec9b2e4dd649f97cab96d7516b6e4ff838f14a154a414fe80bdb0789",
+    "experiments/E01P-latent-calibration/README.md": "5ea5737f90dd68d38732c4dea9c1f21a8e9f15e807021a7fcec28d31659f6b57",
+    "experiments/mechanism_queue/mechanism_engine.py": "3387c3eac9083d36b850fade0d6c5a115cbcd142cc7da98f23f702c638848ad0",
+    "fleetcal/__init__.py": "2656bf5a3704d6f6f6cc82207c055f75bf28135f970ba9d95926bb209797782f",
+    "fleetcal/calib.py": "df9bd06f49b2b1f6c33f3d2d649b5c16f1ef7250993f715ce66976bd27718d88",
+    "fleetcal/detectors.py": "036e77ea7620833726841643715859e40451bca7702e894c8983b85ef875e449",
+    "fleetcal/fleet.py": "dce4d7cf3b0d9474dedbd5ec67cc2bc57fa1f59078e73ea3b4588468eaf8a39b",
+    "fleetcal/pagehinkley.py": "36004d6714bf2e67ef0725683f035a800246b8082d40d6b3ca2202870300968a",
+    "fleetcal/sim.py": "a31dbdb07d28754c8d804eaaae28b19ef00cdbacfc394ff93e22d17bcc1654f7",
+    "pyproject.toml": "6210a030de5fdddbea656543decd02e4f9f0379dc837114842aeca051b7538c8",
+    "tests/test_confirmation_queue.py": "b1ba10aaa2d31eb84caaa8a0f0535ddd8a1fb642c31587b7e72c42ea9f8ad81b",
+    "uv.lock": "64b70cc2f8bc59c986a7224c691a20ab8c0ab7aeea4ec1e5c9ca2bf9c86bfcdd",
+    "experiments/confirmation_queue/manifest.json": "89c21d1ec83b9032dcf9a44ae4b24b4c594a7df879e50d2590e757c7f6d4bebd",
+    "experiments/confirmation_queue/source_snapshot.zip": "8f7f63bf198a8945f8b3195c5a624250e1d1fd5854af0538032dd738d29cc2bd",
+    "experiments/confirmation_queue/approval.json": "059da37fb5fa4feac0730ec5df1bd60e04ba71b55e666c4d2846a025371c2981",
+    "experiments/confirmation_queue/status.json": "7623b233add4b845ea7c5e6af7f1b9c118f757e634666ff2e25b7d11072f7f45",
+    "experiments/confirmation_queue/progress.log": "4a4a92cf5b31546db5a97e206beff3cc3e427ac8962e8814c156c5bd6213bed1"
+  },
+  "archived_evidence": {
+    "experiments/confirmation_queue/status.json": {
+      "archived": "evidence/status.json",
+      "sha256": "7623b233add4b845ea7c5e6af7f1b9c118f757e634666ff2e25b7d11072f7f45",
+      "bytes": 1590,
+      "mtime_utc": "2026-11-16T14:16:10.274299+00:00"
+    },
+    "experiments/confirmation_queue/progress.log": {
+      "archived": "evidence/progress.log",
+      "sha256": "4a4a92cf5b31546db5a97e206beff3cc3e427ac8962e8814c156c5bd6213bed1",
+      "bytes": 96234,
+      "mtime_utc": "2026-11-16T14:16:10.275803+00:00"
+    },
+    "experiments/confirmation_queue/launch_2026-11-16.json": {
+      "archived": "evidence/launch_2026-11-16.json",
+      "sha256": "eb875f0373c0a33f5bb016260f4d9ca32146aa74be7f7654809c7691b512b1f3",
+      "bytes": 1088,
+      "mtime_utc": "2026-11-16T13:17:32.504328+00:00"
+    },
+    "experiments/confirmation_queue/launch_2026-11-16.retry1.json": {
+      "archived": "evidence/launch_2026-11-16.retry1.json",
+      "sha256": "8516390e3ad302e601514d99617d26bcd82ddfab876d93b62a38eaefcff4ea2a",
+      "bytes": 1124,
+      "mtime_utc": "2026-11-16T13:19:26.725490+00:00"
+    },
+    "experiments/confirmation_queue/launch_2026-11-16.retry1.stderr.log": {
+      "archived": "evidence/launch_2026-11-16.retry1.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mtime_utc": "2026-11-16T13:19:26.718475+00:00"
+    },
+    "experiments/confirmation_queue/launch_2026-11-16.retry1.stdout.log": {
+      "archived": "evidence/launch_2026-11-16.retry1.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mtime_utc": "2026-11-16T13:19:26.718475+00:00"
+    },
+    "experiments/confirmation_queue/launch_2026-11-16.stderr.log": {
+      "archived": "evidence/launch_2026-11-16.stderr.log",
+      "sha256": "b1734a849265f45913c177fdfaab26452d05030634fb25ffc9142059c8f85738",
+      "bytes": 1531,
+      "mtime_utc": "2026-11-16T13:17:34.771986+00:00"
+    },
+    "experiments/confirmation_queue/launch_2026-11-16.stdout.log": {
+      "archived": "evidence/launch_2026-11-16.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "mtime_utc": "2026-11-16T13:17:32.495720+00:00"
+    },
+    "experiments/confirmation_viewer/watch.ps1": {
+      "archived": "evidence/viewer_watch.ps1",
+      "sha256": "91be4787c63eb50157824293b0d8d01eb7fccd10b19b9804ad938b09a12619e3",
+      "bytes": 2570,
+      "mtime_utc": "2026-11-16T13:25:25.921035+00:00"
+    },
+    "experiments/confirmation_viewer/watch.cmd": {
+      "archived": "evidence/viewer_watch.cmd",
+      "sha256": "b72a3c282f93558fa5f497fa4c8a498705060396f4da67e2b77abf0eebadbf53",
+      "bytes": 147,
+      "mtime_utc": "2026-11-16T13:24:45.854974+00:00"
+    }
+  }
+}

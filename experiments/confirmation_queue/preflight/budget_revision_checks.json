@@ -1,0 +1,35 @@
+{
+  "previous_manifest_digest": "24d5acd5742ea2349bbcc49712b04d0c823e461d8da952ca55fec7215f994e61",
+  "manifest_digest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "source_snapshot_sha256": "8f7f63bf198a8945f8b3195c5a624250e1d1fd5854af0538032dd738d29cc2bd",
+  "previous_snapshot_sha256": "3fe96e074ead55ff0350ac64c75b1cb1789763fe4354d587effd369c32e1a32e",
+  "all_nonpolicy_manifest_fields_unchanged": true,
+  "pilot_compute_hashes_current": true,
+  "pilot_sha256": "30c82dace1ebf38ec54c8840ec19bf798a1a8528573f9f0c910f71902bfe2d37",
+  "pilot_repeated": false,
+  "duration_forecasts_hours": {
+    "central": 4.642600962974097,
+    "engineering_allowance": 5.717988933390006,
+    "workers": 3,
+    "guaranteed_upper_bound": false,
+    "launch_gate": false
+  },
+  "protected_files_checked": 186,
+  "protected_files_changed": [],
+  "changed_or_added_pinned_sources": [
+    "docs/project/briefs/2026-11-16-E01P-preparation.md",
+    "experiments/E01P-latent-calibration/README.md",
+    "experiments/confirmation_queue/README.md",
+    "experiments/confirmation_queue/budget_decision.md",
+    "experiments/confirmation_queue/confirmation_runner.py",
+    "experiments/confirmation_queue/preflight.py",
+    "tests/test_confirmation_queue.py"
+  ],
+  "gate_tests_exit_code": 0,
+  "evaluation_results_exist": false,
+  "approval_exists": false,
+  "run_status_exists": false,
+  "independent_prelaunch_review": "pending",
+  "full_run_started": false,
+  "validation_passed": true
+}

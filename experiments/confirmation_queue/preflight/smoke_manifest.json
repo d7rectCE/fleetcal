@@ -1,0 +1,306 @@
+{
+  "schema": 1,
+  "experiment": "E01P",
+  "base_seed": 2026111601,
+  "tasks": [
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "arma11_t3",
+        "scale": 1.25,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.4,
+        "burn": 3000,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "1de3d3156d6011c5",
+      "cohort": 0,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "ar1_t3",
+        "scale": 1.5,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.0,
+        "burn": 300,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "32ee4b042dd62c2b",
+      "cohort": 0,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "arma11_t3",
+        "scale": 1.0,
+        "kind": "null",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.4,
+        "burn": 3000,
+        "tau": 720,
+        "tol": 0.0
+      },
+      "cid": "4de59efe5dacfdbf",
+      "cohort": 0,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "ar1_t3",
+        "scale": 1.25,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.0,
+        "burn": 300,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "6d4fd3fe874933c9",
+      "cohort": 0,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "ar1_t3",
+        "scale": 1.0,
+        "kind": "null",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.0,
+        "burn": 300,
+        "tau": 720,
+        "tol": 0.0
+      },
+      "cid": "eafacccf81c7062d",
+      "cohort": 0,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "arma11_t3",
+        "scale": 1.5,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.4,
+        "burn": 3000,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "f81abf503663d970",
+      "cohort": 0,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "arma11_t3",
+        "scale": 1.25,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.4,
+        "burn": 3000,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "1de3d3156d6011c5",
+      "cohort": 1,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "ar1_t3",
+        "scale": 1.5,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.0,
+        "burn": 300,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "32ee4b042dd62c2b",
+      "cohort": 1,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "arma11_t3",
+        "scale": 1.0,
+        "kind": "null",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.4,
+        "burn": 3000,
+        "tau": 720,
+        "tol": 0.0
+      },
+      "cid": "4de59efe5dacfdbf",
+      "cohort": 1,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "ar1_t3",
+        "scale": 1.25,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.0,
+        "burn": 300,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "6d4fd3fe874933c9",
+      "cohort": 1,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "ar1_t3",
+        "scale": 1.0,
+        "kind": "null",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.0,
+        "burn": 300,
+        "tau": 720,
+        "tol": 0.0
+      },
+      "cid": "eafacccf81c7062d",
+      "cohort": 1,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    },
+    {
+      "group": "P",
+      "cfg": {
+        "dgp": "arma11_t3",
+        "scale": 1.5,
+        "kind": "power",
+        "n": 2000,
+        "h": 720,
+        "b": 32,
+        "phi": 0.6,
+        "theta": 0.4,
+        "burn": 3000,
+        "tau": 72,
+        "tol": 0.0
+      },
+      "cid": "f81abf503663d970",
+      "cohort": 1,
+      "chunk": 0,
+      "reps": 1,
+      "purpose": "smoke"
+    }
+  ],
+  "seed_guards": {
+    "tasks": 2400,
+    "seed_configurations": 12,
+    "repeats": 24000,
+    "unique_bootstrap_seeds": 24000
+  },
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "numba": "0.68.1",
+    "river": "0.26.1",
+    "pytest": "9.2.0"
+  },
+  "files": {
+    "experiments/confirmation_queue/confirmation_engine.py": "daff9bdf749d52314ecac95aae1c87be7e460db2689fee973520179339eccc08",
+    "experiments/confirmation_queue/confirmation_runner.py": "c7b15a556df4eb3ce06e5ac47f346c5a501755a75d28ef084bd9e20bf0af45af",
+    "experiments/confirmation_queue/confirmation_summary.py": "0d153365e037d3f60ecaf016108b60a2cf3118d305e728ab9d9f5dd23622086e",
+    "experiments/confirmation_queue/preflight.py": "4610d1af30c2932b700eeaf18328996b1e76a07235e2676c969efb94f7107995",
+    "experiments/confirmation_queue/README.md": "e664e42c4c3e2be76f55986225e49fa4734d91bf1864df2e920a9483ddf3172c",
+    "experiments/E01P-latent-calibration/README.md": "d4977fe3ff0040aac4bb2d6c122816b683fd9537bd613c295a138b6d9b9edf48",
+    "experiments/mechanism_queue/mechanism_engine.py": "3387c3eac9083d36b850fade0d6c5a115cbcd142cc7da98f23f702c638848ad0",
+    "fleetcal/__init__.py": "2656bf5a3704d6f6f6cc82207c055f75bf28135f970ba9d95926bb209797782f",
+    "fleetcal/calib.py": "df9bd06f49b2b1f6c33f3d2d649b5c16f1ef7250993f715ce66976bd27718d88",
+    "fleetcal/detectors.py": "036e77ea7620833726841643715859e40451bca7702e894c8983b85ef875e449",
+    "fleetcal/fleet.py": "dce4d7cf3b0d9474dedbd5ec67cc2bc57fa1f59078e73ea3b4588468eaf8a39b",
+    "fleetcal/pagehinkley.py": "36004d6714bf2e67ef0725683f035a800246b8082d40d6b3ca2202870300968a",
+    "fleetcal/sim.py": "a31dbdb07d28754c8d804eaaae28b19ef00cdbacfc394ff93e22d17bcc1654f7",
+    "pyproject.toml": "6210a030de5fdddbea656543decd02e4f9f0379dc837114842aeca051b7538c8",
+    "tests/test_confirmation_queue.py": "5c5898d60273b96b5363ca3887591191230bc4ba6171211de159de3271cae454",
+    "uv.lock": "64b70cc2f8bc59c986a7224c691a20ab8c0ab7aeea4ec1e5c9ca2bf9c86bfcdd"
+  },
+  "workers_max": 3,
+  "threads_per_worker": 1,
+  "full_wall_budget_hours": 8,
+  "acceptance": {
+    "q_primary": 0.005,
+    "arm": "latent_margin2",
+    "detector": "cusum_0.25",
+    "CP_one_sided_confidence": 0.975,
+    "P1_upper_max": 0.005,
+    "P2_lower_min": 0.5,
+    "P2_scale": 1.5,
+    "per_family_two_cell_joint_confidence": 0.95
+  },
+  "mode": "smoke_not_evaluation"
+}

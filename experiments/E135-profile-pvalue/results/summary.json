@@ -1,0 +1,527 @@
+{
+  "metadata": {
+    "experiment": "E135-profile-pvalue",
+    "command": ".venv/Scripts/python.exe -X utf8 experiments/E135-profile-pvalue/replay.py",
+    "root_seed": 81350,
+    "seed_dag": {
+      "smoke": {
+        "entropy": 81350,
+        "spawn_key": [
+          0
+        ],
+        "bit_generator": "PCG64"
+      },
+      "fit": {
+        "entropy": 81350,
+        "spawn_key": [
+          1
+        ],
+        "bit_generator": "PCG64"
+      },
+      "select_null": {
+        "entropy": 81350,
+        "spawn_key": [
+          2
+        ],
+        "bit_generator": "PCG64"
+      },
+      "select_target": {
+        "entropy": 81350,
+        "spawn_key": [
+          3
+        ],
+        "bit_generator": "PCG64"
+      },
+      "calibration": {
+        "entropy": 81350,
+        "spawn_key": [
+          4
+        ],
+        "bit_generator": "PCG64"
+      },
+      "global_null": {
+        "entropy": 81350,
+        "spawn_key": [
+          5
+        ],
+        "bit_generator": "PCG64"
+      },
+      "mixed_0": {
+        "entropy": 81350,
+        "spawn_key": [
+          6
+        ],
+        "bit_generator": "PCG64"
+      },
+      "mixed_1": {
+        "entropy": 81350,
+        "spawn_key": [
+          7
+        ],
+        "bit_generator": "PCG64"
+      },
+      "target": {
+        "entropy": 81350,
+        "spawn_key": [
+          8
+        ],
+        "bit_generator": "PCG64"
+      }
+    },
+    "sizes": {
+      "fit_hours": 8760,
+      "select_null": 999,
+      "select_target": 1000,
+      "calibration": 1999,
+      "global_null": 10000,
+      "mixed_0": 10000,
+      "mixed_1": 10000,
+      "target": 1000
+    },
+    "levels": {
+      "working_local": 0.019,
+      "nominal_local": 0.025,
+      "nominal_fleet": 0.05,
+      "calibration_delta_per_address": 0.025
+    },
+    "detector": {
+      "class": "river.drift.PageHinkley",
+      "min_instances": 30,
+      "delta": 0.005,
+      "threshold": 50.0,
+      "alpha": 0.9999,
+      "mode": "both"
+    },
+    "fit": {
+      "regime_counts": [
+        1828,
+        1743,
+        1765,
+        1730,
+        1694
+      ],
+      "q50_q90": [
+        [
+          [
+            2.1579946441219002,
+            5.063021608877324
+          ],
+          [
+            3.999669879015957,
+            9.662493402236978
+          ],
+          [
+            6.164191354586104,
+            14.768996794503277
+          ],
+          [
+            7.857554674263491,
+            19.719616282640263
+          ],
+          [
+            10.223920986575742,
+            24.171514000064228
+          ]
+        ],
+        [
+          [
+            6.049509927674184,
+            14.613588292547597
+          ],
+          [
+            6.0255808912493105,
+            15.100662993929433
+          ],
+          [
+            5.995407796361721,
+            14.939053808650481
+          ],
+          [
+            6.207417739147029,
+            14.63523603256674
+          ],
+          [
+            5.854938100669568,
+            14.42190844890108
+          ]
+        ]
+      ],
+      "global_q50_q90": [
+        [
+          4.959290514596125,
+          16.483428653796366
+        ],
+        [
+          6.038066926123983,
+          14.725081566257243
+        ]
+      ],
+      "fallback_cells": 0
+    },
+    "versions": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "river": "0.26.1"
+    },
+    "git_head": "db921ef256b792342d00b4bdcbeda1e8c805a900",
+    "replay_sha256": "b735c037ffd5ba2018419493d51b6994a29423799ccdee1fb0f3e23a27dcf73f",
+    "protocol_sha256": "36f5b2c15cc2e3a27a52446bd8dd19700053eae121122ebe11ba00db0c18ad43",
+    "paths_sha256": "872e40c4fb2e5de1693d1fb22cef29d0fdccb36c237e33abd994156f31e16d73",
+    "wallclock_seconds": 2.116279800015036,
+    "wallclock_limit_seconds": 300.0
+  },
+  "analysis": {
+    "selection": {
+      "records": [
+        {
+          "model": 0,
+          "profile": "P0_native",
+          "profile_index": 0,
+          "eligible": true,
+          "threshold": 111.36759185791016,
+          "false_periods": 18,
+          "coverage": {
+            "normal_flags": 578,
+            "target_flags": 826,
+            "target_periods": 826
+          },
+          "timely": 82,
+          "prior": 6,
+          "targets": 1000
+        },
+        {
+          "model": 0,
+          "profile": "P1_regime",
+          "profile_index": 1,
+          "eligible": true,
+          "threshold": 1.128872275352478,
+          "false_periods": 18,
+          "coverage": {
+            "normal_flags": 578,
+            "target_flags": 826,
+            "target_periods": 826
+          },
+          "timely": 234,
+          "prior": 6,
+          "targets": 1000
+        },
+        {
+          "model": 0,
+          "profile": "P2_recent6",
+          "profile_index": 2,
+          "eligible": true,
+          "threshold": 16.615467071533203,
+          "false_periods": 18,
+          "coverage": {
+            "normal_flags": 578,
+            "target_flags": 826,
+            "target_periods": 826
+          },
+          "timely": 156,
+          "prior": 4,
+          "targets": 1000
+        },
+        {
+          "model": 1,
+          "profile": "P0_native",
+          "profile_index": 0,
+          "eligible": true,
+          "threshold": 93.35513305664062,
+          "false_periods": 18,
+          "coverage": {
+            "normal_flags": 508,
+            "target_flags": 824,
+            "target_periods": 824
+          },
+          "timely": 67,
+          "prior": 10,
+          "targets": 1000
+        },
+        {
+          "model": 1,
+          "profile": "P1_regime",
+          "profile_index": 1,
+          "eligible": true,
+          "threshold": 1.2661300897598267,
+          "false_periods": 18,
+          "coverage": {
+            "normal_flags": 508,
+            "target_flags": 824,
+            "target_periods": 824
+          },
+          "timely": 242,
+          "prior": 7,
+          "targets": 1000
+        },
+        {
+          "model": 1,
+          "profile": "P2_recent6",
+          "profile_index": 2,
+          "eligible": true,
+          "threshold": 15.827615737915039,
+          "false_periods": 18,
+          "coverage": {
+            "normal_flags": 508,
+            "target_flags": 824,
+            "target_periods": 824
+          },
+          "timely": 162,
+          "prior": 3,
+          "targets": 1000
+        }
+      ],
+      "selected": [
+        {
+          "model": 0,
+          "profile": "P1_regime",
+          "profile_index": 1,
+          "development_threshold": 1.128872275352478,
+          "development_false": 18,
+          "development_timely": 234,
+          "fallback_p0": false
+        },
+        {
+          "model": 1,
+          "profile": "P1_regime",
+          "profile_index": 1,
+          "development_threshold": 1.2661300897598267,
+          "development_false": 18,
+          "development_timely": 242,
+          "fallback_p0": false
+        }
+      ],
+      "ph_baseline": {
+        "threshold": 400.0,
+        "index": 3,
+        "false_periods_by_model": [
+          4,
+          1
+        ],
+        "timely_by_model": [
+          18,
+          4
+        ],
+        "prior_by_model": [
+          0,
+          0
+        ]
+      }
+    },
+    "profiles": [
+      1,
+      1
+    ],
+    "calibration": [
+      {
+        "model": 0,
+        "profile": "P1_regime",
+        "empty_periods": 808,
+        "minimum_rank": 0.0005,
+        "minimum_bates_p": 0.003685762865739384,
+        "rank_threshold": 1.2023069858551025,
+        "bates_threshold": 1.3218752145767212,
+        "p0_bates_threshold": 119.51255798339844,
+        "max_score": 2.5123531818389893,
+        "p0_max_score": 234.08070373535156
+      },
+      {
+        "model": 1,
+        "profile": "P1_regime",
+        "empty_periods": 973,
+        "minimum_rank": 0.0005,
+        "minimum_bates_p": 0.003685762865739384,
+        "rank_threshold": 1.1442854404449463,
+        "bates_threshold": 1.3525235652923584,
+        "p0_bates_threshold": 104.64811706542969,
+        "max_score": 2.2103629112243652,
+        "p0_max_score": 162.03697204589844
+      }
+    ],
+    "false_counts": {
+      "global_null": [
+        119,
+        118
+      ],
+      "mixed_0": [
+        null,
+        122
+      ],
+      "mixed_1": [
+        112,
+        null
+      ]
+    },
+    "audit": {
+      "basis": "iid_fixed_policy",
+      "status": "confirmed",
+      "confidence": 0.95,
+      "cell_error": 0.012500000000000011,
+      "fleet_budget": 0.05,
+      "address_budgets": [
+        0.025,
+        0.025
+      ],
+      "cohorts": [
+        {
+          "name": "global_null",
+          "periods": 10000,
+          "false_counts": [
+            119,
+            118
+          ],
+          "mean_false_addresses": 0.0237,
+          "address_upper": [
+            0.014568598947103677,
+            0.014458564831588696
+          ],
+          "park_upper": 0.029027163778692373,
+          "minimum_periods_with_no_alerts": 174
+        },
+        {
+          "name": "mixed_0",
+          "periods": 10000,
+          "false_counts": [
+            null,
+            122
+          ],
+          "mean_false_addresses": 0.0122,
+          "address_upper": [
+            null,
+            0.014898442589355396
+          ],
+          "park_upper": 0.014898442589355396,
+          "minimum_periods_with_no_alerts": 174
+        },
+        {
+          "name": "mixed_1",
+          "periods": 10000,
+          "false_counts": [
+            112,
+            null
+          ],
+          "mean_false_addresses": 0.0112,
+          "address_upper": [
+            0.013797416025736321,
+            null
+          ],
+          "park_upper": 0.013797416025736321,
+          "minimum_periods_with_no_alerts": 174
+        }
+      ]
+    },
+    "global_null": {
+      "local_release_counts": [
+        119,
+        118
+      ],
+      "local_release_rates": [
+        0.0119,
+        0.0118
+      ],
+      "E_V": 0.0237,
+      "fleet_p_le_0_05": 289,
+      "fleet_p_rate": 0.0289,
+      "fleet_p_interval_95": [
+        0.02570435057449921,
+        0.03237377371464913
+      ]
+    },
+    "mixed": {
+      "mixed_0_healthy_release": 122,
+      "mixed_1_healthy_release": 112
+    },
+    "power": {
+      "selected_timely": [
+        193,
+        241
+      ],
+      "p0_timely": [
+        63,
+        59
+      ],
+      "selected_prior": [
+        1,
+        4
+      ],
+      "p0_prior": [
+        2,
+        6
+      ],
+      "selected_intervals_95": [
+        [
+          0.16897210326979484,
+          0.21885000358205467
+        ],
+        [
+          0.214786257253999,
+          0.26874789995540266
+        ]
+      ],
+      "mean_paired_difference": 0.156,
+      "one_sided_95_lower": 0.13920409780085996
+    },
+    "utility": {
+      "coverage_equal": true,
+      "false_difference_intervals_90": [
+        [
+          -0.005787363612817238,
+          -0.00041263638718276206
+        ],
+        [
+          -0.0012618354539441839,
+          0.003661835453944184
+        ]
+      ],
+      "go": false
+    },
+    "practical_ph": {
+      "grid_index": 3,
+      "global_null": {
+        "alerts": [
+          20,
+          4
+        ],
+        "timely": null,
+        "prior": null
+      },
+      "mixed_0": {
+        "alerts": [
+          192,
+          10
+        ],
+        "timely": null,
+        "prior": null
+      },
+      "mixed_1": {
+        "alerts": [
+          22,
+          75
+        ],
+        "timely": null,
+        "prior": null
+      },
+      "target": {
+        "alerts": [
+          19,
+          5
+        ],
+        "timely": [
+          19,
+          5
+        ],
+        "prior": [
+          0,
+          0
+        ]
+      }
+    },
+    "verdicts": {
+      "formal_pvalue": "GO under the registered iid panel law",
+      "fixed_working_threshold_audit": "GO",
+      "selector_utility": "NO-GO",
+      "field_transfer": "NOT TESTED"
+    }
+  },
+  "verification": null
+}

@@ -1,0 +1,7620 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "E69": {
+    "76901": {
+      "dense": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      },
+      "sparse": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      }
+    },
+    "76902": {
+      "dense": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      },
+      "sparse": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            },
+            {
+              "3": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              },
+              "20": {
+                "centered": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "raw": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "closing_bound": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                },
+                "retrospective": {
+                  "target": 40,
+                  "hits": [
+                    40,
+                    40
+                  ],
+                  "alarms": 40,
+                  "median": 10.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          [
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 40,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "E70": {
+    "77001": {
+      "dense": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 25.0
+                },
+                "retrospective": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 25.0
+                },
+                "retrospective": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 25.0
+                },
+                "retrospective": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 25.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 21.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 28,
+                  "hits": [
+                    15,
+                    22
+                  ],
+                  "alarms": 22,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 28,
+                  "hits": [
+                    12,
+                    14
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 28,
+                  "hits": [
+                    14,
+                    28
+                  ],
+                  "alarms": 40,
+                  "median": 31.0
+                },
+                "retrospective": {
+                  "target": 28,
+                  "hits": [
+                    15,
+                    22
+                  ],
+                  "alarms": 22,
+                  "median": 20.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 12,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 34,
+                  "median": 21.0
+                },
+                "retrospective": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 29,
+                  "hits": [
+                    15,
+                    22
+                  ],
+                  "alarms": 23,
+                  "median": 20.5
+                },
+                "raw": {
+                  "target": 29,
+                  "hits": [
+                    11,
+                    13
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 29,
+                  "hits": [
+                    13,
+                    29
+                  ],
+                  "alarms": 40,
+                  "median": 31.0
+                },
+                "retrospective": {
+                  "target": 29,
+                  "hits": [
+                    15,
+                    22
+                  ],
+                  "alarms": 23,
+                  "median": 20.5
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 32,
+                  "median": 21.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 10,
+              "waited": 1,
+              "median_extra": 0.0,
+              "maximum_extra": 1
+            },
+            {
+              "detected": 9,
+              "waited": 1,
+              "median_extra": 0.0,
+              "maximum_extra": 2
+            }
+          ],
+          [
+            {
+              "detected": 22,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 22,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      },
+      "sparse": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1,
+              2
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 24,
+                  "hits": [
+                    9,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 22,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 30.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 28,
+                  "hits": [
+                    18,
+                    28
+                  ],
+                  "alarms": 36,
+                  "median": 25.0
+                },
+                "raw": {
+                  "target": 28,
+                  "hits": [
+                    17,
+                    22
+                  ],
+                  "alarms": 23,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 28,
+                  "hits": [
+                    14,
+                    28
+                  ],
+                  "alarms": 40,
+                  "median": 35.0
+                },
+                "retrospective": {
+                  "target": 28,
+                  "hits": [
+                    18,
+                    28
+                  ],
+                  "alarms": 36,
+                  "median": 25.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 15,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 34,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 10,
+                  "hits": [
+                    10,
+                    10
+                  ],
+                  "alarms": 15,
+                  "median": 20.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 29,
+                  "hits": [
+                    19,
+                    28
+                  ],
+                  "alarms": 37,
+                  "median": 25.0
+                },
+                "raw": {
+                  "target": 29,
+                  "hits": [
+                    17,
+                    23
+                  ],
+                  "alarms": 24,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 29,
+                  "hits": [
+                    13,
+                    29
+                  ],
+                  "alarms": 40,
+                  "median": 40.0
+                },
+                "retrospective": {
+                  "target": 29,
+                  "hits": [
+                    19,
+                    28
+                  ],
+                  "alarms": 37,
+                  "median": 25.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 32,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 14,
+                  "median": 20.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 10,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 9,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          [
+            {
+              "detected": 28,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 28,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      }
+    },
+    "77002": {
+      "dense": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 27.0
+                },
+                "retrospective": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 27.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 12,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 12,
+                  "hits": [
+                    7,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 12,
+                  "hits": [
+                    7,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 27.0
+                },
+                "retrospective": {
+                  "target": 12,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 27.0
+                },
+                "retrospective": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 21.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 32,
+                  "hits": [
+                    9,
+                    13
+                  ],
+                  "alarms": 13,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 32,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 9,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 32,
+                  "hits": [
+                    12,
+                    32
+                  ],
+                  "alarms": 40,
+                  "median": 34.5
+                },
+                "retrospective": {
+                  "target": 32,
+                  "hits": [
+                    9,
+                    13
+                  ],
+                  "alarms": 13,
+                  "median": 20.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 9,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 9,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 32,
+                  "median": 21.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 9,
+                  "median": 21.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 32,
+                  "hits": [
+                    9,
+                    11
+                  ],
+                  "alarms": 12,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 32,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 32,
+                  "hits": [
+                    11,
+                    32
+                  ],
+                  "alarms": 40,
+                  "median": 34.5
+                },
+                "retrospective": {
+                  "target": 32,
+                  "hits": [
+                    9,
+                    11
+                  ],
+                  "alarms": 12,
+                  "median": 20.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 8,
+                  "median": 21.0
+                },
+                "raw": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 8,
+                  "median": 21.0
+                },
+                "closing_bound": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 32,
+                  "median": 21.0
+                },
+                "retrospective": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 8,
+                  "median": 21.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 9,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 8,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          [
+            {
+              "detected": 13,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 11,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      },
+      "sparse": {
+        "false": [
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          [
+            [
+              1,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ]
+        ],
+        "effects": [
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 13,
+                  "hits": [
+                    8,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 12,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 12,
+                  "hits": [
+                    7,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 12,
+                  "hits": [
+                    7,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 12,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "raw": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "closing_bound": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 10,
+                  "median": 30.0
+                }
+              }
+            }
+          ],
+          [
+            {
+              "2": {
+                "centered": {
+                  "target": 32,
+                  "hits": [
+                    14,
+                    15
+                  ],
+                  "alarms": 15,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 32,
+                  "hits": [
+                    15,
+                    16
+                  ],
+                  "alarms": 16,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 32,
+                  "hits": [
+                    12,
+                    32
+                  ],
+                  "alarms": 40,
+                  "median": 40.0
+                },
+                "retrospective": {
+                  "target": 32,
+                  "hits": [
+                    14,
+                    15
+                  ],
+                  "alarms": 15,
+                  "median": 20.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 32,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 9,
+                  "hits": [
+                    9,
+                    9
+                  ],
+                  "alarms": 11,
+                  "median": 20.0
+                }
+              }
+            },
+            {
+              "2": {
+                "centered": {
+                  "target": 32,
+                  "hits": [
+                    14,
+                    15
+                  ],
+                  "alarms": 16,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 32,
+                  "hits": [
+                    14,
+                    15
+                  ],
+                  "alarms": 16,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 32,
+                  "hits": [
+                    11,
+                    32
+                  ],
+                  "alarms": 40,
+                  "median": 40.0
+                },
+                "retrospective": {
+                  "target": 32,
+                  "hits": [
+                    14,
+                    15
+                  ],
+                  "alarms": 16,
+                  "median": 20.0
+                }
+              },
+              "1": {
+                "centered": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 11,
+                  "median": 20.0
+                },
+                "raw": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 11,
+                  "median": 20.0
+                },
+                "closing_bound": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 32,
+                  "median": 30.0
+                },
+                "retrospective": {
+                  "target": 8,
+                  "hits": [
+                    8,
+                    8
+                  ],
+                  "alarms": 11,
+                  "median": 20.0
+                }
+              }
+            }
+          ]
+        ],
+        "wait": [
+          [
+            {
+              "detected": 9,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 8,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          [
+            {
+              "detected": 15,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 15,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "gas": {
+    "77601_brier_odd": {
+      "dense": {
+        "false": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "mixed": {
+          "centered": {
+            "target": 33,
+            "hits": [
+              14,
+              14
+            ],
+            "alarms": 19,
+            "median": 2.0
+          },
+          "raw": {
+            "target": 33,
+            "hits": [
+              23,
+              26
+            ],
+            "alarms": 36,
+            "median": 2.0
+          },
+          "closing_bound": {
+            "target": 33,
+            "hits": [
+              20,
+              33
+            ],
+            "alarms": 48,
+            "median": 4.0
+          },
+          "retrospective": {
+            "target": 33,
+            "hits": [
+              14,
+              14
+            ],
+            "alarms": 19,
+            "median": 2.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 64,
+                "hits": [
+                  23,
+                  23
+                ],
+                "alarms": 48,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 64,
+                "hits": [
+                  44,
+                  51
+                ],
+                "alarms": 84,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 64,
+                "hits": [
+                  39,
+                  64
+                ],
+                "alarms": 90,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 64,
+                "hits": [
+                  23,
+                  23
+                ],
+                "alarms": 48,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 23,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 11,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 11,
+                "hits": [
+                  7,
+                  7
+                ],
+                "alarms": 7,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 11,
+                "hits": [
+                  6,
+                  11
+                ],
+                "alarms": 12,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 11,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 3,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 16,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 16,
+                "hits": [
+                  8,
+                  9
+                ],
+                "alarms": 10,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 16,
+                "hits": [
+                  9,
+                  16
+                ],
+                "alarms": 18,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 16,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 3,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 22,
+                "hits": [
+                  12,
+                  12
+                ],
+                "alarms": 13,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 22,
+                "hits": [
+                  16,
+                  18
+                ],
+                "alarms": 21,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 22,
+                "hits": [
+                  10,
+                  22
+                ],
+                "alarms": 25,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 22,
+                "hits": [
+                  12,
+                  12
+                ],
+                "alarms": 13,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 12,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 278,
+                "hits": [
+                  109,
+                  109
+                ],
+                "alarms": 127,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 278,
+                "hits": [
+                  177,
+                  186
+                ],
+                "alarms": 215,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 278,
+                "hits": [
+                  134,
+                  278
+                ],
+                "alarms": 326,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 278,
+                "hits": [
+                  109,
+                  109
+                ],
+                "alarms": 127,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 109,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  21,
+                  21
+                ],
+                "alarms": 21,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  28,
+                  30
+                ],
+                "alarms": 30,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  23,
+                  30
+                ],
+                "alarms": 30,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  21,
+                  21
+                ],
+                "alarms": 21,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 21,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 55,
+                "hits": [
+                  28,
+                  28
+                ],
+                "alarms": 28,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 55,
+                "hits": [
+                  46,
+                  55
+                ],
+                "alarms": 55,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 55,
+                "hits": [
+                  43,
+                  55
+                ],
+                "alarms": 55,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 55,
+                "hits": [
+                  28,
+                  28
+                ],
+                "alarms": 28,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 28,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 195,
+                "hits": [
+                  79,
+                  80
+                ],
+                "alarms": 118,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 195,
+                "hits": [
+                  136,
+                  150
+                ],
+                "alarms": 225,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 195,
+                "hits": [
+                  108,
+                  195
+                ],
+                "alarms": 262,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 195,
+                "hits": [
+                  79,
+                  80
+                ],
+                "alarms": 118,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 80,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      },
+      "sparse": {
+        "false": [
+          1,
+          1,
+          0,
+          1
+        ],
+        "mixed": {
+          "centered": {
+            "target": 33,
+            "hits": [
+              21,
+              33
+            ],
+            "alarms": 57,
+            "median": 3.0
+          },
+          "raw": {
+            "target": 33,
+            "hits": [
+              21,
+              30
+            ],
+            "alarms": 44,
+            "median": 3.0
+          },
+          "closing_bound": {
+            "target": 33,
+            "hits": [
+              5,
+              33
+            ],
+            "alarms": 48,
+            "median": 5.0
+          },
+          "retrospective": {
+            "target": 33,
+            "hits": [
+              21,
+              33
+            ],
+            "alarms": 57,
+            "median": 3.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 64,
+                "hits": [
+                  30,
+                  64
+                ],
+                "alarms": 102,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 64,
+                "hits": [
+                  34,
+                  52
+                ],
+                "alarms": 86,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 64,
+                "hits": [
+                  8,
+                  64
+                ],
+                "alarms": 90,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 64,
+                "hits": [
+                  30,
+                  64
+                ],
+                "alarms": 102,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 64,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 11,
+                "hits": [
+                  4,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 11,
+                "hits": [
+                  7,
+                  9
+                ],
+                "alarms": 9,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 11,
+                "hits": [
+                  2,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 11,
+                "hits": [
+                  4,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 11,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 16,
+                "hits": [
+                  4,
+                  16
+                ],
+                "alarms": 18,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 16,
+                "hits": [
+                  4,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "closing_bound": {
+                "target": 16,
+                "hits": [
+                  1,
+                  16
+                ],
+                "alarms": 18,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 16,
+                "hits": [
+                  4,
+                  16
+                ],
+                "alarms": 18,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 16,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 22,
+                "hits": [
+                  14,
+                  22
+                ],
+                "alarms": 26,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 22,
+                "hits": [
+                  15,
+                  20
+                ],
+                "alarms": 23,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 22,
+                "hits": [
+                  1,
+                  22
+                ],
+                "alarms": 25,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 22,
+                "hits": [
+                  14,
+                  22
+                ],
+                "alarms": 26,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 22,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 278,
+                "hits": [
+                  148,
+                  278
+                ],
+                "alarms": 338,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 278,
+                "hits": [
+                  161,
+                  230
+                ],
+                "alarms": 256,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 278,
+                "hits": [
+                  26,
+                  278
+                ],
+                "alarms": 326,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 278,
+                "hits": [
+                  148,
+                  278
+                ],
+                "alarms": 338,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 278,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  25,
+                  30
+                ],
+                "alarms": 30,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  27,
+                  30
+                ],
+                "alarms": 30,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  4,
+                  30
+                ],
+                "alarms": 30,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  25,
+                  30
+                ],
+                "alarms": 30,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 30,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 55,
+                "hits": [
+                  43,
+                  55
+                ],
+                "alarms": 55,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 55,
+                "hits": [
+                  43,
+                  55
+                ],
+                "alarms": 55,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 55,
+                "hits": [
+                  8,
+                  55
+                ],
+                "alarms": 55,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 55,
+                "hits": [
+                  43,
+                  55
+                ],
+                "alarms": 55,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 55,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 195,
+                "hits": [
+                  116,
+                  195
+                ],
+                "alarms": 314,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 195,
+                "hits": [
+                  125,
+                  167
+                ],
+                "alarms": 241,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 195,
+                "hits": [
+                  24,
+                  195
+                ],
+                "alarms": 262,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 195,
+                "hits": [
+                  116,
+                  195
+                ],
+                "alarms": 314,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 195,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      }
+    },
+    "77601_brier_even": {
+      "dense": {
+        "false": [
+          2,
+          1,
+          2,
+          2
+        ],
+        "mixed": {
+          "centered": {
+            "target": 41,
+            "hits": [
+              15,
+              15
+            ],
+            "alarms": 20,
+            "median": 2.0
+          },
+          "raw": {
+            "target": 41,
+            "hits": [
+              24,
+              25
+            ],
+            "alarms": 33,
+            "median": 2.0
+          },
+          "closing_bound": {
+            "target": 41,
+            "hits": [
+              20,
+              41
+            ],
+            "alarms": 57,
+            "median": 5.0
+          },
+          "retrospective": {
+            "target": 41,
+            "hits": [
+              15,
+              15
+            ],
+            "alarms": 20,
+            "median": 2.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 64,
+                "hits": [
+                  21,
+                  21
+                ],
+                "alarms": 46,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 64,
+                "hits": [
+                  37,
+                  42
+                ],
+                "alarms": 74,
+                "median": 2.5
+              },
+              "closing_bound": {
+                "target": 64,
+                "hits": [
+                  40,
+                  64
+                ],
+                "alarms": 102,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 64,
+                "hits": [
+                  21,
+                  21
+                ],
+                "alarms": 46,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 21,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 11,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 11,
+                "hits": [
+                  6,
+                  6
+                ],
+                "alarms": 6,
+                "median": 2.5
+              },
+              "closing_bound": {
+                "target": 11,
+                "hits": [
+                  6,
+                  11
+                ],
+                "alarms": 12,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 11,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 3,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 17,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 17,
+                "hits": [
+                  9,
+                  10
+                ],
+                "alarms": 10,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 17,
+                "hits": [
+                  10,
+                  17
+                ],
+                "alarms": 19,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 17,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 3,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 28,
+                "hits": [
+                  13,
+                  13
+                ],
+                "alarms": 13,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 28,
+                "hits": [
+                  25,
+                  28
+                ],
+                "alarms": 28,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 28,
+                "hits": [
+                  18,
+                  28
+                ],
+                "alarms": 29,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 28,
+                "hits": [
+                  13,
+                  13
+                ],
+                "alarms": 13,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 13,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 347,
+                "hits": [
+                  157,
+                  159
+                ],
+                "alarms": 160,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 347,
+                "hits": [
+                  255,
+                  277
+                ],
+                "alarms": 281,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 347,
+                "hits": [
+                  226,
+                  347
+                ],
+                "alarms": 358,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 347,
+                "hits": [
+                  157,
+                  159
+                ],
+                "alarms": 160,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 159,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  26,
+                  26
+                ],
+                "alarms": 26,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  23,
+                  30
+                ],
+                "alarms": 30,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 22,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 54,
+                "hits": [
+                  18,
+                  18
+                ],
+                "alarms": 18,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 54,
+                "hits": [
+                  37,
+                  37
+                ],
+                "alarms": 37,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 54,
+                "hits": [
+                  33,
+                  54
+                ],
+                "alarms": 55,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 54,
+                "hits": [
+                  18,
+                  18
+                ],
+                "alarms": 18,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 18,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 238,
+                "hits": [
+                  91,
+                  91
+                ],
+                "alarms": 123,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 238,
+                "hits": [
+                  158,
+                  170
+                ],
+                "alarms": 232,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 238,
+                "hits": [
+                  123,
+                  238
+                ],
+                "alarms": 329,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 238,
+                "hits": [
+                  91,
+                  91
+                ],
+                "alarms": 123,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 91,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      },
+      "sparse": {
+        "false": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "mixed": {
+          "centered": {
+            "target": 41,
+            "hits": [
+              20,
+              41
+            ],
+            "alarms": 56,
+            "median": 5.0
+          },
+          "raw": {
+            "target": 41,
+            "hits": [
+              26,
+              41
+            ],
+            "alarms": 60,
+            "median": 3.0
+          },
+          "closing_bound": {
+            "target": 41,
+            "hits": [
+              8,
+              41
+            ],
+            "alarms": 57,
+            "median": 5.0
+          },
+          "retrospective": {
+            "target": 41,
+            "hits": [
+              20,
+              41
+            ],
+            "alarms": 56,
+            "median": 5.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 64,
+                "hits": [
+                  25,
+                  64
+                ],
+                "alarms": 106,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 64,
+                "hits": [
+                  45,
+                  64
+                ],
+                "alarms": 118,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 64,
+                "hits": [
+                  8,
+                  64
+                ],
+                "alarms": 102,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 64,
+                "hits": [
+                  25,
+                  64
+                ],
+                "alarms": 106,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 64,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 11,
+                "hits": [
+                  4,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 11,
+                "hits": [
+                  6,
+                  11
+                ],
+                "alarms": 11,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 11,
+                "hits": [
+                  2,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 11,
+                "hits": [
+                  4,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 11,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 17,
+                "hits": [
+                  6,
+                  17
+                ],
+                "alarms": 19,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 17,
+                "hits": [
+                  11,
+                  17
+                ],
+                "alarms": 17,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 17,
+                "hits": [
+                  1,
+                  17
+                ],
+                "alarms": 19,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 17,
+                "hits": [
+                  6,
+                  17
+                ],
+                "alarms": 19,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 17,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 28,
+                "hits": [
+                  19,
+                  28
+                ],
+                "alarms": 29,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 28,
+                "hits": [
+                  24,
+                  28
+                ],
+                "alarms": 28,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 28,
+                "hits": [
+                  4,
+                  28
+                ],
+                "alarms": 29,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 28,
+                "hits": [
+                  19,
+                  28
+                ],
+                "alarms": 29,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 28,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 347,
+                "hits": [
+                  181,
+                  347
+                ],
+                "alarms": 356,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 347,
+                "hits": [
+                  270,
+                  347
+                ],
+                "alarms": 355,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 347,
+                "hits": [
+                  74,
+                  347
+                ],
+                "alarms": 358,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 347,
+                "hits": [
+                  181,
+                  347
+                ],
+                "alarms": 356,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 347,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  18,
+                  30
+                ],
+                "alarms": 30,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  29,
+                  30
+                ],
+                "alarms": 30,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  9,
+                  30
+                ],
+                "alarms": 30,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  18,
+                  30
+                ],
+                "alarms": 30,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 30,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 54,
+                "hits": [
+                  20,
+                  54
+                ],
+                "alarms": 55,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 54,
+                "hits": [
+                  39,
+                  54
+                ],
+                "alarms": 54,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 54,
+                "hits": [
+                  8,
+                  54
+                ],
+                "alarms": 55,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 54,
+                "hits": [
+                  20,
+                  54
+                ],
+                "alarms": 55,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 54,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 238,
+                "hits": [
+                  123,
+                  238
+                ],
+                "alarms": 318,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 238,
+                "hits": [
+                  160,
+                  238
+                ],
+                "alarms": 330,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 238,
+                "hits": [
+                  35,
+                  238
+                ],
+                "alarms": 329,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 238,
+                "hits": [
+                  123,
+                  238
+                ],
+                "alarms": 318,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 238,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      }
+    },
+    "77602_brier_odd": {
+      "dense": {
+        "false": [
+          2,
+          2,
+          1,
+          2
+        ],
+        "mixed": {
+          "centered": {
+            "target": 36,
+            "hits": [
+              6,
+              6
+            ],
+            "alarms": 12,
+            "median": 2.0
+          },
+          "raw": {
+            "target": 36,
+            "hits": [
+              8,
+              8
+            ],
+            "alarms": 14,
+            "median": 2.0
+          },
+          "closing_bound": {
+            "target": 36,
+            "hits": [
+              20,
+              36
+            ],
+            "alarms": 43,
+            "median": 4.0
+          },
+          "retrospective": {
+            "target": 36,
+            "hits": [
+              6,
+              6
+            ],
+            "alarms": 12,
+            "median": 2.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 66,
+                "hits": [
+                  7,
+                  7
+                ],
+                "alarms": 7,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 66,
+                "hits": [
+                  8,
+                  8
+                ],
+                "alarms": 8,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 66,
+                "hits": [
+                  37,
+                  66
+                ],
+                "alarms": 98,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 66,
+                "hits": [
+                  7,
+                  7
+                ],
+                "alarms": 7,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 7,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 12,
+                "hits": [
+                  2,
+                  2
+                ],
+                "alarms": 2,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 12,
+                "hits": [
+                  2,
+                  2
+                ],
+                "alarms": 2,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 12,
+                "hits": [
+                  5,
+                  12
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 12,
+                "hits": [
+                  2,
+                  2
+                ],
+                "alarms": 2,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 2,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 15,
+                "hits": [
+                  1,
+                  1
+                ],
+                "alarms": 1,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 15,
+                "hits": [
+                  1,
+                  1
+                ],
+                "alarms": 1,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 15,
+                "hits": [
+                  10,
+                  15
+                ],
+                "alarms": 17,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 15,
+                "hits": [
+                  1,
+                  1
+                ],
+                "alarms": 1,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 1,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 22,
+                "hits": [
+                  4,
+                  4
+                ],
+                "alarms": 4,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 22,
+                "hits": [
+                  5,
+                  5
+                ],
+                "alarms": 5,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 22,
+                "hits": [
+                  11,
+                  22
+                ],
+                "alarms": 27,
+                "median": 4.5
+              },
+              "retrospective": {
+                "target": 22,
+                "hits": [
+                  4,
+                  4
+                ],
+                "alarms": 4,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 4,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 280,
+                "hits": [
+                  30,
+                  30
+                ],
+                "alarms": 35,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 280,
+                "hits": [
+                  31,
+                  31
+                ],
+                "alarms": 36,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 280,
+                "hits": [
+                  144,
+                  280
+                ],
+                "alarms": 339,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 280,
+                "hits": [
+                  30,
+                  30
+                ],
+                "alarms": 35,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 30,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  0,
+                  0
+                ],
+                "alarms": 0,
+                "median": null
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  0,
+                  0
+                ],
+                "alarms": 0,
+                "median": null
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  25,
+                  30
+                ],
+                "alarms": 30,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  0,
+                  0
+                ],
+                "alarms": 0,
+                "median": null
+              }
+            },
+            "wait": {
+              "detected": 0,
+              "waited": 0,
+              "median_extra": null,
+              "maximum_extra": null
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 55,
+                "hits": [
+                  18,
+                  18
+                ],
+                "alarms": 18,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 55,
+                "hits": [
+                  19,
+                  19
+                ],
+                "alarms": 19,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 55,
+                "hits": [
+                  35,
+                  55
+                ],
+                "alarms": 55,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 55,
+                "hits": [
+                  18,
+                  18
+                ],
+                "alarms": 18,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 18,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 204,
+                "hits": [
+                  33,
+                  33
+                ],
+                "alarms": 55,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 204,
+                "hits": [
+                  38,
+                  38
+                ],
+                "alarms": 60,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 204,
+                "hits": [
+                  109,
+                  204
+                ],
+                "alarms": 261,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 204,
+                "hits": [
+                  33,
+                  33
+                ],
+                "alarms": 55,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 33,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      },
+      "sparse": {
+        "false": [
+          0,
+          0,
+          1,
+          0
+        ],
+        "mixed": {
+          "centered": {
+            "target": 36,
+            "hits": [
+              9,
+              17
+            ],
+            "alarms": 17,
+            "median": 3.0
+          },
+          "raw": {
+            "target": 36,
+            "hits": [
+              9,
+              10
+            ],
+            "alarms": 10,
+            "median": 3.0
+          },
+          "closing_bound": {
+            "target": 36,
+            "hits": [
+              8,
+              36
+            ],
+            "alarms": 43,
+            "median": 5.0
+          },
+          "retrospective": {
+            "target": 36,
+            "hits": [
+              9,
+              17
+            ],
+            "alarms": 17,
+            "median": 3.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 66,
+                "hits": [
+                  21,
+                  31
+                ],
+                "alarms": 31,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 66,
+                "hits": [
+                  21,
+                  21
+                ],
+                "alarms": 21,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 66,
+                "hits": [
+                  15,
+                  66
+                ],
+                "alarms": 98,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 66,
+                "hits": [
+                  21,
+                  31
+                ],
+                "alarms": 31,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 31,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 12,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 12,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 12,
+                "hits": [
+                  3,
+                  12
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 12,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 3,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 15,
+                "hits": [
+                  3,
+                  5
+                ],
+                "alarms": 5,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 15,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 15,
+                "hits": [
+                  2,
+                  15
+                ],
+                "alarms": 17,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 15,
+                "hits": [
+                  3,
+                  5
+                ],
+                "alarms": 5,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 5,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 22,
+                "hits": [
+                  6,
+                  12
+                ],
+                "alarms": 12,
+                "median": 4.0
+              },
+              "raw": {
+                "target": 22,
+                "hits": [
+                  6,
+                  6
+                ],
+                "alarms": 6,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 22,
+                "hits": [
+                  5,
+                  22
+                ],
+                "alarms": 27,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 22,
+                "hits": [
+                  6,
+                  12
+                ],
+                "alarms": 12,
+                "median": 4.0
+              }
+            },
+            "wait": {
+              "detected": 12,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 280,
+                "hits": [
+                  44,
+                  81
+                ],
+                "alarms": 85,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 280,
+                "hits": [
+                  44,
+                  45
+                ],
+                "alarms": 49,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 280,
+                "hits": [
+                  33,
+                  280
+                ],
+                "alarms": 339,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 280,
+                "hits": [
+                  44,
+                  81
+                ],
+                "alarms": 85,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 81,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  10,
+                  24
+                ],
+                "alarms": 24,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  10,
+                  10
+                ],
+                "alarms": 10,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  4,
+                  30
+                ],
+                "alarms": 30,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  10,
+                  24
+                ],
+                "alarms": 24,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 24,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 55,
+                "hits": [
+                  19,
+                  51
+                ],
+                "alarms": 51,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 55,
+                "hits": [
+                  19,
+                  19
+                ],
+                "alarms": 19,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 55,
+                "hits": [
+                  13,
+                  55
+                ],
+                "alarms": 55,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 55,
+                "hits": [
+                  19,
+                  51
+                ],
+                "alarms": 51,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 51,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 204,
+                "hits": [
+                  36,
+                  91
+                ],
+                "alarms": 94,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 204,
+                "hits": [
+                  36,
+                  46
+                ],
+                "alarms": 49,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 204,
+                "hits": [
+                  30,
+                  204
+                ],
+                "alarms": 261,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 204,
+                "hits": [
+                  36,
+                  91
+                ],
+                "alarms": 94,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 91,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      }
+    },
+    "77602_brier_even": {
+      "dense": {
+        "false": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "mixed": {
+          "centered": {
+            "target": 39,
+            "hits": [
+              15,
+              15
+            ],
+            "alarms": 26,
+            "median": 2.0
+          },
+          "raw": {
+            "target": 39,
+            "hits": [
+              16,
+              17
+            ],
+            "alarms": 27,
+            "median": 2.0
+          },
+          "closing_bound": {
+            "target": 39,
+            "hits": [
+              23,
+              39
+            ],
+            "alarms": 50,
+            "median": 4.0
+          },
+          "retrospective": {
+            "target": 39,
+            "hits": [
+              15,
+              15
+            ],
+            "alarms": 26,
+            "median": 2.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 66,
+                "hits": [
+                  25,
+                  25
+                ],
+                "alarms": 55,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 66,
+                "hits": [
+                  27,
+                  27
+                ],
+                "alarms": 53,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 66,
+                "hits": [
+                  33,
+                  66
+                ],
+                "alarms": 94,
+                "median": 4.5
+              },
+              "retrospective": {
+                "target": 66,
+                "hits": [
+                  25,
+                  25
+                ],
+                "alarms": 55,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 25,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 11,
+                "hits": [
+                  6,
+                  6
+                ],
+                "alarms": 6,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 11,
+                "hits": [
+                  6,
+                  6
+                ],
+                "alarms": 6,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 11,
+                "hits": [
+                  4,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 11,
+                "hits": [
+                  6,
+                  6
+                ],
+                "alarms": 6,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 6,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 17,
+                "hits": [
+                  7,
+                  7
+                ],
+                "alarms": 8,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 17,
+                "hits": [
+                  8,
+                  8
+                ],
+                "alarms": 9,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 17,
+                "hits": [
+                  11,
+                  17
+                ],
+                "alarms": 19,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 17,
+                "hits": [
+                  7,
+                  7
+                ],
+                "alarms": 8,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 7,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 28,
+                "hits": [
+                  13,
+                  14
+                ],
+                "alarms": 14,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 28,
+                "hits": [
+                  15,
+                  16
+                ],
+                "alarms": 16,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 28,
+                "hits": [
+                  14,
+                  28
+                ],
+                "alarms": 29,
+                "median": 4.5
+              },
+              "retrospective": {
+                "target": 28,
+                "hits": [
+                  13,
+                  14
+                ],
+                "alarms": 14,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 14,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 346,
+                "hits": [
+                  177,
+                  180
+                ],
+                "alarms": 183,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 346,
+                "hits": [
+                  154,
+                  156
+                ],
+                "alarms": 158,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 346,
+                "hits": [
+                  204,
+                  346
+                ],
+                "alarms": 357,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 346,
+                "hits": [
+                  177,
+                  180
+                ],
+                "alarms": 183,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 180,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  20,
+                  21
+                ],
+                "alarms": 21,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  18,
+                  20
+                ],
+                "alarms": 20,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  24,
+                  30
+                ],
+                "alarms": 30,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  20,
+                  21
+                ],
+                "alarms": 21,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 21,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 54,
+                "hits": [
+                  20,
+                  20
+                ],
+                "alarms": 20,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 54,
+                "hits": [
+                  17,
+                  17
+                ],
+                "alarms": 17,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 54,
+                "hits": [
+                  26,
+                  54
+                ],
+                "alarms": 55,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 54,
+                "hits": [
+                  20,
+                  20
+                ],
+                "alarms": 20,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 20,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 229,
+                "hits": [
+                  86,
+                  92
+                ],
+                "alarms": 133,
+                "median": 2.0
+              },
+              "raw": {
+                "target": 229,
+                "hits": [
+                  94,
+                  97
+                ],
+                "alarms": 134,
+                "median": 2.0
+              },
+              "closing_bound": {
+                "target": 229,
+                "hits": [
+                  131,
+                  229
+                ],
+                "alarms": 268,
+                "median": 4.0
+              },
+              "retrospective": {
+                "target": 229,
+                "hits": [
+                  86,
+                  92
+                ],
+                "alarms": 133,
+                "median": 2.0
+              }
+            },
+            "wait": {
+              "detected": 92,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      },
+      "sparse": {
+        "false": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "mixed": {
+          "centered": {
+            "target": 39,
+            "hits": [
+              8,
+              21
+            ],
+            "alarms": 23,
+            "median": 5.0
+          },
+          "raw": {
+            "target": 39,
+            "hits": [
+              8,
+              9
+            ],
+            "alarms": 11,
+            "median": 3.0
+          },
+          "closing_bound": {
+            "target": 39,
+            "hits": [
+              7,
+              39
+            ],
+            "alarms": 50,
+            "median": 5.0
+          },
+          "retrospective": {
+            "target": 39,
+            "hits": [
+              8,
+              21
+            ],
+            "alarms": 23,
+            "median": 5.0
+          }
+        },
+        "late": {
+          "3": {
+            "effects": {
+              "centered": {
+                "target": 66,
+                "hits": [
+                  15,
+                  28
+                ],
+                "alarms": 30,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 66,
+                "hits": [
+                  15,
+                  15
+                ],
+                "alarms": 17,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 66,
+                "hits": [
+                  10,
+                  66
+                ],
+                "alarms": 94,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 66,
+                "hits": [
+                  15,
+                  28
+                ],
+                "alarms": 30,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 28,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "4": {
+            "effects": {
+              "centered": {
+                "target": 11,
+                "hits": [
+                  3,
+                  5
+                ],
+                "alarms": 5,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 11,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 3,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 11,
+                "hits": [
+                  3,
+                  11
+                ],
+                "alarms": 12,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 11,
+                "hits": [
+                  3,
+                  5
+                ],
+                "alarms": 5,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 5,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "5": {
+            "effects": {
+              "centered": {
+                "target": 17,
+                "hits": [
+                  3,
+                  8
+                ],
+                "alarms": 9,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 17,
+                "hits": [
+                  3,
+                  3
+                ],
+                "alarms": 4,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 17,
+                "hits": [
+                  2,
+                  17
+                ],
+                "alarms": 19,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 17,
+                "hits": [
+                  3,
+                  8
+                ],
+                "alarms": 9,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 8,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "6": {
+            "effects": {
+              "centered": {
+                "target": 28,
+                "hits": [
+                  6,
+                  21
+                ],
+                "alarms": 21,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 28,
+                "hits": [
+                  6,
+                  8
+                ],
+                "alarms": 8,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 28,
+                "hits": [
+                  5,
+                  28
+                ],
+                "alarms": 29,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 28,
+                "hits": [
+                  6,
+                  21
+                ],
+                "alarms": 21,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 21,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "7": {
+            "effects": {
+              "centered": {
+                "target": 346,
+                "hits": [
+                  76,
+                  200
+                ],
+                "alarms": 202,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 346,
+                "hits": [
+                  76,
+                  82
+                ],
+                "alarms": 84,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 346,
+                "hits": [
+                  58,
+                  346
+                ],
+                "alarms": 357,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 346,
+                "hits": [
+                  76,
+                  200
+                ],
+                "alarms": 202,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 200,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "8": {
+            "effects": {
+              "centered": {
+                "target": 30,
+                "hits": [
+                  13,
+                  22
+                ],
+                "alarms": 22,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 30,
+                "hits": [
+                  13,
+                  16
+                ],
+                "alarms": 16,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 30,
+                "hits": [
+                  10,
+                  30
+                ],
+                "alarms": 30,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 30,
+                "hits": [
+                  13,
+                  22
+                ],
+                "alarms": 22,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 22,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "9": {
+            "effects": {
+              "centered": {
+                "target": 54,
+                "hits": [
+                  7,
+                  10
+                ],
+                "alarms": 10,
+                "median": 3.0
+              },
+              "raw": {
+                "target": 54,
+                "hits": [
+                  7,
+                  7
+                ],
+                "alarms": 7,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 54,
+                "hits": [
+                  5,
+                  54
+                ],
+                "alarms": 55,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 54,
+                "hits": [
+                  7,
+                  10
+                ],
+                "alarms": 10,
+                "median": 3.0
+              }
+            },
+            "wait": {
+              "detected": 10,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          },
+          "10": {
+            "effects": {
+              "centered": {
+                "target": 229,
+                "hits": [
+                  40,
+                  125
+                ],
+                "alarms": 129,
+                "median": 5.0
+              },
+              "raw": {
+                "target": 229,
+                "hits": [
+                  40,
+                  48
+                ],
+                "alarms": 52,
+                "median": 3.0
+              },
+              "closing_bound": {
+                "target": 229,
+                "hits": [
+                  32,
+                  229
+                ],
+                "alarms": 268,
+                "median": 5.0
+              },
+              "retrospective": {
+                "target": 229,
+                "hits": [
+                  40,
+                  125
+                ],
+                "alarms": 129,
+                "median": 5.0
+              }
+            },
+            "wait": {
+              "detected": 125,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          }
+        }
+      }
+    }
+  },
+  "bike": {
+    "dense": {
+      "finite_false": [
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "quarters": {
+        "3": {
+          "covered": 63,
+          "workday": 63,
+          "excluded_alerts": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "false": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "effects": [
+            {
+              "centered": {
+                "target": 27,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 27,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 27,
+                "hits": [
+                  20,
+                  21
+                ],
+                "alarms": 21,
+                "median": 18.0
+              },
+              "retrospective": {
+                "target": 27,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 18.0
+              }
+            },
+            {
+              "centered": {
+                "target": 27,
+                "hits": [
+                  27,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 27,
+                "hits": [
+                  27,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 27,
+                "hits": [
+                  22,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              },
+              "retrospective": {
+                "target": 27,
+                "hits": [
+                  27,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              }
+            }
+          ],
+          "wait": [
+            {
+              "detected": 22,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 27,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          "interval": {
+            "centered": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "raw": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "closing_bound": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "4": {
+          "covered": 59,
+          "workday": 62,
+          "excluded_alerts": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "false": [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "effects": [
+            {
+              "centered": {
+                "target": 18,
+                "hits": [
+                  11,
+                  11
+                ],
+                "alarms": 11,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 18,
+                "hits": [
+                  10,
+                  10
+                ],
+                "alarms": 10,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 18,
+                "hits": [
+                  10,
+                  10
+                ],
+                "alarms": 10,
+                "median": 18.0
+              },
+              "retrospective": {
+                "target": 18,
+                "hits": [
+                  11,
+                  11
+                ],
+                "alarms": 11,
+                "median": 18.0
+              }
+            },
+            {
+              "centered": {
+                "target": 24,
+                "hits": [
+                  24,
+                  24
+                ],
+                "alarms": 24,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 24,
+                "hits": [
+                  22,
+                  24
+                ],
+                "alarms": 24,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 24,
+                "hits": [
+                  12,
+                  24
+                ],
+                "alarms": 24,
+                "median": 18.5
+              },
+              "retrospective": {
+                "target": 24,
+                "hits": [
+                  24,
+                  24
+                ],
+                "alarms": 24,
+                "median": 18.0
+              }
+            }
+          ],
+          "wait": [
+            {
+              "detected": 11,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 24,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          "interval": {
+            "centered": [
+              [
+                0.0,
+                0.18518518518518517
+              ],
+              [
+                0.0,
+                0.1833653846153847
+              ]
+            ],
+            "raw": [
+              [
+                0.0,
+                0.18518518518518517
+              ],
+              [
+                0.0,
+                0.1833653846153847
+              ]
+            ],
+            "closing_bound": [
+              [
+                0.0,
+                0.18518518518518517
+              ],
+              [
+                0.0,
+                0.1833653846153847
+              ]
+            ]
+          }
+        }
+      }
+    },
+    "sparse": {
+      "finite_false": [
+        [
+          3,
+          3,
+          3,
+          3
+        ],
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "quarters": {
+        "3": {
+          "covered": 63,
+          "workday": 63,
+          "excluded_alerts": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "false": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "effects": [
+            {
+              "centered": {
+                "target": 27,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 27,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 27,
+                "hits": [
+                  20,
+                  21
+                ],
+                "alarms": 21,
+                "median": 18.0
+              },
+              "retrospective": {
+                "target": 27,
+                "hits": [
+                  22,
+                  22
+                ],
+                "alarms": 22,
+                "median": 18.0
+              }
+            },
+            {
+              "centered": {
+                "target": 27,
+                "hits": [
+                  27,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 27,
+                "hits": [
+                  27,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 27,
+                "hits": [
+                  22,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              },
+              "retrospective": {
+                "target": 27,
+                "hits": [
+                  27,
+                  27
+                ],
+                "alarms": 27,
+                "median": 18.0
+              }
+            }
+          ],
+          "wait": [
+            {
+              "detected": 22,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 27,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          "interval": {
+            "centered": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "raw": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "closing_bound": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ]
+          }
+        },
+        "4": {
+          "covered": 59,
+          "workday": 62,
+          "excluded_alerts": [
+            [
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "false": [
+            [
+              2,
+              2,
+              2,
+              2
+            ],
+            [
+              3,
+              3,
+              3,
+              3
+            ]
+          ],
+          "effects": [
+            {
+              "centered": {
+                "target": 18,
+                "hits": [
+                  12,
+                  12
+                ],
+                "alarms": 12,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 18,
+                "hits": [
+                  10,
+                  10
+                ],
+                "alarms": 10,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 18,
+                "hits": [
+                  10,
+                  10
+                ],
+                "alarms": 10,
+                "median": 18.0
+              },
+              "retrospective": {
+                "target": 18,
+                "hits": [
+                  12,
+                  12
+                ],
+                "alarms": 12,
+                "median": 18.0
+              }
+            },
+            {
+              "centered": {
+                "target": 24,
+                "hits": [
+                  24,
+                  24
+                ],
+                "alarms": 24,
+                "median": 18.0
+              },
+              "raw": {
+                "target": 24,
+                "hits": [
+                  24,
+                  24
+                ],
+                "alarms": 24,
+                "median": 18.0
+              },
+              "closing_bound": {
+                "target": 24,
+                "hits": [
+                  12,
+                  24
+                ],
+                "alarms": 24,
+                "median": 21.0
+              },
+              "retrospective": {
+                "target": 24,
+                "hits": [
+                  24,
+                  24
+                ],
+                "alarms": 24,
+                "median": 18.0
+              }
+            }
+          ],
+          "wait": [
+            {
+              "detected": 12,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            },
+            {
+              "detected": 24,
+              "waited": 0,
+              "median_extra": 0.0,
+              "maximum_extra": 0
+            }
+          ],
+          "interval": {
+            "centered": [
+              [
+                0.0,
+                0.18518518518518517
+              ],
+              [
+                0.0,
+                0.1833653846153847
+              ]
+            ],
+            "raw": [
+              [
+                0.0,
+                0.18518518518518517
+              ],
+              [
+                0.0,
+                0.1833653846153847
+              ]
+            ],
+            "closing_bound": [
+              [
+                0.0,
+                0.18518518518518517
+              ],
+              [
+                0.0,
+                0.1833653846153847
+              ]
+            ]
+          }
+        }
+      }
+    }
+  },
+  "passes": {
+    "E69": true,
+    "E70": false,
+    "gas": false,
+    "bike": false,
+    "primary": false
+  },
+  "wait_all": {
+    "E69_76901_dense": {
+      "detected": 324,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "E69_76901_sparse": {
+      "detected": 324,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "E69_76902_dense": {
+      "detected": 324,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "E69_76902_sparse": {
+      "detected": 324,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "E70_77001_dense": {
+      "detected": 121,
+      "waited": 9,
+      "median_extra": 0.0,
+      "maximum_extra": 2
+    },
+    "E70_77001_sparse": {
+      "detected": 151,
+      "waited": 2,
+      "median_extra": 0.0,
+      "maximum_extra": 10
+    },
+    "E70_77002_dense": {
+      "detected": 86,
+      "waited": 5,
+      "median_extra": 0.0,
+      "maximum_extra": 5
+    },
+    "E70_77002_sparse": {
+      "detected": 97,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_normal": {
+      "detected": 1,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_mixed": {
+      "detected": 19,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_3": {
+      "detected": 48,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_4": {
+      "detected": 3,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_5": {
+      "detected": 3,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_6": {
+      "detected": 13,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_7": {
+      "detected": 127,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_8": {
+      "detected": 21,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_9": {
+      "detected": 28,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_dense_10": {
+      "detected": 118,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_normal": {
+      "detected": 1,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_mixed": {
+      "detected": 57,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_3": {
+      "detected": 102,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_4": {
+      "detected": 12,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_5": {
+      "detected": 18,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_6": {
+      "detected": 26,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_7": {
+      "detected": 338,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_8": {
+      "detected": 30,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_9": {
+      "detected": 55,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_odd_sparse_10": {
+      "detected": 314,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_normal": {
+      "detected": 2,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_mixed": {
+      "detected": 20,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_3": {
+      "detected": 46,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_4": {
+      "detected": 3,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_5": {
+      "detected": 3,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_6": {
+      "detected": 13,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_7": {
+      "detected": 160,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_8": {
+      "detected": 22,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_9": {
+      "detected": 18,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_dense_10": {
+      "detected": 123,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_normal": {
+      "detected": 2,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_mixed": {
+      "detected": 56,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_3": {
+      "detected": 106,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_4": {
+      "detected": 12,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_5": {
+      "detected": 19,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_6": {
+      "detected": 29,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_7": {
+      "detected": 356,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_8": {
+      "detected": 30,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_9": {
+      "detected": 55,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77601_brier_even_sparse_10": {
+      "detected": 318,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_normal": {
+      "detected": 2,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_mixed": {
+      "detected": 12,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_3": {
+      "detected": 7,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_4": {
+      "detected": 2,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_5": {
+      "detected": 1,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_6": {
+      "detected": 4,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_7": {
+      "detected": 35,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_8": {
+      "detected": 0,
+      "waited": 0,
+      "median_extra": null,
+      "maximum_extra": null
+    },
+    "gas_77602_brier_odd_dense_9": {
+      "detected": 18,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_dense_10": {
+      "detected": 55,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_normal": {
+      "detected": 0,
+      "waited": 0,
+      "median_extra": null,
+      "maximum_extra": null
+    },
+    "gas_77602_brier_odd_sparse_mixed": {
+      "detected": 17,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_3": {
+      "detected": 31,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_4": {
+      "detected": 3,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_5": {
+      "detected": 5,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_6": {
+      "detected": 12,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_7": {
+      "detected": 85,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_8": {
+      "detected": 24,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_9": {
+      "detected": 51,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_odd_sparse_10": {
+      "detected": 94,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_normal": {
+      "detected": 0,
+      "waited": 0,
+      "median_extra": null,
+      "maximum_extra": null
+    },
+    "gas_77602_brier_even_dense_mixed": {
+      "detected": 26,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_3": {
+      "detected": 55,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_4": {
+      "detected": 6,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_5": {
+      "detected": 8,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_6": {
+      "detected": 14,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_7": {
+      "detected": 183,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_8": {
+      "detected": 21,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_9": {
+      "detected": 20,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_dense_10": {
+      "detected": 133,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_normal": {
+      "detected": 2,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_mixed": {
+      "detected": 23,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_3": {
+      "detected": 30,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_4": {
+      "detected": 5,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_5": {
+      "detected": 9,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_6": {
+      "detected": 21,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_7": {
+      "detected": 202,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_8": {
+      "detected": 22,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_9": {
+      "detected": 10,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "gas_77602_brier_even_sparse_10": {
+      "detected": 129,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "bike_dense_finite": {
+      "detected": 6,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "bike_dense_fixed": {
+      "detected": 96,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "bike_sparse_finite": {
+      "detected": 6,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    },
+    "bike_sparse_fixed": {
+      "detected": 98,
+      "waited": 0,
+      "median_extra": 0.0,
+      "maximum_extra": 0
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"audit_and_alternative_kernel_seconds":1.927358600019943,"audit_array_bytes":2560000,"bank_and_model_kernel_seconds":4.8174507999792695,"bank_array_bytes":2046976,"cohort":0,"fitted_model":{"innovation_sd":1.010697099712532,"mean":0.01092736915115192,"phi":-0.03058407948996053},"law":"iid_gaussian","model_array_bytes":4193280}

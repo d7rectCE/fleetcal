@@ -1,0 +1,1578 @@
+[
+  {
+    "seed": 77401,
+    "members": 2,
+    "scenarios": [
+      {
+        "changed": [],
+        "stress": 0.0,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              328,
+              313
+            ],
+            "ev": 0.026708333333333334,
+            "ev_upper": 0.029775074349489828,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              183,
+              169
+            ],
+            "ev": 0.014666666666666666,
+            "ev_upper": 0.0169904252561072,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              34,
+              31
+            ],
+            "ev": 0.0027083333333333334,
+            "ev_upper": 0.003812013371726738,
+            "changed": []
+          }
+        ]
+      },
+      {
+        "changed": [
+          0
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              89
+            ],
+            "ev": 0.014833333333333334,
+            "ev_upper": 0.018222398939912735,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 4083,
+                "preempted": 11,
+                "any_after": 5860,
+                "lower": 0.6704516324682882,
+                "median_delay": 13.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              51
+            ],
+            "ev": 0.0085,
+            "ev_upper": 0.011160960020975223,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3316,
+                "preempted": 5,
+                "any_after": 5802,
+                "lower": 0.5420076218006841,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              9
+            ],
+            "ev": 0.0015,
+            "ev_upper": 0.002845549008853779,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5703,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          1
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              75
+            ],
+            "ev": 0.0125,
+            "ev_upper": 0.015643983072143423,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 4007,
+                "preempted": 12,
+                "any_after": 5858,
+                "lower": 0.6576896010016571,
+                "median_delay": 13.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              46
+            ],
+            "ev": 0.007666666666666666,
+            "ev_upper": 0.010213158536331002,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 3221,
+                "preempted": 3,
+                "any_after": 5817,
+                "lower": 0.5261497765133916,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              13
+            ],
+            "ev": 0.0021666666666666666,
+            "ev_upper": 0.003702216079386867,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5707,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          0,
+          1
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 4045,
+                "preempted": 7,
+                "any_after": 5869,
+                "lower": 0.6640695830896484,
+                "median_delay": 13.0
+              },
+              {
+                "model": 1,
+                "timely": 4038,
+                "preempted": 12,
+                "any_after": 5854,
+                "lower": 0.6628941688186445,
+                "median_delay": 13.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3270,
+                "preempted": 3,
+                "any_after": 5809,
+                "lower": 0.5343277408628373,
+                "median_delay": 15.0
+              },
+              {
+                "model": 1,
+                "timely": 3249,
+                "preempted": 2,
+                "any_after": 5815,
+                "lower": 0.5308225487378873,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5692,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5703,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [],
+        "stress": 0.05,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              2612,
+              2659
+            ],
+            "ev": 0.219625,
+            "ev_upper": 0.2276723976852819,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              1746,
+              1760
+            ],
+            "ev": 0.14608333333333334,
+            "ev_upper": 0.15281293271445412,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              600,
+              602
+            ],
+            "ev": 0.050083333333333334,
+            "ev_upper": 0.054195563667865904,
+            "changed": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 77401,
+    "members": 4,
+    "scenarios": [
+      {
+        "changed": [],
+        "stress": 0.0,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              184,
+              133,
+              155,
+              145
+            ],
+            "ev": 0.025708333333333333,
+            "ev_upper": 0.030723556086530192,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              99,
+              74,
+              79,
+              81
+            ],
+            "ev": 0.013875,
+            "ev_upper": 0.01767801233840193,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              21,
+              21,
+              15,
+              21
+            ],
+            "ev": 0.00325,
+            "ev_upper": 0.005321105792717304,
+            "changed": []
+          }
+        ]
+      },
+      {
+        "changed": [
+          0
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              28,
+              39,
+              36
+            ],
+            "ev": 0.017166666666666667,
+            "ev_upper": 0.02493931981024506,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3542,
+                "preempted": 3,
+                "any_after": 5793,
+                "lower": 0.5797763515476724,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              14,
+              24,
+              20
+            ],
+            "ev": 0.009666666666666667,
+            "ev_upper": 0.01583075763016772,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 2728,
+                "preempted": 2,
+                "any_after": 5724,
+                "lower": 0.444027537742301,
+                "median_delay": 16.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              3,
+              3,
+              4
+            ],
+            "ev": 0.0016666666666666668,
+            "ev_upper": 0.005123300965910757,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5593,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          1
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              37,
+              40,
+              42
+            ],
+            "ev": 0.019833333333333335,
+            "ev_upper": 0.02809844781811447,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 3568,
+                "preempted": 2,
+                "any_after": 5798,
+                "lower": 0.5841254424466071,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              24,
+              21,
+              22
+            ],
+            "ev": 0.011166666666666667,
+            "ev_upper": 0.017714447910347715,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 2746,
+                "preempted": 1,
+                "any_after": 5723,
+                "lower": 0.44702085415055304,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              5,
+              3,
+              9
+            ],
+            "ev": 0.0028333333333333335,
+            "ev_upper": 0.006809433593808162,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5581,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          2
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              40,
+              39,
+              49
+            ],
+            "ev": 0.021333333333333333,
+            "ev_upper": 0.029846721621968164,
+            "changed": [
+              {
+                "model": 2,
+                "timely": 3486,
+                "preempted": 5,
+                "any_after": 5797,
+                "lower": 0.5704119194114039,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              19,
+              18,
+              29
+            ],
+            "ev": 0.011,
+            "ev_upper": 0.017481073223519723,
+            "changed": [
+              {
+                "model": 2,
+                "timely": 2702,
+                "preempted": 3,
+                "any_after": 5718,
+                "lower": 0.43970454167564466,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              3,
+              2,
+              9
+            ],
+            "ev": 0.0023333333333333335,
+            "ev_upper": 0.006036294677657812,
+            "changed": [
+              {
+                "model": 2,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5605,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          3
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              30,
+              32,
+              33
+            ],
+            "ev": 0.015833333333333335,
+            "ev_upper": 0.023366216370339893,
+            "changed": [
+              {
+                "model": 3,
+                "timely": 3580,
+                "preempted": 3,
+                "any_after": 5798,
+                "lower": 0.5861329989058739,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              16,
+              12,
+              11
+            ],
+            "ev": 0.0065,
+            "ev_upper": 0.011820978262818863,
+            "changed": [
+              {
+                "model": 3,
+                "timely": 2788,
+                "preempted": 2,
+                "any_after": 5726,
+                "lower": 0.4540067602770673,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              2,
+              2,
+              2
+            ],
+            "ev": 0.001,
+            "ev_upper": 0.004059058582826624,
+            "changed": [
+              {
+                "model": 3,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5614,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3559,
+                "preempted": 4,
+                "any_after": 5789,
+                "lower": 0.5826198928328168,
+                "median_delay": 14.0
+              },
+              {
+                "model": 1,
+                "timely": 3550,
+                "preempted": 3,
+                "any_after": 5796,
+                "lower": 0.5811144439346623,
+                "median_delay": 14.0
+              },
+              {
+                "model": 2,
+                "timely": 3474,
+                "preempted": 5,
+                "any_after": 5805,
+                "lower": 0.5684057573504624,
+                "median_delay": 14.0
+              },
+              {
+                "model": 3,
+                "timely": 3512,
+                "preempted": 2,
+                "any_after": 5786,
+                "lower": 0.5747592106031447,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 2745,
+                "preempted": 2,
+                "any_after": 5719,
+                "lower": 0.44685454865545243,
+                "median_delay": 15.0
+              },
+              {
+                "model": 1,
+                "timely": 2701,
+                "preempted": 1,
+                "any_after": 5727,
+                "lower": 0.43953828874327616,
+                "median_delay": 15.0
+              },
+              {
+                "model": 2,
+                "timely": 2671,
+                "preempted": 3,
+                "any_after": 5734,
+                "lower": 0.4345512580190669,
+                "median_delay": 15.0
+              },
+              {
+                "model": 3,
+                "timely": 2711,
+                "preempted": 1,
+                "any_after": 5721,
+                "lower": 0.44120087192044494,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5592,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5599,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 2,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5598,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 3,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5588,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [],
+        "stress": 0.05,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              1585,
+              1608,
+              1638,
+              1664
+            ],
+            "ev": 0.270625,
+            "ev_upper": 0.285510544835814,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              1056,
+              1057,
+              1116,
+              1095
+            ],
+            "ev": 0.18016666666666667,
+            "ev_upper": 0.19253459183061356,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              393,
+              397,
+              415,
+              427
+            ],
+            "ev": 0.068,
+            "ev_upper": 0.07586730981206423,
+            "changed": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 77402,
+    "members": 2,
+    "scenarios": [
+      {
+        "changed": [],
+        "stress": 0.0,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              334,
+              292
+            ],
+            "ev": 0.026083333333333333,
+            "ev_upper": 0.02911501659051607,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              178,
+              159
+            ],
+            "ev": 0.014041666666666666,
+            "ev_upper": 0.016319032361689353,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              33,
+              31
+            ],
+            "ev": 0.0026666666666666666,
+            "ev_upper": 0.0037633953504838617,
+            "changed": []
+          }
+        ]
+      },
+      {
+        "changed": [
+          0
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              79
+            ],
+            "ev": 0.013166666666666667,
+            "ev_upper": 0.016382931397755186,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 4089,
+                "preempted": 11,
+                "any_after": 5880,
+                "lower": 0.6714595155353602,
+                "median_delay": 13.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              44
+            ],
+            "ev": 0.007333333333333333,
+            "ev_upper": 0.00983228478598652,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3325,
+                "preempted": 2,
+                "any_after": 5828,
+                "lower": 0.5435105036222561,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              10
+            ],
+            "ev": 0.0016666666666666668,
+            "ev_upper": 0.0030629164387282765,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5720,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          1
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              83
+            ],
+            "ev": 0.013833333333333333,
+            "ev_upper": 0.017120008840876125,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 4003,
+                "preempted": 9,
+                "any_after": 5852,
+                "lower": 0.6570181429485427,
+                "median_delay": 13.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              44
+            ],
+            "ev": 0.007333333333333333,
+            "ev_upper": 0.00983228478598652,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 3225,
+                "preempted": 4,
+                "any_after": 5796,
+                "lower": 0.5268172582863961,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              16
+            ],
+            "ev": 0.0026666666666666666,
+            "ev_upper": 0.004326896740939437,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5687,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          0,
+          1
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 4057,
+                "preempted": 6,
+                "any_after": 5885,
+                "lower": 0.6660847422860616,
+                "median_delay": 13.0
+              },
+              {
+                "model": 1,
+                "timely": 4100,
+                "preempted": 14,
+                "any_after": 5857,
+                "lower": 0.6733074375198904,
+                "median_delay": 13.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3298,
+                "preempted": 2,
+                "any_after": 5853,
+                "lower": 0.539002149464695,
+                "median_delay": 15.0
+              },
+              {
+                "model": 1,
+                "timely": 3334,
+                "preempted": 5,
+                "any_after": 5818,
+                "lower": 0.5450134826710822,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5743,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5722,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [],
+        "stress": 0.05,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              2678,
+              2650
+            ],
+            "ev": 0.222,
+            "ev_upper": 0.23008451839331778,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              1791,
+              1751
+            ],
+            "ev": 0.14758333333333334,
+            "ev_upper": 0.15434367165003587,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              641,
+              607
+            ],
+            "ev": 0.052,
+            "ev_upper": 0.05618451155220529,
+            "changed": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 77402,
+    "members": 4,
+    "scenarios": [
+      {
+        "changed": [],
+        "stress": 0.0,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              156,
+              151,
+              139,
+              153
+            ],
+            "ev": 0.024958333333333332,
+            "ev_upper": 0.029913702435283553,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              75,
+              80,
+              61,
+              80
+            ],
+            "ev": 0.012333333333333333,
+            "ev_upper": 0.015944263603996398,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              19,
+              14,
+              15,
+              10
+            ],
+            "ev": 0.002416666666666667,
+            "ev_upper": 0.004262106781759104,
+            "changed": []
+          }
+        ]
+      },
+      {
+        "changed": [
+          0
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              45,
+              37,
+              31
+            ],
+            "ev": 0.018833333333333334,
+            "ev_upper": 0.02690554575852576,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3461,
+                "preempted": 2,
+                "any_after": 5798,
+                "lower": 0.5662326141390943,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              21,
+              23,
+              14
+            ],
+            "ev": 0.009666666666666667,
+            "ev_upper": 0.015833345447866833,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 2687,
+                "preempted": 1,
+                "any_after": 5725,
+                "lower": 0.43721087344990106,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              6,
+              8,
+              4
+            ],
+            "ev": 0.003,
+            "ev_upper": 0.0070790230936999265,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5579,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          1
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              35,
+              35,
+              37
+            ],
+            "ev": 0.017833333333333333,
+            "ev_upper": 0.02574381648136901,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 3515,
+                "preempted": 3,
+                "any_after": 5788,
+                "lower": 0.5752608746758681,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              20,
+              17,
+              23
+            ],
+            "ev": 0.01,
+            "ev_upper": 0.016264402189793855,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 2712,
+                "preempted": 2,
+                "any_after": 5716,
+                "lower": 0.44136713681808404,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              6,
+              4,
+              5
+            ],
+            "ev": 0.0025,
+            "ev_upper": 0.006371747069290121,
+            "changed": [
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5584,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          2
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              34,
+              43,
+              27
+            ],
+            "ev": 0.017333333333333333,
+            "ev_upper": 0.025123518715402453,
+            "changed": [
+              {
+                "model": 2,
+                "timely": 3443,
+                "preempted": 4,
+                "any_after": 5777,
+                "lower": 0.5632239875422977,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              13,
+              22,
+              14
+            ],
+            "ev": 0.008166666666666666,
+            "ev_upper": 0.01394158214007828,
+            "changed": [
+              {
+                "model": 2,
+                "timely": 2674,
+                "preempted": 1,
+                "any_after": 5706,
+                "lower": 0.4350499125092109,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              2,
+              9,
+              2
+            ],
+            "ev": 0.0021666666666666666,
+            "ev_upper": 0.005767020689046528,
+            "changed": [
+              {
+                "model": 2,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5574,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          3
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              34,
+              30,
+              39
+            ],
+            "ev": 0.017166666666666667,
+            "ev_upper": 0.024945354348628573,
+            "changed": [
+              {
+                "model": 3,
+                "timely": 3591,
+                "preempted": 4,
+                "any_after": 5800,
+                "lower": 0.5879734169248336,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              19,
+              17,
+              21
+            ],
+            "ev": 0.0095,
+            "ev_upper": 0.015645836280197854,
+            "changed": [
+              {
+                "model": 3,
+                "timely": 2727,
+                "preempted": 1,
+                "any_after": 5731,
+                "lower": 0.443861253724238,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              1,
+              4,
+              3
+            ],
+            "ev": 0.0013333333333333333,
+            "ev_upper": 0.004564018312308471,
+            "changed": [
+              {
+                "model": 3,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5579,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "stress": 0.0,
+        "trials": 6000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 3512,
+                "preempted": 6,
+                "any_after": 5785,
+                "lower": 0.5747592106031447,
+                "median_delay": 14.0
+              },
+              {
+                "model": 1,
+                "timely": 3557,
+                "preempted": 4,
+                "any_after": 5797,
+                "lower": 0.5822853399355538,
+                "median_delay": 14.0
+              },
+              {
+                "model": 2,
+                "timely": 3483,
+                "preempted": 5,
+                "any_after": 5798,
+                "lower": 0.569910362342372,
+                "median_delay": 14.0
+              },
+              {
+                "model": 3,
+                "timely": 3539,
+                "preempted": 4,
+                "any_after": 5783,
+                "lower": 0.5792745873589864,
+                "median_delay": 14.0
+              }
+            ]
+          },
+          {
+            "step": 5,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 2704,
+                "preempted": 1,
+                "any_after": 5716,
+                "lower": 0.4400370511314484,
+                "median_delay": 15.0
+              },
+              {
+                "model": 1,
+                "timely": 2735,
+                "preempted": 0,
+                "any_after": 5731,
+                "lower": 0.4451915592968302,
+                "median_delay": 15.0
+              },
+              {
+                "model": 2,
+                "timely": 2664,
+                "preempted": 0,
+                "any_after": 5732,
+                "lower": 0.43338777291650477,
+                "median_delay": 15.0
+              },
+              {
+                "model": 3,
+                "timely": 2720,
+                "preempted": 2,
+                "any_after": 5726,
+                "lower": 0.4426972990412215,
+                "median_delay": 15.0
+              }
+            ]
+          },
+          {
+            "step": 60,
+            "false_counts": [],
+            "ev": 0.0,
+            "ev_upper": 0,
+            "changed": [
+              {
+                "model": 0,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5574,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 1,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5592,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 2,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5589,
+                "lower": 0.0,
+                "median_delay": null
+              },
+              {
+                "model": 3,
+                "timely": 0,
+                "preempted": 0,
+                "any_after": 5585,
+                "lower": 0.0,
+                "median_delay": null
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "changed": [],
+        "stress": 0.05,
+        "trials": 24000,
+        "schedules": [
+          {
+            "step": 1,
+            "false_counts": [
+              1634,
+              1703,
+              1628,
+              1658
+            ],
+            "ev": 0.27595833333333336,
+            "ev_upper": 0.2909750727256766,
+            "changed": []
+          },
+          {
+            "step": 5,
+            "false_counts": [
+              1101,
+              1123,
+              1099,
+              1096
+            ],
+            "ev": 0.184125,
+            "ev_upper": 0.19661786023591035,
+            "changed": []
+          },
+          {
+            "step": 60,
+            "false_counts": [
+              383,
+              404,
+              390,
+              383
+            ],
+            "ev": 0.065,
+            "ev_upper": 0.07270451349255226,
+            "changed": []
+          }
+        ]
+      }
+    ]
+  }
+]

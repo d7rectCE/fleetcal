@@ -1,0 +1,10 @@
+{
+  "cmd_pid": 47620,
+  "started": "2026-11-15 00:04:44 +05:00",
+  "command": "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\queue_recovery\\resume_breadth.cmd",
+  "previous_cmd_pid": 53612,
+  "previous_coordinator_pid": 26704,
+  "saved_parts_before_restart": 1654,
+  "workers": 4,
+  "original_manifest": "ce9df7e7e6b8220660f091e29f60a6039f076a4704dc759bca9583911203ab64"
+}

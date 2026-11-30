@@ -1,0 +1,37 @@
+{
+  "task": "task_7de867c4fa1c",
+  "documentary_only": true,
+  "simulations_started": false,
+  "pilot_repeated": false,
+  "files": {
+    "PREFLIGHT_REPORT.md": {
+      "archived_sha256": "8e51b7290bec194baa81dd2ab9ad294cfd106882a8d265bc02abeffcded03cd5",
+      "archived_characters_universal_newlines": 8734,
+      "archived_ascii_question_marks": 3796,
+      "restored_sha256": "b1d702242204342a509a5d55bdeb028cd89670ea98f7ee7e47c93f7b687f11bb",
+      "characters": 10344,
+      "ascii_question_marks": 0,
+      "replacement_characters": 0,
+      "missing_links": []
+    },
+    "SELF_REVIEW.md": {
+      "archived_sha256": "8621a0ac575ff589b298b39bf4bfc6f34397dc9f912bd6a656d95ee6009592a3",
+      "archived_characters_universal_newlines": 2467,
+      "archived_ascii_question_marks": 470,
+      "restored_sha256": "9eebf888c3f8dee7ccb6408b8c7290d0886fa674f3e9f6b7a05c26877937b908",
+      "characters": 2895,
+      "ascii_question_marks": 0,
+      "replacement_characters": 0,
+      "missing_links": []
+    }
+  },
+  "self_review_original_readable_prefix_unchanged": true,
+  "current_protected_files_checked": 23,
+  "current_protected_files_changed": [],
+  "prior_protected_files_checked": 186,
+  "prior_protected_files_changed": [],
+  "manifest_digest": "01b5701ddc2b66c00016bd0691fda17370f5b95464ad228a86a92180294076eb",
+  "snapshot_sha256": "8f7f63bf198a8945f8b3195c5a624250e1d1fd5854af0538032dd738d29cc2bd",
+  "pilot_sha256": "30c82dace1ebf38ec54c8840ec19bf798a1a8528573f9f0c910f71902bfe2d37",
+  "validation_passed": true
+}

@@ -1,0 +1,168 @@
+--- before/watch.ps1
++++ after/watch.ps1
+@@ -1,51 +1,68 @@
++param(
++    [switch]$Once,
++    [string]$LogPath,
++    [string]$ReceiptPath,
++    [ValidateRange(1, 60000)][int]$PollMilliseconds = 2000
++)
++
+ $ErrorActionPreference = 'Stop'
++[Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
++. (Join-Path $PSScriptRoot 'shared_read.ps1')
++. (Join-Path $PSScriptRoot 'progress_reader.ps1')
+ $queue = [IO.Path]::GetFullPath((Join-Path $PSScriptRoot '..\confirmation_queue'))
+-$statusFile = Join-Path $queue 'status.json'
+-$receiptFile = Join-Path $queue 'launch_2026-11-16.retry1.json'
++$logFile = if ($LogPath) { $LogPath } else { Join-Path $queue 'progress.log' }
++$receiptFile = if ($ReceiptPath) { $ReceiptPath } else { Join-Path $queue 'launch_2026-11-16.retry1.json' }
+ $started = [DateTimeOffset]::Now
+ if (Test-Path -LiteralPath $receiptFile) {
+-    $receipt = Get-Content -LiteralPath $receiptFile -Raw -Encoding UTF8 | ConvertFrom-Json
++    $receipt = Read-SharedUtf8 -Path $receiptFile | ConvertFrom-Json
+     $started = [DateTimeOffset]::Parse($receipt.started)
+ }
+-Write-Host 'fleetcal E01P - live progress' -ForegroundColor Cyan
+-Write-Host 'This window only reads status.json and progress.log.'
+-Write-Host 'Closing it does NOT stop the experiment. Ctrl+C stops only this viewer.'
+-Write-Host ('Log: ' + (Join-Path $queue 'progress.log'))
+-Write-Host ''
+-$last = ''
++Write-Host 'fleetcal E01P - append-only progress viewer' -ForegroundColor Cyan
++Write-Host 'Only progress.log and a static launch receipt are read. Computation is never started here.'
++Write-Host 'Closing this window stops only the viewer.'
++Write-Host ('Log: ' + $logFile)
++$cursor = @{ Offset = [long]0; Pending = [byte[]]@(); Initialized = $false }
++$sampleStarted = $null
++$sampleCompleted = 0
++$waitingPrinted = $false
+ while ($true) {
+     try {
+-        if (-not (Test-Path -LiteralPath $statusFile)) {
+-            if ($last -ne 'waiting') { Write-Host 'Waiting for runner status...'; $last = 'waiting' }
+-        } else {
+-            $text = Get-Content -LiteralPath $statusFile -Raw -Encoding UTF8
+-            if ($text -ne $last) {
+-                $s = $text | ConvertFrom-Json
++        if (Test-Path -LiteralPath $logFile) {
++            $records = @(Read-ProgressRecords -Path $logFile -Cursor $cursor)
++            foreach ($s in $records) {
+                 $done = [int]$s.completed
+                 $total = [int]$s.total
++                if ($null -eq $sampleStarted) {
++                    $sampleStarted = [DateTimeOffset]::Now
++                    $sampleCompleted = $done
++                }
++                $elapsed = [DateTimeOffset]::Now - $started
++                $eta = 'waiting for new progress in this viewer session'
++                if ($done -gt $sampleCompleted) {
++                    $sampleElapsed = [DateTimeOffset]::Now - $sampleStarted
++                    $remaining = [TimeSpan]::FromSeconds($sampleElapsed.TotalSeconds * ($total - $done) / ($done - $sampleCompleted))
++                    $eta = '{0:0.00} h (rough, this viewer session)' -f $remaining.TotalHours
++                }
+                 $percent = if ($total -gt 0) { 100.0 * $done / $total } else { 0.0 }
+-                $elapsed = [DateTimeOffset]::Now - $started
+-                $eta = 'warming up'
+-                if ($done -gt 0) {
+-                    $remaining = [TimeSpan]::FromSeconds($elapsed.TotalSeconds * ($total - $done) / $done)
+-                    $eta = '{0:0.00} h (rough)' -f $remaining.TotalHours
+-                }
+-                $line = '[{0}] {1} | chunks {2}/{3} ({4:0.00}%) | workers {5} | elapsed {6:0.00} h | ETA {7}' -f $s.updated, $s.state, $done, $total, $percent, $s.workers, $elapsed.TotalHours, $eta
+-                Write-Host $line
++                Write-Host ('[{0}] {1} | chunks {2}/{3} ({4:0.00}%) | workers {5} | elapsed since receipt {6:0.00} h (includes downtime) | ETA {7}' -f $s.updated, $s.state, $done, $total, $percent, $s.workers, $elapsed.TotalHours, $eta)
+                 if ($s.error) { Write-Host ([string]$s.error) -ForegroundColor Red }
+-                $last = $text
+                 if ($s.state -in @('complete', 'failed', 'summary_failed')) {
+                     if ($s.state -eq 'complete') {
+                         Write-Host 'Finished. Numerical results still require review.' -ForegroundColor Green
+                     } else {
+                         Write-Host 'Runner stopped with an error. Do not automatically restart it.' -ForegroundColor Red
+                     }
+-                    break
++                    return
+                 }
+             }
++        } elseif (-not $waitingPrinted) {
++            Write-Host 'Waiting for the append-only progress log...'
++            $waitingPrinted = $true
+         }
+     } catch {
++        if ($Once) { throw }
+         Write-Host ('Viewer read warning: ' + $_.Exception.Message) -ForegroundColor Yellow
+     }
+-    Start-Sleep -Seconds 2
++    if ($Once) { return }
++    Start-Sleep -Milliseconds $PollMilliseconds
+ }
+--- before/shared_read.ps1
++++ after/shared_read.ps1
+@@ -0,0 +1,19 @@
++function Open-SharedReadStream {
++    param([Parameter(Mandatory = $true)][string]$Path)
++    $sharing = [IO.FileShare]::ReadWrite -bor [IO.FileShare]::Delete
++    return [IO.FileStream]::new($Path, [IO.FileMode]::Open, [IO.FileAccess]::Read, $sharing)
++}
++
++function Read-SharedUtf8 {
++    param([Parameter(Mandatory = $true)][string]$Path)
++    $stream = $null
++    $reader = $null
++    try {
++        $stream = Open-SharedReadStream -Path $Path
++        $reader = [IO.StreamReader]::new($stream, [Text.UTF8Encoding]::new($false, $true), $true)
++        return $reader.ReadToEnd()
++    } finally {
++        if ($null -ne $reader) { $reader.Dispose() }
++        if ($null -ne $stream) { $stream.Dispose() }
++    }
++}
+--- before/progress_reader.ps1
++++ after/progress_reader.ps1
+@@ -0,0 +1,46 @@
++function Read-ProgressRecords {
++    param(
++        [Parameter(Mandatory = $true)][string]$Path,
++        [Parameter(Mandatory = $true)][hashtable]$Cursor
++    )
++    $stream = $null
++    try {
++        $stream = Open-SharedReadStream -Path $Path
++        if ($stream.Length -lt $Cursor.Offset) {
++            $Cursor.Offset = [long]0
++            $Cursor.Pending = [byte[]]@()
++            $Cursor.Initialized = $false
++        }
++        [void]$stream.Seek($Cursor.Offset, [IO.SeekOrigin]::Begin)
++        $length = [int]($stream.Length - $Cursor.Offset)
++        $incoming = [byte[]]::new($length)
++        $received = 0
++        while ($received -lt $length) {
++            $count = $stream.Read($incoming, $received, $length - $received)
++            if ($count -eq 0) { break }
++            $received += $count
++        }
++        $Cursor.Offset += $received
++    } finally {
++        if ($null -ne $stream) { $stream.Dispose() }
++    }
++    $buffer = [byte[]]::new($Cursor.Pending.Length + $received)
++    [Array]::Copy($Cursor.Pending, 0, $buffer, 0, $Cursor.Pending.Length)
++    [Array]::Copy($incoming, 0, $buffer, $Cursor.Pending.Length, $received)
++    $lastNewline = [Array]::LastIndexOf($buffer, [byte]10)
++    if ($lastNewline -lt 0) {
++        $Cursor.Pending = $buffer
++        return
++    }
++    $pending = [byte[]]::new($buffer.Length - $lastNewline - 1)
++    [Array]::Copy($buffer, $lastNewline + 1, $pending, 0, $pending.Length)
++    $Cursor.Pending = $pending
++    # Decode only newline-terminated bytes: a split UTF-8 codepoint stays pending, unchanged.
++    $content = [Text.UTF8Encoding]::new($false, $true).GetString($buffer, 0, $lastNewline + 1)
++    $lines = @($content.Split([char]10) | Where-Object { $_.Trim().Length -gt 0 })
++    if (-not $Cursor.Initialized -and $lines.Count -gt 0) {
++        $lines = @($lines[-1])
++        $Cursor.Initialized = $true
++    }
++    foreach ($line in $lines) { $line | ConvertFrom-Json }
++}

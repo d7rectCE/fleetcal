@@ -1,0 +1,59 @@
+[
+  {
+    "command": [
+      "C:\\Users\\\u0410\u0440\u0442\u0451\u043c\\Desktop\\WorkSpace\\University\\\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u0442\u0443\u0440\u0430\\1 \u0441\u0435\u043c\u0435\u0441\u0442\u0440\\\u0418\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435 \u043f\u0440\u043e\u0435\u043a\u0442\\code\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "code\\experiments\\E01A-results-audit\\build_audit.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\"claims\": 35, \"evidence_groups\": 36, \"source_files\": 151}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "C:\\Users\\\u0410\u0440\u0442\u0451\u043c\\Desktop\\WorkSpace\\University\\\u041c\u0430\u0433\u0438\u0441\u0442\u0440\u0430\u0442\u0443\u0440\u0430\\1 \u0441\u0435\u043c\u0435\u0441\u0442\u0440\\\u0418\u0441\u0441\u043b\u0435\u0434\u043e\u0432\u0430\u043d\u0438\u0435 \u043f\u0440\u043e\u0435\u043a\u0442\\code\\.venv\\Scripts\\python.exe",
+      "-B",
+      "-X",
+      "utf8",
+      "code\\experiments\\E01A-results-audit\\validate.py"
+    ],
+    "exit_code": 0,
+    "stdout": "{\n  \"validation_passed\": true,\n  \"claims\": 35,\n  \"source_files\": 151,\n  \"raw_files_targeted\": 88,\n  \"documents_and_numeric_artifacts\": 63,\n  \"csv_evidence_rows\": 54,\n  \"pdf_paths\": 5,\n  \"unique_pdf_contents\": 2,\n  \"pdf_pages_checked\": 31,\n  \"all_quotes_and_local_paths_verified\": true,\n  \"source_hashes_unchanged\": true,\n  \"claims_utf8_bom\": true,\n  \"simulation_calls\": 0,\n  \"independent_acceptance\": false,\n  \"limitations\": [\n    \"No full repeat of old payload audits\",\n    \"No new primary-literature reading or web search\",\n    \"No mentor approval inferred\",\n    \"No new software tests or simulation runs\"\n  ]\n}\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "uvx",
+      "--offline",
+      "ruff",
+      "format",
+      "--check",
+      "--no-cache",
+      "code\\experiments\\E01A-results-audit\\build_audit.py",
+      "code\\experiments\\E01A-results-audit\\claims_spec.py",
+      "code\\experiments\\E01A-results-audit\\inspect_sources.py",
+      "code\\experiments\\E01A-results-audit\\validate.py"
+    ],
+    "exit_code": 0,
+    "stdout": "4 files already formatted\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "uvx",
+      "--offline",
+      "ruff",
+      "check",
+      "--no-cache",
+      "code\\experiments\\E01A-results-audit\\build_audit.py",
+      "code\\experiments\\E01A-results-audit\\claims_spec.py",
+      "code\\experiments\\E01A-results-audit\\inspect_sources.py",
+      "code\\experiments\\E01A-results-audit\\validate.py"
+    ],
+    "exit_code": 0,
+    "stdout": "All checks passed!\n",
+    "stderr": ""
+  }
+]

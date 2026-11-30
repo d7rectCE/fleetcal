@@ -1,0 +1,40 @@
+{
+  "elapsed_seconds": 9.637430500006303,
+  "numpy": "2.3.5",
+  "parameters": {
+    "arm_alpha": 0.1,
+    "arm_b_ref": 999,
+    "arm_b_wy": 499,
+    "arm_d": 20,
+    "arm_k": 3,
+    "arm_n": 120,
+    "arm_reps": 200,
+    "chasm_confidence": 0.95,
+    "chasm_reps": 200,
+    "chasm_resamples": 199,
+    "chasm_root_seed": 13801
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.12.10",
+  "raw_sha256": "2156fb42bb1c842ac9ea9c22f320de99312359166b7de2e602c9c9005040e26e",
+  "results": {
+    "arm": {
+      "arm_f1": 0.9866071428571428,
+      "arm_power": 1.0,
+      "expected_arm_f1": 0.986607142857143,
+      "expected_arm_power": 1.0,
+      "replication_gate": true,
+      "reps": 200
+    },
+    "chasm": {
+      "alternative_minus_iid_null": 0.955,
+      "exact_author_replication": false,
+      "iid_alternative_rate": 0.955,
+      "iid_null_rate": 0.0,
+      "r0_blocker": "paper tables omit seeds and official small config has no archived result",
+      "sanity_gate": true,
+      "serial_ar1_null_rate": 0.055
+    }
+  },
+  "schema_version": 1
+}

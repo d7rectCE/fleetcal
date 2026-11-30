@@ -1,0 +1,6 @@
+fleetcal E01P - append-only progress viewer
+Only progress.log and a static launch receipt are read. Computation is never started here.
+Closing this window stops only the viewer.
+Log: C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code\experiments\confirmation_recovery\2026-11-16-status-sharing\scratch\append-log-integration\complete.log
+[fixture] complete | chunks 458/2400 (19,08%) | workers 3 | elapsed since receipt 0,00 h (includes downtime) | ETA waiting for new progress in this viewer session
+Finished. Numerical results still require review.

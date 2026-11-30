@@ -1,0 +1,1255 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "bank_hours": 816,
+  "bank_calendar": 1032,
+  "test_calendar": 2072,
+  "fit_cells": [
+    19,
+    101
+  ],
+  "forecast": {
+    "bank": {
+      "mean_mae": [
+        [
+          0.04025215493458324,
+          0.2192567578237303
+        ],
+        [
+          0.016259063435251377,
+          0.13766895184005626
+        ]
+      ],
+      "phase_forecast_fraction": [
+        0.9890727124183006,
+        0.9098175381263617
+      ]
+    },
+    "test": {
+      "mean_mae": [
+        [
+          0.04973957739488302,
+          0.29425889999689214
+        ],
+        [
+          0.02008036763200695,
+          0.18069690172363642
+        ]
+      ],
+      "phase_forecast_fraction": [
+        0.9963428252372976,
+        0.936142518146287
+      ]
+    }
+  },
+  "reference_mae": [
+    [
+      [
+        0.0456233310699463,
+        0.24264584859212282
+      ],
+      [
+        0.011702529986699059,
+        0.13215620994567817
+      ]
+    ],
+    [
+      [
+        0.03810110833909776,
+        0.22177087359958203
+      ],
+      [
+        0.011612540483474671,
+        0.13224289576212542
+      ]
+    ]
+  ],
+  "target_mae": [
+    [
+      [
+        0.0956233310699463,
+        0.36396877288818424
+      ],
+      [
+        0.06170252998669906,
+        0.23215620994567818
+      ]
+    ],
+    [
+      [
+        0.08810110833909776,
+        0.33265631039937305
+      ],
+      [
+        0.06161254048347467,
+        0.23224289576212542
+      ]
+    ]
+  ],
+  "schedules": {
+    "minute": {
+      "hours": 1592,
+      "cutoffs": [
+        [
+          0.2193999767303468,
+          1.1362500508626308
+        ],
+        [
+          0.09533336162567145,
+          0.6150000254313154
+        ]
+      ],
+      "finite_false": {
+        "persistence": [
+          20,
+          20
+        ],
+        "phase": [
+          20,
+          20
+        ]
+      },
+      "test_false": {
+        "persistence": [
+          21,
+          74
+        ],
+        "phase": [
+          37,
+          35
+        ]
+      },
+      "intervals": {
+        "persistence": [
+          [
+            0.045881927995471083,
+            0.07375537799631224
+          ],
+          [
+            0.04564213983537648,
+            0.07382186402357786
+          ]
+        ],
+        "phase": [
+          [
+            0.03208889504654713,
+            0.05862888473698871
+          ],
+          [
+            0.031766763534825146,
+            0.0580387694503965
+          ]
+        ]
+      },
+      "events": [
+        {
+          "start": "2022-02-28T21:53:00",
+          "end": "2022-03-01T02:00:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.03670333067576091,
+                  0.2716249847412113
+                ],
+                [
+                  0.005050028165181638,
+                  0.17893756866455052
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.030535554356045196,
+                  0.2362777582804361
+                ],
+                [
+                  0.024015621079338887,
+                  0.17945144441392666
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  1,
+                  1
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "start": "2022-03-23T14:54:00",
+          "end": "2022-03-23T15:24:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.024839987754821814,
+                  0.24329165776570605
+                ],
+                [
+                  0.018673307100931662,
+                  0.2699169445037858
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.05405888451470269,
+                  0.2790971925523546
+                ],
+                [
+                  0.032648846838209546,
+                  0.21622916115654908
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  true,
+                  true
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "start": "2022-05-30T12:00:00",
+          "end": "2022-06-02T06:18:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.015723331769307455,
+                  0.25762483596801833
+                ],
+                [
+                  0.002186757723490551,
+                  0.25252046585083104
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.034810001585218624,
+                  0.3063193215264218
+                ],
+                [
+                  0.013919468985663687,
+                  0.26581237157185955
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "five_minutes": {
+      "hours": 1592,
+      "cutoffs": [
+        [
+          0.10878666877746586,
+          0.528416544596354
+        ],
+        [
+          0.05846006552378311,
+          0.427833213806151
+        ]
+      ],
+      "finite_false": {
+        "persistence": [
+          20,
+          20
+        ],
+        "phase": [
+          20,
+          20
+        ]
+      },
+      "test_false": {
+        "persistence": [
+          46,
+          189
+        ],
+        "phase": [
+          53,
+          30
+        ]
+      },
+      "intervals": {
+        "persistence": [
+          [
+            0.1071392520669102,
+            0.1933036154182152
+          ],
+          [
+            0.10660795965305093,
+            0.19201423921113248
+          ]
+        ],
+        "phase": [
+          [
+            0.03527074701359343,
+            0.06878052331664039
+          ],
+          [
+            0.034587692664948995,
+            0.06934470756009233
+          ]
+        ]
+      },
+      "events": [
+        {
+          "start": "2022-02-28T21:53:00",
+          "end": "2022-03-01T02:00:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.03670333067576091,
+                  0.2716249847412113
+                ],
+                [
+                  0.005050028165181638,
+                  0.17893756866455052
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.030535554356045196,
+                  0.2362777582804361
+                ],
+                [
+                  0.024015621079338887,
+                  0.17945144441392666
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "start": "2022-03-23T14:54:00",
+          "end": "2022-03-23T15:24:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.024839987754821814,
+                  0.24329165776570605
+                ],
+                [
+                  0.018673307100931662,
+                  0.2699169445037858
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  true
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.05405888451470269,
+                  0.2790971925523546
+                ],
+                [
+                  0.032648846838209546,
+                  0.21622916115654908
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  true
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "start": "2022-05-30T12:00:00",
+          "end": "2022-06-02T06:18:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.015723331769307455,
+                  0.25762483596801833
+                ],
+                [
+                  0.002186757723490551,
+                  0.25252046585083104
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.034810001585218624,
+                  0.3063193215264218
+                ],
+                [
+                  0.013919468985663687,
+                  0.26581237157185955
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    },
+    "end": {
+      "hours": 1592,
+      "cutoffs": [
+        [
+          0.07103778044382725,
+          0.2959930695427788
+        ],
+        [
+          0.03924609634611365,
+          0.2359027279747858
+        ]
+      ],
+      "finite_false": {
+        "persistence": [
+          20,
+          20
+        ],
+        "phase": [
+          20,
+          20
+        ]
+      },
+      "test_false": {
+        "persistence": [
+          74,
+          830
+        ],
+        "phase": [
+          57,
+          87
+        ]
+      },
+      "intervals": {
+        "persistence": [
+          [
+            0.43064304461942254,
+            0.7104953288517181
+          ],
+          [
+            0.4250142338479555,
+            0.7087498871825079
+          ]
+        ],
+        "phase": [
+          [
+            0.06132915073541904,
+            0.12161412181699469
+          ],
+          [
+            0.06014816452896948,
+            0.1217653643546971
+          ]
+        ]
+      },
+      "events": [
+        {
+          "start": "2022-02-28T21:53:00",
+          "end": "2022-03-01T02:00:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.03670333067576091,
+                  0.2716249847412113
+                ],
+                [
+                  0.005050028165181638,
+                  0.17893756866455052
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.030535554356045196,
+                  0.2362777582804361
+                ],
+                [
+                  0.024015621079338887,
+                  0.17945144441392666
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "start": "2022-03-23T14:54:00",
+          "end": "2022-03-23T15:24:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.024839987754821814,
+                  0.24329165776570605
+                ],
+                [
+                  0.018673307100931662,
+                  0.2699169445037858
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.05405888451470269,
+                  0.2790971925523546
+                ],
+                [
+                  0.032648846838209546,
+                  0.21622916115654908
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        },
+        {
+          "start": "2022-05-30T12:00:00",
+          "end": "2022-06-02T06:18:00",
+          "deadlines": {
+            "10": {
+              "mae": [
+                [
+                  0.015723331769307455,
+                  0.25762483596801833
+                ],
+                [
+                  0.002186757723490551,
+                  0.25252046585083104
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            },
+            "30": {
+              "mae": [
+                [
+                  0.034810001585218624,
+                  0.3063193215264218
+                ],
+                [
+                  0.013919468985663687,
+                  0.26581237157185955
+                ]
+              ],
+              "target": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  true
+                ]
+              ],
+              "delay": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ],
+              "preempted_hours": [
+                [
+                  false,
+                  false
+                ],
+                [
+                  false,
+                  false
+                ]
+              ],
+              "known_start_release": [
+                [
+                  null,
+                  null
+                ],
+                [
+                  null,
+                  null
+                ]
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,693 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "raw": {
+    "frontier": {
+      "power": {
+        "A": {
+          "threshold_candidates": 10,
+          "minimum_feasible_multiplier": 1.0018068366722883,
+          "multiplier": 1.1700540284304204,
+          "nominal_blocked": {
+            "A": 0
+          },
+          "sites": {
+            "A": {
+              "false": 0,
+              "days": 174,
+              "hits": 1,
+              "target": 4,
+              "baseline_hits": 1,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "B": {
+          "threshold_candidates": 8,
+          "minimum_feasible_multiplier": 1.0247134135012541,
+          "multiplier": 1.432091632690608,
+          "nominal_blocked": {
+            "B": 0
+          },
+          "sites": {
+            "B": {
+              "false": 0,
+              "days": 233,
+              "hits": 0,
+              "target": 2,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "C": {
+          "threshold_candidates": 15,
+          "minimum_feasible_multiplier": 1.0,
+          "multiplier": 1.075407669815474,
+          "nominal_blocked": {
+            "C": 0
+          },
+          "sites": {
+            "C": {
+              "false": 7,
+              "days": 537,
+              "hits": 2,
+              "target": 8,
+              "baseline_hits": 2,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "common": {
+          "threshold_candidates": 31,
+          "minimum_feasible_multiplier": 1.0247134135012541,
+          "multiplier": 1.0916884027684075,
+          "nominal_blocked": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "sites": {
+            "A": {
+              "false": 3,
+              "days": 174,
+              "hits": 1,
+              "target": 4,
+              "baseline_hits": 1,
+              "gained": [],
+              "lost": []
+            },
+            "B": {
+              "false": 2,
+              "days": 233,
+              "hits": 0,
+              "target": 2,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            },
+            "C": {
+              "false": 7,
+              "days": 537,
+              "hits": 2,
+              "target": 8,
+              "baseline_hits": 2,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        }
+      },
+      "gearbox_oil": {
+        "A": {
+          "threshold_candidates": 4,
+          "minimum_feasible_multiplier": 1.0,
+          "multiplier": 1.5219722055472586,
+          "nominal_blocked": {
+            "A": 0
+          },
+          "sites": {
+            "A": {
+              "false": 0,
+              "days": 174,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "B": {
+          "threshold_candidates": 14,
+          "minimum_feasible_multiplier": 1.1910986425579548,
+          "multiplier": 2.036890554550844,
+          "nominal_blocked": {
+            "B": 0
+          },
+          "sites": {
+            "B": {
+              "false": 0,
+              "days": 233,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "C": {
+          "threshold_candidates": 61,
+          "minimum_feasible_multiplier": 1.989292068340403,
+          "multiplier": 5.638228995814734,
+          "nominal_blocked": {
+            "C": 0
+          },
+          "sites": {
+            "C": {
+              "false": 0,
+              "days": 537,
+              "hits": 1,
+              "target": 7,
+              "baseline_hits": 3,
+              "gained": [],
+              "lost": [
+                11,
+                70
+              ]
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "common": {
+          "threshold_candidates": 77,
+          "minimum_feasible_multiplier": 1.989292068340403,
+          "multiplier": 5.638228995814734,
+          "nominal_blocked": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "sites": {
+            "A": {
+              "false": 0,
+              "days": 174,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            },
+            "B": {
+              "false": 0,
+              "days": 233,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            },
+            "C": {
+              "false": 0,
+              "days": 537,
+              "hits": 1,
+              "target": 7,
+              "baseline_hits": 3,
+              "gained": [],
+              "lost": [
+                11,
+                70
+              ]
+            }
+          },
+          "allows_sixty_percent": false
+        }
+      }
+    },
+    "transfer": {
+      "A": {
+        "learned_on": [
+          "B",
+          "C"
+        ],
+        "multipliers": [
+          1.0247134135012541,
+          1.989292068340403
+        ],
+        "models": {
+          "power": {
+            "false": 4,
+            "days": 174,
+            "hits": 1,
+            "target": 4,
+            "baseline_hits": 1,
+            "gained": [],
+            "lost": []
+          },
+          "gearbox_oil": {
+            "false": 0,
+            "days": 174,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "interval": [
+          [
+            0.0,
+            0.04838709677419355
+          ],
+          [
+            0.0,
+            0.04838709677419355
+          ]
+        ],
+        "preserves_baseline_within_budget": true,
+        "meets_detection_and_budget": false,
+        "passes": false
+      },
+      "B": {
+        "learned_on": [
+          "A",
+          "C"
+        ],
+        "multipliers": [
+          1.0018068366722883,
+          1.989292068340403
+        ],
+        "models": {
+          "power": {
+            "false": 7,
+            "days": 233,
+            "hits": 0,
+            "target": 2,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          },
+          "gearbox_oil": {
+            "false": 1,
+            "days": 233,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "interval": [
+          [
+            0.011764705882352941,
+            0.06578947368421052
+          ],
+          [
+            0.012498703319502076,
+            0.0676749744732201
+          ]
+        ],
+        "preserves_baseline_within_budget": false,
+        "meets_detection_and_budget": false,
+        "passes": false
+      },
+      "C": {
+        "learned_on": [
+          "A",
+          "B"
+        ],
+        "multipliers": [
+          1.0247134135012541,
+          1.1910986425579548
+        ],
+        "models": {
+          "power": {
+            "false": 10,
+            "days": 537,
+            "hits": 2,
+            "target": 8,
+            "baseline_hits": 2,
+            "gained": [],
+            "lost": []
+          },
+          "gearbox_oil": {
+            "false": 44,
+            "days": 537,
+            "hits": 2,
+            "target": 7,
+            "baseline_hits": 3,
+            "gained": [],
+            "lost": [
+              11
+            ]
+          }
+        },
+        "interval": [
+          [
+            0.056179775280898875,
+            0.1513310589989106
+          ],
+          [
+            0.05585369022869023,
+            0.14897291456562456
+          ]
+        ],
+        "preserves_baseline_within_budget": false,
+        "meets_detection_and_budget": false,
+        "passes": false
+      }
+    }
+  },
+  "scaled": {
+    "frontier": {
+      "power": {
+        "A": {
+          "threshold_candidates": 2,
+          "minimum_feasible_multiplier": 1.0,
+          "multiplier": 1.0,
+          "nominal_blocked": {
+            "A": 0
+          },
+          "sites": {
+            "A": {
+              "false": 0,
+              "days": 174,
+              "hits": 1,
+              "target": 4,
+              "baseline_hits": 1,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "B": {
+          "threshold_candidates": 14,
+          "minimum_feasible_multiplier": 1.1082969794508093,
+          "multiplier": 1.2751167786607764,
+          "nominal_blocked": {
+            "B": 0
+          },
+          "sites": {
+            "B": {
+              "false": 0,
+              "days": 233,
+              "hits": 0,
+              "target": 2,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "C": {
+          "threshold_candidates": 12,
+          "minimum_feasible_multiplier": 1.0,
+          "multiplier": 1.0893790650912705,
+          "nominal_blocked": {
+            "C": 0
+          },
+          "sites": {
+            "C": {
+              "false": 5,
+              "days": 537,
+              "hits": 2,
+              "target": 8,
+              "baseline_hits": 2,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "common": {
+          "threshold_candidates": 26,
+          "minimum_feasible_multiplier": 1.1082969794508093,
+          "multiplier": 1.1269027313858788,
+          "nominal_blocked": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "sites": {
+            "A": {
+              "false": 0,
+              "days": 174,
+              "hits": 1,
+              "target": 4,
+              "baseline_hits": 1,
+              "gained": [],
+              "lost": []
+            },
+            "B": {
+              "false": 3,
+              "days": 233,
+              "hits": 0,
+              "target": 2,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            },
+            "C": {
+              "false": 5,
+              "days": 537,
+              "hits": 2,
+              "target": 8,
+              "baseline_hits": 2,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        }
+      },
+      "gearbox_oil": {
+        "A": {
+          "threshold_candidates": 2,
+          "minimum_feasible_multiplier": 1.0,
+          "multiplier": 1.7086385007186278,
+          "nominal_blocked": {
+            "A": 0
+          },
+          "sites": {
+            "A": {
+              "false": 0,
+              "days": 174,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "B": {
+          "threshold_candidates": 7,
+          "minimum_feasible_multiplier": 1.0251946275145865,
+          "multiplier": 1.9172423190823291,
+          "nominal_blocked": {
+            "B": 0
+          },
+          "sites": {
+            "B": {
+              "false": 0,
+              "days": 233,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "C": {
+          "threshold_candidates": 56,
+          "minimum_feasible_multiplier": 2.093320301887593,
+          "multiplier": 6.1001421639518325,
+          "nominal_blocked": {
+            "C": 0
+          },
+          "sites": {
+            "C": {
+              "false": 0,
+              "days": 537,
+              "hits": 1,
+              "target": 7,
+              "baseline_hits": 3,
+              "gained": [],
+              "lost": [
+                11,
+                70
+              ]
+            }
+          },
+          "allows_sixty_percent": false
+        },
+        "common": {
+          "threshold_candidates": 63,
+          "minimum_feasible_multiplier": 2.093320301887593,
+          "multiplier": 6.1001421639518325,
+          "nominal_blocked": {
+            "A": 0,
+            "B": 0,
+            "C": 0
+          },
+          "sites": {
+            "A": {
+              "false": 0,
+              "days": 174,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            },
+            "B": {
+              "false": 0,
+              "days": 233,
+              "hits": 0,
+              "target": 1,
+              "baseline_hits": 0,
+              "gained": [],
+              "lost": []
+            },
+            "C": {
+              "false": 0,
+              "days": 537,
+              "hits": 1,
+              "target": 7,
+              "baseline_hits": 3,
+              "gained": [],
+              "lost": [
+                11,
+                70
+              ]
+            }
+          },
+          "allows_sixty_percent": false
+        }
+      }
+    },
+    "transfer": {
+      "A": {
+        "learned_on": [
+          "B",
+          "C"
+        ],
+        "multipliers": [
+          1.1082969794508093,
+          2.093320301887593
+        ],
+        "models": {
+          "power": {
+            "false": 0,
+            "days": 174,
+            "hits": 1,
+            "target": 4,
+            "baseline_hits": 1,
+            "gained": [],
+            "lost": []
+          },
+          "gearbox_oil": {
+            "false": 0,
+            "days": 174,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "interval": [
+          null,
+          null
+        ],
+        "preserves_baseline_within_budget": true,
+        "meets_detection_and_budget": false,
+        "passes": false
+      },
+      "B": {
+        "learned_on": [
+          "A",
+          "C"
+        ],
+        "multipliers": [
+          1.0,
+          2.093320301887593
+        ],
+        "models": {
+          "power": {
+            "false": 13,
+            "days": 233,
+            "hits": 0,
+            "target": 2,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          },
+          "gearbox_oil": {
+            "false": 0,
+            "days": 233,
+            "hits": 0,
+            "target": 1,
+            "baseline_hits": 0,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "interval": [
+          [
+            0.018292682926829267,
+            0.1
+          ],
+          [
+            0.021274341868012983,
+            0.1023672521704018
+          ]
+        ],
+        "preserves_baseline_within_budget": false,
+        "meets_detection_and_budget": false,
+        "passes": false
+      },
+      "C": {
+        "learned_on": [
+          "A",
+          "B"
+        ],
+        "multipliers": [
+          1.1082969794508093,
+          1.0251946275145865
+        ],
+        "models": {
+          "power": {
+            "false": 5,
+            "days": 537,
+            "hits": 2,
+            "target": 8,
+            "baseline_hits": 2,
+            "gained": [],
+            "lost": []
+          },
+          "gearbox_oil": {
+            "false": 51,
+            "days": 537,
+            "hits": 3,
+            "target": 7,
+            "baseline_hits": 3,
+            "gained": [],
+            "lost": []
+          }
+        },
+        "interval": [
+          [
+            0.06357248396521038,
+            0.15517241379310345
+          ],
+          [
+            0.06272137887413029,
+            0.15166877431906617
+          ]
+        ],
+        "preserves_baseline_within_budget": false,
+        "meets_detection_and_budget": false,
+        "passes": false
+      }
+    }
+  }
+}

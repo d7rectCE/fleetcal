@@ -1,0 +1,58 @@
+{
+  "benchmark": {
+    "audit_seconds": 0.38451900001382455,
+    "bank_seconds": 0.031036300002597272,
+    "benchmark_seconds": 0.4155564999964554,
+    "branch_seconds": {
+      "block10_full": 0.06182920001447201,
+      "block10_mixed": 0.0631201000069268,
+      "row_full": 0.1110012999852188,
+      "row_mixed": 0.11242970000603236
+    },
+    "compile_seconds": 0.7473257999808993,
+    "conservative_full_forecast_seconds": 14.050320158988256,
+    "dev_audit_panels": 192,
+    "dev_bank_panels": 256,
+    "fixed_overhead_seconds": 5.0,
+    "includes_rng_and_four_permutation_branches": true,
+    "linear_full_forecast_seconds": 7.240256127190605,
+    "permutations": 199,
+    "required_max_seconds": 120.0,
+    "safety_multiplier": 1.25
+  },
+  "crafted": {
+    "crafted_location_digest": "6cf27fee22f7a2aa9716988767dfbb19a0e86110a7914680418259b819e44c25",
+    "crafted_scale_digest": "2b8049e92ddeaf7e1d420f2b6829ac53a81ad97b32b437de2021dcb40c5e067b",
+    "epsilon": false,
+    "exact_equal_score_tie": true,
+    "location_split_10_110_inverse": 0.0047475724351553955,
+    "nominal_bonferroni_max_exceedances": 9,
+    "nominal_fleet_max_exceedances": 199,
+    "scale_split_10_110_inverse": 2.5648513626819677e-05,
+    "upper_tail_operator": ">=",
+    "working_bonferroni_max_exceedances": 7,
+    "working_fleet_max_exceedances": 159
+  },
+  "jit": {
+    "cache": false,
+    "fastmath": false,
+    "parallel": true
+  },
+  "parity": {
+    "block10_location_max_abs": 8.881784197001252e-16,
+    "block10_scale_max_abs": 1.509903313490213e-14,
+    "observed_location_max_abs": 8.881784197001252e-16,
+    "observed_scale_max_abs": 1.3322676295501878e-14,
+    "row_location_max_abs": 8.881784197001252e-16,
+    "row_scale_max_abs": 1.554312234475219e-14
+  },
+  "schema_version": 1,
+  "status": "pass",
+  "versions": {
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

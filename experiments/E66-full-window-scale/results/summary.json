@@ -1,0 +1,662 @@
+[
+  {
+    "seeds": [
+      76601,
+      76602,
+      76603
+    ],
+    "methods": {
+      "full12": {
+        "thresholds": [
+          3.3170902799969637,
+          3.2652627632535536
+        ],
+        "global_null": {
+          "false_addresses": [
+            525,
+            586
+          ],
+          "fleet_days": 24000,
+          "ev": 0.04629166666666667,
+          "upper95": 0.05025406728378753,
+          "local_upper95": [
+            0.023492501379758647,
+            0.02611948908920632
+          ]
+        },
+        "mixed": [
+          {
+            "healthy_risk": {
+              "count": 156,
+              "total": 6000,
+              "estimate": 0.026,
+              "ci95": [
+                0.0,
+                0.02963864741414837
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3617,
+                "total": 6000,
+                "estimate": 0.6028333333333333,
+                "ci95": [
+                  0.592324098396837,
+                  1.0
+                ]
+              },
+              "early": 5,
+              "late": 272,
+              "none": 2106,
+              "median_delay": 10.0
+            }
+          },
+          {
+            "healthy_risk": {
+              "count": 131,
+              "total": 6000,
+              "estimate": 0.021833333333333333,
+              "ci95": [
+                0.0,
+                0.02519832925130665
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3615,
+                "total": 6000,
+                "estimate": 0.6025,
+                "ci95": [
+                  0.59198940045486,
+                  1.0
+                ]
+              },
+              "early": 1,
+              "late": 274,
+              "none": 2110,
+              "median_delay": 10.0
+            }
+          }
+        ],
+        "both_changed": [
+          {
+            "timely": {
+              "count": 3617,
+              "total": 6000,
+              "estimate": 0.6028333333333333,
+              "ci95": [
+                0.592324098396837,
+                1.0
+              ]
+            },
+            "early": 5,
+            "late": 272,
+            "none": 2106,
+            "median_delay": 10.0
+          },
+          {
+            "timely": {
+              "count": 3615,
+              "total": 6000,
+              "estimate": 0.6025,
+              "ci95": [
+                0.59198940045486,
+                1.0
+              ]
+            },
+            "early": 1,
+            "late": 274,
+            "none": 2110,
+            "median_delay": 10.0
+          }
+        ],
+        "level_passed": false,
+        "timely_passed": false
+      },
+      "sum": {
+        "thresholds": [
+          5.5896095634708045,
+          5.613566313480603
+        ],
+        "global_null": {
+          "false_addresses": [
+            551,
+            578
+          ],
+          "fleet_days": 24000,
+          "ev": 0.04704166666666667,
+          "upper95": 0.05103512632594627,
+          "local_upper95": [
+            0.02461281954001215,
+            0.02577524761180651
+          ]
+        },
+        "mixed": [
+          {
+            "healthy_risk": {
+              "count": 143,
+              "total": 6000,
+              "estimate": 0.023833333333333335,
+              "ci95": [
+                0.0,
+                0.027332894239528054
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3518,
+                "total": 6000,
+                "estimate": 0.5863333333333334,
+                "ci95": [
+                  0.5757625498486053,
+                  1.0
+                ]
+              },
+              "early": 23,
+              "late": 129,
+              "none": 2330,
+              "median_delay": 7.0
+            }
+          },
+          {
+            "healthy_risk": {
+              "count": 135,
+              "total": 6000,
+              "estimate": 0.0225,
+              "ci95": [
+                0.0,
+                0.025910558484528928
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3468,
+                "total": 6000,
+                "estimate": 0.578,
+                "ci95": [
+                  0.5674027424811788,
+                  1.0
+                ]
+              },
+              "early": 14,
+              "late": 152,
+              "none": 2366,
+              "median_delay": 7.0
+            }
+          }
+        ],
+        "both_changed": [
+          {
+            "timely": {
+              "count": 3518,
+              "total": 6000,
+              "estimate": 0.5863333333333334,
+              "ci95": [
+                0.5757625498486053,
+                1.0
+              ]
+            },
+            "early": 23,
+            "late": 129,
+            "none": 2330,
+            "median_delay": 7.0
+          },
+          {
+            "timely": {
+              "count": 3468,
+              "total": 6000,
+              "estimate": 0.578,
+              "ci95": [
+                0.5674027424811788,
+                1.0
+              ]
+            },
+            "early": 14,
+            "late": 152,
+            "none": 2366,
+            "median_delay": 7.0
+          }
+        ],
+        "level_passed": false,
+        "timely_passed": false
+      },
+      "max": {
+        "thresholds": [
+          4.377422374407134,
+          4.407569082330681
+        ],
+        "global_null": {
+          "false_addresses": [
+            557,
+            563
+          ],
+          "fleet_days": 24000,
+          "ev": 0.04666666666666667,
+          "upper95": 0.050645508446006196,
+          "local_upper95": [
+            0.024871220687197514,
+            0.02512957332765922
+          ]
+        },
+        "mixed": [
+          {
+            "healthy_risk": {
+              "count": 139,
+              "total": 6000,
+              "estimate": 0.023166666666666665,
+              "ci95": [
+                0.0,
+                0.02662207018334571
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3469,
+                "total": 6000,
+                "estimate": 0.5781666666666667,
+                "ci95": [
+                  0.5675699085658513,
+                  1.0
+                ]
+              },
+              "early": 27,
+              "late": 153,
+              "none": 2351,
+              "median_delay": 7.0
+            }
+          },
+          {
+            "healthy_risk": {
+              "count": 129,
+              "total": 6000,
+              "estimate": 0.0215,
+              "ci95": [
+                0.0,
+                0.024841935602086026
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3425,
+                "total": 6000,
+                "estimate": 0.5708333333333333,
+                "ci95": [
+                  0.5602157558688492,
+                  1.0
+                ]
+              },
+              "early": 21,
+              "late": 165,
+              "none": 2389,
+              "median_delay": 7.0
+            }
+          }
+        ],
+        "both_changed": [
+          {
+            "timely": {
+              "count": 3469,
+              "total": 6000,
+              "estimate": 0.5781666666666667,
+              "ci95": [
+                0.5675699085658513,
+                1.0
+              ]
+            },
+            "early": 27,
+            "late": 153,
+            "none": 2351,
+            "median_delay": 7.0
+          },
+          {
+            "timely": {
+              "count": 3425,
+              "total": 6000,
+              "estimate": 0.5708333333333333,
+              "ci95": [
+                0.5602157558688492,
+                1.0
+              ]
+            },
+            "early": 21,
+            "late": 165,
+            "none": 2389,
+            "median_delay": 7.0
+          }
+        ],
+        "level_passed": false,
+        "timely_passed": false
+      }
+    }
+  },
+  {
+    "seeds": [
+      76611,
+      76612,
+      76613
+    ],
+    "methods": {
+      "full12": {
+        "thresholds": [
+          3.409618010384063,
+          3.256304224414361
+        ],
+        "global_null": {
+          "false_addresses": [
+            477,
+            537
+          ],
+          "fleet_days": 24000,
+          "ev": 0.04225,
+          "upper95": 0.04604674822078807,
+          "local_upper95": [
+            0.02142155375587801,
+            0.024009690502250294
+          ]
+        },
+        "mixed": [
+          {
+            "healthy_risk": {
+              "count": 132,
+              "total": 6000,
+              "estimate": 0.022,
+              "ci95": [
+                0.0,
+                0.02537645554654373
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3543,
+                "total": 6000,
+                "estimate": 0.5905,
+                "ci95": [
+                  0.5799436087557197,
+                  1.0
+                ]
+              },
+              "early": 0,
+              "late": 292,
+              "none": 2165,
+              "median_delay": 10.0
+            }
+          },
+          {
+            "healthy_risk": {
+              "count": 113,
+              "total": 6000,
+              "estimate": 0.018833333333333334,
+              "ci95": [
+                0.0,
+                0.02198349285950652
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3665,
+                "total": 6000,
+                "estimate": 0.6108333333333333,
+                "ci95": [
+                  0.600358363895814,
+                  1.0
+                ]
+              },
+              "early": 2,
+              "late": 285,
+              "none": 2048,
+              "median_delay": 10.0
+            }
+          }
+        ],
+        "both_changed": [
+          {
+            "timely": {
+              "count": 3543,
+              "total": 6000,
+              "estimate": 0.5905,
+              "ci95": [
+                0.5799436087557197,
+                1.0
+              ]
+            },
+            "early": 0,
+            "late": 292,
+            "none": 2165,
+            "median_delay": 10.0
+          },
+          {
+            "timely": {
+              "count": 3665,
+              "total": 6000,
+              "estimate": 0.6108333333333333,
+              "ci95": [
+                0.600358363895814,
+                1.0
+              ]
+            },
+            "early": 2,
+            "late": 285,
+            "none": 2048,
+            "median_delay": 10.0
+          }
+        ],
+        "level_passed": true,
+        "timely_passed": false
+      },
+      "sum": {
+        "thresholds": [
+          5.635913431591993,
+          5.625159560912982
+        ],
+        "global_null": {
+          "false_addresses": [
+            526,
+            513
+          ],
+          "fleet_days": 24000,
+          "ev": 0.043291666666666666,
+          "upper95": 0.04713343545915905,
+          "local_upper95": [
+            0.023535608457695742,
+            0.022975100656647734
+          ]
+        },
+        "mixed": [
+          {
+            "healthy_risk": {
+              "count": 123,
+              "total": 6000,
+              "estimate": 0.0205,
+              "ci95": [
+                0.0,
+                0.02377158697760979
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3500,
+                "total": 6000,
+                "estimate": 0.5833333333333334,
+                "ci95": [
+                  0.5727526651957151,
+                  1.0
+                ]
+              },
+              "early": 10,
+              "late": 126,
+              "none": 2364,
+              "median_delay": 7.0
+            }
+          },
+          {
+            "healthy_risk": {
+              "count": 127,
+              "total": 6000,
+              "estimate": 0.021166666666666667,
+              "ci95": [
+                0.0,
+                0.024485350314750284
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3539,
+                "total": 6000,
+                "estimate": 0.5898333333333333,
+                "ci95": [
+                  0.5792745873589864,
+                  1.0
+                ]
+              },
+              "early": 10,
+              "late": 143,
+              "none": 2308,
+              "median_delay": 7.0
+            }
+          }
+        ],
+        "both_changed": [
+          {
+            "timely": {
+              "count": 3500,
+              "total": 6000,
+              "estimate": 0.5833333333333334,
+              "ci95": [
+                0.5727526651957151,
+                1.0
+              ]
+            },
+            "early": 10,
+            "late": 126,
+            "none": 2364,
+            "median_delay": 7.0
+          },
+          {
+            "timely": {
+              "count": 3539,
+              "total": 6000,
+              "estimate": 0.5898333333333333,
+              "ci95": [
+                0.5792745873589864,
+                1.0
+              ]
+            },
+            "early": 10,
+            "late": 143,
+            "none": 2308,
+            "median_delay": 7.0
+          }
+        ],
+        "level_passed": true,
+        "timely_passed": false
+      },
+      "max": {
+        "thresholds": [
+          4.4922417633660405,
+          4.426427193374645
+        ],
+        "global_null": {
+          "false_addresses": [
+            492,
+            529
+          ],
+          "fleet_days": 24000,
+          "ev": 0.042541666666666665,
+          "upper95": 0.04635166939983261,
+          "local_upper95": [
+            0.02206911805316248,
+            0.02366492091698799
+          ]
+        },
+        "mixed": [
+          {
+            "healthy_risk": {
+              "count": 126,
+              "total": 6000,
+              "estimate": 0.021,
+              "ci95": [
+                0.0,
+                0.024306984432878785
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3423,
+                "total": 6000,
+                "estimate": 0.5705,
+                "ci95": [
+                  0.5598815322371479,
+                  1.0
+                ]
+              },
+              "early": 13,
+              "late": 141,
+              "none": 2423,
+              "median_delay": 7.0
+            }
+          },
+          {
+            "healthy_risk": {
+              "count": 117,
+              "total": 6000,
+              "estimate": 0.0195,
+              "ci95": [
+                0.0,
+                0.02269938830924257
+              ]
+            },
+            "changed_detection": {
+              "timely": {
+                "count": 3484,
+                "total": 6000,
+                "estimate": 0.5806666666666667,
+                "ci95": [
+                  0.5700775468051693,
+                  1.0
+                ]
+              },
+              "early": 14,
+              "late": 168,
+              "none": 2334,
+              "median_delay": 8.0
+            }
+          }
+        ],
+        "both_changed": [
+          {
+            "timely": {
+              "count": 3423,
+              "total": 6000,
+              "estimate": 0.5705,
+              "ci95": [
+                0.5598815322371479,
+                1.0
+              ]
+            },
+            "early": 13,
+            "late": 141,
+            "none": 2423,
+            "median_delay": 7.0
+          },
+          {
+            "timely": {
+              "count": 3484,
+              "total": 6000,
+              "estimate": 0.5806666666666667,
+              "ci95": [
+                0.5700775468051693,
+                1.0
+              ]
+            },
+            "early": 14,
+            "late": 168,
+            "none": 2334,
+            "median_delay": 8.0
+          }
+        ],
+        "level_passed": true,
+        "timely_passed": false
+      }
+    }
+  }
+]

@@ -1,0 +1,2481 @@
+{
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1"
+  },
+  "sites": {
+    "A": {
+      "scaled_prefix": {
+        "hourly": {
+          "days": 174,
+          "available_days": 174,
+          "grouped_days": 174,
+          "local_fallback_days": 0,
+          "missing_wind_days": 0,
+          "false": [
+            2,
+            6
+          ],
+          "false_by_grouping": [
+            [
+              2,
+              6
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            2,
+            6
+          ],
+          "interval": [
+            [
+              0.0,
+              0.09844559585492228
+            ],
+            [
+              0.0,
+              0.09803921568627451
+            ]
+          ],
+          "targets": [
+            4,
+            1
+          ],
+          "timely": {
+            "12": [
+              1,
+              0
+            ],
+            "24": [
+              1,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              4,
+              1
+            ],
+            "24": [
+              4,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 10,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 40,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 45,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 72,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 73,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            118,
+            118
+          ],
+          "finite_roles": 5019,
+          "finite_cap": 118
+        },
+        "six_hours": {
+          "days": 174,
+          "available_days": 174,
+          "grouped_days": 174,
+          "local_fallback_days": 0,
+          "missing_wind_days": 0,
+          "false": [
+            2,
+            6
+          ],
+          "false_by_grouping": [
+            [
+              2,
+              6
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            2,
+            6
+          ],
+          "interval": [
+            [
+              0.0,
+              0.09844559585492228
+            ],
+            [
+              0.0,
+              0.09803921568627451
+            ]
+          ],
+          "targets": [
+            4,
+            1
+          ],
+          "timely": {
+            "12": [
+              1,
+              0
+            ],
+            "24": [
+              1,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              4,
+              1
+            ],
+            "24": [
+              4,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 10,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 40,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 45,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 72,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 73,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            118,
+            118
+          ],
+          "finite_roles": 5019,
+          "finite_cap": 118
+        }
+      },
+      "raw_prefix": {
+        "hourly": {
+          "days": 174,
+          "available_days": 174,
+          "grouped_days": 174,
+          "local_fallback_days": 0,
+          "missing_wind_days": 0,
+          "false": [
+            5,
+            4
+          ],
+          "false_by_grouping": [
+            [
+              5,
+              4
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            5,
+            4
+          ],
+          "interval": [
+            [
+              0.017857142857142856,
+              0.10161194182363163
+            ],
+            [
+              0.017857142857142856,
+              0.10160427807486631
+            ]
+          ],
+          "targets": [
+            4,
+            1
+          ],
+          "timely": {
+            "12": [
+              1,
+              0
+            ],
+            "24": [
+              1,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              4,
+              1
+            ],
+            "24": [
+              4,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 10,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 40,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 45,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 72,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 73,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            118,
+            118
+          ],
+          "finite_roles": 5019,
+          "finite_cap": 118
+        },
+        "six_hours": {
+          "days": 174,
+          "available_days": 174,
+          "grouped_days": 174,
+          "local_fallback_days": 0,
+          "missing_wind_days": 0,
+          "false": [
+            5,
+            4
+          ],
+          "false_by_grouping": [
+            [
+              5,
+              4
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            5,
+            4
+          ],
+          "interval": [
+            [
+              0.017857142857142856,
+              0.10161194182363163
+            ],
+            [
+              0.017857142857142856,
+              0.10160427807486631
+            ]
+          ],
+          "targets": [
+            4,
+            1
+          ],
+          "timely": {
+            "12": [
+              1,
+              0
+            ],
+            "24": [
+              1,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              4,
+              1
+            ],
+            "24": [
+              4,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 10,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 40,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 45,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 72,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 73,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            118,
+            118
+          ],
+          "finite_roles": 5019,
+          "finite_cap": 118
+        }
+      },
+      "raw_persistent12": {
+        "hourly": {
+          "days": 174,
+          "available_days": 174,
+          "grouped_days": 174,
+          "local_fallback_days": 0,
+          "missing_wind_days": 0,
+          "false": [
+            7,
+            4
+          ],
+          "false_by_grouping": [
+            [
+              7,
+              4
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            7,
+            4
+          ],
+          "interval": [
+            [
+              0.029069767441860465,
+              0.10919540229885058
+            ],
+            [
+              0.029069767441860465,
+              0.10919540229885058
+            ]
+          ],
+          "targets": [
+            4,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              4,
+              1
+            ],
+            "24": [
+              4,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 10,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 40,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 45,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 72,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 73,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            118,
+            118
+          ],
+          "finite_roles": 5019,
+          "finite_cap": 118
+        },
+        "six_hours": {
+          "days": 174,
+          "available_days": 174,
+          "grouped_days": 174,
+          "local_fallback_days": 0,
+          "missing_wind_days": 0,
+          "false": [
+            7,
+            4
+          ],
+          "false_by_grouping": [
+            [
+              7,
+              4
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            7,
+            4
+          ],
+          "interval": [
+            [
+              0.029069767441860465,
+              0.10919540229885058
+            ],
+            [
+              0.029069767441860465,
+              0.10919540229885058
+            ]
+          ],
+          "targets": [
+            4,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              4,
+              1
+            ],
+            "24": [
+              4,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 10,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 40,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 45,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 72,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 73,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            118,
+            118
+          ],
+          "finite_roles": 5019,
+          "finite_cap": 118
+        }
+      }
+    },
+    "B": {
+      "scaled_prefix": {
+        "hourly": {
+          "days": 233,
+          "available_days": 233,
+          "grouped_days": 231,
+          "local_fallback_days": 0,
+          "missing_wind_days": 2,
+          "false": [
+            11,
+            3
+          ],
+          "false_by_grouping": [
+            [
+              11,
+              3
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            11,
+            3
+          ],
+          "interval": [
+            [
+              0.03184460620766353,
+              0.11034594715629199
+            ],
+            [
+              0.03292155024222535,
+              0.1111111111111111
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              2,
+              1
+            ],
+            "24": [
+              2,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 7,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 34,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 53,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            53,
+            53
+          ],
+          "finite_roles": 2360,
+          "finite_cap": 53
+        },
+        "six_hours": {
+          "days": 233,
+          "available_days": 233,
+          "grouped_days": 231,
+          "local_fallback_days": 0,
+          "missing_wind_days": 2,
+          "false": [
+            11,
+            3
+          ],
+          "false_by_grouping": [
+            [
+              11,
+              3
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            11,
+            3
+          ],
+          "interval": [
+            [
+              0.02788782948700554,
+              0.12418300653594772
+            ],
+            [
+              0.029535864978902954,
+              0.12598590617349303
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              2,
+              1
+            ],
+            "24": [
+              2,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 7,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 34,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 53,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            53,
+            53
+          ],
+          "finite_roles": 2360,
+          "finite_cap": 53
+        }
+      },
+      "raw_prefix": {
+        "hourly": {
+          "days": 233,
+          "available_days": 233,
+          "grouped_days": 231,
+          "local_fallback_days": 0,
+          "missing_wind_days": 2,
+          "false": [
+            12,
+            6
+          ],
+          "false_by_grouping": [
+            [
+              12,
+              6
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            12,
+            6
+          ],
+          "interval": [
+            [
+              0.029758597883597884,
+              0.10759737098344695
+            ],
+            [
+              0.03164183195454999,
+              0.10924539856428402
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              2,
+              1
+            ],
+            "24": [
+              2,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 7,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 34,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 53,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            53,
+            53
+          ],
+          "finite_roles": 2360,
+          "finite_cap": 53
+        },
+        "six_hours": {
+          "days": 233,
+          "available_days": 233,
+          "grouped_days": 231,
+          "local_fallback_days": 0,
+          "missing_wind_days": 2,
+          "false": [
+            12,
+            6
+          ],
+          "false_by_grouping": [
+            [
+              12,
+              6
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            12,
+            6
+          ],
+          "interval": [
+            [
+              0.03652552926525529,
+              0.1118909090909091
+            ],
+            [
+              0.03773584905660377,
+              0.11475880912003017
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              2,
+              1
+            ],
+            "24": [
+              2,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 7,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 34,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 53,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            53,
+            53
+          ],
+          "finite_roles": 2360,
+          "finite_cap": 53
+        }
+      },
+      "raw_persistent12": {
+        "hourly": {
+          "days": 233,
+          "available_days": 233,
+          "grouped_days": 231,
+          "local_fallback_days": 0,
+          "missing_wind_days": 2,
+          "false": [
+            8,
+            5
+          ],
+          "false_by_grouping": [
+            [
+              8,
+              5
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            8,
+            5
+          ],
+          "interval": [
+            [
+              0.0223463687150838,
+              0.07339449541284404
+            ],
+            [
+              0.022597808079520835,
+              0.07425742574257425
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              2,
+              1
+            ],
+            "24": [
+              2,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 7,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 34,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 53,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            53,
+            53
+          ],
+          "finite_roles": 2360,
+          "finite_cap": 53
+        },
+        "six_hours": {
+          "days": 233,
+          "available_days": 233,
+          "grouped_days": 231,
+          "local_fallback_days": 0,
+          "missing_wind_days": 2,
+          "false": [
+            7,
+            5
+          ],
+          "false_by_grouping": [
+            [
+              7,
+              5
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "mixed_false": [
+            7,
+            5
+          ],
+          "interval": [
+            [
+              0.0223463687150838,
+              0.06667079207920794
+            ],
+            [
+              0.022597808079520835,
+              0.06734006734006734
+            ]
+          ],
+          "targets": [
+            2,
+            1
+          ],
+          "timely": {
+            "12": [
+              0,
+              0
+            ],
+            "24": [
+              0,
+              0
+            ]
+          },
+          "available_targets": {
+            "12": [
+              2,
+              1
+            ],
+            "24": [
+              2,
+              1
+            ]
+          },
+          "events": [
+            {
+              "episode": 7,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 34,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 53,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            53,
+            53
+          ],
+          "finite_roles": 2360,
+          "finite_cap": 53
+        }
+      }
+    },
+    "C": {
+      "scaled_prefix": {
+        "hourly": {
+          "days": 537,
+          "available_days": 537,
+          "grouped_days": 495,
+          "local_fallback_days": 40,
+          "missing_wind_days": 2,
+          "false": [
+            9,
+            47
+          ],
+          "false_by_grouping": [
+            [
+              9,
+              40
+            ],
+            [
+              0,
+              7
+            ]
+          ],
+          "mixed_false": [
+            9,
+            47
+          ],
+          "interval": [
+            [
+              0.06761120139331729,
+              0.14799175475687104
+            ],
+            [
+              0.06597780687506216,
+              0.14569481158288405
+            ]
+          ],
+          "targets": [
+            8,
+            7
+          ],
+          "timely": {
+            "12": [
+              3,
+              3
+            ],
+            "24": [
+              3,
+              3
+            ]
+          },
+          "available_targets": {
+            "12": [
+              8,
+              7
+            ],
+            "24": [
+              8,
+              7
+            ]
+          },
+          "events": [
+            {
+              "episode": 4,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "gearbox_oil",
+              "delay": 10.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 12,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 16,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 30,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 31,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 33,
+              "address": "gearbox_oil",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 55,
+              "address": "power",
+              "delay": 8.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 66,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 70,
+              "address": "gearbox_oil",
+              "delay": 10.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 76,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 91,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            113,
+            113
+          ],
+          "finite_roles": 5611,
+          "finite_cap": 113
+        },
+        "six_hours": {
+          "days": 537,
+          "available_days": 537,
+          "grouped_days": 495,
+          "local_fallback_days": 40,
+          "missing_wind_days": 2,
+          "false": [
+            9,
+            48
+          ],
+          "false_by_grouping": [
+            [
+              9,
+              43
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "mixed_false": [
+            9,
+            48
+          ],
+          "interval": [
+            [
+              0.0673256989272013,
+              0.15450828064082825
+            ],
+            [
+              0.06598801149068831,
+              0.15164902998236332
+            ]
+          ],
+          "targets": [
+            8,
+            7
+          ],
+          "timely": {
+            "12": [
+              2,
+              3
+            ],
+            "24": [
+              2,
+              3
+            ]
+          },
+          "available_targets": {
+            "12": [
+              8,
+              7
+            ],
+            "24": [
+              8,
+              7
+            ]
+          },
+          "events": [
+            {
+              "episode": 4,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 12,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 16,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 30,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 31,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 33,
+              "address": "gearbox_oil",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 55,
+              "address": "power",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 66,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 70,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 76,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 91,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            113,
+            113
+          ],
+          "finite_roles": 5611,
+          "finite_cap": 113
+        }
+      },
+      "raw_prefix": {
+        "hourly": {
+          "days": 537,
+          "available_days": 537,
+          "grouped_days": 495,
+          "local_fallback_days": 40,
+          "missing_wind_days": 2,
+          "false": [
+            10,
+            56
+          ],
+          "false_by_grouping": [
+            [
+              8,
+              50
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "mixed_false": [
+            10,
+            56
+          ],
+          "interval": [
+            [
+              0.07636132511556241,
+              0.17892221362229102
+            ],
+            [
+              0.07553956834532374,
+              0.1762761714855434
+            ]
+          ],
+          "targets": [
+            8,
+            7
+          ],
+          "timely": {
+            "12": [
+              2,
+              3
+            ],
+            "24": [
+              2,
+              3
+            ]
+          },
+          "available_targets": {
+            "12": [
+              8,
+              7
+            ],
+            "24": [
+              8,
+              7
+            ]
+          },
+          "events": [
+            {
+              "episode": 4,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "gearbox_oil",
+              "delay": 10.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 12,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 16,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 30,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 31,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 33,
+              "address": "gearbox_oil",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 55,
+              "address": "power",
+              "delay": 8.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 66,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 70,
+              "address": "gearbox_oil",
+              "delay": 10.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 76,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 91,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            113,
+            113
+          ],
+          "finite_roles": 5611,
+          "finite_cap": 113
+        },
+        "six_hours": {
+          "days": 537,
+          "available_days": 537,
+          "grouped_days": 495,
+          "local_fallback_days": 40,
+          "missing_wind_days": 2,
+          "false": [
+            10,
+            54
+          ],
+          "false_by_grouping": [
+            [
+              8,
+              48
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "mixed_false": [
+            10,
+            54
+          ],
+          "interval": [
+            [
+              0.07400691569366268,
+              0.1734485810052135
+            ],
+            [
+              0.0730895529459141,
+              0.17110475607398337
+            ]
+          ],
+          "targets": [
+            8,
+            7
+          ],
+          "timely": {
+            "12": [
+              1,
+              3
+            ],
+            "24": [
+              1,
+              3
+            ]
+          },
+          "available_targets": {
+            "12": [
+              8,
+              7
+            ],
+            "24": [
+              8,
+              7
+            ]
+          },
+          "events": [
+            {
+              "episode": 4,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 12,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 16,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 30,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 31,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 33,
+              "address": "gearbox_oil",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 55,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 66,
+              "address": "power",
+              "delay": 6.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 70,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 76,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 91,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            113,
+            113
+          ],
+          "finite_roles": 5611,
+          "finite_cap": 113
+        }
+      },
+      "raw_persistent12": {
+        "hourly": {
+          "days": 537,
+          "available_days": 537,
+          "grouped_days": 495,
+          "local_fallback_days": 40,
+          "missing_wind_days": 2,
+          "false": [
+            13,
+            43
+          ],
+          "false_by_grouping": [
+            [
+              11,
+              38
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "mixed_false": [
+            13,
+            43
+          ],
+          "interval": [
+            [
+              0.06538157894736843,
+              0.14286308533396722
+            ],
+            [
+              0.06590865045806905,
+              0.1428631553631554
+            ]
+          ],
+          "targets": [
+            8,
+            7
+          ],
+          "timely": {
+            "12": [
+              2,
+              2
+            ],
+            "24": [
+              2,
+              2
+            ]
+          },
+          "available_targets": {
+            "12": [
+              8,
+              7
+            ],
+            "24": [
+              8,
+              7
+            ]
+          },
+          "events": [
+            {
+              "episode": 4,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 12,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 16,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 30,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 31,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 33,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 55,
+              "address": "power",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 66,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 70,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 76,
+              "address": "power",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 91,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            113,
+            113
+          ],
+          "finite_roles": 5611,
+          "finite_cap": 113
+        },
+        "six_hours": {
+          "days": 537,
+          "available_days": 537,
+          "grouped_days": 495,
+          "local_fallback_days": 40,
+          "missing_wind_days": 2,
+          "false": [
+            13,
+            43
+          ],
+          "false_by_grouping": [
+            [
+              11,
+              38
+            ],
+            [
+              2,
+              5
+            ]
+          ],
+          "mixed_false": [
+            13,
+            43
+          ],
+          "interval": [
+            [
+              0.06538157894736843,
+              0.14286308533396722
+            ],
+            [
+              0.06590865045806905,
+              0.1428631553631554
+            ]
+          ],
+          "targets": [
+            8,
+            7
+          ],
+          "timely": {
+            "12": [
+              1,
+              2
+            ],
+            "24": [
+              1,
+              2
+            ]
+          },
+          "available_targets": {
+            "12": [
+              8,
+              7
+            ],
+            "24": [
+              8,
+              7
+            ]
+          },
+          "events": [
+            {
+              "episode": 4,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 11,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 12,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 16,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 30,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 31,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 33,
+              "address": "gearbox_oil",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 49,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 55,
+              "address": "power",
+              "delay": 12.0,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 66,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 70,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 76,
+              "address": "power",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            },
+            {
+              "episode": 91,
+              "address": "gearbox_oil",
+              "delay": null,
+              "available": {
+                "12": true,
+                "24": true
+              }
+            }
+          ],
+          "finite_count": [
+            113,
+            113
+          ],
+          "finite_roles": 5611,
+          "finite_cap": 113
+        }
+      }
+    }
+  }
+}

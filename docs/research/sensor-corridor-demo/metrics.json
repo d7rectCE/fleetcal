@@ -1,0 +1,13 @@
+{
+  "unit": "AHU-101",
+  "seasonal_first": "2024-04-01",
+  "seasonal_last": "2024-05-01",
+  "reference_days": 30,
+  "test_days": 18,
+  "test_hours": 432,
+  "point_flags": 341,
+  "minmax_flags": 341,
+  "days_with_point_flag": 16,
+  "day_flags": 2,
+  "day_limit": 7.114999999999998
+}

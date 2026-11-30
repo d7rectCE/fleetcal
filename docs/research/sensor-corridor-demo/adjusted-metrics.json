@@ -1,0 +1,22 @@
+{
+  "point_flags": 0,
+  "test_points": 432,
+  "days_with_point_flag": 0,
+  "day_flags": 0,
+  "test_days": 18,
+  "day_limit": 6.399903846153846,
+  "point_flags_using_prespike_bank": 0,
+  "day_flags_using_prespike_bank": 0,
+  "largest_test_residual": 0.9430555555555564,
+  "spike_at": "2024-06-01 12:00:00",
+  "first_spike_crossing": "2024-06-01 08:00:00",
+  "spike_temperature": 15.69,
+  "spike_forecast": 22.089903846153845,
+  "spike_residual": -6.399903846153846,
+  "spike_day_max_before_adjustment": 7.114999999999998,
+  "spike_previous_bank": 29,
+  "spike_prior_limit": 1.5080000000000062,
+  "spike_p": 0.03333333333333333,
+  "original_point_flags": 341,
+  "original_day_flags": 2
+}

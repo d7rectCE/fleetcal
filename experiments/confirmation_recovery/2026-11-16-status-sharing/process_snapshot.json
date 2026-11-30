@@ -1,0 +1,19 @@
+{
+    "captured_local":  "2026-11-16T19:21:11.5095792+05:00",
+    "active_runner_or_children":  [
+
+                                  ],
+    "old_viewer_observation":  [
+                                   {
+                                       "ProcessId":  78532,
+                                       "ParentProcessId":  51908,
+                                       "Name":  "cmd.exe"
+                                   },
+                                   {
+                                       "ProcessId":  45156,
+                                       "ParentProcessId":  78532,
+                                       "Name":  "conhost.exe"
+                                   }
+                               ],
+    "action":  "read-only; no processes stopped"
+}

@@ -1,0 +1,53 @@
+{
+  "started_local": "2026-11-16T19:28:33.181807+05:00",
+  "variant": "append-only-log",
+  "NOT_RESUMED": true,
+  "sharedelete_status_control": "FAILED; preserved separately",
+  "static": {
+    "no_production_atomic_status_read": true,
+    "no_compute_or_process_control": true,
+    "cmd_ascii_and_quoted_unchanged": true
+  },
+  "integration": {
+    "writer": {
+      "atomic_replacements": 221,
+      "complete_json_lines_appended": 221,
+      "final_completed": 221,
+      "writer_winerrors": 0,
+      "success": true
+    },
+    "viewer_exit": 0,
+    "viewer_records": 222,
+    "initial_history_suppressed": true,
+    "split_utf8_held_until_newline": true,
+    "complete_json_without_newline_deferred": true,
+    "parse_errors": 0,
+    "final_counts_agree": 221,
+    "rough_eta_displayed": true
+  },
+  "once": [
+    {
+      "state": "computing",
+      "exit_code": 0,
+      "last_record_only": true
+    },
+    {
+      "state": "failed",
+      "exit_code": 0,
+      "last_record_only": true
+    },
+    {
+      "state": "complete",
+      "exit_code": 0,
+      "last_record_only": true
+    }
+  ],
+  "viewer_sha256": {
+    "progress_reader.ps1": "1b2e194243ca3362c2abe2dda433bea2a07bcbbe255df8edf491ae8204c41bb4",
+    "shared_read.ps1": "5b3e78650d94b30ed717b0097117c88fe61f1148d1dafcd6e857bf07a132d7fc",
+    "watch.cmd": "b72a3c282f93558fa5f497fa4c8a498705060396f4da67e2b77abf0eebadbf53",
+    "watch.ps1": "36de14400a12af8baba61bbae931124654513573ff07d65b5ca81f23b5e3733b"
+  },
+  "finished_local": "2026-11-16T19:28:36.774955+05:00",
+  "PASS": true
+}

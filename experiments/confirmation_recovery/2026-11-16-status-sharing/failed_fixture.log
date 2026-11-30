@@ -1,0 +1,2 @@
+{"completed": -2, "total": 221, "state": "computing", "workers": 3, "updated": "history"}
+{"completed": 458, "total": 2400, "workers": 3, "state": "failed", "updated": "fixture", "error": "expected failure fixture"}
