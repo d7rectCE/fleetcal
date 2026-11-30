@@ -60,7 +60,7 @@
 
 Proposition 1 относится к
 
-$$\operatorname{sFDR}_t=\mathbb E\left[\frac{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau(1-A_\tau)}{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau+\eta}\right]\le\alpha.$$
+$$\mathrm{sFDR}_t=\mathbb E\left[\frac{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau(1-A_\tau)}{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau+\eta}\right]\le\alpha.$$
 
 Это smoothed decaying-memory FDR Eq. (6), не обычная `E[V/max(R,1)]`, не sFWER и не ожидаемое число ложных адресных тревог fleetcal. Доказательство Appendix C требует:
 

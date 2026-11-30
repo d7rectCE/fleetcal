@@ -28,7 +28,7 @@
 Proposition 1 гарантирует именно smoothed decaying-memory FDR
 
 ```math
-\operatorname{sFDR}_t=\mathbb E\left[\frac{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau(1-A_\tau)}{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau+\eta}\right]\le\alpha,
+\mathrm{sFDR}_t=\mathbb E\left[\frac{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau(1-A_\tau)}{\sum_{\tau=1}^t\delta^{t-\tau}\widehat A_\tau+\eta}\right]\le\alpha,
 ```
 
 а не обычную FDR, sFWER или $\mathrm E[V]$. Область гарантии: любая фиксированная последовательность контекстов; $X_t$ независимы условно на всей последовательности контекстов; в каждый момент есть свежий независимый реальный калибровочный банк, дающий валидный $P_t$; итоговые $Z_t$ независимы; LORD применяется к ним. Объём $n$ свежего реального банка в PDF не указан; в экспериментальном описании сказано, что последняя треть данных «равномерно делится по шагам».

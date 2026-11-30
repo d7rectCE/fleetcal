@@ -54,7 +54,7 @@ flowchart TB
 e_j &= y_j-\widehat y_j,\\
 S_{\mathrm{MAE}}(t) &= \frac{1}{n_t}\sum_{j\in\mathrm{chunk}(t)}|e_j|,\\
 S_{W_1}(t) &= \frac{W_1\!\left(\widehat F_{\mathrm{ref}}^{|e|},\widehat F_t^{|e|}\right)}{\sigma_{\mathrm{ref}}},\\
-\sigma_{\mathrm{ref}} &= \max\!\left\{\operatorname{sd}_{\mathrm{ref}}(|e|),\,0.001\right\}\quad\text{в E147}.
+\sigma_{\mathrm{ref}} &= \max\!\left\{\mathrm{sd}_{\mathrm{ref}}(|e|),\,0.001\right\}\quad\text{в E147}.
 \end{aligned}
 ```
 
@@ -96,7 +96,7 @@ flowchart TB
 **F4 — плюс-один ранг.** Без статистического основания это только диагностическое число, а не формальное p-value:
 
 ```math
-\operatorname{rank}(s)=\frac{1+r(s)}{m+1}.
+\mathrm{rank}(s)=\frac{1+r(s)}{m+1}.
 ```
 
 **F5 — пример модельного replay E147.** Полные пути генерируются по оценённой Gaussian AR(1) модели, затем воспроизводится тот же детектор:
@@ -106,7 +106,7 @@ flowchart TB
 x_t^{*} &= \widehat\mu+\widehat\phi\left(x_{t-1}^{*}-\widehat\mu\right)+\varepsilon_t^{*},
 &\varepsilon_t^{*}&\overset{\mathrm{iid}}{\sim}\mathcal N(0,\widehat\sigma^2),\\
 M_b^{*} &= \max_{t\in\mathcal T_b^{*}}S_b^{*}(t),\\
-\operatorname{model\_tail}(s) &= \frac{1+\sum_{b=1}^{B}\mathbf 1\{M_b^{*}\ge s\}}{B+1}.
+\mathrm{model\_tail}(s) &= \frac{1+\sum_{b=1}^{B}\mathbf 1\{M_b^{*}\ge s\}}{B+1}.
 \end{aligned}
 ```
 
@@ -219,7 +219,7 @@ c_W &= \begin{cases}
 M_{(m-j_W+1)},&j_W\ge1,\\
 +\infty,&j_W=0,
 \end{cases}\\
-\operatorname{release}(s) &= \mathbf 1\{s>c_W\},\\
+\mathrm{release}(s) &= \mathbf 1\{s>c_W\},\\
 \Pr_{\mathcal B}\!\left\{
 \Pr_0(M_{\mathrm{new}}>c_W\mid\mathcal B)>q
 \right\}&\le\delta.
