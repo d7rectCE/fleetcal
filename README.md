@@ -135,14 +135,15 @@ p_{\mathrm{rank}}(s)=\frac{1+r(s)}{m+1},\qquad
 **F6 — эквивалентный строгий порог.** Для $0<q<1$:
 
 ```math
-\begin{aligned}
-j_q &= \left\lfloor q(m+1)\right\rfloor,\\
-c_q &= \begin{cases}
-M_{(m-j_q+1)},&j_q\ge1,\\
-+\infty,&j_q=0,
-\end{cases}\\
-p_{\mathrm{rank}}(s)\le q &\quad\Longleftrightarrow\quad s>c_q.
-\end{aligned}
+j_q = \left\lfloor q(m+1)\right\rfloor.
+```
+
+```math
+c_q = M_{(m-j_q+1)} \quad (j_q\ge1),\qquad c_q = +\infty \quad (j_q=0).
+```
+
+```math
+p_{\mathrm{rank}}(s)\le q \quad\Longleftrightarrow\quad s>c_q.
 ```
 
 Строгое пересечение сохраняет эквивалентность и при совпадающих максимумах. Это другое представление того же решения, не новый детектор.
@@ -187,16 +188,19 @@ flowchart TB
 **F10 — Bates–Simes в реализации проекта.** Для $m\ge1$ и $0<\delta<1$:
 
 ```math
-\begin{aligned}
-h &= \max\!\left\{1,\left\lfloor\frac m2\right\rfloor\right\},\\
-a_r &= \delta\prod_{j=0}^{r-1}\left(1-\frac{h}{m-j}\right),
-&0\le r&\le m-h,\\
-u_r &= \max\!\left\{\frac{r+1}{m+1},\,1-a_r^{1/h}\right\},\\
-p_{\mathrm{BS}}(s) &= \begin{cases}
-u_{r(s)},&r(s)\le m-h,\\
-1,&r(s)>m-h.
-\end{cases}
-\end{aligned}
+h = \max\!\left\{1,\left\lfloor\frac m2\right\rfloor\right\}.
+```
+
+```math
+a_r = \delta\prod_{j=0}^{r-1}\left(1-\frac{h}{m-j}\right),\qquad 0\le r\le m-h.
+```
+
+```math
+u_r = \max\!\left\{\frac{r+1}{m+1},\,1-a_r^{1/h}\right\}.
+```
+
+```math
+p_{\mathrm{BS}}(s) = u_{r(s)} \quad (r(s)\le m-h),\qquad p_{\mathrm{BS}}(s) = 1 \quad (r(s)>m-h).
 ```
 
 Пустое произведение равно $1$. Для IID банка $\mathcal B$ и независимого нового полного нулевого пути:
@@ -213,17 +217,15 @@ u_{r(s)},&r(s)\le m-h,\\
 **F11 — фиксированный порог Wilks.** $F_{\mathrm{Bin}}(a;m,q)$ — CDF биномиального распределения. При пустом множестве допустимых рангов полагаем $j_W=0$:
 
 ```math
-\begin{aligned}
-j_W &= \max\!\left\{j\in\{1,\ldots,m\}:F_{\mathrm{Bin}}(j-1;m,q)\le\delta\right\},\\
-c_W &= \begin{cases}
-M_{(m-j_W+1)},&j_W\ge1,\\
-+\infty,&j_W=0,
-\end{cases}\\
-\mathrm{release}(s) &= \mathbf 1\{s>c_W\},\\
-\Pr_{\mathcal B}\!\left\{
-\Pr_0(M_{\mathrm{new}}>c_W\mid\mathcal B)>q
-\right\}&\le\delta.
-\end{aligned}
+j_W = \max\!\left\{j\in\{1,\ldots,m\}:F_{\mathrm{Bin}}(j-1;m,q)\le\delta\right\}.
+```
+
+```math
+c_W = M_{(m-j_W+1)} \quad (j_W\ge1),\qquad c_W = +\infty \quad (j_W=0).
+```
+
+```math
+\mathrm{release}(s) = \mathbf 1\{s>c_W\},\qquad \Pr_{\mathcal B}\!\left\{\Pr_0(M_{\mathrm{new}}>c_W\mid\mathcal B)>q\right\}\le\delta.
 ```
 
 Нет допустимого ранга — нет выпуска. Один заранее выбранный порог не даёт права подбирать $q$ после просмотра score и не создаёт полной p-шкалы.
@@ -289,15 +291,15 @@ V_j=\sum_{k\in I_0}A_{jk},\qquad
 **F15 — односторонние Clopper–Pearson bounds.** Пусть $C$ — общее число проверяемых ячеек «когорта × здоровый адрес», $\gamma$ — совместное доверие. Для одной когорты с $n$ IID периодами:
 
 ```math
-\begin{aligned}
-\eta&=\frac{1-\gamma}{C},\\
-U_k&=\begin{cases}
-Q_{\mathrm{Beta}(c_k+1,n-c_k)}(1-\eta),&c_k<n,\\
-1,&c_k=n,
-\end{cases}\\
-U_{\mathbb E[V]}&=\sum_{k\in I_0}U_k,\qquad
-U_k\le q_k\quad\text{для всех проверяемых здоровых адресов}.
-\end{aligned}
+\eta = \frac{1-\gamma}{C}.
+```
+
+```math
+U_k = Q_{\mathrm{Beta}(c_k+1,n-c_k)}(1-\eta) \quad (n>c_k),\qquad U_k = 1 \quad (c_k=n).
+```
+
+```math
+U_{\mathbb E[V]} = \sum_{k\in I_0}U_k,\qquad U_k\le q_k\quad\text{для всех проверяемых здоровых адресов}.
 ```
 
 $Q$ — квантиль соответствующего beta-распределения. Поправка даёт совместные границы по всем объявленным ячейкам; сумма относится к своей когорте. Реализация формальной приёмки сравнивает биномиальную CDF точно, а численные границы округляются. Без IID-предпосылки аудит остаётся описательным.
