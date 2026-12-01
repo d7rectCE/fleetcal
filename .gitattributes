@@ -3,3 +3,10 @@
 *.npz binary
 *.png binary
 *.pdf binary
+
+# Frozen audits verify raw SHA-256; do not rewrite line endings on checkout.
+/fleetcal/*.py -text
+/pyproject.toml -text
+/uv.lock -text
+/experiments/E147-native-library-benchmark/** -text
+/experiments/E148-h720-native-score/** -text

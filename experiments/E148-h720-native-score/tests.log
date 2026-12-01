@@ -1,0 +1,37 @@
+﻿NUMBA_NUM_THREADS=1 (local to this test process; prior unpinned suite: 201 passed, 13 failed, 8 setup errors due to historical thread reconfiguration)
+code/.venv/Scripts/python.exe -B -X utf8 -m pytest -p no:cacheprovider code/experiments/E148-h720-native-score ; exit_code=0
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code
+configfile: pyproject.toml
+collected 4 items
+
+code\experiments\E148-h720-native-score\test_e148.py ....                [100%]
+
+============================== 4 passed in 1.38s ==============================
+code/.venv/Scripts/python.exe -B -X utf8 -m pytest -p no:cacheprovider --tb=short --basetemp code/experiments/E148-h720-native-score/tmp/package-tests-thread1 code/tests ; exit_code=0
+============================= test session starts =============================
+platform win32 -- Python 3.12.10, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\Артём\Desktop\WorkSpace\University\Магистратура\1 семестр\Исследование проект\code
+configfile: pyproject.toml
+collected 222 items
+
+code\tests\test_annotate.py ..........................................   [ 18%]
+code\tests\test_budget_audit.py .......                                  [ 22%]
+code\tests\test_candidates.py ....                                       [ 23%]
+code\tests\test_capped_fleet.py ...............                          [ 30%]
+code\tests\test_confirmation_queue.py .................................. [ 45%]
+.....                                                                    [ 48%]
+code\tests\test_core.py ......                                           [ 50%]
+code\tests\test_docs_links.py ...                                        [ 52%]
+code\tests\test_joint.py ...                                             [ 53%]
+code\tests\test_native_score_contract.py ...                             [ 54%]
+code\tests\test_period.py ..........................                     [ 66%]
+code\tests\test_quality.py ..............                                [ 72%]
+code\tests\test_regime.py ..                                             [ 73%]
+code\tests\test_river_parity.py ...................                      [ 82%]
+code\tests\test_scheduled_fleet.py ...............                       [ 89%]
+code\tests\test_stage1_queue.py .........                                [ 93%]
+code\tests\test_validation.py ...............                            [100%]
+
+============================ 222 passed in 19.22s =============================

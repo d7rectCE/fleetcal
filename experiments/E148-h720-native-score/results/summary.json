@@ -1,0 +1,249 @@
+{
+  "alternative": {
+    "mean": {
+      "after_change": 899,
+      "after_change_ci95": [
+        0.8786331764880316,
+        0.9169798860881977
+      ],
+      "early": 0,
+      "median_delay_hours_if_detected": 359.0,
+      "no_alert": 101,
+      "total": 1000
+    },
+    "native": {
+      "after_change": 839,
+      "after_change_ci95": [
+        0.8147291413174371,
+        0.8612550075726406
+      ],
+      "early": 132,
+      "median_delay_hours_if_detected": 71.0,
+      "no_alert": 29,
+      "total": 1000
+    },
+    "rank": {
+      "after_change": 372,
+      "after_change_ci95": [
+        0.34195729616917514,
+        0.402798812020681
+      ],
+      "early": 0,
+      "median_delay_hours_if_detected": 167.0,
+      "no_alert": 628,
+      "total": 1000
+    },
+    "threshold": {
+      "after_change": 372,
+      "after_change_ci95": [
+        0.34195729616917514,
+        0.402798812020681
+      ],
+      "early": 0,
+      "median_delay_hours_if_detected": 167.0,
+      "no_alert": 628,
+      "total": 1000
+    }
+  },
+  "cohorts": {
+    "0": {
+      "alternative": {
+        "mean": {
+          "after_change": 445,
+          "after_change_ci95": [
+            0.8592341552268561,
+            0.9160509445931445
+          ],
+          "early": 0,
+          "median_delay_hours_if_detected": 359.0,
+          "no_alert": 55,
+          "total": 500
+        },
+        "native": {
+          "after_change": 427,
+          "after_change_ci95": [
+            0.8199607696958666,
+            0.8837810165597418
+          ],
+          "early": 62,
+          "median_delay_hours_if_detected": 71.0,
+          "no_alert": 11,
+          "total": 500
+        },
+        "rank": {
+          "after_change": 195,
+          "after_change_ci95": [
+            0.3470082599687476,
+            0.434300437737094
+          ],
+          "early": 0,
+          "median_delay_hours_if_detected": 167.0,
+          "no_alert": 305,
+          "total": 500
+        },
+        "threshold": {
+          "after_change": 195,
+          "after_change_ci95": [
+            0.3470082599687476,
+            0.434300437737094
+          ],
+          "early": 0,
+          "median_delay_hours_if_detected": 167.0,
+          "no_alert": 305,
+          "total": 500
+        }
+      },
+      "empty_banks": 0,
+      "empty_null_queries": 6179,
+      "null": {
+        "mean": {
+          "alarms": 20,
+          "ev": 0.025,
+          "ev_lower_onesided": 0.016574269292659063,
+          "ev_upper_onesided": 0.0363069443535859,
+          "trials": 8000
+        },
+        "native": {
+          "alarms": 1821,
+          "ev": 2.27625,
+          "ev_lower_onesided": 2.199257681571006,
+          "ev_upper_onesided": 2.354712194886547,
+          "trials": 8000
+        },
+        "rank": {
+          "alarms": 27,
+          "ev": 0.03375,
+          "ev_lower_onesided": 0.023832984388248,
+          "ev_upper_onesided": 0.04651292143984141,
+          "trials": 8000
+        },
+        "threshold": {
+          "alarms": 27,
+          "ev": 0.03375,
+          "ev_lower_onesided": 0.023832984388248,
+          "ev_upper_onesided": 0.04651292143984141,
+          "trials": 8000
+        }
+      }
+    },
+    "1": {
+      "alternative": {
+        "mean": {
+          "after_change": 454,
+          "after_change_ci95": [
+            0.8791929673892575,
+            0.9318566958433456
+          ],
+          "early": 0,
+          "median_delay_hours_if_detected": 359.0,
+          "no_alert": 46,
+          "total": 500
+        },
+        "native": {
+          "after_change": 412,
+          "after_change_ci95": [
+            0.7877324296532344,
+            0.8563814050773387
+          ],
+          "early": 70,
+          "median_delay_hours_if_detected": 71.0,
+          "no_alert": 18,
+          "total": 500
+        },
+        "rank": {
+          "after_change": 177,
+          "after_change_ci95": [
+            0.3120549279725162,
+            0.39768308262212343
+          ],
+          "early": 0,
+          "median_delay_hours_if_detected": 191.0,
+          "no_alert": 323,
+          "total": 500
+        },
+        "threshold": {
+          "after_change": 177,
+          "after_change_ci95": [
+            0.3120549279725162,
+            0.39768308262212343
+          ],
+          "early": 0,
+          "median_delay_hours_if_detected": 191.0,
+          "no_alert": 323,
+          "total": 500
+        }
+      },
+      "empty_banks": 0,
+      "empty_null_queries": 6165,
+      "null": {
+        "mean": {
+          "alarms": 27,
+          "ev": 0.03375,
+          "ev_lower_onesided": 0.023832984388248,
+          "ev_upper_onesided": 0.04651292143984141,
+          "trials": 8000
+        },
+        "native": {
+          "alarms": 1835,
+          "ev": 2.29375,
+          "ev_lower_onesided": 2.216544892717153,
+          "ev_upper_onesided": 2.372415500078335,
+          "trials": 8000
+        },
+        "rank": {
+          "alarms": 38,
+          "ev": 0.0475,
+          "ev_lower_onesided": 0.03559390427060063,
+          "ev_upper_onesided": 0.06221460050717502,
+          "trials": 8000
+        },
+        "threshold": {
+          "alarms": 38,
+          "ev": 0.0475,
+          "ev_lower_onesided": 0.03559390427060063,
+          "ev_upper_onesided": 0.06221460050717502,
+          "trials": 8000
+        }
+      }
+    }
+  },
+  "engineering": "PASS",
+  "k100": {
+    "q": 0.0005,
+    "rank_floor": 0.0033333333333333335,
+    "status": "insufficient_reference"
+  },
+  "nonzero_rank_release": true,
+  "null": {
+    "mean": {
+      "alarms": 47,
+      "ev": 0.029375,
+      "ev_lower_onesided": 0.02270680091375929,
+      "ev_upper_onesided": 0.037444519603428816,
+      "trials": 16000
+    },
+    "native": {
+      "alarms": 3656,
+      "ev": 2.285,
+      "ev_lower_onesided": 2.2304569811429458,
+      "ev_upper_onesided": 2.3402734691498854,
+      "trials": 16000
+    },
+    "rank": {
+      "alarms": 65,
+      "ev": 0.040625,
+      "ev_lower_onesided": 0.032718889469727404,
+      "ev_upper_onesided": 0.0499184533197947,
+      "trials": 16000
+    },
+    "threshold": {
+      "alarms": 65,
+      "ev": 0.040625,
+      "ev_lower_onesided": 0.032718889469727404,
+      "ev_upper_onesided": 0.0499184533197947,
+      "trials": 16000
+    }
+  },
+  "overall": "PASS",
+  "statistical_risk_verdict": "within_budget"
+}

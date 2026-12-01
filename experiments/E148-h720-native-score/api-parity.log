@@ -1,0 +1,3 @@
+﻿code/experiments/E05-fleet-policies/.venv/Scripts/python.exe -B -X utf8 code/experiments/E148-h720-native-score/parity.py
+exit_code=0
+Deterministic NannyML parity: 86 fit chunks, 30 analysis chunks; scores, upper threshold and flags match.

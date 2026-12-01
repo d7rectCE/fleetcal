@@ -1,0 +1,25 @@
+{
+  "artifact_sha256": {
+    "cohort-0.npz": "e3ccdf36e5ddcffc8a0c4d5cd796c921eaf91f5eac000f99025850e989ac5a8f",
+    "cohort-1.npz": "a22238b42fb692e557e8a37739f5d392c04d81b4fb3c4fd55b9fa09beed50bd5",
+    "stdout.log": "b7131c04aee5a61d7a89289bbac82c79d288ae5f7838e39e6b999f4c9a25a8dc",
+    "summary.json": "f78ea834fa8afd6b686647d7e4820f5e2025063827d0ba768b17020a25555bc3",
+    "timing.json": "6100245d09686739d0dd68ad40ebd6d64342aef76cf77303cd1ea2ff30355a27"
+  },
+  "child_argv": [
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\.venv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "C:\\Users\\Артём\\Desktop\\WorkSpace\\University\\Магистратура\\1 семестр\\Исследование проект\\code\\experiments\\E148-h720-native-score\\run.py",
+    "--_audit"
+  ],
+  "child_exit_code": 0,
+  "command": "code/.venv/Scripts/python.exe -B -X utf8 code/experiments/E148-h720-native-score/run.py --confirm",
+  "detail": "exit code 0",
+  "finished_at": "2026-11-30T23:15:39+05:00",
+  "freeze_sha256": "3a4aca2c0199e0998eff6733d7e17be2f82c2716f028fc33210f48096baf0f99",
+  "started_at": "2026-11-30T23:14:37+05:00",
+  "state": "complete",
+  "watchdog_wall_seconds": 62.066908000037074
+}

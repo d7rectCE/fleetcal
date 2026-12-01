@@ -7,6 +7,7 @@
 | Нужно | Документ |
 |---|---|
 | Понять, что делает надстройка и как устроены данные | [Актуальный метод и Mermaid-карта](method.md) |
+| Понять, что уже доказано и проверено без новых данных | [Сводный итог](reports/no-new-data-closure.md), [доказательство и тестовая карта](research/native-score-proof.md) |
 | Подать журнал нативных скоров | [Quickstart: формат JSON и команды](project/briefs/native-score-quickstart.md) |
 | Узнать, лучше ли метод NannyML/Evidently | [Единый разбор сравнения](reports/native-score-comparison.md) |
 | Посмотреть числа, код, версии и ограничения E147 | [Полный отчёт](../experiments/E147-native-library-benchmark/report/REPORT.md) |
@@ -23,6 +24,9 @@
 ## Отчёты
 
 - [Сравнение с NannyML/Evidently: короткий итог](reports/native-score-comparison.md).
+- [Закрытие проверок без новых реальных данных](reports/no-new-data-closure.md): доказательство, польза/цена и границы вывода.
+- [NannyML: выровненные outcomes, отказы и стоимость](../experiments/E147-native-library-benchmark/utility-report/REPORT.md), [команды](../experiments/E147-native-library-benchmark/utility-report/COMMANDS.md).
+- [E148: отдельная проверка H720](../experiments/E148-h720-native-score/report/REPORT.md), [команды](../experiments/E148-h720-native-score/report/COMMANDS.md).
 - [E147: тот же score, разные калибраторы](../experiments/E147-native-library-benchmark/report/REPORT.md), [команды](../experiments/E147-native-library-benchmark/report/COMMANDS.md).
 - [Единый отчёт этапа 1](reports/stage-1.pdf), [приёмка и ограничения этапа 1](reports/stage-1.md).
 - [Рабочий отчёт этапа 2](reports/stage-2-progress.md).

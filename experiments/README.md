@@ -1,6 +1,6 @@
 # Эксперименты
 
-## Актуальная навигация — 30.11.2026
+## Актуальная навигация — 01.12.2026
 
 [Главная](../README.md) · [Метод и Mermaid-карта](../docs/method.md) · [Короткий итог NannyML/Evidently](../docs/reports/native-score-comparison.md) · [Пакет](../fleetcal/) · [STATE](../docs/project/STATE.md)
 
@@ -8,6 +8,8 @@
 |---|---|
 | Прежнее сравнение библиотечных детекторов | [E05](E05-fleet-policies/README.md): [реальные API E05A](E05-fleet-policies/report/EXTERNAL-REPLAY.md), [разные скоры E05E](E05-fleet-policies/report/MATCHED-BENCHMARK.md) |
 | Тот же score, разные калибраторы и цена истории | [E147](E147-native-library-benchmark/README.md), [отчёт](E147-native-library-benchmark/report/REPORT.md), [исправление 12 архивных окон](E147-native-library-benchmark/supplemental-v2/development-eligible-receipt.json) |
+| Польза NannyML + fleetcal без повторной генерации | [Выровненный result-only отчёт E147](E147-native-library-benchmark/utility-report/REPORT.md): исходное правило, ранг и эквивалентный порог; риск, обнаружение, отказы и стоимость |
+| Тот же MAE на полном H720 | [E148: протокол](E148-h720-native-score/README.md), [результат](E148-h720-native-score/report/REPORT.md): узкий marginal synthetic PASS, не полевая гарантия |
 | p-value поверх неизменных нативных скоров | [E135](E135-profile-pvalue/README.md), [E143](E143-zema-native-rank/README.md), [E146](E146-zema-continuous-native-pvalue/README.md) |
 | Аудит фиксированного правила и зависимость парка | [E79](E79-fixed-policy-budget-audit/README.md), [E141](E141-arm-path-audit/README.md) — меры ошибки различаются |
 | Допуск нового промышленного источника | [Текущий BLOCKED_BEFORE_AUDIT](../docs/research/real-null-qualification-2026-11-30.md), [screening](../docs/research/production-data-screening-2026-11-29.md) |

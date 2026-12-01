@@ -1,0 +1,31 @@
+{
+  "law": "stationary_gaussian_ar1",
+  "phi": 0.7,
+  "fit_ticks": 2048,
+  "horizon": 720,
+  "chunk_size": 24,
+  "native_upper_multiplier": 3.0,
+  "bank_paths": 299,
+  "alpha": 0.05,
+  "primary_k": 10,
+  "abstention_k": 100,
+  "null_repetitions_per_cohort": 8000,
+  "alternative_repetitions_per_cohort": 500,
+  "cohorts": [0, 1],
+  "first_changed_tick": 361,
+  "bias": 1.0,
+  "confidence": 0.95,
+  "root_seed": 20261130148,
+  "role_codes": {
+    "fit": 0,
+    "bank": 1,
+    "audit": 2,
+    "alternative_fit": 3,
+    "alternative_bank": 4,
+    "alternative_base": 5,
+    "smoke": 6
+  },
+  "batch_repetitions": 8,
+  "smoke_repetitions": 32,
+  "compute_cap_seconds": 1200
+}

@@ -1,0 +1,3 @@
+﻿code/.venv/Scripts/python.exe -B -X utf8 code/experiments/E148-h720-native-score/run.py --verify
+exit_code=0
+Verified frozen sources, artifact digests and all same-score decisions from stored scores; no simulation.

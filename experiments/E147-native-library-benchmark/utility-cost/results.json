@@ -1,0 +1,396 @@
+{
+  "fixture": {
+    "law": "ar_gaussian",
+    "cohort": 0,
+    "bank": 0,
+    "scope": "native_flags",
+    "m": 1999,
+    "K": 10,
+    "q": 0.005,
+    "H_ticks": 96,
+    "window_ticks": 24,
+    "paths_per_scenario": 256,
+    "nannyml_score_version": "0.13.1"
+  },
+  "gate": {
+    "current_rank_lookups": 118,
+    "running_rank_lookups": 172,
+    "empty_query_periods": 411,
+    "empty_bank_periods": 1969,
+    "strict_cutoff": 1.5979151775523104,
+    "native_upper": 1.462281180329764,
+    "checked_paths": 512,
+    "checked_windows": 2048
+  },
+  "input_sha256": {
+    "scores-0-ar_gaussian.npz": "fc5bbe5e60410832a0f82a73cd48faecf60981b34fc0aa85c6c3d7ee51c79bbc",
+    "rates-0-ar_gaussian.csv": "5e11040cc483cac6014bb4d5c0776643e63da09acaabc17f6b71eb9cae92c004",
+    "manifest.json": "1da595530eef863e2eb2bc0c2300183a34eb9d1218ac2c2a20288ea700364fb5",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670"
+  },
+  "protocol_sha256": "c814f52ed81518d4a20f02272d61ecb490cfe32219605e7d0baf339500105c24",
+  "benchmark_sha256": "fdd834c8b193edd1cd53c3c52c945e498b77fef25c8f431a2747d300e781b26d",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.3.5",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "warmup": 3,
+  "worker_timeout_seconds": 60,
+  "builds_per_sample": 32,
+  "periods_per_online_sample": 5120,
+  "windows_per_online_sample": 20480,
+  "json_validation_and_io_in_timing": false,
+  "rounds": [
+    {
+      "order": [
+        "online_threshold",
+        "online_native",
+        "build_annotation",
+        "build_threshold",
+        "online_annotation"
+      ],
+      "samples": {
+        "online_threshold": {
+          "wall_ns": 1053500,
+          "process_ns": 0
+        },
+        "online_native": {
+          "wall_ns": 1045200,
+          "process_ns": 0
+        },
+        "build_annotation": {
+          "wall_ns": 21587800,
+          "process_ns": 31250000
+        },
+        "build_threshold": {
+          "wall_ns": 20183000,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 34594600,
+          "process_ns": 31250000
+        }
+      }
+    },
+    {
+      "order": [
+        "online_native",
+        "build_annotation",
+        "build_threshold",
+        "online_annotation",
+        "online_threshold"
+      ],
+      "samples": {
+        "online_native": {
+          "wall_ns": 1080400,
+          "process_ns": 0
+        },
+        "build_annotation": {
+          "wall_ns": 22163500,
+          "process_ns": 31250000
+        },
+        "build_threshold": {
+          "wall_ns": 20194400,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 33822700,
+          "process_ns": 31250000
+        },
+        "online_threshold": {
+          "wall_ns": 1069000,
+          "process_ns": 0
+        }
+      }
+    },
+    {
+      "order": [
+        "build_annotation",
+        "build_threshold",
+        "online_annotation",
+        "online_threshold",
+        "online_native"
+      ],
+      "samples": {
+        "build_annotation": {
+          "wall_ns": 21680200,
+          "process_ns": 31250000
+        },
+        "build_threshold": {
+          "wall_ns": 20271200,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 33863600,
+          "process_ns": 46875000
+        },
+        "online_threshold": {
+          "wall_ns": 1065900,
+          "process_ns": 0
+        },
+        "online_native": {
+          "wall_ns": 1056200,
+          "process_ns": 0
+        }
+      }
+    },
+    {
+      "order": [
+        "build_threshold",
+        "online_annotation",
+        "online_threshold",
+        "online_native",
+        "build_annotation"
+      ],
+      "samples": {
+        "build_threshold": {
+          "wall_ns": 20198900,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 33900000,
+          "process_ns": 31250000
+        },
+        "online_threshold": {
+          "wall_ns": 1065600,
+          "process_ns": 0
+        },
+        "online_native": {
+          "wall_ns": 1065400,
+          "process_ns": 0
+        },
+        "build_annotation": {
+          "wall_ns": 21611700,
+          "process_ns": 15625000
+        }
+      }
+    },
+    {
+      "order": [
+        "online_annotation",
+        "online_threshold",
+        "online_native",
+        "build_annotation",
+        "build_threshold"
+      ],
+      "samples": {
+        "online_annotation": {
+          "wall_ns": 33584900,
+          "process_ns": 46875000
+        },
+        "online_threshold": {
+          "wall_ns": 1061900,
+          "process_ns": 0
+        },
+        "online_native": {
+          "wall_ns": 1077400,
+          "process_ns": 0
+        },
+        "build_annotation": {
+          "wall_ns": 21507300,
+          "process_ns": 15625000
+        },
+        "build_threshold": {
+          "wall_ns": 20184300,
+          "process_ns": 15625000
+        }
+      }
+    },
+    {
+      "order": [
+        "online_threshold",
+        "online_native",
+        "build_annotation",
+        "build_threshold",
+        "online_annotation"
+      ],
+      "samples": {
+        "online_threshold": {
+          "wall_ns": 1064600,
+          "process_ns": 0
+        },
+        "online_native": {
+          "wall_ns": 1067100,
+          "process_ns": 0
+        },
+        "build_annotation": {
+          "wall_ns": 22004600,
+          "process_ns": 31250000
+        },
+        "build_threshold": {
+          "wall_ns": 20246800,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 33979300,
+          "process_ns": 31250000
+        }
+      }
+    },
+    {
+      "order": [
+        "online_native",
+        "build_annotation",
+        "build_threshold",
+        "online_annotation",
+        "online_threshold"
+      ],
+      "samples": {
+        "online_native": {
+          "wall_ns": 1061600,
+          "process_ns": 0
+        },
+        "build_annotation": {
+          "wall_ns": 21550100,
+          "process_ns": 31250000
+        },
+        "build_threshold": {
+          "wall_ns": 20215700,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 34019500,
+          "process_ns": 31250000
+        },
+        "online_threshold": {
+          "wall_ns": 1088900,
+          "process_ns": 0
+        }
+      }
+    },
+    {
+      "order": [
+        "build_annotation",
+        "build_threshold",
+        "online_annotation",
+        "online_threshold",
+        "online_native"
+      ],
+      "samples": {
+        "build_annotation": {
+          "wall_ns": 21542000,
+          "process_ns": 31250000
+        },
+        "build_threshold": {
+          "wall_ns": 20138100,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 34145500,
+          "process_ns": 46875000
+        },
+        "online_threshold": {
+          "wall_ns": 1069800,
+          "process_ns": 0
+        },
+        "online_native": {
+          "wall_ns": 1038900,
+          "process_ns": 0
+        }
+      }
+    },
+    {
+      "order": [
+        "build_threshold",
+        "online_annotation",
+        "online_threshold",
+        "online_native",
+        "build_annotation"
+      ],
+      "samples": {
+        "build_threshold": {
+          "wall_ns": 20221000,
+          "process_ns": 15625000
+        },
+        "online_annotation": {
+          "wall_ns": 34045100,
+          "process_ns": 31250000
+        },
+        "online_threshold": {
+          "wall_ns": 1082200,
+          "process_ns": 0
+        },
+        "online_native": {
+          "wall_ns": 1064000,
+          "process_ns": 0
+        },
+        "build_annotation": {
+          "wall_ns": 21618900,
+          "process_ns": 15625000
+        }
+      }
+    }
+  ],
+  "normalized": {
+    "build_annotation": {
+      "unit": "us/bank",
+      "wall": {
+        "median": 675.365625,
+        "min": 672.103125,
+        "max": 692.609375
+      },
+      "process": {
+        "median": 976.5625,
+        "min": 488.28125,
+        "max": 976.5625
+      }
+    },
+    "build_threshold": {
+      "unit": "us/bank",
+      "wall": {
+        "median": 631.215625,
+        "min": 629.315625,
+        "max": 633.475
+      },
+      "process": {
+        "median": 488.28125,
+        "min": 488.28125,
+        "max": 488.28125
+      }
+    },
+    "online_annotation": {
+      "unit": "us/period",
+      "wall": {
+        "median": 6.63658203125,
+        "min": 6.55955078125,
+        "max": 6.7567578125
+      },
+      "process": {
+        "median": 6.103515625,
+        "min": 6.103515625,
+        "max": 9.1552734375
+      }
+    },
+    "online_threshold": {
+      "unit": "us/period",
+      "wall": {
+        "median": 0.20818359375,
+        "min": 0.20576171875,
+        "max": 0.21267578125
+      },
+      "process": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "online_native": {
+      "unit": "us/period",
+      "wall": {
+        "median": 0.2078125,
+        "min": 0.20291015625,
+        "max": 0.211015625
+      },
+      "process": {
+        "median": 0.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    },
+    "annotation_minus_threshold_wall_us_per_period": {
+      "median": 6.42865234375,
+      "min": 6.3521484375,
+      "max": 6.55099609375
+    }
+  }
+}
