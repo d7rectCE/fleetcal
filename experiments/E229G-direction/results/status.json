@@ -1,0 +1,28 @@
+{
+  "state": "complete",
+  "pilot": false,
+  "source": {
+    "run.py": "d9f44cba6d345dbe4abfa101c7d8e00c690d1957e0d7bf25250c271921b565bb",
+    "fetch.py": "12a5606f6326bc63bf1d458887277cf9e1eabf2ef18f1010d84a52b61dec0fda",
+    "protocol.json": "8b39c7a4ff23fc6a2c638497b8ea287866d5a6b951885478e37167de3210f4c8",
+    "../E229E-output-replay/replay.py": "f7451b707e2162a53fc6b5b835486ef5c4446bc6be7eed4cf48e1f8173fdbdbc",
+    "../../fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472"
+  },
+  "input": {
+    "pin": "9e8b9783b1889f4c4272532a28b9c9b323f22455fe355c9f42399b97ad2e8d65",
+    "E223": "3e70d74079ed87f4c7690f429c9ff4de4a4b7e693b96294e68aceb67881b12e5",
+    "E229E": "f9ab23f59a96c3c4015a819b6cccc3532468745856e673c0214362b3763345aa",
+    "E223protocol": "daf3a2c5297027f533427afcd9e595f9916740b7d6ca2b50112b4ba8b536a394",
+    "abrupt_balanced.csv": "f368a6f4b7f28ce2e9aa0a9e542e1f6924999cae3e8607f0637549798cb7b94a",
+    "gradual_balanced.csv": "69128fe3743645e6ac04727603d22a71e6a5d4611b2b4c6b342959d642f48c0b",
+    "incremental_abrupt_balanced.csv": "c1cd19d429844349009311fa372ee700d5bf0e21545fb61d0d3fba724123188b",
+    "incremental_reoccurring_balanced.csv": "f267c0fb1f4e1d68967e2a694305146425181c19a7d3c282b67b252b98407c7a",
+    "incremental_balanced.csv": "0f2a87e7f1bf9a2ede162deff83dec21fa39a3bdd1d3311c93301fea5c088a34",
+    "abrupt_imbalanced.csv": "985a5b46c2cb0e42e48a78d5001b57a79ed64fa69f9e5b0362a34cfb552dbc22",
+    "gradual_imbalanced.csv": "e380c13dbd927b2687e27031cc657b04fb1428a6d1ba77a2e1d84b75ace8c8dc"
+  },
+  "outputs": {
+    "summary.json": "dc60dd06daafbdfa741658f7ba0af7fc9a07636ca501e3f8e61d36580419923a",
+    "events.json": "ca802d74badf1500999aa18cac0c2fb52056cc253425c38454feeeb475cc6541"
+  }
+}

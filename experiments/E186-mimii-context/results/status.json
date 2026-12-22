@@ -1,0 +1,25 @@
+{
+  "artifacts": {
+    "report/context.png": "e1ee0bf676441b2355f901bfc84c0fc8054ce991f2eef7f8ce6723dd4eefcb65",
+    "results/records.json": "0a385a9d254001581e021d5df1fa81ff3d99121c32c727fa7b1b37a7bd83f21b",
+    "results/summary.json": "4ab1e19ed299e6a56d3fc5b7904b5dcd389dc76da967af00e1b059f2997b819b"
+  },
+  "inputs": {
+    "E07B_02_audio": "eeac36187c8307f843fb416cb84aa313bf147c602a6dcac87fcc34eefbb75b9a",
+    "E07B_02_results": "4369bc8f6ca1a2dffb4de6d960759f47cde1b0374fca0e056ef774d9c5ae9367",
+    "E07B_replay": "5e1444e9cb4f2d233ec20fa8df071d644820cd1b2f880e9bdc7451dcc5060a6b"
+  },
+  "sources": {
+    "fleetcal/context_rank.py": "c2ed4a0690b47914f75514c373cf69228c0e6d537fd08a47523aefd12f237243",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "reproduce.py": "1bb3bc4f16b181034f85a0dd813324e273afe781289dac76b6f7994ae6ee237e"
+  },
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

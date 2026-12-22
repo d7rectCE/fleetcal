@@ -1,0 +1,999 @@
+{
+  "configuration": [
+    "clipped",
+    0.1,
+    36,
+    0.0
+  ],
+  "n": 1434,
+  "screen": [
+    {
+      "config": [
+        "binary",
+        0.0,
+        24,
+        0.0
+      ],
+      "natural": 4,
+      "two8": 10,
+      "two4": 10,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.0,
+        24,
+        0.5
+      ],
+      "natural": 4,
+      "two8": 10,
+      "two4": 10,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.0,
+        36,
+        0.0
+      ],
+      "natural": 4,
+      "two8": 6,
+      "two4": 6,
+      "two2": 2,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.0,
+        36,
+        0.5
+      ],
+      "natural": 4,
+      "two8": 6,
+      "two4": 6,
+      "two2": 2,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.0,
+        48,
+        0.0
+      ],
+      "natural": 4,
+      "two8": 7,
+      "two4": 7,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.0,
+        48,
+        0.5
+      ],
+      "natural": 4,
+      "two8": 7,
+      "two4": 7,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.05,
+        24,
+        0.0
+      ],
+      "natural": 2,
+      "two8": 11,
+      "two4": 11,
+      "two2": 7,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.05,
+        24,
+        0.5
+      ],
+      "natural": 2,
+      "two8": 11,
+      "two4": 11,
+      "two2": 7,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.05,
+        36,
+        0.0
+      ],
+      "natural": 2,
+      "two8": 9,
+      "two4": 9,
+      "two2": 5,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.05,
+        36,
+        0.5
+      ],
+      "natural": 2,
+      "two8": 9,
+      "two4": 9,
+      "two2": 5,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.05,
+        48,
+        0.0
+      ],
+      "natural": 2,
+      "two8": 7,
+      "two4": 7,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.05,
+        48,
+        0.5
+      ],
+      "natural": 2,
+      "two8": 7,
+      "two4": 7,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.1,
+        24,
+        0.0
+      ],
+      "natural": 0,
+      "two8": 11,
+      "two4": 11,
+      "two2": 7,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.1,
+        24,
+        0.5
+      ],
+      "natural": 1,
+      "two8": 11,
+      "two4": 10,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.1,
+        36,
+        0.0
+      ],
+      "natural": 0,
+      "two8": 11,
+      "two4": 11,
+      "two2": 7,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.1,
+        36,
+        0.5
+      ],
+      "natural": 1,
+      "two8": 11,
+      "two4": 10,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.1,
+        48,
+        0.0
+      ],
+      "natural": 0,
+      "two8": 9,
+      "two4": 9,
+      "two2": 5,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "binary",
+        0.1,
+        48,
+        0.5
+      ],
+      "natural": 1,
+      "two8": 9,
+      "two4": 8,
+      "two2": 4,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.0,
+        24,
+        0.0
+      ],
+      "natural": 5,
+      "two8": 8,
+      "two4": 8,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.0,
+        24,
+        0.5
+      ],
+      "natural": 5,
+      "two8": 8,
+      "two4": 8,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.0,
+        36,
+        0.0
+      ],
+      "natural": 5,
+      "two8": 8,
+      "two4": 8,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.0,
+        36,
+        0.5
+      ],
+      "natural": 5,
+      "two8": 8,
+      "two4": 8,
+      "two2": 6,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.0,
+        48,
+        0.0
+      ],
+      "natural": 5,
+      "two8": 6,
+      "two4": 6,
+      "two2": 4,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.0,
+        48,
+        0.5
+      ],
+      "natural": 5,
+      "two8": 6,
+      "two4": 6,
+      "two2": 4,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.05,
+        24,
+        0.0
+      ],
+      "natural": 3,
+      "two8": 11,
+      "two4": 11,
+      "two2": 7,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.05,
+        24,
+        0.5
+      ],
+      "natural": 3,
+      "two8": 11,
+      "two4": 11,
+      "two2": 7,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.05,
+        36,
+        0.0
+      ],
+      "natural": 3,
+      "two8": 9,
+      "two4": 9,
+      "two2": 5,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.05,
+        36,
+        0.5
+      ],
+      "natural": 3,
+      "two8": 9,
+      "two4": 9,
+      "two2": 5,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.05,
+        48,
+        0.0
+      ],
+      "natural": 3,
+      "two8": 8,
+      "two4": 8,
+      "two2": 4,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.05,
+        48,
+        0.5
+      ],
+      "natural": 3,
+      "two8": 8,
+      "two4": 8,
+      "two2": 4,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.1,
+        24,
+        0.0
+      ],
+      "natural": 0,
+      "two8": 12,
+      "two4": 12,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.1,
+        24,
+        0.5
+      ],
+      "natural": 0,
+      "two8": 12,
+      "two4": 12,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.1,
+        36,
+        0.0
+      ],
+      "natural": 0,
+      "two8": 12,
+      "two4": 12,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.1,
+        36,
+        0.5
+      ],
+      "natural": 0,
+      "two8": 12,
+      "two4": 12,
+      "two2": 3,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.1,
+        48,
+        0.0
+      ],
+      "natural": 0,
+      "two8": 10,
+      "two4": 10,
+      "two2": 1,
+      "sustain8": 0
+    },
+    {
+      "config": [
+        "clipped",
+        0.1,
+        48,
+        0.5
+      ],
+      "natural": 0,
+      "two8": 10,
+      "two4": 10,
+      "two2": 1,
+      "sustain8": 0
+    }
+  ],
+  "stations": {
+    "KDTW": {
+      "fit": 93,
+      "fit_last_receipt": "2026-12-05T22:56:25.089000+00:00",
+      "coefficients": [
+        1.6061671582261767,
+        -1.1139445002320914,
+        -0.6013003287977116,
+        0.8201233718096791
+      ],
+      "n": 235,
+      "invalid": 0,
+      "superseded": 0
+    },
+    "KIAD": {
+      "fit": 93,
+      "fit_last_receipt": "2026-12-05T22:56:17.850000+00:00",
+      "coefficients": [
+        2.125757917406619,
+        -2.3693151384542155,
+        -1.3337814130195067,
+        0.8011853328468203
+      ],
+      "n": 239,
+      "invalid": 0,
+      "superseded": 0
+    },
+    "KSTL": {
+      "fit": 93,
+      "fit_last_receipt": "2026-12-05T22:56:09.698000+00:00",
+      "coefficients": [
+        5.145766403725643,
+        -2.2760306907453067,
+        0.3535815630418014,
+        0.5845019835190222
+      ],
+      "n": 240,
+      "invalid": 0,
+      "superseded": 1
+    },
+    "KBWI": {
+      "fit": 93,
+      "fit_last_receipt": "2026-12-05T22:58:06.363000+00:00",
+      "coefficients": [
+        2.1949264659491092,
+        -2.2742324359659745,
+        -1.664714597506386,
+        0.7891718855644038
+      ],
+      "n": 240,
+      "invalid": 0,
+      "superseded": 0
+    },
+    "KPDX": {
+      "fit": 93,
+      "fit_last_receipt": "2026-12-05T22:56:22.298000+00:00",
+      "coefficients": [
+        1.5495810350283727,
+        -0.7881811157656698,
+        0.29708952341728917,
+        0.766943222954789
+      ],
+      "n": 240,
+      "invalid": 0,
+      "superseded": 0
+    },
+    "KLAS": {
+      "fit": 91,
+      "fit_last_receipt": "2026-12-05T22:00:10.757000+00:00",
+      "coefficients": [
+        5.138239427610699,
+        -1.3783731856457146,
+        1.0709992429773174,
+        0.5791039595654918
+      ],
+      "n": 240,
+      "invalid": 0,
+      "superseded": 0
+    }
+  },
+  "runs": {
+    "standalone": {
+      "natural": {
+        "by_address": {
+          "KBWI": [],
+          "KDTW": [],
+          "KIAD": [],
+          "KLAS": [],
+          "KPDX": [],
+          "KSTL": []
+        },
+        "both": null,
+        "addresses": 0,
+        "multiple": 0,
+        "added_loss": 0.0,
+        "different": 1426
+      },
+      "two8": {
+        "by_address": {
+          "KBWI": [
+            [
+              51,
+              51.977448611111114
+            ],
+            [
+              168,
+              168.96911
+            ]
+          ],
+          "KDTW": [
+            [
+              36,
+              36.94226833333333
+            ],
+            [
+              166,
+              166.94562916666666
+            ]
+          ],
+          "KIAD": [
+            [
+              48,
+              48.93939861111111
+            ],
+            [
+              174,
+              174.94522361111112
+            ]
+          ],
+          "KLAS": [
+            [
+              34,
+              35.0020725
+            ],
+            [
+              166,
+              167.0030786111111
+            ]
+          ],
+          "KPDX": [
+            [
+              32,
+              32.94184694444444
+            ],
+            [
+              161,
+              161.9416872222222
+            ]
+          ],
+          "KSTL": [
+            [
+              81,
+              81.9361263888889
+            ],
+            [
+              162,
+              162.94510083333333
+            ]
+          ]
+        },
+        "both": 6,
+        "addresses": 6,
+        "multiple": 6,
+        "added_loss": 566.4500000000022,
+        "different": 1426
+      },
+      "two4": {
+        "by_address": {
+          "KBWI": [
+            [
+              69,
+              69.96958583333333
+            ],
+            [
+              173,
+              173.97429888888888
+            ]
+          ],
+          "KDTW": [
+            [
+              49,
+              49.949107777777776
+            ],
+            [
+              177,
+              177.9477125
+            ]
+          ],
+          "KIAD": [
+            [
+              55,
+              55.941655833333336
+            ],
+            [
+              188,
+              188.9401036111111
+            ]
+          ],
+          "KLAS": [
+            [
+              43,
+              44.0031125
+            ],
+            [
+              178,
+              179.00210083333334
+            ]
+          ],
+          "KPDX": [
+            [
+              36,
+              36.940400555555556
+            ],
+            [
+              162,
+              162.94649555555554
+            ]
+          ],
+          "KSTL": [
+            [
+              171,
+              171.97144
+            ]
+          ]
+        },
+        "both": 5,
+        "addresses": 6,
+        "multiple": 5,
+        "added_loss": 450.77499999999964,
+        "different": 1426
+      },
+      "two2": {
+        "by_address": {
+          "KBWI": [],
+          "KDTW": [],
+          "KIAD": [],
+          "KLAS": [
+            [
+              58,
+              59.00293444444444
+            ]
+          ],
+          "KPDX": [
+            [
+              184,
+              184.9424238888889
+            ]
+          ],
+          "KSTL": []
+        },
+        "both": 0,
+        "addresses": 2,
+        "multiple": 0,
+        "added_loss": 214.39999999999952,
+        "different": 1426
+      },
+      "sustain8": {
+        "by_address": {
+          "KBWI": [
+            [
+              51,
+              51.977448611111114
+            ]
+          ],
+          "KDTW": [
+            [
+              36,
+              36.94226833333333
+            ]
+          ],
+          "KIAD": [
+            [
+              48,
+              48.93939861111111
+            ]
+          ],
+          "KLAS": [
+            [
+              34,
+              35.0020725
+            ]
+          ],
+          "KPDX": [
+            [
+              32,
+              32.94184694444444
+            ]
+          ],
+          "KSTL": [
+            [
+              81,
+              81.9361263888889
+            ]
+          ]
+        },
+        "both": null,
+        "addresses": 6,
+        "multiple": 0,
+        "added_loss": 887.1750000000092,
+        "different": 1426
+      }
+    },
+    "flags": {
+      "natural": {
+        "by_address": {
+          "KBWI": [],
+          "KDTW": [],
+          "KIAD": [],
+          "KLAS": [],
+          "KPDX": [],
+          "KSTL": []
+        },
+        "both": null,
+        "addresses": 0,
+        "multiple": 0,
+        "added_loss": 0.0,
+        "different": 1426
+      },
+      "two8": {
+        "by_address": {
+          "KBWI": [
+            [
+              51,
+              51.977448611111114
+            ],
+            [
+              168,
+              168.96911
+            ]
+          ],
+          "KDTW": [
+            [
+              36,
+              36.94226833333333
+            ],
+            [
+              166,
+              166.94562916666666
+            ]
+          ],
+          "KIAD": [
+            [
+              48,
+              48.93939861111111
+            ],
+            [
+              174,
+              174.94522361111112
+            ]
+          ],
+          "KLAS": [
+            [
+              36,
+              37.00125277777778
+            ]
+          ],
+          "KPDX": [
+            [
+              32,
+              32.94184694444444
+            ],
+            [
+              161,
+              161.9416872222222
+            ]
+          ],
+          "KSTL": [
+            [
+              174,
+              174.9732197222222
+            ]
+          ]
+        },
+        "both": 4,
+        "addresses": 6,
+        "multiple": 4,
+        "added_loss": 566.4500000000022,
+        "different": 1426
+      },
+      "two4": {
+        "by_address": {
+          "KBWI": [
+            [
+              69,
+              69.96958583333333
+            ],
+            [
+              173,
+              173.97429888888888
+            ]
+          ],
+          "KDTW": [
+            [
+              49,
+              49.949107777777776
+            ],
+            [
+              177,
+              177.9477125
+            ]
+          ],
+          "KIAD": [
+            [
+              55,
+              55.941655833333336
+            ],
+            [
+              188,
+              188.9401036111111
+            ]
+          ],
+          "KLAS": [
+            [
+              53,
+              54.00233111111111
+            ]
+          ],
+          "KPDX": [
+            [
+              36,
+              36.940400555555556
+            ],
+            [
+              162,
+              162.94649555555554
+            ]
+          ],
+          "KSTL": [
+            [
+              176,
+              176.94843805555556
+            ]
+          ]
+        },
+        "both": 4,
+        "addresses": 6,
+        "multiple": 4,
+        "added_loss": 450.77499999999964,
+        "different": 1426
+      },
+      "two2": {
+        "by_address": {
+          "KBWI": [],
+          "KDTW": [],
+          "KIAD": [],
+          "KLAS": [
+            [
+              149,
+              150.0030086111111
+            ]
+          ],
+          "KPDX": [],
+          "KSTL": []
+        },
+        "both": 0,
+        "addresses": 1,
+        "multiple": 0,
+        "added_loss": 214.39999999999952,
+        "different": 1426
+      },
+      "sustain8": {
+        "by_address": {
+          "KBWI": [
+            [
+              51,
+              51.977448611111114
+            ]
+          ],
+          "KDTW": [
+            [
+              36,
+              36.94226833333333
+            ]
+          ],
+          "KIAD": [
+            [
+              48,
+              48.93939861111111
+            ]
+          ],
+          "KLAS": [
+            [
+              36,
+              37.00125277777778
+            ]
+          ],
+          "KPDX": [
+            [
+              32,
+              32.94184694444444
+            ]
+          ],
+          "KSTL": []
+        },
+        "both": null,
+        "addresses": 5,
+        "multiple": 0,
+        "added_loss": 887.1750000000092,
+        "different": 1426
+      }
+    }
+  },
+  "coverage": true,
+  "pass": true,
+  "sources": {
+    "experiments/E217-distinct/run.py": "8d7409664677f837519b787b26562082df73cea02b3f1ae4424c63f6175b970e",
+    "experiments/E215-receipt/run.py": "f5dfad7c57da5be42a3edde56e51bdcc408f323161d9616ca6d17db098b92830",
+    "experiments/E217-distinct/fetch.py": "d8c4a0cee157c0601f6c7d377d4afaf9ca308b650a5ba2e32c92a8c3a29c2afe",
+    "experiments/E217-distinct/protocol.json": "4959ed37c0ca760aa82dd5cfa09107c3979259226fbe1d9eda3bc14c231b33dc",
+    "experiments/E217-distinct/input/manifest.json": "f447cd1744c3d1ed23a635a60b48c27757775f1e8f5dc0896c2a8daaae2c02d2",
+    "experiments/E217-distinct/input/early-manifest.json": "32da59e9e5ba5a285c9f678be59369792f0be32db57681e87c48fda70d6a31e4",
+    "experiments/E216-rolling/results/facts.jsonl": "77e4596af0c46e43fc1b3d2bddf1569e61069f16b8cfa1b46af4d0b04885ab38",
+    "fleetcal/episodes.py": "b592277d95662c42c86c6927fd2921ac003c4e70bf846122af479eb8effce066",
+    "fleetcal/recurrent.py": "2b58c572583cbf6f9b0bd2e4e0f2a122557e97dfa82538695752bbd1c30fd262",
+    "fleetcal/live.py": "a61db1e4775f1c164e27c4fadbdc8edc6657d510b67f5f921c3b1b38a293e6b5"
+  },
+  "files": {
+    "facts.jsonl": "496d9305355e4a3e741a8b07c323b92271c58beeb9c6f373202ac95ead0735f2",
+    "events.jsonl": "ba08d118cb1550a3b6cdd6f4c8f6f76fdd8927f85f726d90eb61f99e71f50f32"
+  }
+}

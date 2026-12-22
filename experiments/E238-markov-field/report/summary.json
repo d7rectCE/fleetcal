@@ -1,0 +1,3342 @@
+{
+  "by_source": {
+    "INSECTS": {
+      "files": 5,
+      "blocks": 387,
+      "markers": 10,
+      "availability": {
+        "full": 10,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 1920,
+      "window_ticks": 1920,
+      "observable_192": 10,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 0.0,
+      "stage_hits": {
+        "G": 9,
+        "A": 8,
+        "F": 0,
+        "M": 0
+      },
+      "planned": {
+        "eligible": 10,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 2,
+          "or": 2,
+          "adwin": 1,
+          "ddm": 0,
+          "ph": 0,
+          "cusum": 2,
+          "zmax": 2
+        },
+        "plus_030": 0
+      },
+      "alerts": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 8,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "or": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 8,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 8,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 8,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 8,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "cusum": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 8,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "zmax": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 8,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 80545,
+          "hits": 10,
+          "outside": 80156,
+          "duplicates_in_windows": 379,
+          "lag": {
+            "n": 10,
+            "min": 0,
+            "median": 2.0,
+            "max": 8
+          },
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 20,
+          "hits": 4,
+          "outside": 16,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 4,
+            "min": 27,
+            "median": 32.0,
+            "max": 55
+          },
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 29,
+          "hits": 0,
+          "outside": 29,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 460,
+          "hits": 0,
+          "outside": 460,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 61054,
+          "hits": 10,
+          "outside": 60746,
+          "duplicates_in_windows": 298,
+          "lag": {
+            "n": 10,
+            "min": 0,
+            "median": 2.5,
+            "max": 8
+          },
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 28923,
+          "hits": 10,
+          "outside": 28804,
+          "duplicates_in_windows": 109,
+          "lag": {
+            "n": 10,
+            "min": 0,
+            "median": 13.0,
+            "max": 109
+          },
+          "measurement_seconds": null
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 387,
+          "hits": 1,
+          "outside": 386,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 88,
+            "median": 88,
+            "max": 88
+          },
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 18,
+          "hits": 3,
+          "outside": 15,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 27,
+            "median": 27,
+            "max": 55
+          },
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 27,
+          "hits": 0,
+          "outside": 27,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 247,
+          "hits": 0,
+          "outside": 247,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 387,
+          "hits": 1,
+          "outside": 386,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 88,
+            "median": 88,
+            "max": 88
+          },
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 387,
+          "hits": 1,
+          "outside": 386,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 97,
+            "median": 97,
+            "max": 97
+          },
+          "measurement_seconds": null
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    },
+    "UCI gas": {
+      "files": 2,
+      "blocks": 1062,
+      "markers": 244,
+      "availability": {
+        "full": 244,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 46848,
+      "window_ticks": 46848,
+      "observable_192": 244,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 3.772981926886132e-12,
+      "stage_hits": {
+        "G": 202,
+        "A": 21,
+        "F": 5,
+        "M": 5
+      },
+      "planned": {
+        "eligible": 244,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 15,
+          "or": 15,
+          "adwin": 14,
+          "ddm": 13,
+          "ph": 15,
+          "cusum": 15,
+          "zmax": 15
+        },
+        "plus_030": 131
+      },
+      "alerts": {
+        "standalone": {
+          "count": 9,
+          "hits": 3,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 72,
+            "median": 75,
+            "max": 181
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.200000000000728,
+            "median": 7.5,
+            "max": 18.100000000000364
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 42,
+            "G_to_A": 181,
+            "A_to_F": 16,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 2,
+            "hit": 3
+          },
+          "synchronous_windows": 5
+        },
+        "or": {
+          "count": 9,
+          "hits": 3,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 72,
+            "median": 78,
+            "max": 182
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.200000000000728,
+            "median": 7.799999999999272,
+            "max": 18.200000000000728
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 42,
+            "G_to_A": 181,
+            "A_to_F": 16,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 2,
+            "hit": 3
+          },
+          "synchronous_windows": 5
+        },
+        "adwin": {
+          "count": 6,
+          "hits": 1,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 103,
+            "median": 103,
+            "max": 103
+          },
+          "measurement_seconds": {
+            "n": 1,
+            "min": 10.299999999999272,
+            "median": 10.299999999999272,
+            "max": 10.299999999999272
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 42,
+            "G_to_A": 181,
+            "A_to_F": 16,
+            "F_to_M": 0,
+            "no_flag": 2,
+            "different_tick": 1,
+            "spent": 1,
+            "hit": 1
+          },
+          "synchronous_windows": 2
+        },
+        "ddm": {
+          "count": 6,
+          "hits": 0,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 42,
+            "G_to_A": 181,
+            "A_to_F": 16,
+            "F_to_M": 0,
+            "no_flag": 1,
+            "different_tick": 4,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 6,
+          "hits": 0,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 42,
+            "G_to_A": 181,
+            "A_to_F": 16,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 4,
+            "spent": 1,
+            "hit": 0
+          },
+          "synchronous_windows": 1
+        },
+        "cusum": {
+          "count": 9,
+          "hits": 3,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 72,
+            "median": 78,
+            "max": 182
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.200000000000728,
+            "median": 7.799999999999272,
+            "max": 18.200000000000728
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 42,
+            "G_to_A": 181,
+            "A_to_F": 16,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 2,
+            "hit": 3
+          },
+          "synchronous_windows": 5
+        },
+        "zmax": {
+          "count": 9,
+          "hits": 3,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 79,
+            "median": 101,
+            "max": 186
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.900000000001455,
+            "median": 10.099999999998545,
+            "max": 18.600000000000364
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 42,
+            "G_to_A": 181,
+            "A_to_F": 16,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 1,
+            "spent": 1,
+            "hit": 3
+          },
+          "synchronous_windows": 4
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 163270,
+          "hits": 239,
+          "outside": 150987,
+          "duplicates_in_windows": 12044,
+          "lag": {
+            "n": 239,
+            "min": 0,
+            "median": 2,
+            "max": 112
+          },
+          "measurement_seconds": {
+            "n": 239,
+            "min": 0.0,
+            "median": 0.19999999999708962,
+            "max": 11.200000000000728
+          }
+        },
+        "adwin": {
+          "count": 676,
+          "hits": 229,
+          "outside": 439,
+          "duplicates_in_windows": 8,
+          "lag": {
+            "n": 229,
+            "min": 3,
+            "median": 29,
+            "max": 175
+          },
+          "measurement_seconds": {
+            "n": 229,
+            "min": 0.3099999999976717,
+            "median": 2.899999999999636,
+            "max": 17.5
+          }
+        },
+        "ddm": {
+          "count": 430,
+          "hits": 138,
+          "outside": 288,
+          "duplicates_in_windows": 4,
+          "lag": {
+            "n": 138,
+            "min": 0,
+            "median": 0.0,
+            "max": 190
+          },
+          "measurement_seconds": {
+            "n": 138,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 19.0
+          }
+        },
+        "ph": {
+          "count": 441,
+          "hits": 144,
+          "outside": 293,
+          "duplicates_in_windows": 4,
+          "lag": {
+            "n": 144,
+            "min": 6,
+            "median": 8.0,
+            "max": 191
+          },
+          "measurement_seconds": {
+            "n": 144,
+            "min": 0.6000000000003638,
+            "median": 0.7999999999992724,
+            "max": 19.100000000002183
+          }
+        },
+        "cusum": {
+          "count": 116021,
+          "hits": 148,
+          "outside": 107500,
+          "duplicates_in_windows": 8373,
+          "lag": {
+            "n": 148,
+            "min": 0,
+            "median": 2.0,
+            "max": 174
+          },
+          "measurement_seconds": {
+            "n": 148,
+            "min": 0.0,
+            "median": 0.20000000000027285,
+            "max": 17.400000000001455
+          }
+        },
+        "zmax": {
+          "count": 69093,
+          "hits": 147,
+          "outside": 64061,
+          "duplicates_in_windows": 4885,
+          "lag": {
+            "n": 147,
+            "min": 1,
+            "median": 4,
+            "max": 176
+          },
+          "measurement_seconds": {
+            "n": 147,
+            "min": 0.0999999999994543,
+            "median": 0.3999999999996362,
+            "max": 17.600000000002183
+          }
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 784,
+          "hits": 132,
+          "outside": 625,
+          "duplicates_in_windows": 27,
+          "lag": {
+            "n": 132,
+            "min": 0,
+            "median": 0.0,
+            "max": 168
+          },
+          "measurement_seconds": {
+            "n": 132,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 16.799999999999272
+          }
+        },
+        "adwin": {
+          "count": 456,
+          "hits": 208,
+          "outside": 248,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 208,
+            "min": 9,
+            "median": 29.0,
+            "max": 175
+          },
+          "measurement_seconds": {
+            "n": 208,
+            "min": 0.8999999999996362,
+            "median": 2.899999999999636,
+            "max": 17.5
+          }
+        },
+        "ddm": {
+          "count": 340,
+          "hits": 132,
+          "outside": 207,
+          "duplicates_in_windows": 1,
+          "lag": {
+            "n": 132,
+            "min": 0,
+            "median": 0.0,
+            "max": 135
+          },
+          "measurement_seconds": {
+            "n": 132,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 13.5
+          }
+        },
+        "ph": {
+          "count": 345,
+          "hits": 135,
+          "outside": 209,
+          "duplicates_in_windows": 1,
+          "lag": {
+            "n": 135,
+            "min": 6,
+            "median": 8,
+            "max": 191
+          },
+          "measurement_seconds": {
+            "n": 135,
+            "min": 0.6000000000003638,
+            "median": 0.7999999999992724,
+            "max": 19.100000000002183
+          }
+        },
+        "cusum": {
+          "count": 771,
+          "hits": 132,
+          "outside": 611,
+          "duplicates_in_windows": 28,
+          "lag": {
+            "n": 132,
+            "min": 1,
+            "median": 2.0,
+            "max": 168
+          },
+          "measurement_seconds": {
+            "n": 132,
+            "min": 0.09999999999854481,
+            "median": 0.1999999999998181,
+            "max": 16.799999999999272
+          }
+        },
+        "zmax": {
+          "count": 764,
+          "hits": 132,
+          "outside": 604,
+          "duplicates_in_windows": 28,
+          "lag": {
+            "n": 132,
+            "min": 4,
+            "median": 4.0,
+            "max": 170
+          },
+          "measurement_seconds": {
+            "n": 132,
+            "min": 0.3899999999994179,
+            "median": 0.3999999999996362,
+            "max": 17.0
+          }
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 2835,
+          "hits": 5,
+          "outside": 2384,
+          "duplicates_in_windows": 446,
+          "lag": {
+            "n": 5,
+            "min": 0,
+            "median": 72,
+            "max": 181
+          },
+          "measurement_seconds": {
+            "n": 5,
+            "min": 0.0,
+            "median": 7.200000000000728,
+            "max": 18.100000000000364
+          }
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    }
+  },
+  "by_file": {
+    "abrupt_balanced": {
+      "files": 1,
+      "blocks": 69,
+      "markers": 5,
+      "availability": {
+        "full": 5,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 960,
+      "window_ticks": 960,
+      "observable_192": 5,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 0.0,
+      "stage_hits": {
+        "G": 4,
+        "A": 3,
+        "F": 0,
+        "M": 0
+      },
+      "planned": {
+        "eligible": 5,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 0,
+          "or": 0,
+          "adwin": 0,
+          "ddm": 0,
+          "ph": 0,
+          "cusum": 0,
+          "zmax": 0
+        },
+        "plus_030": 0
+      },
+      "alerts": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "or": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "cusum": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "zmax": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 1,
+            "G_to_A": 1,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 7998,
+          "hits": 5,
+          "outside": 7788,
+          "duplicates_in_windows": 205,
+          "lag": {
+            "n": 5,
+            "min": 0,
+            "median": 5,
+            "max": 8
+          },
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 5,
+          "hits": 1,
+          "outside": 4,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 37,
+            "median": 37,
+            "max": 37
+          },
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 10,
+          "hits": 0,
+          "outside": 10,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 99,
+          "hits": 0,
+          "outside": 99,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 6429,
+          "hits": 5,
+          "outside": 6265,
+          "duplicates_in_windows": 159,
+          "lag": {
+            "n": 5,
+            "min": 0,
+            "median": 5,
+            "max": 8
+          },
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 2280,
+          "hits": 5,
+          "outside": 2217,
+          "duplicates_in_windows": 58,
+          "lag": {
+            "n": 5,
+            "min": 3,
+            "median": 15,
+            "max": 62
+          },
+          "measurement_seconds": null
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 69,
+          "hits": 1,
+          "outside": 68,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 88,
+            "median": 88,
+            "max": 88
+          },
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 4,
+          "hits": 0,
+          "outside": 4,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 10,
+          "hits": 0,
+          "outside": 10,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 53,
+          "hits": 0,
+          "outside": 53,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 69,
+          "hits": 1,
+          "outside": 68,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 88,
+            "median": 88,
+            "max": 88
+          },
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 69,
+          "hits": 1,
+          "outside": 68,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 97,
+            "median": 97,
+            "max": 97
+          },
+          "measurement_seconds": null
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    },
+    "gradual_balanced": {
+      "files": 1,
+      "blocks": 29,
+      "markers": 1,
+      "availability": {
+        "full": 1,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 192,
+      "window_ticks": 192,
+      "observable_192": 1,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 0.0,
+      "stage_hits": {
+        "G": 1,
+        "A": 1,
+        "F": 0,
+        "M": 0
+      },
+      "planned": {
+        "eligible": 1,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 1,
+          "or": 1,
+          "adwin": 0,
+          "ddm": 0,
+          "ph": 0,
+          "cusum": 1,
+          "zmax": 1
+        },
+        "plus_030": 0
+      },
+      "alerts": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 1,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "or": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 1,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 1,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 1,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 1,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "cusum": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 1,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "zmax": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 1,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 6829,
+          "hits": 1,
+          "outside": 6762,
+          "duplicates_in_windows": 66,
+          "lag": {
+            "n": 1,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 5,
+          "hits": 0,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 6,
+          "hits": 0,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 31,
+          "hits": 0,
+          "outside": 31,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 5137,
+          "hits": 1,
+          "outside": 5085,
+          "duplicates_in_windows": 51,
+          "lag": {
+            "n": 1,
+            "min": 3,
+            "median": 3,
+            "max": 3
+          },
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 2529,
+          "hits": 1,
+          "outside": 2502,
+          "duplicates_in_windows": 26,
+          "lag": {
+            "n": 1,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "measurement_seconds": null
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 29,
+          "hits": 0,
+          "outside": 29,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 4,
+          "hits": 0,
+          "outside": 4,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 4,
+          "hits": 0,
+          "outside": 4,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 18,
+          "hits": 0,
+          "outside": 18,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 29,
+          "hits": 0,
+          "outside": 29,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 29,
+          "hits": 0,
+          "outside": 29,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    },
+    "incremental_abrupt_balanced": {
+      "files": 1,
+      "blocks": 107,
+      "markers": 2,
+      "availability": {
+        "full": 2,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 384,
+      "window_ticks": 384,
+      "observable_192": 2,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 0.0,
+      "stage_hits": {
+        "G": 2,
+        "A": 2,
+        "F": 0,
+        "M": 0
+      },
+      "planned": {
+        "eligible": 2,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 0,
+          "or": 0,
+          "adwin": 0,
+          "ddm": 0,
+          "ph": 0,
+          "cusum": 0,
+          "zmax": 0
+        },
+        "plus_030": 0
+      },
+      "alerts": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "or": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "cusum": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "zmax": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 21403,
+          "hits": 2,
+          "outside": 21363,
+          "duplicates_in_windows": 38,
+          "lag": {
+            "n": 2,
+            "min": 2,
+            "median": 2.0,
+            "max": 2
+          },
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 7,
+          "hits": 2,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 2,
+            "min": 27,
+            "median": 41.0,
+            "max": 55
+          },
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 7,
+          "hits": 0,
+          "outside": 7,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 143,
+          "hits": 0,
+          "outside": 143,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 16345,
+          "hits": 2,
+          "outside": 16312,
+          "duplicates_in_windows": 31,
+          "lag": {
+            "n": 2,
+            "min": 2,
+            "median": 2.0,
+            "max": 2
+          },
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 7492,
+          "hits": 2,
+          "outside": 7485,
+          "duplicates_in_windows": 5,
+          "lag": {
+            "n": 2,
+            "min": 68,
+            "median": 88.5,
+            "max": 109
+          },
+          "measurement_seconds": null
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 107,
+          "hits": 0,
+          "outside": 107,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 7,
+          "hits": 2,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 2,
+            "min": 27,
+            "median": 41.0,
+            "max": 55
+          },
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 7,
+          "hits": 0,
+          "outside": 7,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 70,
+          "hits": 0,
+          "outside": 70,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 107,
+          "hits": 0,
+          "outside": 107,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 107,
+          "hits": 0,
+          "outside": 107,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    },
+    "incremental_reoccurring_balanced": {
+      "files": 1,
+      "blocks": 107,
+      "markers": 2,
+      "availability": {
+        "full": 2,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 384,
+      "window_ticks": 384,
+      "observable_192": 2,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 0.0,
+      "stage_hits": {
+        "G": 2,
+        "A": 2,
+        "F": 0,
+        "M": 0
+      },
+      "planned": {
+        "eligible": 2,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 1,
+          "or": 1,
+          "adwin": 1,
+          "ddm": 0,
+          "ph": 0,
+          "cusum": 1,
+          "zmax": 1
+        },
+        "plus_030": 0
+      },
+      "alerts": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "or": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "cusum": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "zmax": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 2,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 24944,
+          "hits": 2,
+          "outside": 24872,
+          "duplicates_in_windows": 70,
+          "lag": {
+            "n": 2,
+            "min": 2,
+            "median": 3.5,
+            "max": 5
+          },
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 3,
+          "hits": 1,
+          "outside": 2,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 27,
+            "median": 27,
+            "max": 27
+          },
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 6,
+          "hits": 0,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 117,
+          "hits": 0,
+          "outside": 117,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 18702,
+          "hits": 2,
+          "outside": 18643,
+          "duplicates_in_windows": 57,
+          "lag": {
+            "n": 2,
+            "min": 2,
+            "median": 3.5,
+            "max": 5
+          },
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 9290,
+          "hits": 2,
+          "outside": 9268,
+          "duplicates_in_windows": 20,
+          "lag": {
+            "n": 2,
+            "min": 5,
+            "median": 7.0,
+            "max": 9
+          },
+          "measurement_seconds": null
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 107,
+          "hits": 0,
+          "outside": 107,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 3,
+          "hits": 1,
+          "outside": 2,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 27,
+            "median": 27,
+            "max": 27
+          },
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 6,
+          "hits": 0,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 62,
+          "hits": 0,
+          "outside": 62,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 107,
+          "hits": 0,
+          "outside": 107,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 107,
+          "hits": 0,
+          "outside": 107,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    },
+    "incremental_balanced": {
+      "files": 1,
+      "blocks": 75,
+      "markers": 0,
+      "availability": {
+        "full": 0,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 0,
+      "window_ticks": 0,
+      "observable_192": 0,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 0,
+      "stage_hits": {
+        "G": 0,
+        "A": 0,
+        "F": 0,
+        "M": 0
+      },
+      "planned": {
+        "eligible": 0,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 0,
+          "or": 0,
+          "adwin": 0,
+          "ddm": 0,
+          "ph": 0,
+          "cusum": 0,
+          "zmax": 0
+        },
+        "plus_030": 0
+      },
+      "alerts": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 0,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "or": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 0,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 0,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 0,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 0,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "cusum": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 0,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "zmax": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 0,
+            "G_to_A": 0,
+            "A_to_F": 0,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 19371,
+          "hits": 0,
+          "outside": 19371,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 70,
+          "hits": 0,
+          "outside": 70,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 14441,
+          "hits": 0,
+          "outside": 14441,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 7332,
+          "hits": 0,
+          "outside": 7332,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 75,
+          "hits": 0,
+          "outside": 75,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "ph": {
+          "count": 44,
+          "hits": 0,
+          "outside": 44,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "cusum": {
+          "count": 75,
+          "hits": 0,
+          "outside": 75,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        },
+        "zmax": {
+          "count": 75,
+          "hits": 0,
+          "outside": 75,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    },
+    "ethylene_CO.txt": {
+      "files": 1,
+      "blocks": 533,
+      "markers": 128,
+      "availability": {
+        "full": 128,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 24576,
+      "window_ticks": 24576,
+      "observable_192": 128,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 3.772981926886132e-12,
+      "stage_hits": {
+        "G": 92,
+        "A": 14,
+        "F": 1,
+        "M": 1
+      },
+      "planned": {
+        "eligible": 128,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 8,
+          "or": 8,
+          "adwin": 7,
+          "ddm": 8,
+          "ph": 8,
+          "cusum": 8,
+          "zmax": 8
+        },
+        "plus_030": 74
+      },
+      "alerts": {
+        "standalone": {
+          "count": 1,
+          "hits": 0,
+          "outside": 1,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 36,
+            "G_to_A": 78,
+            "A_to_F": 13,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 0
+          },
+          "synchronous_windows": 1
+        },
+        "or": {
+          "count": 1,
+          "hits": 0,
+          "outside": 1,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 36,
+            "G_to_A": 78,
+            "A_to_F": 13,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 0
+          },
+          "synchronous_windows": 1
+        },
+        "adwin": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 36,
+            "G_to_A": 78,
+            "A_to_F": 13,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 1,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ddm": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 36,
+            "G_to_A": 78,
+            "A_to_F": 13,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 1,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 0,
+          "hits": 0,
+          "outside": 0,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 36,
+            "G_to_A": 78,
+            "A_to_F": 13,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 1,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "cusum": {
+          "count": 1,
+          "hits": 0,
+          "outside": 1,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 36,
+            "G_to_A": 78,
+            "A_to_F": 13,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 0
+          },
+          "synchronous_windows": 1
+        },
+        "zmax": {
+          "count": 1,
+          "hits": 0,
+          "outside": 1,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 36,
+            "G_to_A": 78,
+            "A_to_F": 13,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 1,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 82846,
+          "hits": 123,
+          "outside": 75720,
+          "duplicates_in_windows": 7003,
+          "lag": {
+            "n": 123,
+            "min": 0,
+            "median": 0,
+            "max": 61
+          },
+          "measurement_seconds": {
+            "n": 123,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 6.100000000002183
+          }
+        },
+        "adwin": {
+          "count": 457,
+          "hits": 119,
+          "outside": 330,
+          "duplicates_in_windows": 8,
+          "lag": {
+            "n": 119,
+            "min": 3,
+            "median": 30,
+            "max": 175
+          },
+          "measurement_seconds": {
+            "n": 119,
+            "min": 0.3099999999976717,
+            "median": 3.0,
+            "max": 17.5
+          }
+        },
+        "ddm": {
+          "count": 263,
+          "hits": 82,
+          "outside": 177,
+          "duplicates_in_windows": 4,
+          "lag": {
+            "n": 82,
+            "min": 0,
+            "median": 0.0,
+            "max": 190
+          },
+          "measurement_seconds": {
+            "n": 82,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 19.0
+          }
+        },
+        "ph": {
+          "count": 288,
+          "hits": 87,
+          "outside": 197,
+          "duplicates_in_windows": 4,
+          "lag": {
+            "n": 87,
+            "min": 8,
+            "median": 8,
+            "max": 191
+          },
+          "measurement_seconds": {
+            "n": 87,
+            "min": 0.7899999999972351,
+            "median": 0.7999999999992724,
+            "max": 19.100000000002183
+          }
+        },
+        "cusum": {
+          "count": 58781,
+          "hits": 90,
+          "outside": 53834,
+          "duplicates_in_windows": 4857,
+          "lag": {
+            "n": 90,
+            "min": 1,
+            "median": 2.0,
+            "max": 174
+          },
+          "measurement_seconds": {
+            "n": 90,
+            "min": 0.1000000000003638,
+            "median": 0.1999999999998181,
+            "max": 17.400000000001455
+          }
+        },
+        "zmax": {
+          "count": 34959,
+          "hits": 89,
+          "outside": 32028,
+          "duplicates_in_windows": 2842,
+          "lag": {
+            "n": 89,
+            "min": 4,
+            "median": 4,
+            "max": 176
+          },
+          "measurement_seconds": {
+            "n": 89,
+            "min": 0.39999999999417923,
+            "median": 0.3999999999996362,
+            "max": 17.600000000002183
+          }
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 427,
+          "hits": 76,
+          "outside": 335,
+          "duplicates_in_windows": 16,
+          "lag": {
+            "n": 76,
+            "min": 0,
+            "median": 0.0,
+            "max": 168
+          },
+          "measurement_seconds": {
+            "n": 76,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 16.799999999999272
+          }
+        },
+        "adwin": {
+          "count": 284,
+          "hits": 102,
+          "outside": 182,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 102,
+            "min": 9,
+            "median": 30.5,
+            "max": 175
+          },
+          "measurement_seconds": {
+            "n": 102,
+            "min": 0.8999999999996362,
+            "median": 3.0499999999992724,
+            "max": 17.5
+          }
+        },
+        "ddm": {
+          "count": 205,
+          "hits": 78,
+          "outside": 126,
+          "duplicates_in_windows": 1,
+          "lag": {
+            "n": 78,
+            "min": 0,
+            "median": 0.0,
+            "max": 135
+          },
+          "measurement_seconds": {
+            "n": 78,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 13.5
+          }
+        },
+        "ph": {
+          "count": 220,
+          "hits": 80,
+          "outside": 139,
+          "duplicates_in_windows": 1,
+          "lag": {
+            "n": 80,
+            "min": 8,
+            "median": 8.0,
+            "max": 191
+          },
+          "measurement_seconds": {
+            "n": 80,
+            "min": 0.7899999999972351,
+            "median": 0.7999999999992724,
+            "max": 19.100000000002183
+          }
+        },
+        "cusum": {
+          "count": 424,
+          "hits": 76,
+          "outside": 332,
+          "duplicates_in_windows": 16,
+          "lag": {
+            "n": 76,
+            "min": 2,
+            "median": 2.0,
+            "max": 168
+          },
+          "measurement_seconds": {
+            "n": 76,
+            "min": 0.19000000000050932,
+            "median": 0.1999999999998181,
+            "max": 16.799999999999272
+          }
+        },
+        "zmax": {
+          "count": 420,
+          "hits": 75,
+          "outside": 329,
+          "duplicates_in_windows": 16,
+          "lag": {
+            "n": 75,
+            "min": 4,
+            "median": 4,
+            "max": 170
+          },
+          "measurement_seconds": {
+            "n": 75,
+            "min": 0.39999999999417923,
+            "median": 0.3999999999996362,
+            "max": 17.0
+          }
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 33,
+          "hits": 1,
+          "outside": 17,
+          "duplicates_in_windows": 15,
+          "lag": {
+            "n": 1,
+            "min": 0,
+            "median": 0,
+            "max": 0
+          },
+          "measurement_seconds": {
+            "n": 1,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 0.0
+          }
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    },
+    "ethylene_methane.txt": {
+      "files": 1,
+      "blocks": 529,
+      "markers": 116,
+      "availability": {
+        "full": 116,
+        "partial": 0,
+        "none": 0
+      },
+      "available_ticks": 22272,
+      "window_ticks": 22272,
+      "observable_192": 116,
+      "threshold_fallbacks": 0,
+      "max_log_p_error": 2.2524204723595176e-12,
+      "stage_hits": {
+        "G": 110,
+        "A": 7,
+        "F": 4,
+        "M": 4
+      },
+      "planned": {
+        "eligible": 116,
+        "reasons": {
+          "short_past": 0,
+          "short_future": 0,
+          "next_marker": 0
+        },
+        "alerts": {
+          "standalone": 7,
+          "or": 7,
+          "adwin": 7,
+          "ddm": 5,
+          "ph": 7,
+          "cusum": 7,
+          "zmax": 7
+        },
+        "plus_030": 57
+      },
+      "alerts": {
+        "standalone": {
+          "count": 8,
+          "hits": 3,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 72,
+            "median": 75,
+            "max": 181
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.200000000000728,
+            "median": 7.5,
+            "max": 18.100000000000364
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 6,
+            "G_to_A": 103,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 3
+          },
+          "synchronous_windows": 4
+        },
+        "or": {
+          "count": 8,
+          "hits": 3,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 72,
+            "median": 78,
+            "max": 182
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.200000000000728,
+            "median": 7.799999999999272,
+            "max": 18.200000000000728
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 6,
+            "G_to_A": 103,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 3
+          },
+          "synchronous_windows": 4
+        },
+        "adwin": {
+          "count": 6,
+          "hits": 1,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 1,
+            "min": 103,
+            "median": 103,
+            "max": 103
+          },
+          "measurement_seconds": {
+            "n": 1,
+            "min": 10.299999999999272,
+            "median": 10.299999999999272,
+            "max": 10.299999999999272
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 6,
+            "G_to_A": 103,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 2,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 1
+          },
+          "synchronous_windows": 2
+        },
+        "ddm": {
+          "count": 6,
+          "hits": 0,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 6,
+            "G_to_A": 103,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 1,
+            "different_tick": 3,
+            "spent": 0,
+            "hit": 0
+          },
+          "synchronous_windows": 0
+        },
+        "ph": {
+          "count": 6,
+          "hits": 0,
+          "outside": 6,
+          "duplicates_in_windows": 0,
+          "lag": null,
+          "measurement_seconds": null,
+          "causes": {
+            "unavailable": 0,
+            "below_G": 6,
+            "G_to_A": 103,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 3,
+            "spent": 1,
+            "hit": 0
+          },
+          "synchronous_windows": 1
+        },
+        "cusum": {
+          "count": 8,
+          "hits": 3,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 72,
+            "median": 78,
+            "max": 182
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.200000000000728,
+            "median": 7.799999999999272,
+            "max": 18.200000000000728
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 6,
+            "G_to_A": 103,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 3
+          },
+          "synchronous_windows": 4
+        },
+        "zmax": {
+          "count": 8,
+          "hits": 3,
+          "outside": 5,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 3,
+            "min": 79,
+            "median": 101,
+            "max": 186
+          },
+          "measurement_seconds": {
+            "n": 3,
+            "min": 7.900000000001455,
+            "median": 10.099999999998545,
+            "max": 18.600000000000364
+          },
+          "causes": {
+            "unavailable": 0,
+            "below_G": 6,
+            "G_to_A": 103,
+            "A_to_F": 3,
+            "F_to_M": 0,
+            "no_flag": 0,
+            "different_tick": 0,
+            "spent": 1,
+            "hit": 3
+          },
+          "synchronous_windows": 4
+        }
+      },
+      "raw": {
+        "or": {
+          "count": 80424,
+          "hits": 116,
+          "outside": 75267,
+          "duplicates_in_windows": 5041,
+          "lag": {
+            "n": 116,
+            "min": 0,
+            "median": 6.0,
+            "max": 112
+          },
+          "measurement_seconds": {
+            "n": 116,
+            "min": 0.0,
+            "median": 0.6000000000021828,
+            "max": 11.200000000000728
+          }
+        },
+        "adwin": {
+          "count": 219,
+          "hits": 110,
+          "outside": 109,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 110,
+            "min": 10,
+            "median": 28.5,
+            "max": 112
+          },
+          "measurement_seconds": {
+            "n": 110,
+            "min": 1.0,
+            "median": 2.8500000000012733,
+            "max": 11.200000000000728
+          }
+        },
+        "ddm": {
+          "count": 167,
+          "hits": 56,
+          "outside": 111,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 56,
+            "min": 0,
+            "median": 0.0,
+            "max": 39
+          },
+          "measurement_seconds": {
+            "n": 56,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 3.900000000001455
+          }
+        },
+        "ph": {
+          "count": 153,
+          "hits": 57,
+          "outside": 96,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 57,
+            "min": 6,
+            "median": 8,
+            "max": 145
+          },
+          "measurement_seconds": {
+            "n": 57,
+            "min": 0.6000000000003638,
+            "median": 0.7999999999992724,
+            "max": 14.5
+          }
+        },
+        "cusum": {
+          "count": 57240,
+          "hits": 58,
+          "outside": 53666,
+          "duplicates_in_windows": 3516,
+          "lag": {
+            "n": 58,
+            "min": 0,
+            "median": 2.0,
+            "max": 2
+          },
+          "measurement_seconds": {
+            "n": 58,
+            "min": 0.0,
+            "median": 0.2000000000007276,
+            "max": 0.20000000000436557
+          }
+        },
+        "zmax": {
+          "count": 34134,
+          "hits": 58,
+          "outside": 32033,
+          "duplicates_in_windows": 2043,
+          "lag": {
+            "n": 58,
+            "min": 1,
+            "median": 4.0,
+            "max": 6
+          },
+          "measurement_seconds": {
+            "n": 58,
+            "min": 0.0999999999994543,
+            "median": 0.3999999999996362,
+            "max": 0.5999999999985448
+          }
+        }
+      },
+      "raw_first": {
+        "or": {
+          "count": 357,
+          "hits": 56,
+          "outside": 290,
+          "duplicates_in_windows": 11,
+          "lag": {
+            "n": 56,
+            "min": 0,
+            "median": 0.0,
+            "max": 26
+          },
+          "measurement_seconds": {
+            "n": 56,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 2.599999999998545
+          }
+        },
+        "adwin": {
+          "count": 172,
+          "hits": 106,
+          "outside": 66,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 106,
+            "min": 10,
+            "median": 28.5,
+            "max": 112
+          },
+          "measurement_seconds": {
+            "n": 106,
+            "min": 1.0,
+            "median": 2.8500000000012733,
+            "max": 11.200000000000728
+          }
+        },
+        "ddm": {
+          "count": 135,
+          "hits": 54,
+          "outside": 81,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 54,
+            "min": 0,
+            "median": 0.0,
+            "max": 39
+          },
+          "measurement_seconds": {
+            "n": 54,
+            "min": 0.0,
+            "median": 0.0,
+            "max": 3.900000000001455
+          }
+        },
+        "ph": {
+          "count": 125,
+          "hits": 55,
+          "outside": 70,
+          "duplicates_in_windows": 0,
+          "lag": {
+            "n": 55,
+            "min": 6,
+            "median": 8,
+            "max": 19
+          },
+          "measurement_seconds": {
+            "n": 55,
+            "min": 0.6000000000003638,
+            "median": 0.7999999999992724,
+            "max": 1.9000000000014552
+          }
+        },
+        "cusum": {
+          "count": 347,
+          "hits": 56,
+          "outside": 279,
+          "duplicates_in_windows": 12,
+          "lag": {
+            "n": 56,
+            "min": 1,
+            "median": 2.0,
+            "max": 26
+          },
+          "measurement_seconds": {
+            "n": 56,
+            "min": 0.09999999999854481,
+            "median": 0.2000000000007276,
+            "max": 2.599999999998545
+          }
+        },
+        "zmax": {
+          "count": 344,
+          "hits": 57,
+          "outside": 275,
+          "duplicates_in_windows": 12,
+          "lag": {
+            "n": 57,
+            "min": 4,
+            "median": 4,
+            "max": 28
+          },
+          "measurement_seconds": {
+            "n": 57,
+            "min": 0.3899999999994179,
+            "median": 0.3999999999996362,
+            "max": 2.7999999999992724
+          }
+        }
+      },
+      "threshold": {
+        "standalone": {
+          "count": 2802,
+          "hits": 4,
+          "outside": 2367,
+          "duplicates_in_windows": 431,
+          "lag": {
+            "n": 4,
+            "min": 0,
+            "median": 73.5,
+            "max": 181
+          },
+          "measurement_seconds": {
+            "n": 4,
+            "min": 0.0,
+            "median": 7.350000000000364,
+            "max": 18.100000000000364
+          }
+        }
+      },
+      "criterion": {
+        "or": false,
+        "standalone": false
+      }
+    }
+  },
+  "primary_pass": false,
+  "threshold": "1/2000",
+  "window": 192,
+  "tick_order": [
+    "index",
+    "G",
+    "A",
+    "F",
+    "M",
+    "arg_G",
+    "arg_A",
+    "arg_F",
+    "pass_G",
+    "pass_A",
+    "pass_F",
+    "pass_M"
+  ],
+  "event_order": [
+    "tick",
+    "index",
+    "flags",
+    "p_now_ceiling"
+  ],
+  "flag_order": [
+    "or",
+    "adwin",
+    "ddm",
+    "ph",
+    "cusum",
+    "zmax"
+  ],
+  "rules": [
+    "standalone",
+    "or",
+    "adwin",
+    "ddm",
+    "ph",
+    "cusum",
+    "zmax"
+  ],
+  "cause_order": [
+    "unavailable",
+    "below_G",
+    "G_to_A",
+    "A_to_F",
+    "F_to_M",
+    "no_flag",
+    "different_tick",
+    "spent",
+    "hit"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "artifacts": {
+    "report/check.png": "73236ecf492c36e8af1baab0eec3bd6d6307831afa8ddc46652280c06eb6d271",
+    "results/summary.json": "28a692c01c36de1e4f814ea3f6d92363f59b334a84a5e2b1aab532f5bbc5051b"
+  },
+  "hash_scope": "SHA-256, LF, trailing whitespace removed, README protocol before result section",
+  "sources": {
+    "experiments/E180-phase-online/README.md": "894706b27fe46d978e199e7a29b54ff52587fc73e3838b5233e3e89ea9d251af",
+    "experiments/E180-phase-online/reproduce.py": "c50c7b81e9773935fb90700b52110921dcc6ac48bb9c532160b120f8071b5677",
+    "fleetcal/detectors.py": "0aa146aab514f2b72ab4c7dc8d14067e6a101566cd6b13fd98649c8f18680450",
+    "fleetcal/online.py": "bef18d646afeeffe4f7814ccacf7f6a497e0a2c464b3938b270627940bb79340",
+    "fleetcal/panel.py": "007fdf3a77759328f90e7848348486baeb66f45ab04ac263c3ebffc298a56542",
+    "fleetcal/phases.py": "342172695163ddb7508cd73fabeaccee3f7419b08bfb3a3cd10d177324417bfb"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.2.0",
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

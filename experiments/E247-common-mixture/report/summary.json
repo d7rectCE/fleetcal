@@ -1,0 +1,526 @@
+{
+  "H": 720,
+  "K": 100,
+  "alpha": "1/20",
+  "current_OR": true,
+  "deviations": [],
+  "episodes": {
+    "2022-04-15": {
+      "eligible": [
+        307,
+        316
+      ],
+      "flags": {
+        "current": 66,
+        "switched": 73
+      },
+      "growth": true,
+      "scales_MW": {
+        "current": 220,
+        "switched": 220
+      }
+    },
+    "2022-11-15": {
+      "eligible": [],
+      "flags": {
+        "current": 36,
+        "switched": 41
+      },
+      "growth": true,
+      "scales_MW": {
+        "current": 97,
+        "switched": 97
+      }
+    },
+    "2023-04-15": {
+      "eligible": [
+        303,
+        305,
+        306,
+        309,
+        312,
+        313,
+        316,
+        317,
+        329,
+        331,
+        332
+      ],
+      "flags": {
+        "current": 28,
+        "switched": 55
+      },
+      "growth": true,
+      "scales_MW": {
+        "current": 94,
+        "switched": 94
+      }
+    },
+    "2023-11-15": {
+      "eligible": [],
+      "flags": {
+        "current": 29,
+        "switched": 29
+      },
+      "growth": false,
+      "scales_MW": {
+        "current": 164,
+        "switched": 164
+      }
+    },
+    "2024-04-15": {
+      "eligible": [
+        307,
+        308,
+        310,
+        313,
+        314,
+        316,
+        318,
+        319,
+        322,
+        323,
+        334,
+        336
+      ],
+      "flags": {
+        "current": 51,
+        "switched": 67
+      },
+      "growth": true,
+      "scales_MW": {
+        "current": 10,
+        "switched": 10
+      }
+    },
+    "2024-11-15": {
+      "eligible": [],
+      "flags": {
+        "current": 23,
+        "switched": 26
+      },
+      "growth": true,
+      "scales_MW": {
+        "current": 180,
+        "switched": 180
+      }
+    },
+    "2025-04-15": {
+      "eligible": [
+        234,
+        237,
+        238,
+        239,
+        241,
+        254,
+        259,
+        283,
+        287,
+        288,
+        295,
+        297,
+        298,
+        301,
+        302,
+        304,
+        309,
+        311,
+        312,
+        320,
+        323
+      ],
+      "flags": {
+        "current": 68,
+        "switched": 78
+      },
+      "growth": true,
+      "scales_MW": {
+        "current": 140,
+        "switched": 140
+      }
+    },
+    "2025-11-15": {
+      "eligible": [],
+      "flags": {
+        "current": 46,
+        "switched": 41
+      },
+      "growth": true,
+      "scales_MW": {
+        "current": 228,
+        "switched": 228
+      }
+    }
+  },
+  "evidence_unit": 1000000000000000000,
+  "primary": "first_gap",
+  "q": "1/2000",
+  "questions": {
+    "first_gap": {
+      "lower_count": 4,
+      "max_before_upper": 1935856659328831579645,
+      "min_first_lower": 2078678260655317155842,
+      "nodes": 5,
+      "rows": {
+        "2022-04-15": {
+          "current": {
+            "before": 66,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1668336675031059254
+          },
+          "success": true,
+          "switched": {
+            "before": 72,
+            "first": {
+              "buffered_hours": "86",
+              "publication_hours": "86",
+              "published": "2022-04-18T13:00:00Z",
+              "reveal": "2022-04-18T13:00:00Z",
+              "tick": 316
+            },
+            "first_lower": 2078678260655317155842,
+            "flags": [
+              "cusum"
+            ],
+            "max_before_upper": 1935856659328831579645
+          }
+        },
+        "2022-11-15": {
+          "current": {
+            "before": 36,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 747688777222095012
+          },
+          "success": false,
+          "switched": {
+            "before": 41,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1738968465882174618
+          }
+        },
+        "2023-04-15": {
+          "current": {
+            "before": 28,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1253784162765618309
+          },
+          "success": true,
+          "switched": {
+            "before": 48,
+            "first": {
+              "buffered_hours": "84",
+              "publication_hours": "84",
+              "published": "2023-04-18T11:00:00Z",
+              "reveal": "2023-04-18T11:00:00Z",
+              "tick": 312
+            },
+            "first_lower": 2200856515626717502219,
+            "flags": [
+              "zmax"
+            ],
+            "max_before_upper": 1555933323418036875777
+          }
+        },
+        "2023-11-15": {
+          "current": {
+            "before": 29,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 3316773945090964120
+          },
+          "success": false,
+          "switched": {
+            "before": 29,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 27731192916482554492
+          }
+        },
+        "2024-04-15": {
+          "current": {
+            "before": 51,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1799916019100152966
+          },
+          "success": true,
+          "switched": {
+            "before": 64,
+            "first": {
+              "buffered_hours": "179/2",
+              "publication_hours": "179/2",
+              "published": "2024-04-18T16:30:00Z",
+              "reveal": "2024-04-18T16:30:00Z",
+              "tick": 323
+            },
+            "first_lower": 2137360252340243700174,
+            "flags": [
+              "zmax"
+            ],
+            "max_before_upper": 1328680193582755818539
+          }
+        },
+        "2024-11-15": {
+          "current": {
+            "before": 23,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1490941974884707383
+          },
+          "success": false,
+          "switched": {
+            "before": 26,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 199967453524473169609
+          }
+        },
+        "2025-04-15": {
+          "current": {
+            "before": 68,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 5771313194322825290
+          },
+          "success": true,
+          "switched": {
+            "before": 46,
+            "first": {
+              "buffered_hours": "45",
+              "publication_hours": "45",
+              "published": "2025-04-16T20:00:00Z",
+              "reveal": "2025-04-16T20:00:00Z",
+              "tick": 234
+            },
+            "first_lower": 2564916369350771996043,
+            "flags": [
+              "cusum",
+              "zmax"
+            ],
+            "max_before_upper": 1065321439731452691734
+          }
+        },
+        "2025-11-15": {
+          "current": {
+            "before": 46,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1000000000000000000
+          },
+          "success": false,
+          "switched": {
+            "before": 41,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1890784585127205031
+          }
+        }
+      },
+      "successes": 4,
+      "upper_count": 714,
+      "verdict": "yes"
+    },
+    "one_MW": {
+      "lower_count": 4,
+      "max_before_upper": 1992361851082194101333,
+      "min_first_lower": 2003198237382399252236,
+      "nodes": 1,
+      "rows": {
+        "2022-04-15": {
+          "current": {
+            "before": 66,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1647625130484505665
+          },
+          "success": true,
+          "switched": {
+            "before": 72,
+            "first": {
+              "buffered_hours": "86",
+              "publication_hours": "86",
+              "published": "2022-04-18T13:00:00Z",
+              "reveal": "2022-04-18T13:00:00Z",
+              "tick": 316
+            },
+            "first_lower": 2003198237382399252236,
+            "flags": [
+              "cusum"
+            ],
+            "max_before_upper": 1777741222956728484728
+          }
+        },
+        "2022-11-15": {
+          "current": {
+            "before": 36,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1057623057778163722
+          },
+          "success": false,
+          "switched": {
+            "before": 41,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 434802493513195185073
+          }
+        },
+        "2023-04-15": {
+          "current": {
+            "before": 28,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1104984735908401995
+          },
+          "success": true,
+          "switched": {
+            "before": 45,
+            "first": {
+              "buffered_hours": "161/2",
+              "publication_hours": "161/2",
+              "published": "2023-04-18T07:30:00Z",
+              "reveal": "2023-04-18T07:30:00Z",
+              "tick": 305
+            },
+            "first_lower": 2076782848025916192754,
+            "flags": [
+              "zmax"
+            ],
+            "max_before_upper": 944315662463326472844
+          }
+        },
+        "2023-11-15": {
+          "current": {
+            "before": 29,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 2395232103127850596
+          },
+          "success": false,
+          "switched": {
+            "before": 29,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 12424076771321075741
+          }
+        },
+        "2024-04-15": {
+          "current": {
+            "before": 51,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1187368123679719813
+          },
+          "success": true,
+          "switched": {
+            "before": 62,
+            "first": {
+              "buffered_hours": "175/2",
+              "publication_hours": "175/2",
+              "published": "2024-04-18T14:30:00Z",
+              "reveal": "2024-04-18T14:30:00Z",
+              "tick": 319
+            },
+            "first_lower": 2575086136575734241443,
+            "flags": [
+              "cusum"
+            ],
+            "max_before_upper": 1992361851082194101333
+          }
+        },
+        "2024-11-15": {
+          "current": {
+            "before": 23,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1368213649636180324
+          },
+          "success": false,
+          "switched": {
+            "before": 26,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 85397165967198803501
+          }
+        },
+        "2025-04-15": {
+          "current": {
+            "before": 68,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 3552034685987669343
+          },
+          "success": true,
+          "switched": {
+            "before": 64,
+            "first": {
+              "buffered_hours": "139/2",
+              "publication_hours": "139/2",
+              "published": "2025-04-17T20:30:00Z",
+              "reveal": "2025-04-17T20:30:00Z",
+              "tick": 283
+            },
+            "first_lower": 2459100830916911063250,
+            "flags": [
+              "cusum"
+            ],
+            "max_before_upper": 1484856126125072260172
+          }
+        },
+        "2025-11-15": {
+          "current": {
+            "before": 46,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 1000000000000000000
+          },
+          "success": false,
+          "switched": {
+            "before": 41,
+            "first": null,
+            "first_lower": null,
+            "flags": null,
+            "max_before_upper": 2145877724967198804
+          }
+        }
+      },
+      "successes": 4,
+      "upper_count": 727,
+      "verdict": "yes"
+    }
+  },
+  "registered_E245": 2,
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "threshold": 2000,
+  "window": [
+    145,
+    336
+  ]
+}

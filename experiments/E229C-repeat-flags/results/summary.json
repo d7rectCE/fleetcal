@@ -1,0 +1,1146 @@
+{
+  "primary": [
+    {
+      "cell": "21201_adwin",
+      "policy": "empty",
+      "r": 2,
+      "null": 0,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.0007486526880177802
+        ],
+        "status": "refuted"
+      }
+    },
+    {
+      "cell": "21201_ddm",
+      "policy": "restart",
+      "r": 7,
+      "null": 1,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.0007486526880177802
+        ],
+        "status": "refuted"
+      }
+    },
+    {
+      "cell": "21201_ph",
+      "policy": "restart",
+      "r": 11,
+      "null": 0,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.0007486526880177802
+        ],
+        "status": "refuted"
+      }
+    },
+    {
+      "cell": "21202_adwin",
+      "policy": "empty",
+      "r": 2,
+      "null": 0,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.0007486526880177802
+        ],
+        "status": "refuted"
+      }
+    },
+    {
+      "cell": "21202_ddm",
+      "policy": "restart",
+      "r": 6,
+      "null": 14,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.0007486526880177802
+        ],
+        "status": "refuted"
+      }
+    },
+    {
+      "cell": "21202_ph",
+      "policy": "restart",
+      "r": 9,
+      "null": 0,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.0007486526880177802
+        ],
+        "status": "refuted"
+      }
+    }
+  ],
+  "counterexamples": [
+    {
+      "policy": "empty",
+      "burst": 2,
+      "passing_nonempty_counts": [
+        0
+      ],
+      "pi": 0.03225806451612903,
+      "null_ev": 0.45103678127269664,
+      "p_at_burst_with_empty_bank": 0.00014549573589441828
+    },
+    {
+      "policy": "restart",
+      "burst": 3,
+      "passing_nonempty_counts": [
+        0,
+        1,
+        2
+      ],
+      "pi": 0.047619047619047616,
+      "null_ev": 2.147794226496259,
+      "p_at_burst_with_empty_bank": 2.518193951298129e-05
+    }
+  ],
+  "by_policy": {
+    "21201_adwin": {
+      "restart": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 3,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 2,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 2,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      }
+    },
+    "21201_ddm": {
+      "restart": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": 7,
+        "false": 1,
+        "ev_bounds": [
+          0.00012823315375009743,
+          0.011859106298376703
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": 5,
+        "false": 46,
+        "ev_bounds": [
+          0.08861255526791266,
+          0.1470160046036129
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 2,
+            "any_crossing": 3,
+            "timely_cp_bounds": [
+              0.0,
+              0.0015731034490376176
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 1,
+            "any_crossing": 2,
+            "timely_cp_bounds": [
+              0.0,
+              0.001185411262151505
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 4,
+            "any_crossing": 21,
+            "timely_cp_bounds": [
+              0.0,
+              0.002286905917698754
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      }
+    },
+    "21201_ph": {
+      "restart": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": 11,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": 5,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 3,
+            "any_crossing": 5,
+            "timely_cp_bounds": [
+              0.0,
+              0.0019372625831401242
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 30,
+            "any_crossing": 51,
+            "timely_cp_bounds": [
+              0.0,
+              0.010159021235121394
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 1,
+            "any_crossing": 55,
+            "timely_cp_bounds": [
+              0.0,
+              0.001185411262151505
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      }
+    },
+    "21202_adwin": {
+      "restart": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 3,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 2,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 2,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      }
+    },
+    "21202_ddm": {
+      "restart": {
+        "nonempty": 11,
+        "bank_flags": 14,
+        "first_passing_ordinal": 6,
+        "false": 14,
+        "ev_bounds": [
+          0.021161043742386986,
+          0.054710820721345386
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 1,
+            "any_crossing": 1,
+            "timely_cp_bounds": [
+              0.0,
+              0.001185411262151505
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 3,
+            "any_crossing": 4,
+            "timely_cp_bounds": [
+              0.0,
+              0.0019372625831401242
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 11,
+        "bank_flags": 14,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 11,
+        "bank_flags": 14,
+        "first_passing_ordinal": 4,
+        "false": 216,
+        "ev_bounds": [
+          0.4811545717549779,
+          0.6042681167401972
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 3,
+            "possible": 40,
+            "any_crossing": 50,
+            "timely_cp_bounds": [
+              0.00020445308203871686,
+              0.012997676600073867
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 9,
+            "possible": 29,
+            "any_crossing": 36,
+            "timely_cp_bounds": [
+              0.0011742922060585664,
+              0.009872207328104395
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 2,
+            "possible": 40,
+            "any_crossing": 135,
+            "timely_cp_bounds": [
+              8.884753771047239e-05,
+              0.012997676600073867
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 11,
+        "bank_flags": 14,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      }
+    },
+    "21202_ph": {
+      "restart": {
+        "nonempty": 22,
+        "bank_flags": 29,
+        "first_passing_ordinal": 9,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 22,
+        "bank_flags": 29,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 22,
+        "bank_flags": 29,
+        "first_passing_ordinal": 5,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 2,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 28,
+            "any_crossing": 48,
+            "timely_cp_bounds": [
+              0.0,
+              0.009584752650255867
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 49,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 22,
+        "bank_flags": 29,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          0.007489050240515669
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.0007486526880177802
+            ],
+            "status": "refuted"
+          }
+        }
+      }
+    }
+  }
+}

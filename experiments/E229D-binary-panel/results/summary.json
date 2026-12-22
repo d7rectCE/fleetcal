@@ -1,0 +1,857 @@
+{
+  "tail": 0.0005952380952380953,
+  "cells": [
+    {
+      "seed": 21201,
+      "detector": "adwin",
+      "B": 19,
+      "cap": 1,
+      "nonempty_panels": 0,
+      "fleet_p": [
+        1,
+        20
+      ],
+      "eligible": true,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.018564649236682627,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 4,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0038647138270623007
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 1,
+            "miss": 399,
+            "healthy_issues": 0,
+            "mean_penalty": 479.7175
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 3370,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.8047024771683428,
+            0.8606513792754706
+          ],
+          "status": "passed",
+          "audit": {
+            "panels": 400,
+            "timely": 343,
+            "early": 0,
+            "late": 56,
+            "miss": 1,
+            "healthy_issues": 0,
+            "mean_penalty": 129.0425
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 62,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.02289563133036217
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 5,
+            "early": 0,
+            "late": 391,
+            "miss": 4,
+            "healthy_issues": 0,
+            "mean_penalty": 284.21
+          }
+        }
+      }
+    },
+    {
+      "seed": 21201,
+      "detector": "adwin",
+      "B": 59,
+      "cap": 3,
+      "nonempty_panels": 0,
+      "fleet_p": [
+        1,
+        60
+      ],
+      "eligible": true,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.018564649236682627,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 4,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0038647138270623007
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 1,
+            "miss": 399,
+            "healthy_issues": 0,
+            "mean_penalty": 479.7175
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 3370,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.8169551456645533,
+            0.8606513792754706
+          ],
+          "status": "passed",
+          "audit": {
+            "panels": 400,
+            "timely": 343,
+            "early": 0,
+            "late": 56,
+            "miss": 1,
+            "healthy_issues": 0,
+            "mean_penalty": 129.0425
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 62,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0038000770288403605,
+            0.02289563133036217
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 5,
+            "early": 0,
+            "late": 391,
+            "miss": 4,
+            "healthy_issues": 0,
+            "mean_penalty": 284.21
+          }
+        }
+      }
+    },
+    {
+      "seed": 21201,
+      "detector": "ddm",
+      "B": 19,
+      "cap": 1,
+      "nonempty_panels": 19,
+      "fleet_p": [
+        20,
+        20
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 21201,
+      "detector": "ddm",
+      "B": 59,
+      "cap": 3,
+      "nonempty_panels": 59,
+      "fleet_p": [
+        60,
+        60
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 21201,
+      "detector": "ph",
+      "B": 19,
+      "cap": 1,
+      "nonempty_panels": 19,
+      "fleet_p": [
+        20,
+        20
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 21201,
+      "detector": "ph",
+      "B": 59,
+      "cap": 3,
+      "nonempty_panels": 59,
+      "fleet_p": [
+        60,
+        60
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 21202,
+      "detector": "adwin",
+      "B": 19,
+      "cap": 1,
+      "nonempty_panels": 0,
+      "fleet_p": [
+        1,
+        20
+      ],
+      "eligible": true,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.018564649236682627,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 4,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0038647138270623007
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 4,
+            "miss": 396,
+            "healthy_issues": 0,
+            "mean_penalty": 478.55
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 3439,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.8227912442330467,
+            0.8769982069073223
+          ],
+          "status": "passed",
+          "audit": {
+            "panels": 400,
+            "timely": 346,
+            "early": 0,
+            "late": 54,
+            "miss": 0,
+            "healthy_issues": 0,
+            "mean_penalty": 127.64
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 67,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.024387023572326062
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 9,
+            "early": 0,
+            "late": 388,
+            "miss": 3,
+            "healthy_issues": 0,
+            "mean_penalty": 288.0075
+          }
+        }
+      }
+    },
+    {
+      "seed": 21202,
+      "detector": "adwin",
+      "B": 59,
+      "cap": 3,
+      "nonempty_panels": 0,
+      "fleet_p": [
+        1,
+        60
+      ],
+      "eligible": true,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.018564649236682627,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 4,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0038647138270623007
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 4,
+            "miss": 396,
+            "healthy_issues": 0,
+            "mean_penalty": 478.55
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 3439,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.8350439127292573,
+            0.8769982069073223
+          ],
+          "status": "passed",
+          "audit": {
+            "panels": 400,
+            "timely": 346,
+            "early": 0,
+            "late": 54,
+            "miss": 0,
+            "healthy_issues": 0,
+            "mean_penalty": 127.64
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 67,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.004802417493944055,
+            0.024387023572326062
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 9,
+            "early": 0,
+            "late": 388,
+            "miss": 3,
+            "healthy_issues": 0,
+            "mean_penalty": 288.0075
+          }
+        }
+      }
+    },
+    {
+      "seed": 21202,
+      "detector": "ddm",
+      "B": 19,
+      "cap": 1,
+      "nonempty_panels": 19,
+      "fleet_p": [
+        20,
+        20
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 21202,
+      "detector": "ddm",
+      "B": 59,
+      "cap": 3,
+      "nonempty_panels": 59,
+      "fleet_p": [
+        60,
+        60
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 21202,
+      "detector": "ph",
+      "B": 19,
+      "cap": 1,
+      "nonempty_panels": 19,
+      "fleet_p": [
+        20,
+        20
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 21202,
+      "detector": "ph",
+      "B": 59,
+      "cap": 3,
+      "nonempty_panels": 59,
+      "fleet_p": [
+        60,
+        60
+      ],
+      "eligible": false,
+      "pre_cap_null": 0,
+      "null_n": 40000,
+      "ev_upper": 0.0,
+      "outcomes": {
+        "step25": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "step45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        },
+        "ramp45": {
+          "target_timely_before_cap": 0,
+          "n": 4000,
+          "post_cap_bounds": [
+            0.0,
+            0.0
+          ],
+          "status": "excluded",
+          "audit": {
+            "panels": 400,
+            "timely": 0,
+            "early": 0,
+            "late": 0,
+            "miss": 400,
+            "healthy_issues": 0,
+            "mean_penalty": 480.0
+          }
+        }
+      }
+    }
+  ]
+}

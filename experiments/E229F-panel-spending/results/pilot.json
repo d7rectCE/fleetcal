@@ -1,0 +1,107 @@
+{
+  "witnesses": {
+    "naive_expected": "3/40",
+    "corrected_expected": "2/40",
+    "choices": {
+      "moderate_first": {
+        "adaptive": [
+          "a"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "b"
+        ]
+      },
+      "both_strong": {
+        "adaptive": [
+          "a",
+          "b"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "a",
+          "b"
+        ]
+      },
+      "refreshed_peak": {
+        "adaptive": [
+          "a",
+          "b"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "b",
+          "a"
+        ]
+      },
+      "early_contamination": {
+        "adaptive": [
+          "a"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "a"
+        ]
+      },
+      "same_prior_peaks_one_row": {
+        "adaptive": [
+          "a"
+        ],
+        "cap1": [],
+        "cap2": [
+          "b"
+        ]
+      }
+    }
+  },
+  "audit": [
+    {
+      "panels": 19,
+      "units": 0,
+      "multisets": 9,
+      "nonempty_role_replays": 24,
+      "contaminated_replays": 48,
+      "max_envelope_sum": 0,
+      "at_limit": 9,
+      "maximum_mean_bound": "0/19"
+    },
+    {
+      "panels": 20,
+      "units": 1,
+      "multisets": 9,
+      "nonempty_role_replays": 24,
+      "contaminated_replays": 48,
+      "max_envelope_sum": 1,
+      "at_limit": 8,
+      "maximum_mean_bound": "1/20"
+    },
+    {
+      "panels": 40,
+      "units": 2,
+      "multisets": 9,
+      "nonempty_role_replays": 24,
+      "contaminated_replays": 48,
+      "max_envelope_sum": 2,
+      "at_limit": 4,
+      "maximum_mean_bound": "2/40"
+    },
+    {
+      "panels": 60,
+      "units": 3,
+      "multisets": 9,
+      "nonempty_role_replays": 24,
+      "contaminated_replays": 48,
+      "max_envelope_sum": 2,
+      "at_limit": 0,
+      "maximum_mean_bound": "2/60"
+    }
+  ]
+}

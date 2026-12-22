@@ -1,0 +1,100 @@
+{
+  "counts": {
+    "eligible_decision_rows": 258588,
+    "paths": 1440,
+    "price_intervals_and_points": 18,
+    "summary": 24
+  },
+  "criteria": {
+    "Kelmarsh": {
+      "load_met": true,
+      "pass": false,
+      "primary_reviews": 3,
+      "raw_or": 38,
+      "stress": {
+        "moderate": {
+          "deadline_hours": 576,
+          "deadline_met": false,
+          "denominator": 40,
+          "pass": false,
+          "timely": 7
+        },
+        "strong": {
+          "deadline_hours": 192,
+          "deadline_met": true,
+          "denominator": 40,
+          "pass": true,
+          "timely": 35
+        }
+      }
+    },
+    "Penmanshiel": {
+      "load_met": true,
+      "pass": true,
+      "primary_reviews": 6,
+      "raw_or": 40,
+      "stress": {
+        "moderate": {
+          "deadline_hours": 576,
+          "deadline_met": true,
+          "denominator": 40,
+          "pass": true,
+          "timely": 32
+        },
+        "strong": {
+          "deadline_hours": 192,
+          "deadline_met": true,
+          "denominator": 40,
+          "pass": true,
+          "timely": 36
+        }
+      }
+    }
+  },
+  "inputs": {
+    "experiments/E03-scada-residuals/results/Kelmarsh_01.csv.gz": "13c952d7b401f83acd472d46fb943bb6ae7ff47f8a3311a167c63ac3a4863e38",
+    "experiments/E03-scada-residuals/results/Kelmarsh_02.csv.gz": "3ba7de337440cc77f0f65365b04a4414a7449a5c5fe0140ce0bfe51f6bbf180e",
+    "experiments/E03-scada-residuals/results/Kelmarsh_03.csv.gz": "14dfd3d1fdd106d33819f4616834f6d0923786515aba7c94996136057f760745",
+    "experiments/E03-scada-residuals/results/Kelmarsh_04.csv.gz": "ac5d196eb0bbcca4dec9dd25577505cb9b27cd150a0e2c18ffd1a628c2e6d97c",
+    "experiments/E03-scada-residuals/results/Kelmarsh_05.csv.gz": "21efd336e42216ea1bf3b267ac043513b503b619a57d583216d915f264804e3b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_11.csv.gz": "de296533a9e8730bc2d97310d43d314bb6326960ecf1e944f6a7c13b17a82e1b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_12.csv.gz": "4d82e0528caaec208c050391aaf99badb4a657806e1313d5e8772f1725acc59b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_13.csv.gz": "4bc0587bcc73e9b9e6942da13c403eac95a5468dbb52649b8b7bbab5cc11fc66",
+    "experiments/E03-scada-residuals/results/Penmanshiel_14.csv.gz": "8969b94e87aa3e41c7dc8eb530fa26939d9bf514eb0744c7fca78cd6518480cd",
+    "experiments/E03-scada-residuals/results/Penmanshiel_15.csv.gz": "d40473adc31cfae9d0be7e3083243b612c767c48e95ba61ea57fc08519dfca2c",
+    "experiments/E03-scada-residuals/results/manifest.json": "7ee91b6ed730c91c580e1666235b9c30db788f165f713eebdf6f3d16cd3536c8",
+    "experiments/E170-monitor-transfer/scada_inputs.py": "4930e819676407a0b8a13066967f14051dc4a6fb2cd232404dff6649719f6280",
+    "experiments/E210-live-scada/replay.py": "565159635aadb158ac9bbcca7ab27181278af46c5643f89f41568b5800927935",
+    "experiments/E210-live-scada/results/input.json": "0b95b44a6e2c4f33ed8c4720a488747d64e557ba0c26bf4d119c40c7e4a99c5b",
+    "experiments/E210-live-scada/results/status.json": "cf2144a43ea77ee92c782b901eec6cbbb1039ffa8f1ca557cb818fb8b502b8d8",
+    "experiments/E213-operating-cost/evaluate.py": "e9b45b29e1f578c87822e713d0145006bc86fb98a1fdbc7934d4477880729a2a",
+    "experiments/E213-operating-cost/reproduce.py": "9fc800ec2c648827fdcd2cbc78d6a2d068a93f92c8c43e8e3dc04ff4a88c1644",
+    "experiments/E213-operating-cost/summarize.py": "5770a08cfa969c5eae10f414c6afce0f7b290326f4f41c4489d5c8086bb8a6c4",
+    "fleetcal/incidents.py": "04bc073107e6eceb406735012cd1161ea46b77c7d73d30fefaccb313525a0fac",
+    "fleetcal/live.py": "a61db1e4775f1c164e27c4fadbdc8edc6657d510b67f5f921c3b1b38a293e6b5",
+    "fleetcal/online.py": "3f35768e031b856a22e9b6a1af00bf40ade68f16da8d24d3fa89d3a50beb965f",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3",
+    "uv.lock": "517a48bacfab9fe839a30fea3e084e63439faf9db9a84ab0eeed690ef84943af"
+  },
+  "outputs": {
+    "report/REPORT.md": "2590509c2a141bb713ebd1377598fb85b25badc65171e9934ab8b794cd7543d9",
+    "report/comparison.png": "e6271833dd5e5e280f02141214ba5ebaa9b5cc95b0d45e64259640f8b69c3bb9",
+    "report/price-map.csv": "8680c9fb0a3148d0a5dfd57c2172ff49f585ac7e1e49b46ee8f2b19cdd8011f6",
+    "report/summary.csv": "f9be69adb68cf00c3beb433bdddb837bdbeca125c41b43bbb6a202c4373ea48a",
+    "report/workload.csv": "33ff3dd2e1c41d799bd942157f4888975e7ff154120728d6020f84143bc0f788",
+    "results/decisions.csv.gz": "1fe60e24bd29700c101553a699c5aa4788b88a1e43901222806189ddc6f8651c",
+    "results/input.json": "661ccd359d810990e8b789b1f059c5491eabeb0172d872d25164156f4d0d2c48",
+    "results/paths.csv": "673d037642a0ab5006df4068f25591e3ace0e18db3d963dc7b170c3a5899bf29",
+    "results/pilot.json": "c22ca46d0cedb095eb340699ec829279c14c16f24677a190e527add24c87d3e3"
+  },
+  "protocol_sha256": "bcda618ef480c8d419a91ed90151de0c35da51222fb1ae8f0275d623b1f32ab6",
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

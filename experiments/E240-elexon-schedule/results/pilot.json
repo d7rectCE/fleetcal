@@ -1,0 +1,230 @@
+{
+  "inputs": {
+    "fleetcal/_adaptive_exact.py": "c447f76653150179e6615148a25a628b7200ff900bb27f302cab02f5cd169378",
+    "fleetcal/adaptive_markov.py": "e22f18d738c3e244ab7089704337cbf9cb11fe9b19e67651e9452680e60c43e0",
+    "fleetcal/annotate_adaptive.py": "2936ac86a6a5f8331b7c01bbb30789daac83852d83b64b73617d5d8405fae746",
+    "tests/test_adaptive_markov_exact.py": "e9e4405528a83f3a3f522d961b498b355339f5eac2052475b2c6d7f25c4c2302",
+    "tests/test_adaptive_markov_stream.py": "808cf48cd5f6cb8b9af8809f35ae204e917a710aeac47d2c5c49bf4b3795f886",
+    "docs/adaptive-markov-log.md": "ac4ac87ede306731a56a3277eeae05a4a7f858b8c888284719a9506c726ae999",
+    "docs/research/markov-selective/adaptive-design.md": "eeade7f28ca4eb3bb8259106e99b5fa208467b7fea258f42fea2c975633d69d4",
+    "tools/markov_switch_bound.py": "295890110abf3edecfaf1b3ec97436d788e1304edfd0739da308d874eac9a4d8",
+    "fleetcal/markov.py": "5e168fcaae266040bbaef416b021b9519ea13934342f5cc1dbdd1c3d3a05d6f7",
+    "fleetcal/_markov_exact.py": "1da28330a5050b0cac4c0e7d2b93eda994934151325d94b2d48082100b179b79",
+    "fleetcal/annotate_markov.py": "633d84b6b1c7512d014996752c96f02a0865e89453cc8e4206dfce34db5114cc",
+    "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+    "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+    "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+    "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+    "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+    "docs/research/markov-selective/night/step-12.json": "adeba730e4fc515975c48c03b1b583ac444faae7f6a650c5cbf2cfcdb0de58fa",
+    "experiments/E239-adaptive-field/results/manifest.json": "d769f7a7cbc604b892f9ce7c32afa30c0a15d8d59f0ee1ed209a10489be20a1c",
+    "experiments/E240-elexon-schedule/results/protocol.md": "065bd14f153e78f789891acf20d98d2f4b8913884cde6870be1f278c41efc6ea",
+    "experiments/E240-elexon-schedule/schedule.py": "4e90c0b43f4ae5c261429cfa579a496d2149bc762c55c70a47e4e7bf5a8b8a82",
+    "experiments/E240-elexon-schedule/policies.py": "de46a55f714f5d8a6e89ff19a03b040127b52d4699708dcabdb68c1cdb238c4b",
+    "experiments/E240-elexon-schedule/preflight.py": "c86a7a16b1a9d8f087be0c2f5e9505d85cfc0b901f7182157a78ffcf6254af1c",
+    "experiments/E240-elexon-schedule/download.py": "89698c3c1393412ea4329c171d190c331206153ee3f87872322c58caf51e1bcd",
+    "experiments/E240-elexon-schedule/test_schedule.py": "f748045005db524e1107fadb870aa74119ff19dcca79c519441e41035e618e87"
+  },
+  "checks": [
+    {
+      "test": 0,
+      "coverage": {
+        "day": "2022-08-29",
+        "offset_hours": 1.0,
+        "grid_start": "2022-08-10T23:00:00Z",
+        "end_exclusive": "2022-09-09T23:00:00Z",
+        "anchor": "2022-08-28T23:00:00Z",
+        "valid_total": 1440,
+        "prefix": 1440,
+        "gap": null,
+        "through_T": 336,
+        "through_H": 720,
+        "available_T": "2022-09-01T23:00:00Z",
+        "available_H": "2022-09-09T23:00:00Z",
+        "available_control_start": "2022-08-25T23:30:00Z",
+        "errors": {},
+        "raw": {
+          "NDF_rows": 2881,
+          "NDF_duplicates": 1,
+          "excluded_boundary": 1,
+          "INDO_rows": 1441,
+          "NDF_ambiguous_keys": 0,
+          "INDO_ambiguous_keys": 0
+        },
+        "early_INDO_instants": 1,
+        "early_INDO_intervals": 1,
+        "actual_delay_s": {
+          "n": 1440,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 5400.0
+        },
+        "blocked_by_previous": 2,
+        "buffer_wait_s": {
+          "n": 1440,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 3600.0
+        }
+      },
+      "primary": {
+        "switched": true,
+        "current": false,
+        "no_current": true,
+        "more_misses": true,
+        "success": true
+      },
+      "grid_sha256": "14aa87643e7f7544dc779a3d6b454086a7bcbcb0c712cc836147f93685fd9771",
+      "replay_sha256": "18240acf72687ca4f498435d7a8782f939c87a3c2a9bc9f996acdfa918cdec62",
+      "cli": {
+        "current": [
+          "f6fd60560b624113dd19d7b6b967fed067623160b24c397bacf4ee3332cb5435",
+          "d8cf71181ddb19a2c6e731be4b4278e444f8a79dae74c93c5d334dd87ecf00f5"
+        ],
+        "switched": [
+          "3a4b37cebed3052659a46d9328fd696f757d7e24443b7f7224b75e25dd67284a",
+          "6e03e294bc9db27145f8b4e7b23cb1f14be4dd5214f33e36efc8d223256412bb"
+        ]
+      }
+    },
+    {
+      "test": 1,
+      "coverage": {
+        "day": "2022-12-25",
+        "offset_hours": 0.0,
+        "grid_start": "2022-12-07T00:00:00Z",
+        "end_exclusive": "2023-01-06T00:00:00Z",
+        "anchor": "2022-12-25T00:00:00Z",
+        "valid_total": 1439,
+        "prefix": 1100,
+        "gap": {
+          "i": 1100,
+          "start": "2022-12-29T22:00:00Z",
+          "errors": [
+            "actual_missing"
+          ]
+        },
+        "through_T": 336,
+        "through_H": 380,
+        "available_T": "2022-12-29T00:00:00Z",
+        "available_H": null,
+        "available_control_start": "2022-12-22T00:30:00Z",
+        "errors": {
+          "actual_missing": 1
+        },
+        "raw": {
+          "NDF_rows": 2881,
+          "NDF_duplicates": 1,
+          "excluded_boundary": 1,
+          "INDO_rows": 1440,
+          "NDF_ambiguous_keys": 0,
+          "INDO_ambiguous_keys": 0
+        },
+        "early_INDO_instants": 1,
+        "early_INDO_intervals": 1,
+        "actual_delay_s": {
+          "n": 1439,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 5400.0
+        },
+        "blocked_by_previous": 2,
+        "buffer_wait_s": {
+          "n": 1100,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 3600.0
+        }
+      },
+      "primary": {
+        "switched": true,
+        "current": false,
+        "no_current": true,
+        "more_misses": false,
+        "success": false
+      },
+      "grid_sha256": "bf72ad2f971d4ef7fcb0a4e9d22a3912ed891a4c33108fb7a585827dac2579be",
+      "replay_sha256": "a23080b084f0ecb5c9353e891a06e9fef2d5d80e343f31c9498440a99ee00dc8",
+      "cli": {
+        "current": [
+          null,
+          null
+        ],
+        "switched": [
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "test": 2,
+      "coverage": {
+        "day": "2022-12-25",
+        "offset_hours": 0.0,
+        "grid_start": "2022-12-07T00:00:00Z",
+        "end_exclusive": "2023-01-06T00:00:00Z",
+        "anchor": "2022-12-25T00:00:00Z",
+        "valid_total": 1439,
+        "prefix": 1000,
+        "gap": {
+          "i": 1000,
+          "start": "2022-12-27T20:00:00Z",
+          "errors": [
+            "now_ambiguous"
+          ]
+        },
+        "through_T": 280,
+        "through_H": 280,
+        "available_T": null,
+        "available_H": null,
+        "available_control_start": "2022-12-22T00:30:00Z",
+        "errors": {
+          "now_ambiguous": 1
+        },
+        "raw": {
+          "NDF_rows": 2882,
+          "NDF_duplicates": 1,
+          "excluded_boundary": 1,
+          "INDO_rows": 1441,
+          "NDF_ambiguous_keys": 1,
+          "INDO_ambiguous_keys": 0
+        },
+        "early_INDO_instants": 1,
+        "early_INDO_intervals": 1,
+        "actual_delay_s": {
+          "n": 1440,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 5400.0
+        },
+        "blocked_by_previous": 2,
+        "buffer_wait_s": {
+          "n": 1000,
+          "min": 0.0,
+          "median": 0.0,
+          "max": 3600.0
+        }
+      },
+      "primary": {
+        "switched": null,
+        "current": null,
+        "no_current": null,
+        "more_misses": null,
+        "success": false
+      },
+      "grid_sha256": "f83f6adf90b23e9a2f0c4433233d20f5f939c22d22909acbdbc8b2ab6442bd40",
+      "replay_sha256": "766d26de2cdfaac4ec3ed9f8a5939ae9f9be507b313465a82afd01d998e7410e",
+      "cli": {
+        "current": [
+          null,
+          null
+        ],
+        "switched": [
+          null,
+          null
+        ]
+      }
+    }
+  ],
+  "seconds": 10.99627249999321
+}

@@ -1,0 +1,56 @@
+{
+  "artifacts": {
+    "report/REPORT.md": "1798793ff3d8a4020c1d8d18922bd0e22809acc0be35e05a48b51a545077cc6c",
+    "report/replication.png": "91da91744ff4adaaf82456f875819f244e01fd71e6cc86b6b288e7ab27b1a999",
+    "results/208016-dependent.npy": "3b5bcca51256e8d12d2b4bdbdc7b1e4d416b49adf702b561d9fcaf75651709af",
+    "results/208016-identical.npy": "d9216266a6d2d129733e38dc50c4c3d316178a4c0c445c62fc0f2f142a7ea20c",
+    "results/208016-near.npy": "fce77b3be44ee78b2acd53d0e85a5761795b40ba57c9380e0738228b80331599",
+    "results/208016-noisy.npy": "f0c9f0f5cead3f1dce4f62ab3e181a899368ca28fe76244d0532b0e3fc911a28",
+    "results/208016-small.npy": "0a024010384ba9eeaf6d37afcbcfe493a04a30b9636f7ef5a89061b1a7265f28",
+    "results/208016-two_pct.npy": "fa6fee3b0687179e7642e5700ededdf01c49cbaa265514f2080e9f86a32d0b87",
+    "results/208116-dependent.npy": "0e73110a6a0d2eb17af2c321c954616207ae98851342ed6e7b2d4bb8ab1ea93f",
+    "results/208116-identical.npy": "ea7810becc0429bac094b1e3ef958e137d9d8c8e88dbc0ea7fcec1a39107976b",
+    "results/208116-near.npy": "942a7c8fa0da879c813d6db9a32b360538ebe366a160477c4a7e1d642a793b97",
+    "results/208116-noisy.npy": "47eaf7a91fe0d87cb9b353278aee48fcbc207e402542375d40854d8c2cf1ec2e",
+    "results/208116-small.npy": "4bfb0ea1800e142d001dc6922bd3adad19b2e6422d21b525d61f017470281654",
+    "results/208116-two_pct.npy": "c795e3f163b81b368827a75bb869505063f45f94e7e18fec4b9522f59b2f5361",
+    "results/pilot.json": "5abe99bdf805ab64cda736a3202fad2886490d8046ad1cce9d40bf77d443fd4b",
+    "results/summary.json": "36e7c015245ffd7b1fe3bae3d0b162dd930dfa20823ec372be691bc509f74a38"
+  },
+  "batch_size": 2048,
+  "inputs": {
+    "experiments/E206-paired-control/README.md": "4c83dc00ad51759659f4a24ff2fac7c06f18a4369db1737d6d5947340c69e0db",
+    "experiments/E206-paired-control/report/REPORT.md": "12124c1f6f40589d449f2bb5526202dacebfbe3eb9eae6487acae4897d7d5d0e",
+    "experiments/E206-paired-control/reproduce.py": "53789d3f536586b679355e9d8b9aa1e0a6033601d9f97c5d06f13a9bf5dd3ef1",
+    "experiments/E208-paired-replication/README.md": "30488ded592a7e8aa5450495845079003c5fa618b3782d40e2f79399c0ae8633",
+    "experiments/E208-paired-replication/reporting.py": "c87495095d36c53201f4983ec232831053b13f3c37ab2ff64dfd6214d6cdee6d",
+    "experiments/E208-paired-replication/reproduce.py": "e8a5c9c681bdf2756a464ec6d966cd9de95fba052209692f821403aeda66c568",
+    "fleetcal/paired.py": "c618c591adf1de9221fa8da53267e9ec63204207092fd40e4afe8474c66b5c02",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3"
+  },
+  "npy_layout": {
+    "alternative": [
+      "standalone",
+      "PH+192"
+    ],
+    "dtype": "<i2",
+    "no_release": 0,
+    "null": [
+      "standalone"
+    ]
+  },
+  "numba_threads": 1,
+  "seeds": [
+    208016,
+    208116
+  ],
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

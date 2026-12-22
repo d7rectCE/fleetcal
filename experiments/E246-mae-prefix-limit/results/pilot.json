@@ -1,0 +1,159 @@
+{
+  "equality_and_exclusion": {
+    "120": {
+      "D": 1408,
+      "L": "1/1984",
+      "L_possible": false,
+      "S": 1400,
+      "U": {
+        "nodes": 0,
+        "status": "by_L"
+      },
+      "U_possible": false,
+      "V": 180224,
+      "b": "128",
+      "k": 11,
+      "n": 11
+    },
+    "122": {
+      "D": 1408,
+      "L": "1/2000",
+      "L_possible": true,
+      "S": 1402,
+      "U": {
+        "closed_upper": "283.652539750438360705695213662697459579518076796",
+        "nodes": 65,
+        "open": [],
+        "splits": [],
+        "status": "covered"
+      },
+      "U_possible": false,
+      "V": 180224,
+      "b": "128",
+      "k": 11,
+      "n": 11
+    },
+    "124": {
+      "D": 1408,
+      "L": "1/2016",
+      "L_possible": true,
+      "S": 1404,
+      "U": {
+        "closed_upper": "285.607946855465406016597227878462869265359751444",
+        "nodes": 65,
+        "open": [],
+        "splits": [],
+        "status": "covered"
+      },
+      "U_possible": false,
+      "V": 180224,
+      "b": "128",
+      "k": 11,
+      "n": 11
+    },
+    "analytic_U_upper_n11": "7592295605296237618764445206712577397/11641532182693481445312500000000000"
+  },
+  "negative_term_witness": {
+    "D": 25,
+    "L": "3552713678800500929355621337890625/22376373215145016417253120871498164207616",
+    "L_possible": true,
+    "S": 23,
+    "U": {
+      "W_hi": "3163.34024331930206439156678244528948960122807534",
+      "W_lo": "3163.34024331930206439156678244528948960122807527",
+      "index": 10,
+      "lambda_per_mw": "15/32",
+      "level": 0,
+      "nodes": 11,
+      "status": "witness"
+    },
+    "U_possible": true,
+    "V": 25,
+    "analytic_W1_lower_n25": "191581231380566414401/16677181699666569",
+    "b": "25/24",
+    "k": 24,
+    "n": 25
+  },
+  "saturation": {
+    "balanced": {
+      "D": 4,
+      "L": "1",
+      "L_possible": false,
+      "S": 0,
+      "U": {
+        "nodes": 0,
+        "status": "unit"
+      },
+      "U_possible": false,
+      "V": 8,
+      "b": null,
+      "k": 0,
+      "n": 2
+    },
+    "empty": {
+      "D": 0,
+      "L": "1",
+      "L_possible": false,
+      "S": 0,
+      "U": {
+        "nodes": 0,
+        "status": "unit"
+      },
+      "U_possible": false,
+      "V": 0,
+      "b": null,
+      "k": 0,
+      "n": 0
+    },
+    "negative": {
+      "D": 7,
+      "L": "1",
+      "L_possible": false,
+      "S": -1,
+      "U": {
+        "nodes": 0,
+        "status": "unit"
+      },
+      "U_possible": false,
+      "V": 29,
+      "b": null,
+      "k": 0,
+      "n": 2
+    },
+    "non_p": {
+      "count": 6,
+      "cutoff": "625/4096",
+      "out_of": 32
+    },
+    "ties": {
+      "D": 14,
+      "L": "1/2",
+      "L_possible": false,
+      "S": 4,
+      "U": {
+        "nodes": 0,
+        "status": "by_L"
+      },
+      "U_possible": false,
+      "V": 44,
+      "b": "4",
+      "k": 1,
+      "n": 5
+    },
+    "zero": {
+      "D": 0,
+      "L": "1",
+      "L_possible": false,
+      "S": 0,
+      "U": {
+        "nodes": 0,
+        "status": "unit"
+      },
+      "U_possible": false,
+      "V": 0,
+      "b": null,
+      "k": 0,
+      "n": 0
+    }
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "state": "complete",
+  "pilot": true,
+  "started_at": "2026-12-16T16:21:22+05:00",
+  "pid": 42448,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+  "python": "3.12.10",
+  "workers": 8,
+  "versions": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "river": "0.26.1",
+    "matplotlib": "3.11.2"
+  },
+  "source_sha256": {
+    "experiments/E212-native-rate/run.py": "f6f1d4dce40127044e0392ca516e789b5785a253895be08d96a4f878876e88de",
+    "fleetcal/native.py": "f2ffdc51f4b7c7cca786aedcf2ae3b0952e3ba55dc71738ac0e8d269fb39b85e",
+    "experiments/E212-native-rate/README.md": "1550e48c43e7cdf1740d3ae699daf8604c11b482e0c0eb6129b522ab14056ac6"
+  },
+  "cells_expected": 16,
+  "cells": {
+    "21200-null-mean32.npz": {
+      "paths": 250,
+      "sha256": "c54d678fe751c7c41683b082699c9d9b208b127f3b564b5d23aae870217b09d0",
+      "paired_input_sha256": [
+        "4b0625d89701981298b746114a12f8f59ae50d2c9e53968f71deece41ce6be54"
+      ]
+    },
+    "21200-null-adwin.npz": {
+      "paths": 250,
+      "sha256": "f38628d089d8bc25a099ea60e6c9faa75ac52f7bbdff85a141acacb6adaccba7",
+      "paired_input_sha256": [
+        "4b0625d89701981298b746114a12f8f59ae50d2c9e53968f71deece41ce6be54"
+      ]
+    },
+    "21200-bank-mean32.npz": {
+      "paths": 2000,
+      "sha256": "9be7fff2a81e1d01003fb874b794c5d377b7149e5d4f83c799e94606a227db45",
+      "paired_input_sha256": [
+        "81187bfd0e4ccc7ae623b48a3930cc503bbe1e23b7acef212b125834f4e0440f"
+      ]
+    },
+    "21200-step25-adwin.npz": {
+      "paths": 250,
+      "sha256": "575ae09b624e56bd8c40d672cf1b2de94c6b7314353a8c48bb7060e7e25db1ef",
+      "paired_input_sha256": [
+        "82747a22c87d336c8cd3ef24be358788dc1d9589185fa70158cefe3fe0196a46"
+      ]
+    },
+    "21200-step25-mean32.npz": {
+      "paths": 250,
+      "sha256": "574227363aa6e9093b27ce6099c43cecf2ca777823f44fae137fd37cee9b15f0",
+      "paired_input_sha256": [
+        "82747a22c87d336c8cd3ef24be358788dc1d9589185fa70158cefe3fe0196a46"
+      ]
+    },
+    "21200-null-ddm.npz": {
+      "paths": 250,
+      "sha256": "8f0844325f0245127d943e71f08dfa77e7be115e4dc20ebe0c621246e6e36fac",
+      "paired_input_sha256": [
+        "4b0625d89701981298b746114a12f8f59ae50d2c9e53968f71deece41ce6be54"
+      ]
+    },
+    "21200-step45-adwin.npz": {
+      "paths": 250,
+      "sha256": "29b741e24a99d2d8325c2276f370ce10fa7a8b01b6377d5d9068f55dee7f825d",
+      "paired_input_sha256": [
+        "0fe0f468a17f8359199f1953b01cb501060d8fb8c046a13f05e50bbe0c617ab9"
+      ]
+    },
+    "21200-null-ph.npz": {
+      "paths": 250,
+      "sha256": "41bb122841a3e7dc27e2a4e4d20f6fb63521ca224c3ff6f033044ac794b1cc6c",
+      "paired_input_sha256": [
+        "4b0625d89701981298b746114a12f8f59ae50d2c9e53968f71deece41ce6be54"
+      ]
+    },
+    "21200-step45-mean32.npz": {
+      "paths": 250,
+      "sha256": "5b5b4c8f3f02a7cd990a2a9efd3c5a47f0b5b2e4ed49a242768a56fc9fe10140",
+      "paired_input_sha256": [
+        "0fe0f468a17f8359199f1953b01cb501060d8fb8c046a13f05e50bbe0c617ab9"
+      ]
+    },
+    "21200-step25-ddm.npz": {
+      "paths": 250,
+      "sha256": "d157238fe64f996aa4849641974b4921190f10244812bc106703c2abbf1abecf",
+      "paired_input_sha256": [
+        "82747a22c87d336c8cd3ef24be358788dc1d9589185fa70158cefe3fe0196a46"
+      ]
+    },
+    "21200-step25-ph.npz": {
+      "paths": 250,
+      "sha256": "c4837d4c26cc40fe50e826eb635ed63c4380f445e01eee2b6d9f97c35e6a56c6",
+      "paired_input_sha256": [
+        "82747a22c87d336c8cd3ef24be358788dc1d9589185fa70158cefe3fe0196a46"
+      ]
+    },
+    "21200-step45-ddm.npz": {
+      "paths": 250,
+      "sha256": "b38d6b6284f231d4450ed680edc3b385b2a73c78d6bdd7509177b2beadb7834c",
+      "paired_input_sha256": [
+        "0fe0f468a17f8359199f1953b01cb501060d8fb8c046a13f05e50bbe0c617ab9"
+      ]
+    },
+    "21200-step45-ph.npz": {
+      "paths": 250,
+      "sha256": "6286c669658d2bc33bfda47a2d623432d2cc0898140deb1ee84d3912c2e8ff35",
+      "paired_input_sha256": [
+        "0fe0f468a17f8359199f1953b01cb501060d8fb8c046a13f05e50bbe0c617ab9"
+      ]
+    },
+    "21200-bank-adwin.npz": {
+      "paths": 2000,
+      "sha256": "b82405b25720b7917b968f5f609bfabbbba7274ac6d38abd3ff7ce711fbe3c17",
+      "paired_input_sha256": [
+        "81187bfd0e4ccc7ae623b48a3930cc503bbe1e23b7acef212b125834f4e0440f"
+      ]
+    },
+    "21200-bank-ddm.npz": {
+      "paths": 2000,
+      "sha256": "885fd8bd9b104168c0fcfcd2b6422280dc9fb0326dc76da0e32767979f6eb4a8",
+      "paired_input_sha256": [
+        "81187bfd0e4ccc7ae623b48a3930cc503bbe1e23b7acef212b125834f4e0440f"
+      ]
+    },
+    "21200-bank-ph.npz": {
+      "paths": 2000,
+      "sha256": "cf33df5526ba678f8ad8cf3feb110b29c35b3e6fc4bfdb9727285627c88b52f7",
+      "paired_input_sha256": [
+        "81187bfd0e4ccc7ae623b48a3930cc503bbe1e23b7acef212b125834f4e0440f"
+      ]
+    }
+  },
+  "updated_at": "2026-12-16T16:21:25+05:00"
+}

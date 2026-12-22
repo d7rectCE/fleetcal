@@ -1,0 +1,27 @@
+{
+  "artifacts": {
+    "report/deadlines.png": "bf04cb69723c933acc9a8975cd4d03c3069250a9a241300b032802072ea244f0",
+    "report/primary.csv": "b8ac6d5b5d26a0239ace38873b0444f2c7facb454ef0fc50db5e762e89001c60",
+    "report/summary.csv": "90f4bf68eb8832208162009ef239dbd59f0d40b8c4deeb7b69ef3e25e5b4402c",
+    "results/174014-100-common.npz": "aaaf678af0e9290738bb82314ea46d2bbb472d85a30d49c41a0cd047748bb318",
+    "results/174014-100-flat.npz": "673091580a27b2ff62512780bc756ac753e75e0bf7c10ac95325aa89835d200c",
+    "results/174014-100-modest.npz": "26b5444a21e0dfe87e4bd7af1ef1dc58ad2c228061217bf7175be53288309e86",
+    "results/174014-100-strong.npz": "3a1e2170ee29030984c6813a7fbe22af87a29afd5857853a1e12c30c664d7af6",
+    "results/174014-5-common.npz": "7ed50a90f1301fc358049d095d857c589caa11607097211d74be2781a642bc60",
+    "results/174014-5-flat.npz": "7ffe060cdcd366810d0cd3a186f2aeb951ec6538e7b26b9609569a2a558c2ce4",
+    "results/174014-5-modest.npz": "5c216a0ae2efcd725c5047ca612fe482d1f35d4294dd49c924baca31c09895c6",
+    "results/174014-5-strong.npz": "c3f2852e0851b5689f93ff17c390dda81c818fd0bcf44e0751ed8e155697a6b6",
+    "results/174915-100-common.npz": "6c7f9e7c98e6e8af44333838afc259a49ed1075ee490d4d0d1811386d4110e0f",
+    "results/174915-100-flat.npz": "c3be8ab37c743ff581b88251719a25f9cebbb29c039e7b84641652c419433dd7",
+    "results/174915-100-modest.npz": "11224e87530dff2072a25911c37c84d1b27e044c61810fab137fb99b1688a159",
+    "results/174915-100-strong.npz": "ecf4d6a2bbd3dbd214aab4d309ee399628eb0a41030c189a0d566cba9853f9eb",
+    "results/174915-5-common.npz": "2df9d8058d8b76889c62ae51e3b0d7097431d724491e5a6746e046c471c60559",
+    "results/174915-5-flat.npz": "2a2cc0e540b16a7371006746422e31d5b60926203c16da27727539a49bbdf746",
+    "results/174915-5-modest.npz": "f6e36d6f97a5b1dfafbae0f6184f7889648a8766ff97b0f5d04b5fa49b31db4c",
+    "results/174915-5-strong.npz": "21973dc411e87d9cca50378f6544ec03809222d4ec59b69864568b2b4ea5b334",
+    "results/settings.json": "a9444bcd3420fea71c59e2cb25612282c412069ebb20545cc8989d6bd0a3b7ed"
+  },
+  "matched_events": 2445,
+  "matched_panels": 16,
+  "state": "complete"
+}

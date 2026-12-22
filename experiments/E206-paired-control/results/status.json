@@ -1,0 +1,61 @@
+{
+  "artifacts": {
+    "report/REPORT.md": "12124c1f6f40589d449f2bb5526202dacebfbe3eb9eae6487acae4897d7d5d0e",
+    "report/speed.png": "82272770e09df728c5c993c95eaf5ff57190274d573bceeef06a90dd26e1632a",
+    "results/206016-common.npy": "7d26d88f857879393f9a93cac048e2e3bc44c9dcdcd9e12d63a375d37730e9f6",
+    "results/206016-dependent.npy": "6568b0bb9777639a183e9c94af35fdf3ebd552626c969e7b7b02517b8f3c5f05",
+    "results/206016-identical.npy": "e273b3e9d2e8ff4c58c90098d9d86a68739335c851ea3fd80260947677304f0f",
+    "results/206016-near.npy": "c05a3f3de46abfc9c1da788c20be6b275d879c74bee26a1bd9dab809c0ca79bf",
+    "results/206016-noisy.npy": "2d90a50e116667541215e0e4a2f554575b1b007a9702794022a7d0e81d7386ff",
+    "results/206016-off_grid.npy": "9967c031dae6d98c57829454b16ed2b0b21e068f2990f8a8f43d34115bcbff57",
+    "results/206016-small.npy": "722b57afbc114153e66b5efd6c33f7cc65a1fdb69720ca4e77bbbf328b2fb99f",
+    "results/206016-strong.npy": "38570bbeabf81dacb73d0787a476458bd6ba23246e9a8faca671f616cab170ca",
+    "results/206016-ten_pct.npy": "7e2901b5f59a86c5445e859849f636877139defbeda653669bbc69b5794a5b41",
+    "results/206016-two_pct.npy": "df352211791ba3d71dbb838dcd4ebe2022795cc001022f646550a74d20e20f55",
+    "results/206116-common.npy": "609ba2ab289dec32749c357453c0ae5110b218306c7d3fdac3e20a935a9c5299",
+    "results/206116-dependent.npy": "89dcb4c4e2d1138a6afdfc7fb4eaee529a28c6e2749e1de3171600bf11c41573",
+    "results/206116-identical.npy": "1b09b2dffa0cc5d0e58713d59bc60aa67f402ea110e4459c5cb0e94a621378d2",
+    "results/206116-near.npy": "2f815aecc356d7c89c671b424b24313e67d410d744fc4b05abf033c3397b4a65",
+    "results/206116-noisy.npy": "4e052f4257c3c94637338e5f7b88e8071862707de0d2d2458076d7a609afab7c",
+    "results/206116-off_grid.npy": "9972432959bc52b6b2fb8075572e6cc2e7c03a92a24a864816354ff824f3127e",
+    "results/206116-small.npy": "f4284da54776c4a2d13533eb92f37e9e2ea611fadc91df21655ff13409261580",
+    "results/206116-strong.npy": "f2dd68316a9f1fa3337bd5d77bb4d55032606b7575ae327c316adf34f9e5751f",
+    "results/206116-ten_pct.npy": "e3e035818a260d5ae0216db8eaf4a21b8554583f1468d083aa29a02b93067a31",
+    "results/206116-two_pct.npy": "257fe50ade6b6d9390ba80735d5c8616a9e1d37e6501bbc19a4d164403d2a50c",
+    "results/summary.json": "84c2997e7c8c995bb5a52839726519adc563cf7d2350729349bde7ffc23c9bc1"
+  },
+  "columns": [
+    "PH+0",
+    "PH+96",
+    "PH+192",
+    "paired",
+    "D-PH+192",
+    "paired K=1",
+    "mean D",
+    "raw PH",
+    "E200",
+    "fixed",
+    "split"
+  ],
+  "inputs": {
+    "experiments/E200-immediate-risk/reproduce.py": "1d4bb15a28fa0e5ccdf2f150d5c6a0f8e41a753b4e57231d6de09e8f0addc545",
+    "experiments/E206-paired-control/README.md": "3932aa3f3f20bdfbcc56adc2ef59665e80aeb5edcd234085415634a2497847d0",
+    "experiments/E206-paired-control/reproduce.py": "53789d3f536586b679355e9d8b9aa1e0a6033601d9f97c5d06f13a9bf5dd3ef1",
+    "fleetcal/paired.py": "c618c591adf1de9221fa8da53267e9ec63204207092fd40e4afe8474c66b5c02",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3"
+  },
+  "no_release": 0,
+  "seeds": [
+    206016,
+    206116
+  ],
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

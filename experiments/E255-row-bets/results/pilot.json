@@ -1,0 +1,94 @@
+{
+  "protocol": "568fbb1346cd64292e5a461f9992012351a6e9afd6e22fee81d2b07174995b6c",
+  "tiny": [
+    {
+      "h": 3,
+      "r": 1,
+      "gamma": 1,
+      "words": 64,
+      "levels": 5
+    },
+    {
+      "h": 3,
+      "r": 2,
+      "gamma": 2,
+      "words": 512,
+      "levels": 11
+    },
+    {
+      "h": 4,
+      "r": 1,
+      "gamma": 3,
+      "words": 256,
+      "levels": 5
+    }
+  ],
+  "tests": [
+    {
+      "law": "A",
+      "n": 2000,
+      "hash": "ed39d44351b72507d2e8596a7f95a69e7d483713e1fbd17b33d101fc8011212d",
+      "shortage": 0,
+      "OR": {
+        "count": 0,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.003570916736403635
+      },
+      "without_flag": {
+        "count": 0,
+        "rate": 0.0,
+        "lo": 0.0,
+        "hi": 0.003570916736403635
+      }
+    },
+    {
+      "law": "U",
+      "n": 2000,
+      "hash": "e4778cbab163592b0e88512dd923885b636d5f6bda77d09aaab11f1de6722d4f",
+      "shortage": 2,
+      "OR": {
+        "count": 1432,
+        "rate": 0.716,
+        "lo": 0.6831349989716505,
+        "hi": 0.7473383612045545,
+        "early": 0,
+        "late": 519,
+        "silent": 49
+      },
+      "without_flag": {
+        "count": 1462,
+        "rate": 0.731,
+        "lo": 0.6986105209794112,
+        "hi": 0.7617565345892736,
+        "early": 0,
+        "late": 493,
+        "silent": 45
+      }
+    },
+    {
+      "law": "B_change",
+      "n": 2000,
+      "hash": "d5040e8d32bf8254dc7a2b144a8510505284b8f964634e6d7a3bcb2294ad899f",
+      "shortage": 4,
+      "OR": {
+        "count": 1052,
+        "rate": 0.526,
+        "lo": 0.49039399784824245,
+        "hi": 0.561422426391941,
+        "early": 0,
+        "late": 833,
+        "silent": 115
+      },
+      "without_flag": {
+        "count": 1077,
+        "rate": 0.5385,
+        "lo": 0.5029068558938103,
+        "hi": 0.5738213065869264,
+        "early": 0,
+        "late": 814,
+        "silent": 109
+      }
+    }
+  ]
+}

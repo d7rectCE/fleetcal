@@ -1,0 +1,23 @@
+{
+  "artifacts": {
+    "report/scan.png": "e5d835cf1b65be14e9d736be480797c7220da0b48400b3d2c688d0782ebd9d49",
+    "results/summary.json": "551f8d8f251a6249d9457b9688d25bc76e1faf871c2e7dcb57fb4eaf366c1e5c"
+  },
+  "python": "3.12.10",
+  "sources": {
+    "experiments/E192-interleaved-scan/README.md": "d32c3344e601f12073fbe7c6e2c5c2b199dfb91cfff950f99efe265ae315643a",
+    "experiments/E192-interleaved-scan/reproduce.py": "597b5d656d40ff2f6f685453ad987ab3703f10c0f9aea3080afa1c831dda6bbb",
+    "fleetcal/detectors.py": "b8e4a7f4a5a9db562de0f4553a05a5f5e7022267a8805a49ff9498a85b9e02a4",
+    "fleetcal/online.py": "3f35768e031b856a22e9b6a1af00bf40ade68f16da8d24d3fa89d3a50beb965f",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/phases.py": "28b7cd72a6ed610cc2fb2be9d9e9fca48b47dafae52ee983e43b2e4a0859b24b",
+    "fleetcal/run_scan.py": "eaea682d8d8037ecca1415e6819fefe7eab89eb9a1b43045176f020ce33a85fb"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.1.0",
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  }
+}

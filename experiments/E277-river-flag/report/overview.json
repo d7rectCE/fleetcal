@@ -1,0 +1,479 @@
+{
+  "conditional_checks": {
+    "27801": {
+      "used": 40359,
+      "flags": 40000,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 3944,
+            "n": 40000,
+            "ci": [
+              0.09437501461732392,
+              0.10294199269526787
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 1906,
+            "n": 40000,
+            "ci": [
+              0.044651468980131545,
+              0.05078060348999163
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 397,
+            "n": 40000,
+            "ci": [
+              0.008563453603965716,
+              0.01143054953571315
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 205,
+            "n": 40000,
+            "ci": [
+              0.004161227147127944,
+              0.006234843340813234
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 36,
+            "n": 40000,
+            "ci": [
+              0.0005297524464669994,
+              0.0014206379146343977
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 18,
+            "n": 40000,
+            "ci": [
+              0.00020515089004158343,
+              0.0008473488589501058
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 4483,
+        "unique": 975,
+        "median": 0.5333333333333333,
+        "proposals": [
+          16.0,
+          154.0,
+          49438.0
+        ],
+        "accepted": [
+          15.0,
+          152.0,
+          47999.0
+        ],
+        "reasons": [
+          39992,
+          8,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27802": {
+      "used": 40364,
+      "flags": 40000,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 4064,
+            "n": 40000,
+            "ci": [
+              0.09731731625597984,
+              0.10599881032045129
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 2004,
+            "n": 40000,
+            "ci": [
+              0.04702767337231081,
+              0.053303666351777815
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 383,
+            "n": 40000,
+            "ci": [
+              0.008238518269575503,
+              0.011055618060230256
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 191,
+            "n": 40000,
+            "ci": [
+              0.0038466413233980046,
+              0.005849615740105428
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 37,
+            "n": 40000,
+            "ci": [
+              0.000548840927413122,
+              0.0014514738972148944
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 16,
+            "n": 40000,
+            "ci": [
+              0.0001724277574394174,
+              0.000780471456690351
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 4307,
+        "unique": 998,
+        "median": 0.5,
+        "proposals": [
+          16.0,
+          161.0,
+          53531.0
+        ],
+        "accepted": [
+          16.0,
+          160.0,
+          47999.0
+        ],
+        "reasons": [
+          39996,
+          4,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    }
+  },
+  "sources": {
+    "NYISO": {
+      "series": 3,
+      "hours": 2160,
+      "ar1_rejected": 0,
+      "binary_rejected": 1,
+      "reject_by_check": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "flags": 72,
+          "status": {
+            "early_stop": 72
+          },
+          "old_less_one": 1,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 3,
+          "new_05": 1,
+          "new_quota": 0,
+          "minimum": 0.009965742759265027
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "flags": 72,
+          "status": {
+            "early_stop": 72
+          },
+          "old_less_one": 1,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 3,
+          "new_05": 1,
+          "new_quota": 0,
+          "minimum": 0.013218588640275388
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "flags": 1,
+          "status": {
+            "early_stop": 1
+          },
+          "old_less_one": 1,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0,
+          "minimum": 1.0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "flags": 1,
+          "status": {
+            "early_stop": 1
+          },
+          "old_less_one": 1,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0,
+          "minimum": 1.0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "flags": 3,
+          "status": {
+            "early_stop": 2,
+            "proposal_limit": 1
+          },
+          "old_less_one": 2,
+          "old_05": 2,
+          "old_quota": 1,
+          "new_less_one": 1,
+          "new_05": 1,
+          "new_quota": 0,
+          "minimum": 0.007692307692307693
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "flags": 3,
+          "status": {
+            "early_stop": 2,
+            "proposal_limit": 1
+          },
+          "old_less_one": 2,
+          "old_05": 2,
+          "old_quota": 1,
+          "new_less_one": 1,
+          "new_05": 1,
+          "new_quota": 0,
+          "minimum": 0.0038630377524143987
+        }
+      ]
+    },
+    "Kelmarsh": {
+      "series": 6,
+      "hours": 4320,
+      "ar1_rejected": 3,
+      "binary_rejected": 0,
+      "reject_by_check": [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "flags": 4,
+          "status": {
+            "proposal_limit": 2,
+            "no_matches": 2
+          },
+          "old_less_one": 4,
+          "old_05": 4,
+          "old_quota": 3,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0,
+          "minimum": 1.0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "flags": 4,
+          "status": {
+            "proposal_limit": 1,
+            "no_matches": 3
+          },
+          "old_less_one": 4,
+          "old_05": 4,
+          "old_quota": 3,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0,
+          "minimum": 1.0
+        }
+      ]
+    },
+    "Penmanshiel": {
+      "series": 14,
+      "hours": 10080,
+      "ar1_rejected": 14,
+      "binary_rejected": 0,
+      "reject_by_check": [
+        0,
+        14,
+        0,
+        0,
+        0
+      ],
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "flags": 2,
+          "status": {
+            "early_stop": 2
+          },
+          "old_less_one": 1,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0,
+          "minimum": 1.0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "flags": 2,
+          "status": {
+            "early_stop": 2
+          },
+          "old_less_one": 1,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0,
+          "minimum": 1.0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "flags": 0,
+          "status": {},
+          "old_less_one": 0,
+          "old_05": 0,
+          "old_quota": 0,
+          "new_less_one": 0,
+          "new_05": 0,
+          "new_quota": 0
+        }
+      ]
+    }
+  }
+}

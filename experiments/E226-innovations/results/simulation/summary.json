@@ -1,0 +1,692 @@
+{
+  "pilot": false,
+  "sources": {
+    "experiments/E225-local/nulls.py": "bc689f4cc8581ff725160b7e107f4cb84afb04ed5a2d262a9c03e4d639e4c3ed",
+    "fleetcal/local.py": "8b10770700c6adc03f26fc886eb9abe4deef785d1aeccf14a80bf08aae0d8cfb",
+    "fleetcal/innovations.py": "0e528f43fc9541b4d40c6d7ea4e21d92b21ab6fd7b13ce24d77d2d1b1d8fd4bc",
+    "experiments/E226-innovations/protocol.json": "a986e6aad43aa8a4404b371bdea211557dc75a3ba89aabceff8845a1202af92b",
+    "experiments/E226-innovations/simulation.py": "b80616b9121bc7391c42e52e670206b1083fcaff8d70408a634671e878355379"
+  },
+  "horizon": 720,
+  "fleet_size": 100,
+  "batch_size": 500,
+  "maximum_releases_per_path": 22,
+  "nominal_fleet_expected_releases": 0.05,
+  "power_target": 0.8,
+  "power_windows_one_based_end_exclusive": [
+    [
+      257,
+      449
+    ],
+    [
+      513,
+      705
+    ]
+  ],
+  "extra_release_definition": "Every release beyond the first in each timely window, including all outside them.",
+  "null_cp_tail_per_bound": 0.003125,
+  "power_e226_cp_tail_per_bound": 0.00625,
+  "confidence_scope": "Simultaneous one-sided bounds, separately for each direction and screen.",
+  "input_hash_encoding": "concatenated C-order little-endian float64 paths, no header",
+  "level_screen": "pass",
+  "nulls": [
+    {
+      "seed": 22601,
+      "scenario_index": 0,
+      "scenario": "iid_discrete",
+      "paths": 40000,
+      "input_sha256": "5cf7aa6c054f6c5a604048b9f0845bf56944a9bedb94645dbb8ca2ca2450a990",
+      "counts": {
+        "file": "null-22601-iid_discrete.npy",
+        "sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+      },
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "level_screen": "pass"
+    },
+    {
+      "seed": 22601,
+      "scenario_index": 1,
+      "scenario": "gaussian_ar09",
+      "paths": 40000,
+      "input_sha256": "4878285fad10d104fbdbecbb7efa4d87817b944c0db217a328e58565d0c0f83c",
+      "counts": {
+        "file": "null-22601-gaussian_ar09.npy",
+        "sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+      },
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "level_screen": "pass"
+    },
+    {
+      "seed": 22601,
+      "scenario_index": 2,
+      "scenario": "gaussian_walk",
+      "paths": 40000,
+      "input_sha256": "373bfb5511c6bdbc0e1795f7440cfe3716d0a5f5895d90ee70aee80841c83b6a",
+      "counts": {
+        "file": "null-22601-gaussian_walk.npy",
+        "sha256": "db2de8264096f2d25f4a4168cb726a1f64c125285d2d3b74b461952c0524f535"
+      },
+      "at_least_one": {
+        "hits": 1,
+        "estimate": 2.5e-05,
+        "lower": 7.824732216186963e-08,
+        "upper": 0.00019901338969167352
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 7.824732216186963e-06,
+        "upper": 0.32271635654576647,
+        "conditional_restart_upper": 0.01991129461647559
+      },
+      "fleet_expected_releases_empirical": 0.0025,
+      "releases": 1,
+      "max_observed_releases": 1,
+      "level_screen": "pass"
+    },
+    {
+      "seed": 22601,
+      "scenario_index": 3,
+      "scenario": "student3_ar09",
+      "paths": 40000,
+      "input_sha256": "2cf9ff820c56e0a9a8c57e90890bce812fe2ad127b30db72d222dfb2f5444210",
+      "counts": {
+        "file": "null-22601-student3_ar09.npy",
+        "sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+      },
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "level_screen": "pass"
+    },
+    {
+      "seed": 22602,
+      "scenario_index": 0,
+      "scenario": "iid_discrete",
+      "paths": 40000,
+      "input_sha256": "1983c067bf594166840442fecb2ac29b5c33cdc4da65dca9182424821b84567e",
+      "counts": {
+        "file": "null-22602-iid_discrete.npy",
+        "sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+      },
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "level_screen": "pass"
+    },
+    {
+      "seed": 22602,
+      "scenario_index": 1,
+      "scenario": "gaussian_ar09",
+      "paths": 40000,
+      "input_sha256": "81c506dd0ac744716659349d8c1e8622e0a015caaa412f7d3570ec9fd4440ec6",
+      "counts": {
+        "file": "null-22602-gaussian_ar09.npy",
+        "sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+      },
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "level_screen": "pass"
+    },
+    {
+      "seed": 22602,
+      "scenario_index": 2,
+      "scenario": "gaussian_walk",
+      "paths": 40000,
+      "input_sha256": "838ea4143f5ca8b725717d0d41f05bfb436b112014cc522e5e3c18322dc694cd",
+      "counts": {
+        "file": "null-22602-gaussian_walk.npy",
+        "sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+      },
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "level_screen": "pass"
+    },
+    {
+      "seed": 22602,
+      "scenario_index": 3,
+      "scenario": "student3_ar09",
+      "paths": 40000,
+      "input_sha256": "7a3efe7e58edff2811cfdbf0fb664d996f4655668bfa38a98eb818e55e4c6e65",
+      "counts": {
+        "file": "null-22602-student3_ar09.npy",
+        "sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+      },
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "level_screen": "pass"
+    }
+  ],
+  "power": [
+    {
+      "seed": 22611,
+      "scenario_index": 0,
+      "scenario": "iid_level",
+      "paths": 2000,
+      "input_sha256": "88446cb07ae23cf4ee5913363c8e1f07864273f9cc498e1112ace9e2c2918179",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22611-iid_level-e226.npy",
+            "sha256": "b189897b52e09543482bc4ebee1ffddb589d3f85e22415871801f39454b46823"
+          },
+          "at_least_one_first": 0,
+          "at_least_one_second": 0,
+          "timely_pairs": 0,
+          "timely_pair_fraction": 0.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 0,
+          "timely_pair_cp": {
+            "hits": 0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0025343699556337916
+          },
+          "power_screen": "fail"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22611-iid_level-e225.npy",
+            "sha256": "e2065c18a0a794b322cf31cd3a50f5e1722abd9cf0cb8c004853789bd37aeb2f"
+          },
+          "at_least_one_first": 1382,
+          "at_least_one_second": 1244,
+          "timely_pairs": 969,
+          "timely_pair_fraction": 0.4845,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 225,
+          "extra_releases": 225,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 225,
+          "total_releases": 2851
+        }
+      }
+    },
+    {
+      "seed": 22611,
+      "scenario_index": 1,
+      "scenario": "iid_scale",
+      "paths": 2000,
+      "input_sha256": "3bb33ca1d937462332523347b0a1f711da9f2edf0d307d7a67e7722694853e76",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22611-iid_scale-e226.npy",
+            "sha256": "22c34d7ee5fa8bf70d2cb2dac4c6460a88ded3b7c29f7ce3d69dfb505eedd4c1"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000,
+          "timely_pair_cp": {
+            "hits": 2000,
+            "estimate": 1.0,
+            "lower": 0.9974656300443662,
+            "upper": 1.0
+          },
+          "power_screen": "pass"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22611-iid_scale-e225.npy",
+            "sha256": "9a43f7cb7eee71dfcdbd1a49db40dedaad8b97e7318b23c44548c3a7dd99f6e4"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000
+        }
+      }
+    },
+    {
+      "seed": 22611,
+      "scenario_index": 2,
+      "scenario": "ar_level",
+      "paths": 2000,
+      "input_sha256": "480a25637218d896ccd8f7a854014a2fa5b5246a002fcba7890c4d8449e55be5",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22611-ar_level-e226.npy",
+            "sha256": "b189897b52e09543482bc4ebee1ffddb589d3f85e22415871801f39454b46823"
+          },
+          "at_least_one_first": 0,
+          "at_least_one_second": 0,
+          "timely_pairs": 0,
+          "timely_pair_fraction": 0.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 0,
+          "timely_pair_cp": {
+            "hits": 0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0025343699556337916
+          },
+          "power_screen": "fail"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22611-ar_level-e225.npy",
+            "sha256": "fba0202e95a64c3000195a722d920055f23d99e2c43c974399ffb561520cef8e"
+          },
+          "at_least_one_first": 1983,
+          "at_least_one_second": 1976,
+          "timely_pairs": 1972,
+          "timely_pair_fraction": 0.986,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 13,
+          "extra_releases": 13,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 13,
+          "total_releases": 3972
+        }
+      }
+    },
+    {
+      "seed": 22611,
+      "scenario_index": 3,
+      "scenario": "ar_scale",
+      "paths": 2000,
+      "input_sha256": "966c9ac91675dfa45319b7173256fa9955f0fa38108d02c4b012779bcb207ae9",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22611-ar_scale-e226.npy",
+            "sha256": "572b5d0b822787a6bb83512262f86d0a64ecaa0ef3ab8f3c60bbb2f2e2168232"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000,
+          "timely_pair_cp": {
+            "hits": 2000,
+            "estimate": 1.0,
+            "lower": 0.9974656300443662,
+            "upper": 1.0
+          },
+          "power_screen": "pass"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22611-ar_scale-e225.npy",
+            "sha256": "10e2e3d0098cd0ee4bd087a8a4bbbf51e1c8dc1daf86b96964bdab1b106ea8f4"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000
+        }
+      }
+    },
+    {
+      "seed": 22612,
+      "scenario_index": 0,
+      "scenario": "iid_level",
+      "paths": 2000,
+      "input_sha256": "76a4349389e55c8d9849607337a9b0630171dc147a6a9e9dd59a5ab323bf3a59",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22612-iid_level-e226.npy",
+            "sha256": "b189897b52e09543482bc4ebee1ffddb589d3f85e22415871801f39454b46823"
+          },
+          "at_least_one_first": 0,
+          "at_least_one_second": 0,
+          "timely_pairs": 0,
+          "timely_pair_fraction": 0.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 0,
+          "timely_pair_cp": {
+            "hits": 0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0025343699556337916
+          },
+          "power_screen": "fail"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22612-iid_level-e225.npy",
+            "sha256": "62018f9a35c3e76d94f4c6efadf5550793025808c1aa3457ea5980f8fcb5a046"
+          },
+          "at_least_one_first": 1387,
+          "at_least_one_second": 1219,
+          "timely_pairs": 953,
+          "timely_pair_fraction": 0.4765,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 226,
+          "extra_releases": 226,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 226,
+          "total_releases": 2832
+        }
+      }
+    },
+    {
+      "seed": 22612,
+      "scenario_index": 1,
+      "scenario": "iid_scale",
+      "paths": 2000,
+      "input_sha256": "b3e188539332f5ced96bf1e8550349f63dc769648c9895d26bb01252504df2f9",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22612-iid_scale-e226.npy",
+            "sha256": "ab1a9db07ae3db73199d3be36794af3408fc157f04960a00aaf1381a71b12bc8"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000,
+          "timely_pair_cp": {
+            "hits": 2000,
+            "estimate": 1.0,
+            "lower": 0.9974656300443662,
+            "upper": 1.0
+          },
+          "power_screen": "pass"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22612-iid_scale-e225.npy",
+            "sha256": "7bded407e9bc74197de6a67f9f6a34f5db1d18d3e9abc0a0a910422143a8c462"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000
+        }
+      }
+    },
+    {
+      "seed": 22612,
+      "scenario_index": 2,
+      "scenario": "ar_level",
+      "paths": 2000,
+      "input_sha256": "40dde190855f6309339b2c5c741083c088e017043b33d95074273e507d2b33bd",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22612-ar_level-e226.npy",
+            "sha256": "b189897b52e09543482bc4ebee1ffddb589d3f85e22415871801f39454b46823"
+          },
+          "at_least_one_first": 0,
+          "at_least_one_second": 0,
+          "timely_pairs": 0,
+          "timely_pair_fraction": 0.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 0,
+          "timely_pair_cp": {
+            "hits": 0,
+            "estimate": 0.0,
+            "lower": 0.0,
+            "upper": 0.0025343699556337916
+          },
+          "power_screen": "fail"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22612-ar_level-e225.npy",
+            "sha256": "dc244cdc2141a5079bd0f2d64813c2a3a58030449958814b849d159d6d61a3fa"
+          },
+          "at_least_one_first": 1985,
+          "at_least_one_second": 1986,
+          "timely_pairs": 1976,
+          "timely_pair_fraction": 0.988,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 5,
+          "extra_releases": 5,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 5,
+          "total_releases": 3976
+        }
+      }
+    },
+    {
+      "seed": 22612,
+      "scenario_index": 3,
+      "scenario": "ar_scale",
+      "paths": 2000,
+      "input_sha256": "fdd157d1e8d80914bf407c48eb24bd508256c011084424b7fc0398e7970221dc",
+      "policies": {
+        "e226": {
+          "release_times": {
+            "file": "power-22612-ar_scale-e226.npy",
+            "sha256": "db2f26c948888e9454b45b8b2952bd3a6d34d8ec007d8a0520accd13e82d83aa"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000,
+          "timely_pair_cp": {
+            "hits": 2000,
+            "estimate": 1.0,
+            "lower": 0.9974656300443662,
+            "upper": 1.0
+          },
+          "power_screen": "pass"
+        },
+        "e225": {
+          "release_times": {
+            "file": "power-22612-ar_scale-e225.npy",
+            "sha256": "e11eeaf028ef24248ebf3dd8039461e71edced27c89942b3476167c35335c39f"
+          },
+          "at_least_one_first": 2000,
+          "at_least_one_second": 2000,
+          "timely_pairs": 2000,
+          "timely_pair_fraction": 1.0,
+          "any_before": 0,
+          "before_releases": 0,
+          "any_extra": 0,
+          "extra_releases": 0,
+          "duplicates_inside_releases": 0,
+          "outside_windows_releases": 0,
+          "total_releases": 4000
+        }
+      }
+    }
+  ]
+}

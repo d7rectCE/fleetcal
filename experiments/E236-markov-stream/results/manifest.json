@@ -1,0 +1,1166 @@
+{
+  "start": "2026-12-17T01:36:27+05:00",
+  "end_including_bank": "2026-12-17T01:38:01+05:00",
+  "main_seconds": 20.67825850000372,
+  "max_workers": 3,
+  "cells": [
+    {
+      "file": "main-23611-A.npz",
+      "info": {
+        "seed": 23611,
+        "law": "A",
+        "n": 40000,
+        "draw_sha256": "f6aeff2354b5121d9163fc92a52fa33c7f5b4fcafc8492f4ade1f90836221529",
+        "date_draw_sha256": null,
+        "flags": 1571856,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.00985365260551685,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 3.768748574149411e-14
+            }
+          },
+          "planned": {
+            "classes": 6976,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 1,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 6.3993580999958795,
+        "total_seconds": 6.654630900011398,
+        "process_peak_bytes": 404463616
+      },
+      "bytes": 19545190,
+      "arrays": {
+        "bits": {
+          "sha256": "c394cff60279de74ea08d7d82d1504d868da11fc10fe9b6f85bb184a1039e850",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "f8c784aa6b57396e7c5e094c34d079d8252473e46e2f60593a921dbebf941fcc",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "9e73843a915a8786abc572d72d7516a3ac12553d63a0ad52983158e9bf6ea839",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "cecd5a9f55820fa761aaf51f5e58e0fb2711ca982cc1ed97ee50821fbb6239dd",
+          "shape": [
+            1571856
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "e65ded696d3fbf2bfed06e921879c57730fcfa5ac059bd7d076d000b936c8925",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "a25b9a43f70ce9919fb9b115417a783d1680f71dadb0a0bcc5206bd1793c8cb2",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "a47067a522a9fd5b6eb449f2b1da9966277f75c0c58a0642334c8b9d3ee92b6f"
+    },
+    {
+      "file": "main-23611-B.npz",
+      "info": {
+        "seed": 23611,
+        "law": "B",
+        "n": 40000,
+        "draw_sha256": "2c98812f136cfaabdd29812e4f56b1e129f8e4ad3dfdd7ef14db1567e9f868bd",
+        "date_draw_sha256": null,
+        "flags": 2232008,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.0006218148167456139,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 7.843527606637771e-14
+            }
+          },
+          "planned": {
+            "classes": 8487,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 1,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 6.644802900002105,
+        "total_seconds": 6.915789399994537,
+        "process_peak_bytes": 403238912
+      },
+      "bytes": 20865494,
+      "arrays": {
+        "bits": {
+          "sha256": "42da71ae577b51215ea3f9f6e09ce4e7e6ff4851e853098c6c5bb7bd2f488bfc",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "f8c784aa6b57396e7c5e094c34d079d8252473e46e2f60593a921dbebf941fcc",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "9cef198be0f456a6279c68e10f4c1b4a08e43cc37853639bf6d4ac42f421ea90",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "a7f0dc9a05ac3cbfb9a51790c0d416b901bb689a257e102bf3e217ef114ff4f2",
+          "shape": [
+            2232008
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "860614842e1d66c8d9879169404e7ab0704026d1977d72468c679ebb1f0deee7",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "750803a054db0b22f4c6a1f3daafec13d8685474a9034307dae4edffcabb10cc",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "adcba3cb1bf73a2d255cccf2bff92658f87c46eba7670b8f8c16e674839c1995"
+    },
+    {
+      "file": "main-23611-F.npz",
+      "info": {
+        "seed": 23611,
+        "law": "F",
+        "n": 40000,
+        "draw_sha256": "8ae1274db9f4ad62a941e944b742e9ea6a8c251a192d39909b21098ebc80f026",
+        "date_draw_sha256": null,
+        "flags": 4945242,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 3.202236005250825e-07,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 1.1103799901133149e-13
+            }
+          },
+          "planned": {
+            "classes": 8884,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 1,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 6.565537699993001,
+        "total_seconds": 7.133872999984305,
+        "process_peak_bytes": 410034176
+      },
+      "bytes": 26291962,
+      "arrays": {
+        "bits": {
+          "sha256": "91091b76e97380b016b2ed7717de1109b6d1c1b73244e2ef08766918f29d75db",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "0fe3f90638fcef1f885e9e0b65a5321b1d2af7ca163bcc2aa2d41ff637a88d14",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "f5acc0148747534231d40bdd4473536e581fc9d88525a3076a46d1041259c9bd",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "b456f664f10b2ef239503f41c70615da95a75ff2c86654b7bb7b7985d1c9a985",
+          "shape": [
+            4945242
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "901b630f26344a5a417bc24af1e0d1a3543cee7feb6ecb6806b32c10402ba631",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "94951e29df16c2a5b8dcca344b9bc9e8eaccde7fb7f06bd0d73874124702ec04",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "86125bb30e955ae6538f51ee4002bbb78b05562cf695bc5190339220a213cef1"
+    },
+    {
+      "file": "main-23611-U.npz",
+      "info": {
+        "seed": 23611,
+        "law": "U",
+        "n": 40000,
+        "draw_sha256": "b7f255d71fd2e6b432ad02e5c1ec97cdff4bf3fb54e5613f76266ea8a4a08000",
+        "date_draw_sha256": "7ec94addcf8105f0c4a3ea910787c74291edba1f634b9b8dff96280e5a826325",
+        "flags": 4254534,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.8700717663300281e-07,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 1.079674804447287e-13
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 3.1913577254183423e-06,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.887247300008312,
+        "total_seconds": 4.300757600023644,
+        "process_peak_bytes": 483680256
+      },
+      "bytes": 24910546,
+      "arrays": {
+        "bits": {
+          "sha256": "229ffa4e760df291ab94d092359a3c7b0cae2f46a7d1097cd1ebe3f891e4d256",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "3a6f4f69da4d154d22d020b82d671507ea6af24760e7f7df9bbd6d7947f37ba3",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "84d7e9032f7608815eb7d4c5726af6d6db63260e72501a607472b851cde4cc5d",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "511eae6b248129b6636bd4d15efb009466667bb883c1d02a03e1dccf4c5ab16c",
+          "shape": [
+            4254534
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "4977435af8a9ae342a68e8d3ade5d8812f5dc0e965bea7dc8f154178b293f76b",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "67514d90e580ecc6b6e5fd3c820f520faa7d55ee22f7443c3457ac7ebea72fdb",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "a3146ed379883400cf1f3d9a2b472f2ca035fefee6c05852bbdff8aa35f6b586"
+    },
+    {
+      "file": "main-23611-M.npz",
+      "info": {
+        "seed": 23611,
+        "law": "M",
+        "n": 40000,
+        "draw_sha256": "fb10d83f76550699231a5287b91a69747e7190245efbcba90ee0edd1011b54f1",
+        "date_draw_sha256": "ff4152fb3539129a37f33bfebadf48d0e78957469ef470ed15ac3c943ab0479b",
+        "flags": 5056138,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 2.9163357018191505e-07,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 9.648542192491639e-14
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.4327739999862388,
+        "total_seconds": 3.581522499996936,
+        "process_peak_bytes": 403238912
+      },
+      "bytes": 22353754,
+      "arrays": {
+        "bits": {
+          "sha256": "3aa46111461d622e737e522b41dd6e090bd378677077249a7f13ee651c8a01dd",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "3f748b61902f7f1db5c5aaa418ae95d59fa8f5b39ec3457b918ca728d6e2dce6",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "1f2ce01f1e963e2e2dfba4c5d917d44d63f6612154efe1d962a081c82197dbef",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "4150039f69e8df2d84576db36ef7f432369f88843580519d99ad187b0abab098",
+          "shape": [
+            5056138
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d3a6dc4167d9a212d8a3ac8b241ce8761710755e7d2378feeb777fcccfc0ef50",
+          "shape": [
+            1,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "d2950463c2637c1f97d9c1d74b2499c9ccd2fa35aea6e82b04abc56a61d6899b",
+          "shape": [
+            1,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "da4357615178c16834c402fa5840223d6e9c37fc288f3450c15d7a7cbac24d4e"
+    },
+    {
+      "file": "main-23611-C.npz",
+      "info": {
+        "seed": 23611,
+        "law": "C",
+        "n": 40000,
+        "draw_sha256": "fbac5f4f10487b73302cd6966d9e5c8e95da9b0e95f9123d300550b3c6c9ff62",
+        "date_draw_sha256": null,
+        "flags": 1500442,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.005355338599488224,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 7.163717324948401e-14
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.7202811999886762,
+        "total_seconds": 4.075678599998355,
+        "process_peak_bytes": 478183424
+      },
+      "bytes": 19402362,
+      "arrays": {
+        "bits": {
+          "sha256": "e805dd42b40ea98c1b451c2bd5042dc11a6f306ad5ffbd59de31a7586f9b1d93",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "f8c784aa6b57396e7c5e094c34d079d8252473e46e2f60593a921dbebf941fcc",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "11659899fa75c0cdb1743a1a400e477d81864fc2e726ad6ed98d5aa400bb7e03",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "c494537cb9f5e2b9d3e08be8d97e8ac3c0404fd2d4e25dd4fa9c762ecdc93a35",
+          "shape": [
+            1500442
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "f20bd2bea008ede4c2ab05f9378c41c98742211f65c828b89dbc8cf660ed6eca",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "4592fe9e289631cea37dc5a7d2a6b02d201556ac882f57e67ce91a165bf051b5",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "a9ff29d5732d7c8001f3d61b3b19e5758d8d4294f32576f6278828f7418914e7"
+    },
+    {
+      "file": "main-23612-A.npz",
+      "info": {
+        "seed": 23612,
+        "law": "A",
+        "n": 40000,
+        "draw_sha256": "2e674fff5fd21aae61f12b7327f733a6ab23239c48a1169cc855e4b73b9bc8bc",
+        "date_draw_sha256": null,
+        "flags": 1576439,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.021217365549036193,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          },
+          "planned": {
+            "classes": 7008,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 1,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.433902999997372,
+        "total_seconds": 3.691633299982641,
+        "process_peak_bytes": 403443712
+      },
+      "bytes": 19554356,
+      "arrays": {
+        "bits": {
+          "sha256": "732a835c9b350b1d1f2013b0690874bb1faa520b6e2ec30fc6b6c39bd200abba",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "f8c784aa6b57396e7c5e094c34d079d8252473e46e2f60593a921dbebf941fcc",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "4c656a678ca0d5a43d55b83bde364da3755bb832fc75fd415898a2d721804f62",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "67b4c6f12c43aa819223f173084bddea0b903d411abee656fa31e41259b968f1",
+          "shape": [
+            1576439
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "df13964b15ab65519a33ce3b2c9232579d71d7fc9b8bb978d1d276385fbade3e",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "6c4893c26c1ad0b18e7846d372097b1f6c54acf2928a9893412c96c86fb41888",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "f0e458552d25c1fd117a0077ae065bab9ef83530dfccaeaa46a22c06ea7d54bb"
+    },
+    {
+      "file": "main-23612-B.npz",
+      "info": {
+        "seed": 23612,
+        "law": "B",
+        "n": 40000,
+        "draw_sha256": "162a98059de88fb195b294315a179d980f831cfb4aa68fcf8e890fa56d8cccdb",
+        "date_draw_sha256": null,
+        "flags": 2237909,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.0021184723434869435,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 1.0683045379860519e-13
+            }
+          },
+          "planned": {
+            "classes": 8576,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 1,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.4791199000319466,
+        "total_seconds": 3.9869557000056375,
+        "process_peak_bytes": 483680256
+      },
+      "bytes": 20877296,
+      "arrays": {
+        "bits": {
+          "sha256": "999c383623188fc7852ad791826572600980753838db84b115ba8f7ee120d733",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "f8c784aa6b57396e7c5e094c34d079d8252473e46e2f60593a921dbebf941fcc",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "7800b0efe26d4c144c8754aadf751b289e3f6c976cc7288f13e4d3726bfbb6ac",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "3472e20ef29574675ec79ad74d245f3720d24f57355f1a05b793aab6801d1049",
+          "shape": [
+            2237909
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "388265c387ae84950d1bc9ed180e3be89dcd3b490ff5c8965631f4f0808e03dc",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "29d3231d312041bf8427d46a4f510fdc6c1923052561ddf0d6dc5ac219cbb9b7",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "e44a6b8f83ed0f9b8d7d4da4df9bbe57149205922f097f92bdfbda93892e8f1c"
+    },
+    {
+      "file": "main-23612-F.npz",
+      "info": {
+        "seed": 23612,
+        "law": "F",
+        "n": 40000,
+        "draw_sha256": "ba8052735a3406c696450e59f3372140401df2713ff5caec571ee8c44bbd150c",
+        "date_draw_sha256": null,
+        "flags": 4938004,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 2.6661689966900326e-07,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 9.375164236901704e-14
+            }
+          },
+          "planned": {
+            "classes": 8996,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 1,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.583600899990415,
+        "total_seconds": 4.141344600007869,
+        "process_peak_bytes": 478183424
+      },
+      "bytes": 26277486,
+      "arrays": {
+        "bits": {
+          "sha256": "13e4ca2e1e4dad8875c3821226369dc2e855593fb44e9a93063d243873823fcf",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "0fe3f90638fcef1f885e9e0b65a5321b1d2af7ca163bcc2aa2d41ff637a88d14",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "c48d6cff3b1cab8869a231eaa12a1f930bbc0a011162993e70231f4514095cb3",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "64e8a250614c9ffcf34517fc5f1e103b38d77e6c7c7dc62372ed99c7b93a77df",
+          "shape": [
+            4938004
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "9c6a7614bd076d5f0488703afe4e9c8f4b070eb1a7872e5b17a29d8c1f9f7c78",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "e22aaeb29e71b61ca871a6308c257ce5963199aeda62114cbe6eba1d2068fbcf",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "059b79d0a6edff9d769bb1e8fb2a54ed9d2b22a37be347439324e235b091f6ce"
+    },
+    {
+      "file": "main-23612-U.npz",
+      "info": {
+        "seed": 23612,
+        "law": "U",
+        "n": 40000,
+        "draw_sha256": "a779fe5e0c379b2a0318f21df2c31271f38aae67726b65c530bf4a42ea0cbd7c",
+        "date_draw_sha256": "00b904fe2b5941fa7c2eb091826b511ef270a43a3de32ad60ad6ed0811843f93",
+        "flags": 4250240,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 4.780404017079576e-08,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 1.599353494362112e-13
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.6794603199254965e-06,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 1.496095802769758e-13
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.7072803000046406,
+        "total_seconds": 4.142242600006284,
+        "process_peak_bytes": 481730560
+      },
+      "bytes": 24901958,
+      "arrays": {
+        "bits": {
+          "sha256": "2027af4a8f9666afeb6ebf1499b09aca74c3edcdd08c78d7a1974806a2a1088d",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "dc01f6b4d87f0be6f4f1d1e04dc35bd732204f74cadf02eb70e9dcdabbb32899",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "3f1c8c2374b9ff6b548b4df68a2d760bac6d91098484ebbb7a9e7adb5966751d",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "dde6771a61a0731184ee683ea22668d26cb4ea18070ffe5cad4208542feb83ad",
+          "shape": [
+            4250240
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "63b08c28e6c3345c8eaba22086a013bb5dc517df34de18e4c324682637c42151",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "bfc16eff31f3390524aa18360b6fdc867880494747cb9d048db1d64dfbcbcedc",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "3488c824bb4d83426634c3d956e4b41660dea7735eebeebc04f22829a9b9f26d"
+    },
+    {
+      "file": "main-23612-M.npz",
+      "info": {
+        "seed": 23612,
+        "law": "M",
+        "n": 40000,
+        "draw_sha256": "3d7e5ed0aee621f15b10ab63dee8c59395862b2265fc7809797ea36357ecee83",
+        "date_draw_sha256": "d6d1e30a2d72a30cd0a431cf8e603aeb9ea4c79cdc7dc771afe4f454405c57c4",
+        "flags": 5040900,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 6.178978961823844e-07,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 9.788344229550483e-14
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.068275200028438,
+        "total_seconds": 3.3202132000005804,
+        "process_peak_bytes": 483680256
+      },
+      "bytes": 22323278,
+      "arrays": {
+        "bits": {
+          "sha256": "75c778daa27b8529d5b35400a07081913f5e5de4974e15a29d4cf9a81d85d826",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "046dc50789aa3835d4d7730e18079ba0a41d11da033c552c3aeb50fa453d7d41",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "97772d0f5210b719f33650b98a5cd5b3fe460ab29af62384860b17b86cf48394",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "d5e1f64792374d8dbf658c814688ceb6464cf84eb2f4d406d9ea852bb7c015d6",
+          "shape": [
+            5040900
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d05b561d560277a56070e376bb568f588961452f2f3a9c141b0c18299667b886",
+          "shape": [
+            1,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "5e77c1f3d1c0fd95620795168d2f78e86316affd95bee61e4bd36fa798fbc073",
+          "shape": [
+            1,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "d5ae66e9858c1dc46d01d0f430e053e3cdb115a05e11cf64c84412764b5b9daf"
+    },
+    {
+      "file": "main-23612-C.npz",
+      "info": {
+        "seed": 23612,
+        "law": "C",
+        "n": 40000,
+        "draw_sha256": "fabf1e0bd25c0d39c0013f7d4a5013e0ca50ac408adbf617c0ba3a550838f0a3",
+        "date_draw_sha256": null,
+        "flags": 1501480,
+        "direct_flags_rows": 8,
+        "direct_draw_rows": 1,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.02888103616115023,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 1.1408184002156294e-13
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 720,
+              "fixed": 0,
+              "checked_require_flag": false,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 3.405157200031681,
+        "total_seconds": 3.7115252000221517,
+        "process_peak_bytes": 479272960
+      },
+      "bytes": 19404438,
+      "arrays": {
+        "bits": {
+          "sha256": "db5f3460c9c7d8a9d02bf1808c61703b9ada83900a18b6e2041d152a546a9845",
+          "shape": [
+            40000,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "f8c784aa6b57396e7c5e094c34d079d8252473e46e2f60593a921dbebf941fcc",
+          "shape": [
+            40000
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "698825e054c8ed93c7ff35132ed472cef26d7b0ec39f8a881ac3857bc4bad84c",
+          "shape": [
+            200001
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "40f968f5a8762274c95ffa2765d2a57c6d0697d72253624705f0923a4e997fa7",
+          "shape": [
+            1501480
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "2c5acb1ff8c3e61a6e91f57115bdd514b9cb30f20d1e6c92d31ea924661c4c31",
+          "shape": [
+            2,
+            40000,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "647fab6fedaed756e387e60ac4619a18639ec387e367050fd00fb74b67585228",
+          "shape": [
+            2,
+            40000,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "9707c576918b37cfbc5b1c9f236c3149129e630e3aefa18fbb30a6e7b5dd1eb3"
+    }
+  ],
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "river": "0.26.1",
+      "numba": "0.68.1"
+    },
+    "sha256": {
+      "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+      "docs/research/markov-selective/night/terminal.json": "e82c6dfe1842e0b274bd9da87b0706427cc692ca03dca5576ad84fbf0ac7689e",
+      "experiments/E236-markov-stream/results/protocol.md": "3b3cad510d83ee34be7d37131aa802f3a20620bbd4435b368a5fdc4c6987395f",
+      "docs/research/markov-selective/stream-design.md": "6281d0fba85562ecb8c4b2dfc2054c44356cebb5f41a366e89d812aef84371f9",
+      "experiments/E236-markov-stream/stream_core.py": "fe6d3626e74f458a268864c346289e75e0de6b9b9c08c76d4a14cc8eedc7ef2c",
+      "experiments/E236-markov-stream/stream_audit.py": "b71e28207a7d9bb41872520e1230d4dc6ffd8f0d88b82e20484d0c432d5b1b68",
+      "experiments/E236-markov-stream/stream_stats.py": "fecbf59a152c485bb2fdbc4f7dd2a8741d1008bba7e4f6f347fa29d4ce5a2fc0",
+      "experiments/E236-markov-stream/stream_report.py": "f62f129750020f01d829819d323263cd4bf2ff62737e58fccc477434863df367",
+      "experiments/E236-markov-stream/reproduce.py": "7c05243fea50f64e30fdfbebd1902b5dd4c094feab208a0c144af0afad857364",
+      "experiments/E236-markov-stream/test_stream_engine.py": "1dcecaaca535b8a81755c743226f33ca096ab153a209b9c6e46a3014ef4f4ab0",
+      "fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472",
+      "fleetcal/markov.py": "5e168fcaae266040bbaef416b021b9519ea13934342f5cc1dbdd1c3d3a05d6f7",
+      "fleetcal/_markov_exact.py": "1da28330a5050b0cac4c0e7d2b93eda994934151325d94b2d48082100b179b79",
+      "tools/markov_terminal.py": "67cbdcbb9ffbce89ddd033f7577f9c35f1222694175aa1cf254a47697ee19e62",
+      "tools/markov_terminal_bounds.py": "290a91465caad7aa516d5bf0f895df7a798a777e00321e6beeb620c9a566d8fd",
+      "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+      "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+      "tools/markov_selected.py": "1dfb6897fe3e810b23ec30899e40995ba16534fe5199d2bdf0d1bc4aa7f65835",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+      ".venv/Lib/site-packages/river/drift/adwin.py": "7642bb8fa92109ee0f51da25af4f4c5e8254643fc9eaa48120c8f3e317245313",
+      ".venv/Lib/site-packages/river/drift/binary/ddm.py": "87e0f09241146edb715bda46d3784972035e783ded8a1d6523bb4ea2da26184b",
+      ".venv/Lib/site-packages/river/drift/page_hinkley.py": "9722e459becb6e0845992d63e89582a179d93ef9506c9b0d5107d5fd1de2133d",
+      ".venv/Lib/site-packages/river/stats/mean.py": "3ceb9ab288b664231dce7336e3c2be2f7bb5de0e1fba8d88c5b2371d708310b8",
+      ".venv/Lib/site-packages/river/_river_rust.cp312-win_amd64.pyd": "6c83b482e02b01efe5d925554f7255800c1b0a521b08d8e03166ff8e19b19ffb"
+    }
+  },
+  "pilot_sha256": "450ab560fdd354736d3750d394a3c8e3ea30e4dde16cfd7d3377a23f5846fd83",
+  "benchmark": [
+    {
+      "audit": {
+        "mode": "planned",
+        "facts": 72000,
+        "alerts": 86,
+        "flags": 12469,
+        "trace_sha256": "3f5b71234e3a002aa988f3e79bbf3461b3a96aca04544459a404fe0b6610ff82"
+      },
+      "wall_seconds": 45.39838709999458,
+      "init_seconds": 0.11453409999376163,
+      "updates_seconds": 45.28383150001173,
+      "microseconds_per_fact": 628.9421041668295,
+      "tick336_seconds": 16.867547300003935,
+      "python_peak_bytes": 7845186
+    },
+    {
+      "audit": {
+        "mode": "continuous",
+        "facts": 72000,
+        "alerts": 99,
+        "flags": 12469,
+        "trace_sha256": "d36a6270c1ea8c8e58cb68e6e7f6d491fbfdb5f21ab45d52280822019baa85a5"
+      },
+      "wall_seconds": 28.45783840000513,
+      "init_seconds": 0.09430349999456666,
+      "updates_seconds": 28.363508699985687,
+      "microseconds_per_fact": 393.93762083313453,
+      "tick336_seconds": 0.04023929999675602,
+      "python_peak_bytes": 7552846
+    }
+  ],
+  "parent_peak_bytes_before_report": 233164800
+}

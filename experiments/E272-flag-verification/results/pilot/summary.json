@@ -1,0 +1,314 @@
+{
+  "27200": {
+    "bank": {
+      "input_sha256": [
+        "e3c3b9863a9ae315039d6a513ece3db593df23ba0771a0e5dacc649591873650"
+      ],
+      "paths": 64,
+      "silent": 29
+    },
+    "criterion": null,
+    "null": {
+      "exchangeable": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 0
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 32
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 63
+          }
+        },
+        "duplicates": 0,
+        "ev": 0.0,
+        "ev_ci95": [
+          0.0,
+          5.6009089386636575
+        ],
+        "issued": 0,
+        "passed": 0,
+        "reduction": 1.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "iid_fixed": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 0
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 32
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 63
+          }
+        },
+        "duplicates": 0,
+        "ev": 0.0,
+        "ev_ci95": [
+          0.0,
+          5.6009089386636575
+        ],
+        "issued": 0,
+        "passed": 0,
+        "reduction": 1.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "input_sha256": [
+        "c10b897e56c6ad8e074b829fc84710be2563139040fc446191e7245de40dac52"
+      ],
+      "opportunities": 50,
+      "or_ticks": 95,
+      "paths": 64,
+      "target_ticks": 95
+    },
+    "ramp45": {
+      "exchangeable": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 64
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 94
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 162
+          }
+        },
+        "duplicates": 0,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 0,
+        "issued": 0,
+        "lost": 64,
+        "median_extra": null,
+        "no_post_flag": 0,
+        "passed": 0,
+        "retained": 0,
+        "retention": 0.0,
+        "retention_lower": 0.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "iid_fixed": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 64
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 94
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 162
+          }
+        },
+        "duplicates": 0,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 0,
+        "issued": 0,
+        "lost": 64,
+        "median_extra": null,
+        "no_post_flag": 0,
+        "passed": 0,
+        "retained": 0,
+        "retention": 0.0,
+        "retention_lower": 0.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "input_sha256": [
+        "e406ca0d7070b1cde8a2f33de9a5bfd489dc6be41b6f08e9ff9ec6207db918d6"
+      ],
+      "opportunities": 64,
+      "or_ticks": 343,
+      "paths": 64,
+      "target_ticks": 316
+    },
+    "step25": {
+      "exchangeable": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 0
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 62
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 103
+          }
+        },
+        "duplicates": 0,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 0,
+        "issued": 0,
+        "lost": 63,
+        "median_extra": null,
+        "no_post_flag": 1,
+        "passed": 0,
+        "retained": 0,
+        "retention": 0.0,
+        "retention_lower": 0.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "iid_fixed": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 0
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 62
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 103
+          }
+        },
+        "duplicates": 0,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 0,
+        "issued": 0,
+        "lost": 63,
+        "median_extra": null,
+        "no_post_flag": 1,
+        "passed": 0,
+        "retained": 0,
+        "retention": 0.0,
+        "retention_lower": 0.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "input_sha256": [
+        "acdde847c1f7431b7b277ad414ea10f6b3b44178c5d2110763c2a340b2270d96"
+      ],
+      "opportunities": 63,
+      "or_ticks": 185,
+      "paths": 64,
+      "target_ticks": 161
+    },
+    "step45": {
+      "exchangeable": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 64
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 68
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 143
+          }
+        },
+        "duplicates": 0,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 0,
+        "issued": 0,
+        "lost": 64,
+        "median_extra": null,
+        "no_post_flag": 0,
+        "passed": 0,
+        "retained": 0,
+        "retention": 0.0,
+        "retention_lower": 0.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "iid_fixed": {
+        "cutoff": 0,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 64
+          },
+          "ddm": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 68
+          },
+          "ph": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 143
+          }
+        },
+        "duplicates": 0,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 0,
+        "issued": 0,
+        "lost": 64,
+        "median_extra": null,
+        "no_post_flag": 0,
+        "passed": 0,
+        "retained": 0,
+        "retention": 0.0,
+        "retention_lower": 0.0,
+        "target_passed": 0,
+        "tick_retention": 0.0
+      },
+      "input_sha256": [
+        "a2b85ecfc5bb6eeb9e2a778a89444834469caf3fb88b37c688ccfb7cb7d10d99"
+      ],
+      "opportunities": 64,
+      "or_ticks": 293,
+      "paths": 64,
+      "target_ticks": 275
+    }
+  }
+}

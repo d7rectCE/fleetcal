@@ -1,0 +1,4 @@
+{
+  "goal": "Additional independent holdout before running any detector, no outcome-based selection. DAMADICS Lublin Sugar Factory, tables 3–5. All 25 daily files times 3 actuators. 75 address-days. One 0.05 budget, no resets at marks. Same numeric model and E218 inference as protocol.json. No waveform or alarm inspection before rule selection.",
+  "rules": "Measured physical analog fields per actuator without controller output. Use 10 s aggregation as for 3W. Include all logged starts, 19, class and arm as given. First alert at or after start strictly before the first among next start, logged end exclusive when present, 600 seconds and file end. Report separately hits within 60 seconds. End and start clock seconds use zero-based local seconds-of-day. No filling the unrecorded end. Alerts outside windows are unmatched workload only. Timing specifications chosen for this audit. Preserve f19 caveat. Retrieval scripts only, no redistribution of raw data."
+}

@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "source_sha256": "f5e451b72aa9ee5422cd40ce27a977dc65b17b60aab28c2aa056d82261720426",
+  "inputs": {
+    "source.py": "1e72fae3cd9a3d670382a47cde333176c5ebd0cbd38e07debdbeb990647e53fd",
+    "reproduce.py": "4c0ce97de953b27c236350574c0ee022e92fab1a019b1cd1d102dceaae2286d3",
+    "report_outputs.py": "b33758cca3cd81b72ae1ae86fbd497d0d7211e7337049267dd6e619b5c1a3069",
+    "risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3",
+    "protocol": "bddff641320813bdd3904330225962e4dc79d4f640b8b3067fb1b49a4a7d65eb"
+  },
+  "outputs": {
+    "results/hours.csv.gz": "e917f65df6e960a0eed680bc0f20d72909cd1e3ffcea002cd6df7091bb37508f",
+    "results/models.json": "c2ddda7c801643d33ea9cce47c130288385463e3859c5dade683f94e01fe851c",
+    "results/events.csv.gz": "b3808df51cb883ab3254f0b3bfb2416e3803d2c98fb7d075b758aac4299784b4",
+    "results/technical_log.csv.gz": "4fb55dd3761a377a7c18a068184c2c040380f65da4a70457a93946e229ce167b",
+    "results/event_parse.json": "4d1e21360aaeae6ebae847c287286945d274aafb8255e7761b8abc24cecda504",
+    "results/trace.csv.gz": "1949f2ab5ef346e74653c9b298e0a974c4a4e9b4349bbccf4359f83da55da27e",
+    "results/paths.json": "33849c195afc59e33c9a1899db60c738d581ec6c1af14137f47d8bf563a07bd1",
+    "results/episodes.json": "f645aaf9941fa3bb6a47da62fad5f88502fbeff2f727639b6bc40772e27e8a09",
+    "results/summary.json": "fcd1b4cc47bed6391ab89266292ba5d18739a1e1861065310adc21c35b6dda81",
+    "report/REPORT.md": "e1b877739e845489f2fc6d8ec73a48034b4f1af120c9794b2bbe0cd9dafeff33",
+    "report/sensitivity.png": "e3c230b4d0523a5c02916211586176b5ba8922679305ff27534b16a5b1df64e5"
+  }
+}

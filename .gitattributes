@@ -1,6 +1,8 @@
 * text=auto
 *.cmd text eol=crlf
 *.npz binary
+*.npy binary
+*.gz binary
 *.png binary
 *.pdf binary
 
@@ -10,3 +12,38 @@
 /uv.lock -text
 /experiments/E147-native-library-benchmark/** -text
 /experiments/E148-h720-native-score/** -text
+/experiments/E200-immediate-risk/** -text
+/experiments/E201-care-risk/** -text
+/experiments/E202-incident-onsets/** -text
+/experiments/E203-weak-limit/** -text
+/experiments/E204-planned-risk/** -text
+/experiments/E205-greece-transfer/** -text
+/experiments/E206-paired-control/** -text
+/experiments/E207-siemens-paired/** -text
+/experiments/E208-paired-replication/** -text
+/experiments/E209-paired-exact/** -text
+
+/experiments/E210-live-scada/** -text
+/experiments/E211-live-budget/** -text
+/experiments/E212-native-rate/** -text
+/experiments/E213-operating-cost/** -text
+/experiments/E214-episodes/** -text
+/experiments/E215-receipt/** -text
+/experiments/E216-rolling/** -text
+/experiments/E217-distinct/** -text
+/experiments/E218-small-receipt/** -text
+/experiments/E219-recurrent-check/** -text
+/experiments/E220-rearm/** -text
+/experiments/E221-agreement/** -text
+/experiments/E222-transition/** -text
+/experiments/E223-transfer/** -text
+/experiments/E224-refresh/** -text
+/fleetcal/live_scada.json -text
+/fleetcal/live_view.html -text
+/docs/reports/live.html -text
+
+# Preserve the byte representation used by the experiment manifests, including on Windows.
+/experiments/E149-*/** -text
+/experiments/E1[5-9][0-9]*/** -text
+/experiments/E2[2-9][0-9]*/** -text
+/experiments/archives/** -text

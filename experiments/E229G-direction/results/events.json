@@ -1,0 +1,1508 @@
+{
+  "abrupt_balanced": {
+    "events": [
+      {
+        "index": 12639,
+        "period": 15,
+        "tick": 512,
+        "up": 5.956482812868681,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              15
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              1,
+              15
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              1,
+              15
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 33231,
+        "period": 44,
+        "tick": 224,
+        "up": 5.284889736201648,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 38239,
+        "period": 51,
+        "tick": 192,
+        "up": 5.613413993878117,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 38719,
+        "period": 51,
+        "tick": 672,
+        "up": 0.0,
+        "down": 6.48661625781813,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 52079,
+        "period": 70,
+        "tick": 352,
+        "up": 6.5327457991848785,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      }
+    ],
+    "continuous": [
+      12639,
+      17919,
+      19487,
+      32159,
+      33215,
+      38207,
+      38719,
+      46975,
+      52095
+    ],
+    "bank": {
+      "change": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5.956482812868681,
+        null,
+        null,
+        null,
+        null
+      ],
+      "worsening": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5.956482812868681,
+        null,
+        null,
+        null,
+        null
+      ],
+      "binary": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "mistakes_sha256": "566ce36119741d091a6655e312095e3075fa19362bf22c38648a03bf5c3ea3d7",
+    "n": 50800,
+    "errors": 23750
+  },
+  "gradual_balanced": {
+    "events": [
+      {
+        "index": 3279,
+        "period": 2,
+        "tick": 512,
+        "up": 5.865195719951154,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              2
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              1,
+              2
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              1,
+              2
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 10575,
+        "period": 12,
+        "tick": 608,
+        "up": 5.3927440692555795,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              2,
+              12
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              2,
+              12
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              2,
+              12
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 13823,
+        "period": 17,
+        "tick": 256,
+        "up": 0.0,
+        "down": 6.94509719154455,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              17
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              3,
+              17
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              3,
+              17
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 13919,
+        "period": 17,
+        "tick": 352,
+        "up": 2.3259895254981853,
+        "down": 9.730312290606467,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              17
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              3,
+              17
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              3,
+              17
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 23375,
+        "period": 30,
+        "tick": 448,
+        "up": 5.318767311538052,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              4,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              3,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              4,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      }
+    ],
+    "continuous": [
+      3295,
+      10559,
+      12447,
+      13823,
+      13919,
+      23039,
+      23391
+    ],
+    "bank": {
+      "change": [
+        null,
+        5.865195719951154,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5.3927440692555795,
+        null,
+        null,
+        null,
+        null,
+        9.730312290606467,
+        null,
+        null
+      ],
+      "worsening": [
+        null,
+        5.865195719951154,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5.3927440692555795,
+        null,
+        null,
+        null,
+        null,
+        2.3259895254981853,
+        null,
+        null
+      ],
+      "binary": [
+        null,
+        1.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        null,
+        null,
+        null,
+        1.0,
+        null,
+        null
+      ]
+    },
+    "mistakes_sha256": "1c8b85da04c2f6176f7d39075d8ba1a552314aaf7696fe4c8df58e7352eda6d2",
+    "n": 22102,
+    "errors": 16374
+  },
+  "incremental_abrupt_balanced": {
+    "events": [
+      {
+        "index": 18463,
+        "period": 23,
+        "tick": 576,
+        "up": 4.721615273786164,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 21471,
+        "period": 27,
+        "tick": 704,
+        "up": 0.6912603772030544,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 26623,
+        "period": 35,
+        "tick": 96,
+        "up": 0.0,
+        "down": 6.3508529610858835,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 45103,
+        "period": 60,
+        "tick": 576,
+        "up": 5.322953068089119,
+        "down": 0.01977969430323089,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 47791,
+        "period": 64,
+        "tick": 384,
+        "up": 3.247595264191645,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 53391,
+        "period": 72,
+        "tick": 224,
+        "up": 0.0,
+        "down": 7.528517213141737,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 74495,
+        "period": 101,
+        "tick": 448,
+        "up": 2.689264371002386,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      }
+    ],
+    "continuous": [
+      7871,
+      16351,
+      18495,
+      21055,
+      26591,
+      34495,
+      42271,
+      45087,
+      47775,
+      53407,
+      61247,
+      70239,
+      71935,
+      74463
+    ],
+    "bank": {
+      "change": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "worsening": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "binary": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "mistakes_sha256": "33fada882615880962b355aaa7117524079a1091391e1d43e7aa7835ba89a344",
+    "n": 77938,
+    "errors": 52428
+  },
+  "incremental_reoccurring_balanced": {
+    "events": [
+      {
+        "index": 18495,
+        "period": 23,
+        "tick": 608,
+        "up": 4.774934554525329,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 21311,
+        "period": 27,
+        "tick": 544,
+        "up": 1.1653461606785105,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 53391,
+        "period": 72,
+        "tick": 224,
+        "up": 0.0,
+        "down": 6.764754597315764,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      }
+    ],
+    "continuous": [
+      7903,
+      17663,
+      18495,
+      21119,
+      26143,
+      26623,
+      33151,
+      33855,
+      41215,
+      48063,
+      53343,
+      61215,
+      71743,
+      74495,
+      79807
+    ],
+    "bank": {
+      "change": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "worsening": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "binary": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "mistakes_sha256": "e936183f57161f4ab465c045e03f900fe22d85343b5e6f3250e093580126c96d",
+    "n": 77938,
+    "errors": 58584
+  },
+  "incremental_balanced": {
+    "events": [],
+    "continuous": [
+      6719,
+      12223,
+      16223,
+      21471,
+      41759
+    ],
+    "bank": {
+      "change": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "worsening": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "binary": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "mistakes_sha256": "c38b7b33a490e2e06684f7e416de96c1962984fab920283f9f1a918bf17c0d34",
+    "n": 54970,
+    "errors": 44526
+  },
+  "abrupt_imbalanced": {
+    "events": [
+      {
+        "index": 83919,
+        "period": 114,
+        "tick": 512,
+        "up": 9.387551122173907,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 91215,
+        "period": 124,
+        "tick": 608,
+        "up": 0.14985372985307105,
+        "down": 1.9162566304345068,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 122991,
+        "period": 168,
+        "tick": 704,
+        "up": 6.093987142497865,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 128719,
+        "period": 176,
+        "tick": 672,
+        "up": 0.0,
+        "down": 6.182733252873723,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      },
+      {
+        "index": 242975,
+        "period": 335,
+        "tick": 448,
+        "up": 6.287861510955246,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "binary": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          }
+        }
+      }
+    ],
+    "continuous": [
+      36351,
+      83903,
+      90687,
+      122975,
+      128735,
+      137631,
+      184511,
+      211231,
+      231007,
+      242975,
+      247839,
+      279775,
+      336831
+    ],
+    "bank": {
+      "change": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "worsening": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "binary": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "mistakes_sha256": "b6f529c29e27515e19fe88a99e306bb8d239c8d3cf96e31dd42f196ce5ea3ef6",
+    "n": 353227,
+    "errors": 118771
+  },
+  "gradual_imbalanced": {
+    "events": [
+      {
+        "index": 3311,
+        "period": 2,
+        "tick": 544,
+        "up": 4.696682183138622,
+        "down": 0.0,
+        "direction": "higher_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              2
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "worsening": {
+            "rank": [
+              1,
+              2
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              1,
+              2
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      },
+      {
+        "index": 129407,
+        "period": 177,
+        "tick": 640,
+        "up": 0.0,
+        "down": 5.0201157855173015,
+        "direction": "lower_error",
+        "evidence": {
+          "change": {
+            "rank": [
+              1,
+              20
+            ],
+            "p_value": null,
+            "would_issue": true
+          },
+          "worsening": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          },
+          "binary": {
+            "rank": [
+              2,
+              20
+            ],
+            "p_value": null,
+            "would_issue": false
+          }
+        }
+      }
+    ],
+    "continuous": [
+      3327,
+      38527,
+      55359,
+      57247,
+      58367,
+      85855,
+      127551,
+      129375
+    ],
+    "bank": {
+      "change": [
+        null,
+        4.696682183138622,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "worsening": [
+        null,
+        4.696682183138622,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "binary": [
+        null,
+        1.0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    "mistakes_sha256": "3ff6989e79a2594844f5682099d9c36aaaa906e755d82bbe0cd1442378d6e313",
+    "n": 141275,
+    "errors": 81374
+  }
+}

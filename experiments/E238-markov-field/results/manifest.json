@@ -1,0 +1,207 @@
+{
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "river": "0.26.1",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1"
+    },
+    "sha256": {
+      "experiments/E238-markov-field/results/protocol.md": "d4628991b6fa57b9c1d6e61bb5df4c30570fcd901a6da15cc7faa6298d970392",
+      "experiments/E238-markov-field/reproduce.py": "0524e65c3b164b0a80988568e74d999532715bcd114ca79c0c9c6fa1912c070e",
+      "experiments/E238-markov-field/field_checks.py": "8f0203e01d55f2f0c9048d8a1b255b39fa970b0c60927b27c4f575f7a1430b48",
+      "experiments/E238-markov-field/field_report.py": "29bc0a9639fa86e79d046578273825888be4ea656336ce5fa0aca4e29e8545a4",
+      "experiments/E238-markov-field/field_monitor.py": "6b644a26c6bc57c4f515d88d3f672078563ecde1fa214714d3699bc083679bb1",
+      "experiments/E238-markov-field/losses.py": "aea549acc04f004dac9700154773c0d8cf9b919081dd488e07c2a68b16cd99b8",
+      "experiments/E238-markov-field/windows.py": "6f50eea6e22a3aae08d62b57db76586517bfb112ffe71ab17301e30c311a9251",
+      "experiments/E238-markov-field/test_field.py": "f046b87ae1766fbb253e46dcd5c2ce5c84f49b17cf70b7821c66d288a8ecf7c8",
+      "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+      "experiments/E234-flag-ceiling/results/protocol.md": "6a0077b5c8583b41e78dd263474f95d87c167a140914d7d280c11d93868a589c",
+      "experiments/E236-markov-stream/results/protocol.md": "3b3cad510d83ee34be7d37131aa802f3a20620bbd4435b368a5fdc4c6987395f",
+      "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+      "fleetcal/markov.py": "5e168fcaae266040bbaef416b021b9519ea13934342f5cc1dbdd1c3d3a05d6f7",
+      "fleetcal/_markov_exact.py": "1da28330a5050b0cac4c0e7d2b93eda994934151325d94b2d48082100b179b79",
+      "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+      "tools/markov_terminal.py": "67cbdcbb9ffbce89ddd033f7577f9c35f1222694175aa1cf254a47697ee19e62",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068"
+    }
+  },
+  "replay": {
+    "sha256": {
+      "experiments/E233-block-labels/README.md": "a08cd3023608784b69941e1bb520d16deb7c1beb4d31acd5a1ce81ae49040151",
+      "experiments/E233-block-labels/run.py": "23c446689d657430b9e2eaf71ca39f7835bcc68959975b96bd1bc86bc839f58e",
+      "experiments/E231-block-check/block_engine.py": "0b13c30d14386f99829cfd006b759040f94052fb05bd3be925176c2752b34210",
+      "experiments/E233-block-labels/results/summary.json": "9c044cc13e97b20ee90b0ca739892ac5a3cee6aaa5eeb305846bf563026b134d",
+      "experiments/E233-block-labels/results/details.json": "a400e5f840fc4df043756e7afcddeadb51a7e23e3214182b8d6cb23d676b3bb9",
+      "experiments/E233-block-labels/results/table.csv": "ce3b127ec0d0e59a707649be8fb5ecdbe6f12ccb740ef810c42d64d323e65ba4",
+      "experiments/E233-block-labels/results/status.json": "d6761924880962af10ac017817fdc72c39d4e74fd4953aa374bcff6b036dfea1",
+      "experiments/E229E-output-replay/protocol.json": "2bd883945a95808c0d6710af6702edddb8c32c9cf6fcd216187f7378756570cb",
+      "experiments/E229E-output-replay/replay.py": "f7451b707e2162a53fc6b5b835486ef5c4446bc6be7eed4cf48e1f8173fdbdbc",
+      "experiments/E229E-output-replay/results/status.json": "ae5f1f06ca3e58865553635d92834efa51a2719d6950b6730f14e0716ab62661",
+      "experiments/E229H-uci-transfer/protocol.json": "74cf434fd211fc36448e429ded2fd9fe3f77247d6c6671f33d51e63917d91043",
+      "experiments/E229H-uci-transfer/sensor.py": "022f07f7143a30a3d3b1579521382a37503e6de23b428b57a2c84b002ddc370c",
+      "experiments/E229H-uci-transfer/results/status.json": "3f37832117a5f8c47b13c5083b40788b1d974adda0a25f823f613c88e148ed4c",
+      "experiments/E229H-uci-transfer/results/markers.json": "ff1215763036f76e145bd1d4b3eec7da17f9475bd8641c8116250e67347310bc",
+      "experiments/E229H-uci-transfer/results/summary.json": "b64a7837181029f089affacb9c9656ab6d99125dc6bd633d19afa95d2fb9d401",
+      "experiments/E223-transfer/protocol.json": "daf3a2c5297027f533427afcd9e595f9916740b7d6ca2b50112b4ba8b536a394",
+      "experiments/E223-transfer/results/insects.json": "3e70d74079ed87f4c7690f429c9ff4de4a4b7e693b96294e68aceb67881b12e5"
+    },
+    "archives": {
+      "INSECTS": {
+        "E223_protocol": "daf3a2c5297027f533427afcd9e595f9916740b7d6ca2b50112b4ba8b536a394",
+        "E223_summary": "3e70d74079ed87f4c7690f429c9ff4de4a4b7e693b96294e68aceb67881b12e5",
+        "abrupt_balanced.csv": "f368a6f4b7f28ce2e9aa0a9e542e1f6924999cae3e8607f0637549798cb7b94a",
+        "gradual_balanced.csv": "69128fe3743645e6ac04727603d22a71e6a5d4611b2b4c6b342959d642f48c0b",
+        "incremental_abrupt_balanced.csv": "c1cd19d429844349009311fa372ee700d5bf0e21545fb61d0d3fba724123188b",
+        "incremental_reoccurring_balanced.csv": "f267c0fb1f4e1d68967e2a694305146425181c19a7d3c282b67b252b98407c7a",
+        "incremental_balanced.csv": "0f2a87e7f1bf9a2ede162deff83dec21fa39a3bdd1d3311c93301fea5c088a34"
+      },
+      "UCI gas": {
+        "archive": "8b6323b801363e11343ba1a5a7718e76666b715e753b3a40dbdfd1838d953fe7",
+        "streams": {
+          "ethylene_CO.txt": {
+            "member": "ethylene_CO.txt",
+            "sha256": "eb979ebf40f22bb7206b4fdd335fad6da51ad0289d2a37fdb1fff2f6e425487e",
+            "crc": 489814878,
+            "size": 642945087
+          },
+          "ethylene_methane.txt": {
+            "member": "ethylene_methane.txt",
+            "sha256": "a00f383f2734850cf61370dc687cb09e9b400648549567a2f6a43e5c6a99aaf2",
+            "crc": 3160548371,
+            "size": 638311247
+          }
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "source": "INSECTS",
+      "name": "abrupt_balanced",
+      "loss_sha256": "566ce36119741d091a6655e312095e3075fa19362bf22c38648a03bf5c3ea3d7",
+      "observations": 50800,
+      "tail": 400,
+      "blocks": 69,
+      "labels_sha256": "6d748ee506a5b4c726c019517913ff5a7ec62a7b3398818dee8eebbbe09ac20a",
+      "times_sha256": null
+    },
+    {
+      "source": "INSECTS",
+      "name": "gradual_balanced",
+      "loss_sha256": "1c8b85da04c2f6176f7d39075d8ba1a552314aaf7696fe4c8df58e7352eda6d2",
+      "observations": 22102,
+      "tail": 502,
+      "blocks": 29,
+      "labels_sha256": "27bb954e6839ceafd15bbcc563d5ac25fa261f8163bce72e89f254dccddea73e",
+      "times_sha256": null
+    },
+    {
+      "source": "INSECTS",
+      "name": "incremental_abrupt_balanced",
+      "loss_sha256": "33fada882615880962b355aaa7117524079a1091391e1d43e7aa7835ba89a344",
+      "observations": 77938,
+      "tail": 178,
+      "blocks": 107,
+      "labels_sha256": "55a2211f9be50699c2295772666b40dd40c630b5670c2871c847978d0e941f59",
+      "times_sha256": null
+    },
+    {
+      "source": "INSECTS",
+      "name": "incremental_reoccurring_balanced",
+      "loss_sha256": "e936183f57161f4ab465c045e03f900fe22d85343b5e6f3250e093580126c96d",
+      "observations": 77938,
+      "tail": 178,
+      "blocks": 107,
+      "labels_sha256": "55a2211f9be50699c2295772666b40dd40c630b5670c2871c847978d0e941f59",
+      "times_sha256": null
+    },
+    {
+      "source": "INSECTS",
+      "name": "incremental_balanced",
+      "loss_sha256": "c38b7b33a490e2e06684f7e416de96c1962984fab920283f9f1a918bf17c0d34",
+      "observations": 54970,
+      "tail": 250,
+      "blocks": 75,
+      "labels_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "times_sha256": null
+    },
+    {
+      "source": "UCI gas",
+      "name": "ethylene_CO.txt",
+      "loss_sha256": "b90539ebd16ff346b9aa161d71b0984ef7ea2cf5f8ae76cd8f482169923a97b7",
+      "observations": 384826,
+      "tail": 346,
+      "blocks": 533,
+      "labels_sha256": "8cc7c421994123ecd524c99e99d3bd0b5f99935f4a3309b24d961f34ddd06b2e",
+      "times_sha256": "34c4b3e30d95f57a4b4506b00a238d314bd1e9014afa83c3d144896c8184d78f"
+    },
+    {
+      "source": "UCI gas",
+      "name": "ethylene_methane.txt",
+      "loss_sha256": "b7ab242a1117c0c2ee8a0621f19817f3962fd9711fa68faf329838d56feac78a",
+      "observations": 381850,
+      "tail": 250,
+      "blocks": 529,
+      "labels_sha256": "fd331761be2cacf4a6ecbf308e5361e68a4ab65a608c77906c2dcaafd18e7560",
+      "times_sha256": "b6bcd35f40cca8cd065e617895c4e3a0ebbe9010aef996ab81799a6f36a29992"
+    }
+  ],
+  "pilot_sha256": "794e12b58059fc90f2fbbcf76656060e5ef7c63d4a3c380babd837ef497dfe91",
+  "continuous_sha256": "a67b82c18d83580e3d6fbc92972913f8ebc899e2a948cd165feb1445bdbc1252",
+  "windows": [
+    {
+      "file": "windows-0.json.gz",
+      "bytes": 44147,
+      "sha256": "69a808c0d0dbb0f93f0034487de9b1d8f3c0eaf741054b763f5dc3a9a0bb7108",
+      "raw_sha256": "2a6cfbbbaf958b31701591062aef7b27c75ea539d88a29430dfe41f7457c99ff"
+    },
+    {
+      "file": "windows-1.json.gz",
+      "bytes": 9476,
+      "sha256": "739735896b5f4e61cba5985b102202a789bf01e750d3c417bdaafd2550098b7b",
+      "raw_sha256": "3e71450ff1b76bf2c1aa5c4b85e30b8ed7d269291ebdb84657fe3b2e2efc8482"
+    },
+    {
+      "file": "windows-2.json.gz",
+      "bytes": 17038,
+      "sha256": "acb28d2ab2b33c5c95b7a77b43bbc3b7354b20b716f7e52c15a6ca13844c8869",
+      "raw_sha256": "5c556aa77e1aeded3ba50e01c60f2fb64f351cb4b320502529a24d9d33cfba8d"
+    },
+    {
+      "file": "windows-3.json.gz",
+      "bytes": 18262,
+      "sha256": "898dddad59fc846ea63a61d09317875df310523fdd5a8ed8768250be0584049c",
+      "raw_sha256": "3e34e4da21dd80229d1c446dca2bb05c5463c6093b46a91ede2338bcb6e3d466"
+    },
+    {
+      "file": "windows-4.json.gz",
+      "bytes": 22,
+      "sha256": "50c15d921df28492e2d9bf2da5d1cd5c78ee416bdcf478074db63d76d2381cba",
+      "raw_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "file": "windows-5.json.gz",
+      "bytes": 940666,
+      "sha256": "98fb4004cd65873dada139e85681e02e0dae3ba0299bace4325608482abd44b6",
+      "raw_sha256": "73547618baa25ed26b3771c6ead185ca9c816052c5ab654c4645d2c51d261e4b"
+    },
+    {
+      "file": "windows-6.json.gz",
+      "bytes": 810397,
+      "sha256": "f4a3e0cd4a20250e29e8deb56c2563dc91b8c85dc4d5d0a71f17684d05b6fa7f",
+      "raw_sha256": "1ea269c38682308940b140a26586c5eaa9bea5e658a7c80e63f82db6433ee04e"
+    }
+  ],
+  "workers": 3,
+  "pilot_seconds": 4.870338700013235,
+  "start": "2026-12-17T02:15:45+05:00",
+  "end": "2026-12-17T02:16:57+05:00",
+  "seconds": {
+    "load": 29.772500199993374,
+    "continuous": 32.85025640000822,
+    "join": 8.89333190000616,
+    "total": 71.51608850000775
+  }
+}

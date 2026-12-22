@@ -1,0 +1,27 @@
+{
+  "previous": "E220 validation: the extra signed-bias guard on top of mean D <= delta allowed only 4/12 and 9/12 timely pairs with gaps 12/36, and 3/12 extra incidents during either sign of sustained 2 C shift. Short periods of decent predictive performance can have positive observed D. Test an operational return based only on low forecast disagreement and adequate absolute accuracy, with identical first issuance. This policy is appropriate only where the two forecasts ordinarily agree, not a significance test of recovery.",
+  "data": "Same E218 issue, label and AWC receipt protocol. Use 42 previously observed E216-E220 stations for development only. Two untouched station groups from the same time period. Two distinct models. Retain all paired facts in actual ingestion order and all observed intervention outcomes. Do not mask an address even when control quality is poor. PH24 secondary.",
+  "cohorts": [
+    [
+      "KPVD",
+      "KBDL",
+      "KALB",
+      "KRME",
+      "KPHF",
+      "KGSO"
+    ],
+    [
+      "KFAT",
+      "KTUS",
+      "KELP",
+      "KOMA",
+      "KLIT",
+      "KMEM"
+    ]
+  ],
+  "parameters": "Use E218 scale 4 C, delta=.025, fixed90, first_mass=.5, step=6, H=240 facts per address, K=6, alpha=.05. Recovery requires on the last W entirely post-release observations both mean(min(1,abs(model-control)/4))<=A and mean(min(1,abs(model-actual)/4))<=B, replacing mean excess <= delta. Eligibility for next issuance at next unused start. Signed or absolute discrepancy of predictions alone cannot establish excess conditional loss. Never use onset, dose or future observations at prediction or alarm time. Windows W=3,4,5,6,8,10,12,15,18,24,30,36. A=.025,.05,.075,.10,.125,.15,.175,.20,.225,.25,.30,.35,.40,.45. B=.10,.15,.20,.25,.30,.40,.50,.75,1. 1512 configurations.",
+  "cases": "Identical intervention timings, issuance, metrics and checks as E220. No new threshold screening for first alerts. Additionally evaluate a level change +4 for both candidate AND control from target 12, continued to end. This is diagnostic only: a common shift need not degrade candidate relative to control, do not report its misses as low power for the paired null.",
+  "selection": "On old 42 require >=34 two8, >=30 two4, at most 5 each with duplicates on sustained +/-2, <=2 each on +4,+8. Maximize min(gap12,gap36) then sum of both, then minimum and sum of timely two2/negative2, then two4, two8, then fewer duplicates summed across all four sustained cases, then longer window. Ties in listed iteration order W,A,B. Fallback minimizes total excess over constraints then same score. Never change selection after holdout arrival.",
+  "test": "12 validation stations. Require >=200 observations each, <=3 with natural alerts. <=2/12 with >1 alert for each sustained +/-2, <=1/12 for sustained +4 and +8. Timely pairs >=8/12 with gap12 and >=10/12 with gap36 for +8. On standard gap require >=10/12 for +8 and >=8/12 for +4. Check weak criteria >=6/12 for each sign separately even if missed. E219 first-crossing bound applies under the same pointwise null scenarios irrespective of the post-issuance condition. No transfer of observed false count to AWC, and stations share calendar dates.",
+  "checks": "Before opening validation data compare pilot release times of quiet, sustained and repeated cases with public API. Full validation via API with matching all standalone times, full PH24 trace, compare to prior E220 on the same addresses. Save only JSON/JSONL. Run from code via python -X utf8 experiments/E221-agreement/run.py --pilot, fetch.py then run.py [--verify]."
+}

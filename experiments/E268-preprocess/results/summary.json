@@ -1,0 +1,1010 @@
+[
+  {
+    "tag": "raw",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.4880330956733774,
+      "floor": 0.4319791207243832,
+      "incomplete": [
+        51
+      ],
+      "lag": 100,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        123.77639905320075,
+        1210.8101985278283,
+        -142.1966373558389
+      ]
+    },
+    "substitution": {
+      "alerts": 530,
+      "timely": 216,
+      "early": 0,
+      "late": 314,
+      "none": 670
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 24,
+        "timely": 0,
+        "early": 0,
+        "late": 24,
+        "none": 1176,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.09717881944444444
+      },
+      "flip": {
+        "alerts": 936,
+        "timely": 418,
+        "early": 0,
+        "late": 518,
+        "none": 264,
+        "new": 418,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.44289930555555557
+      },
+      "day": {
+        "alerts": 378,
+        "timely": 147,
+        "early": 0,
+        "late": 231,
+        "none": 822,
+        "new": 147,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.36065538194444446
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "disjoint",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.48859169592117385,
+      "floor": 0.4324878438978554,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        0.6811965842823611,
+        699.6715102061737,
+        -139.40032066351705
+      ]
+    },
+    "substitution": {
+      "alerts": 343,
+      "timely": 78,
+      "early": 0,
+      "late": 265,
+      "none": 857
+    },
+    "window_count": 115825,
+    "archive": {
+      "original": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.09117202676451543
+      },
+      "flip": {
+        "alerts": 244,
+        "timely": 45,
+        "early": 0,
+        "late": 199,
+        "none": 956,
+        "new": 45,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.44176127778976904
+      },
+      "day": {
+        "alerts": 42,
+        "timely": 9,
+        "early": 0,
+        "late": 33,
+        "none": 1158,
+        "new": 9,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.3580228793438377
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "median",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.39945398067561844,
+      "floor": 0.3393316149627049,
+      "incomplete": [
+        51
+      ],
+      "lag": 100,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        347.8157147212992,
+        1409.3624673418362,
+        -47.234845053753816
+      ]
+    },
+    "substitution": {
+      "alerts": 70,
+      "timely": 0,
+      "early": 0,
+      "late": 70,
+      "none": 1130
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.0868576388888889
+      },
+      "flip": {
+        "alerts": 148,
+        "timely": 0,
+        "early": 0,
+        "late": 148,
+        "none": 1052,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.4419357638888889
+      },
+      "day": {
+        "alerts": 39,
+        "timely": 0,
+        "early": 0,
+        "late": 39,
+        "none": 1161,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.3527647569444444
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "pit1",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.3892829027992393,
+      "floor": 0.3364032291148778,
+      "incomplete": [
+        51
+      ],
+      "lag": 100,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        107.95042646752745,
+        779.3530517601585,
+        -137.30618930366472
+      ]
+    },
+    "substitution": {
+      "alerts": 565,
+      "timely": 319,
+      "early": 0,
+      "late": 246,
+      "none": 635
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 3,
+        "timely": 1,
+        "early": 0,
+        "late": 2,
+        "none": 1197,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.13111979166666668
+      },
+      "flip": {
+        "alerts": 752,
+        "timely": 568,
+        "early": 0,
+        "late": 184,
+        "none": 448,
+        "new": 567,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.4616753472222222
+      },
+      "day": {
+        "alerts": 552,
+        "timely": 149,
+        "early": 0,
+        "late": 403,
+        "none": 648,
+        "new": 148,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.37905381944444444
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "pit6",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.22981759370472385,
+      "floor": 0.18057867936924096,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 4801,
+      "groups": 0,
+      "max_log": [
+        -7.073471110350965,
+        321.04774028613156,
+        -146.41583026683656
+      ]
+    },
+    "substitution": {
+      "alerts": 765,
+      "timely": 468,
+      "early": 0,
+      "late": 297,
+      "none": 435
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.13469618055555554
+      },
+      "flip": {
+        "alerts": 871,
+        "timely": 571,
+        "early": 0,
+        "late": 300,
+        "none": 329,
+        "new": 571,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.3865972222222222
+      },
+      "day": {
+        "alerts": 643,
+        "timely": 191,
+        "early": 0,
+        "late": 452,
+        "none": 557,
+        "new": 191,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.33512152777777776
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "factor",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.06144468731676926,
+      "floor": 0.00788711648173223,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 241,
+      "groups": 0,
+      "max_log": [
+        1.7465153127063786,
+        103.51805872569503,
+        -140.92948967023403
+      ]
+    },
+    "substitution": {
+      "alerts": 1028,
+      "timely": 681,
+      "early": 0,
+      "late": 347,
+      "none": 172
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 1,
+        "timely": 1,
+        "early": 0,
+        "late": 0,
+        "none": 1199,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.14909288194444445
+      },
+      "flip": {
+        "alerts": 1188,
+        "timely": 974,
+        "early": 0,
+        "late": 214,
+        "none": 12,
+        "new": 973,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.5223133680555555
+      },
+      "day": {
+        "alerts": 767,
+        "timely": 329,
+        "early": 0,
+        "late": 438,
+        "none": 433,
+        "new": 328,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.38070746527777777
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "full",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.0584456748937347,
+      "floor": 0.004958262133332252,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 196,
+      "groups": 0,
+      "max_log": [
+        2.5331341394562514,
+        73.69828012710968,
+        -139.04267536307452
+      ]
+    },
+    "substitution": {
+      "alerts": 1051,
+      "timely": 710,
+      "early": 0,
+      "late": 341,
+      "none": 149
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.1496267361111111
+      },
+      "flip": {
+        "alerts": 1189,
+        "timely": 962,
+        "early": 0,
+        "late": 227,
+        "none": 11,
+        "new": 962,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.501171875
+      },
+      "day": {
+        "alerts": 800,
+        "timely": 345,
+        "early": 0,
+        "late": 455,
+        "none": 400,
+        "new": 345,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.38100694444444444
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "noise",
+    "seed": 26811,
+    "audit": {
+      "abs_corr": 0.013135165063368388,
+      "floor": 0.0,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 0,
+      "groups": 0,
+      "max_log": [
+        -9.130798244266316,
+        -2.6941118998065576,
+        -148.5607503890642
+      ]
+    },
+    "substitution": {
+      "alerts": 1157,
+      "timely": 977,
+      "early": 0,
+      "late": 180,
+      "none": 43
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 1,
+        "timely": 0,
+        "early": 0,
+        "late": 1,
+        "none": 1199,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.15059461805555555
+      },
+      "flip": {
+        "alerts": 1,
+        "timely": 0,
+        "early": 0,
+        "late": 1,
+        "none": 1199,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.44289930555555557,
+        "output_rate": 0.15059461805555555
+      },
+      "day": {
+        "alerts": 1,
+        "timely": 0,
+        "early": 0,
+        "late": 1,
+        "none": 1199,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.15059461805555555
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "raw",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.4880330956733774,
+      "floor": 0.4319791207243832,
+      "incomplete": [
+        51
+      ],
+      "lag": 100,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        123.77639905320075,
+        1210.8101985278283,
+        -142.1966373558389
+      ]
+    },
+    "substitution": {
+      "alerts": 516,
+      "timely": 232,
+      "early": 0,
+      "late": 284,
+      "none": 684
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 24,
+        "timely": 0,
+        "early": 0,
+        "late": 24,
+        "none": 1176,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.09717881944444444
+      },
+      "flip": {
+        "alerts": 936,
+        "timely": 425,
+        "early": 0,
+        "late": 511,
+        "none": 264,
+        "new": 425,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.4422439236111111
+      },
+      "day": {
+        "alerts": 378,
+        "timely": 147,
+        "early": 0,
+        "late": 231,
+        "none": 822,
+        "new": 147,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.36065538194444446
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "disjoint",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.48859169592117385,
+      "floor": 0.4324878438978554,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        0.6811965842823611,
+        699.6715102061737,
+        -139.40032066351705
+      ]
+    },
+    "substitution": {
+      "alerts": 341,
+      "timely": 77,
+      "early": 0,
+      "late": 264,
+      "none": 859
+    },
+    "window_count": 115825,
+    "archive": {
+      "original": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.09117202676451543
+      },
+      "flip": {
+        "alerts": 245,
+        "timely": 49,
+        "early": 0,
+        "late": 196,
+        "none": 955,
+        "new": 49,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.44179581264839196
+      },
+      "day": {
+        "alerts": 42,
+        "timely": 9,
+        "early": 0,
+        "late": 33,
+        "none": 1158,
+        "new": 9,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.3580228793438377
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "median",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.39945398067561844,
+      "floor": 0.3393316149627049,
+      "incomplete": [
+        51
+      ],
+      "lag": 100,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        347.8157147212992,
+        1409.3624673418362,
+        -47.234845053753816
+      ]
+    },
+    "substitution": {
+      "alerts": 59,
+      "timely": 0,
+      "early": 0,
+      "late": 59,
+      "none": 1141
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.0868576388888889
+      },
+      "flip": {
+        "alerts": 140,
+        "timely": 0,
+        "early": 0,
+        "late": 140,
+        "none": 1060,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.44091579861111113
+      },
+      "day": {
+        "alerts": 39,
+        "timely": 0,
+        "early": 0,
+        "late": 39,
+        "none": 1161,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.3527647569444444
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "pit1",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.38982961363886404,
+      "floor": 0.3366884587927428,
+      "incomplete": [
+        51
+      ],
+      "lag": 100,
+      "pairs": 4950,
+      "groups": 0,
+      "max_log": [
+        105.9913049888437,
+        833.0943830311917,
+        -131.72008670745709
+      ]
+    },
+    "substitution": {
+      "alerts": 577,
+      "timely": 333,
+      "early": 0,
+      "late": 244,
+      "none": 623
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 3,
+        "timely": 1,
+        "early": 0,
+        "late": 2,
+        "none": 1197,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.1300434027777778
+      },
+      "flip": {
+        "alerts": 715,
+        "timely": 590,
+        "early": 0,
+        "late": 125,
+        "none": 485,
+        "new": 589,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.46121961805555556
+      },
+      "day": {
+        "alerts": 567,
+        "timely": 156,
+        "early": 0,
+        "late": 411,
+        "none": 633,
+        "new": 155,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.3792751736111111
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "pit6",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.22959795463584065,
+      "floor": 0.18040218803230987,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 4778,
+      "groups": 0,
+      "max_log": [
+        -3.223873165069108,
+        343.1162046863201,
+        -139.77033428170398
+      ]
+    },
+    "substitution": {
+      "alerts": 769,
+      "timely": 451,
+      "early": 0,
+      "late": 318,
+      "none": 431
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 1,
+        "timely": 0,
+        "early": 0,
+        "late": 1,
+        "none": 1199,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.13333333333333333
+      },
+      "flip": {
+        "alerts": 852,
+        "timely": 580,
+        "early": 0,
+        "late": 272,
+        "none": 348,
+        "new": 580,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.3859678819444444
+      },
+      "day": {
+        "alerts": 616,
+        "timely": 139,
+        "early": 0,
+        "late": 477,
+        "none": 584,
+        "new": 139,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.3330859375
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "factor",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.06063650834235237,
+      "floor": 0.006624838465598036,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 214,
+      "groups": 0,
+      "max_log": [
+        0.7125302323461256,
+        93.31886730567794,
+        -127.43684849361307
+      ]
+    },
+    "substitution": {
+      "alerts": 1040,
+      "timely": 715,
+      "early": 0,
+      "late": 325,
+      "none": 160
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 1,
+        "timely": 0,
+        "early": 0,
+        "late": 1,
+        "none": 1199,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.149609375
+      },
+      "flip": {
+        "alerts": 1182,
+        "timely": 988,
+        "early": 0,
+        "late": 194,
+        "none": 18,
+        "new": 988,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.5194227430555556
+      },
+      "day": {
+        "alerts": 765,
+        "timely": 382,
+        "early": 0,
+        "late": 383,
+        "none": 435,
+        "new": 382,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.38189236111111113
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "full",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.05735686991436625,
+      "floor": 0.004169469911138352,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 183,
+      "groups": 0,
+      "max_log": [
+        -1.4571417196916627,
+        60.83688336446994,
+        -125.34277112757263
+      ]
+    },
+    "substitution": {
+      "alerts": 1053,
+      "timely": 736,
+      "early": 0,
+      "late": 317,
+      "none": 147
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 2,
+        "timely": 0,
+        "early": 0,
+        "late": 2,
+        "none": 1198,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.15052951388888888
+      },
+      "flip": {
+        "alerts": 1188,
+        "timely": 996,
+        "early": 0,
+        "late": 192,
+        "none": 12,
+        "new": 996,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.4994618055555556
+      },
+      "day": {
+        "alerts": 781,
+        "timely": 388,
+        "early": 0,
+        "late": 393,
+        "none": 419,
+        "new": 388,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.382734375
+      }
+    },
+    "decision": "fail"
+  },
+  {
+    "tag": "noise",
+    "seed": 26812,
+    "audit": {
+      "abs_corr": 0.012103475761925813,
+      "floor": 0.0,
+      "incomplete": [
+        51
+      ],
+      "lag": 0,
+      "pairs": 0,
+      "groups": 0,
+      "max_log": [
+        -10.773486977447192,
+        -1.0245418798499486,
+        -147.43630247372494
+      ]
+    },
+    "substitution": {
+      "alerts": 1157,
+      "timely": 968,
+      "early": 0,
+      "late": 189,
+      "none": 43
+    },
+    "window_count": 230400,
+    "archive": {
+      "original": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.09717881944444444,
+        "output_rate": 0.15022569444444445
+      },
+      "flip": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.4422439236111111,
+        "output_rate": 0.15022569444444445
+      },
+      "day": {
+        "alerts": 0,
+        "timely": 0,
+        "early": 0,
+        "late": 0,
+        "none": 1200,
+        "new": 0,
+        "lost": 0,
+        "input_rate": 0.36065538194444446,
+        "output_rate": 0.15022569444444445
+      }
+    },
+    "decision": "fail"
+  }
+]

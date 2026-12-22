@@ -1,0 +1,17 @@
+{
+  "goal": "New public operational observation stream with measured ingestion. No use of archive hour as delivery proxy. Engineering replay with real facts and frozen forecasts. No real null or change labels.",
+  "source": "https://aviationweather.gov/api/data/metar format=json hours=360 date=2026-12-16T00:00:00Z. official receiptTime (observations received by AviationWeather), obsTime epoch. Per-station first routine METAR per UTC hour by receipt, no later corrections. If date too old restrict to fixed covered range. No bridging targets by interpolation.",
+  "stations": [
+    "KSEA",
+    "KORD",
+    "KJFK",
+    "KATL",
+    "KDFW",
+    "KLAX"
+  ],
+  "window": "2026-12-02T00:00:00Z inclusive to 2026-12-16T00:00:00Z exclusive. First 96 hours training only, 240 hours evaluation. Missing station or unavailable feature reported, only matched targets. Equal station weights K=6, horizon=240 per address maximum. Compare against same event's receipt and actual obs; immutable decision order by observed arrival.",
+  "models": "Predict temperature per station one hour ahead, at each target UTC hour start minus 1h. Use only latest routine observations received by issuance. Control ridge on intercept, daily sin/cos and most recent temperature (penalty 1 except intercept), fit on early delivered facts only before first evaluation issuance. Candidate persistence. Loss indicator |error| > 2 deg C. Control label matched by station and actual observation. Strict prequential ordering. Skip unavailable features. No inference about deployed forecast performance.",
+  "modes": "Frozen method from E214. Evaluate raw pairing and a separate known software-fault scenario with identical control forecasts and +8 C injected bias in the candidate at evaluation UTC hours [12,84),[144,216). Recovery=48 received facts, stride 6. Standalone and River joint flags+24. Analysis on receipt time. Natural mismatch case has no synthetic labels.",
+  "criteria": "At least 4/6 addresses with >=200 eligible evaluation observations, no lookahead, no mismatched ID. Secondary stress test at least 4/6 stations with first and second alerts within respective fault windows, including delivery delay. Results conditional on public archive, no population claim, no field false-alert count. Report raw receipt anomalies, coverage and delays. No substitution of planned times.",
+  "run": "python -X utf8 experiments/E215-receipt/run.py. No simulation seeds. Verify hash of downloaded observations and test join/late data on toy records before replay."
+}

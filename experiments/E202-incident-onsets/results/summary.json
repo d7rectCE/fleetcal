@@ -1,0 +1,258 @@
+{
+  "202016": {
+    "duration": {
+      "insufficient_ref": 0,
+      "methods": {
+        "PH": {
+          "issued": 40000
+        },
+        "PH+0": {
+          "issued": 0
+        },
+        "PH+96": {
+          "issued": 0
+        },
+        "mean": {
+          "issued": 39843
+        },
+        "scan E200": {
+          "issued": 40000
+        },
+        "standalone": {
+          "issued": 0
+        }
+      },
+      "n": 40000
+    },
+    "iid": {
+      "insufficient_ref": 0,
+      "methods": {
+        "PH": {
+          "issued": 22417
+        },
+        "PH+0": {
+          "issued": 0
+        },
+        "PH+96": {
+          "issued": 0
+        },
+        "mean": {
+          "issued": 0
+        },
+        "scan E200": {
+          "issued": 0
+        },
+        "standalone": {
+          "issued": 0
+        }
+      },
+      "n": 40000
+    },
+    "stationary": {
+      "insufficient_ref": 135,
+      "methods": {
+        "PH": {
+          "issued": 39847
+        },
+        "PH+0": {
+          "issued": 0
+        },
+        "PH+96": {
+          "issued": 0
+        },
+        "mean": {
+          "issued": 10355
+        },
+        "scan E200": {
+          "issued": 38010
+        },
+        "standalone": {
+          "issued": 0
+        }
+      },
+      "n": 40000
+    },
+    "strong": {
+      "insufficient_ref": 0,
+      "methods": {
+        "PH": {
+          "by192": 3879,
+          "by576": 3879,
+          "calendar192": 3879,
+          "calendar576": 3879,
+          "early": 121,
+          "issued": 4000
+        },
+        "PH+0": {
+          "by192": 348,
+          "by576": 2815,
+          "calendar192": 348,
+          "calendar576": 2815,
+          "early": 0,
+          "issued": 2815
+        },
+        "PH+96": {
+          "by192": 1749,
+          "by576": 3544,
+          "calendar192": 1749,
+          "calendar576": 3544,
+          "early": 0,
+          "issued": 3544
+        },
+        "mean": {
+          "by192": 1845,
+          "by576": 4000,
+          "calendar192": 1845,
+          "calendar576": 4000,
+          "early": 0,
+          "issued": 4000
+        },
+        "scan E200": {
+          "by192": 3985,
+          "by576": 4000,
+          "calendar192": 3985,
+          "calendar576": 4000,
+          "early": 0,
+          "issued": 4000
+        },
+        "standalone": {
+          "by192": 2609,
+          "by576": 3999,
+          "calendar192": 2609,
+          "calendar576": 3999,
+          "early": 0,
+          "issued": 3999
+        }
+      },
+      "n": 4000
+    }
+  },
+  "202116": {
+    "duration": {
+      "insufficient_ref": 0,
+      "methods": {
+        "PH": {
+          "issued": 40000
+        },
+        "PH+0": {
+          "issued": 0
+        },
+        "PH+96": {
+          "issued": 0
+        },
+        "mean": {
+          "issued": 39844
+        },
+        "scan E200": {
+          "issued": 40000
+        },
+        "standalone": {
+          "issued": 0
+        }
+      },
+      "n": 40000
+    },
+    "iid": {
+      "insufficient_ref": 0,
+      "methods": {
+        "PH": {
+          "issued": 22010
+        },
+        "PH+0": {
+          "issued": 0
+        },
+        "PH+96": {
+          "issued": 0
+        },
+        "mean": {
+          "issued": 0
+        },
+        "scan E200": {
+          "issued": 0
+        },
+        "standalone": {
+          "issued": 0
+        }
+      },
+      "n": 40000
+    },
+    "stationary": {
+      "insufficient_ref": 143,
+      "methods": {
+        "PH": {
+          "issued": 39834
+        },
+        "PH+0": {
+          "issued": 0
+        },
+        "PH+96": {
+          "issued": 1
+        },
+        "mean": {
+          "issued": 10488
+        },
+        "scan E200": {
+          "issued": 38014
+        },
+        "standalone": {
+          "issued": 1
+        }
+      },
+      "n": 40000
+    },
+    "strong": {
+      "insufficient_ref": 0,
+      "methods": {
+        "PH": {
+          "by192": 3869,
+          "by576": 3869,
+          "calendar192": 3869,
+          "calendar576": 3869,
+          "early": 131,
+          "issued": 4000
+        },
+        "PH+0": {
+          "by192": 324,
+          "by576": 2843,
+          "calendar192": 324,
+          "calendar576": 2843,
+          "early": 0,
+          "issued": 2843
+        },
+        "PH+96": {
+          "by192": 1714,
+          "by576": 3533,
+          "calendar192": 1714,
+          "calendar576": 3533,
+          "early": 0,
+          "issued": 3533
+        },
+        "mean": {
+          "by192": 1800,
+          "by576": 4000,
+          "calendar192": 1800,
+          "calendar576": 4000,
+          "early": 0,
+          "issued": 4000
+        },
+        "scan E200": {
+          "by192": 3986,
+          "by576": 4000,
+          "calendar192": 3986,
+          "calendar576": 4000,
+          "early": 0,
+          "issued": 4000
+        },
+        "standalone": {
+          "by192": 2551,
+          "by576": 4000,
+          "calendar192": 2551,
+          "calendar576": 4000,
+          "early": 0,
+          "issued": 4000
+        }
+      },
+      "n": 4000
+    }
+  }
+}

@@ -1,0 +1,1418 @@
+{
+  "1/10": {
+    "excess_1_14": {
+      "context": [],
+      "pooled": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "reserved": [
+        1
+      ]
+    },
+    "iid": {
+      "context": 0.032993116093841326,
+      "pooled": 0.04918032786885246,
+      "reserved": 0.03296658627589308
+    },
+    "iid_exact": {
+      "context": "125786255107770067615418334406400796921680503734235427394597/3812500000000000000000000000000000000000000000000000000000000",
+      "pooled": "3/61",
+      "reserved": "20109617628294779165853359595179537006490244044113706631959251/610000000000000000000000000000000000000000000000000000000000000"
+    },
+    "risk": [
+      {
+        "context": "27/610",
+        "pooled": "44/305",
+        "reserved": "79/610"
+      },
+      {
+        "context": "9/200",
+        "pooled": "13/100",
+        "reserved": "2/25"
+      },
+      {
+        "context": "9/295",
+        "pooled": "34/295",
+        "reserved": "43/885"
+      },
+      {
+        "context": "9/290",
+        "pooled": "3/40",
+        "reserved": "47/1160"
+      },
+      {
+        "context": "3/95",
+        "pooled": "3/50",
+        "reserved": "17/475"
+      },
+      {
+        "context": "9/280",
+        "pooled": "1/20",
+        "reserved": "11/336"
+      },
+      {
+        "context": "9/275",
+        "pooled": "3/70",
+        "reserved": "59/1925"
+      },
+      {
+        "context": "1/30",
+        "pooled": "3/80",
+        "reserved": "7/240"
+      },
+      {
+        "context": "9/265",
+        "pooled": "1/30",
+        "reserved": "67/2385"
+      },
+      {
+        "context": "9/260",
+        "pooled": "3/100",
+        "reserved": "71/2600"
+      },
+      {
+        "context": "3/85",
+        "pooled": "3/110",
+        "reserved": "5/187"
+      },
+      {
+        "context": "9/250",
+        "pooled": "1/40",
+        "reserved": "79/3000"
+      },
+      {
+        "context": "9/245",
+        "pooled": "3/130",
+        "reserved": "83/3185"
+      },
+      {
+        "context": "3/80",
+        "pooled": "3/140",
+        "reserved": "29/1120"
+      },
+      {
+        "context": "9/235",
+        "pooled": "1/50",
+        "reserved": "91/3525"
+      },
+      {
+        "context": "9/230",
+        "pooled": "3/160",
+        "reserved": "19/736"
+      },
+      {
+        "context": "1/25",
+        "pooled": "3/170",
+        "reserved": "11/425"
+      },
+      {
+        "context": "9/220",
+        "pooled": "1/60",
+        "reserved": "103/3960"
+      },
+      {
+        "context": "9/215",
+        "pooled": "3/190",
+        "reserved": "107/4085"
+      },
+      {
+        "context": "67/1400",
+        "pooled": "3/200",
+        "reserved": "37/1400"
+      },
+      {
+        "context": "419/8610",
+        "pooled": "1/70",
+        "reserved": "23/861"
+      },
+      {
+        "context": "109/2200",
+        "pooled": "3/220",
+        "reserved": "119/4400"
+      },
+      {
+        "context": "41/1495",
+        "pooled": "3/230",
+        "reserved": "41/1495"
+      },
+      {
+        "context": "127/4560",
+        "pooled": "1/80",
+        "reserved": "127/4560"
+      },
+      {
+        "context": "131/4625",
+        "pooled": "3/250",
+        "reserved": "131/4625"
+      },
+      {
+        "context": "3/104",
+        "pooled": "3/260",
+        "reserved": "3/104"
+      },
+      {
+        "context": "139/4725",
+        "pooled": "1/90",
+        "reserved": "139/4725"
+      },
+      {
+        "context": "143/4760",
+        "pooled": "3/280",
+        "reserved": "143/4760"
+      },
+      {
+        "context": "49/1595",
+        "pooled": "3/290",
+        "reserved": "49/1595"
+      },
+      {
+        "context": "151/4800",
+        "pooled": "1/100",
+        "reserved": "151/4800"
+      },
+      {
+        "context": "1/31",
+        "pooled": "3/310",
+        "reserved": "1/31"
+      },
+      {
+        "context": "53/1600",
+        "pooled": "3/320",
+        "reserved": "53/1600"
+      },
+      {
+        "context": "163/4785",
+        "pooled": "1/110",
+        "reserved": "1/330"
+      },
+      {
+        "context": "167/4760",
+        "pooled": "3/340",
+        "reserved": "1/340"
+      },
+      {
+        "context": "19/525",
+        "pooled": "3/350",
+        "reserved": "1/350"
+      },
+      {
+        "context": "35/936",
+        "pooled": "1/120",
+        "reserved": "1/360"
+      },
+      {
+        "context": "179/4625",
+        "pooled": "3/370",
+        "reserved": "1/370"
+      },
+      {
+        "context": "61/1520",
+        "pooled": "3/380",
+        "reserved": "1/380"
+      },
+      {
+        "context": "187/4485",
+        "pooled": "1/130",
+        "reserved": "1/390"
+      },
+      {
+        "context": "101/2200",
+        "pooled": "3/400",
+        "reserved": "1/400"
+      },
+      {
+        "context": "137/2870",
+        "pooled": "3/410",
+        "reserved": "1/410"
+      },
+      {
+        "context": "209/4200",
+        "pooled": "1/140",
+        "reserved": "1/420"
+      },
+      {
+        "context": "1/215",
+        "pooled": "3/430",
+        "reserved": "1/430"
+      },
+      {
+        "context": "1/220",
+        "pooled": "3/440",
+        "reserved": "1/440"
+      },
+      {
+        "context": "1/225",
+        "pooled": "1/150",
+        "reserved": "1/450"
+      },
+      {
+        "context": "1/230",
+        "pooled": "3/460",
+        "reserved": "1/460"
+      },
+      {
+        "context": "1/235",
+        "pooled": "3/470",
+        "reserved": "1/470"
+      },
+      {
+        "context": "1/240",
+        "pooled": "1/160",
+        "reserved": "1/480"
+      },
+      {
+        "context": "1/245",
+        "pooled": "3/490",
+        "reserved": "1/490"
+      },
+      {
+        "context": "1/250",
+        "pooled": "3/500",
+        "reserved": "1/500"
+      },
+      {
+        "context": "1/255",
+        "pooled": "1/170",
+        "reserved": "1/510"
+      },
+      {
+        "context": "1/260",
+        "pooled": "3/520",
+        "reserved": "1/520"
+      },
+      {
+        "context": "1/265",
+        "pooled": "3/530",
+        "reserved": "1/530"
+      },
+      {
+        "context": "1/270",
+        "pooled": "1/180",
+        "reserved": "1/540"
+      },
+      {
+        "context": "1/275",
+        "pooled": "3/550",
+        "reserved": "1/550"
+      },
+      {
+        "context": "1/280",
+        "pooled": "3/560",
+        "reserved": "1/560"
+      },
+      {
+        "context": "1/285",
+        "pooled": "1/190",
+        "reserved": "1/570"
+      },
+      {
+        "context": "1/290",
+        "pooled": "3/580",
+        "reserved": "1/580"
+      },
+      {
+        "context": "1/295",
+        "pooled": "3/590",
+        "reserved": "1/590"
+      },
+      {
+        "context": "1/200",
+        "pooled": "1/200",
+        "reserved": "1/300"
+      },
+      {
+        "context": "3/610",
+        "pooled": "3/610",
+        "reserved": "1/305"
+      }
+    ]
+  },
+  "1/2": {
+    "excess_1_14": {
+      "context": [],
+      "pooled": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "reserved": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "iid": {
+      "context": 0.033048699907025705,
+      "pooled": 0.04918032786885246,
+      "reserved": 0.02624465059585477
+    },
+    "iid_exact": {
+      "context": "145265997884287669/4395513236313604096",
+      "pooled": "3/61",
+      "reserved": "3691478690448171595/140656423562035331072"
+    },
+    "risk": [
+      {
+        "context": "3/122",
+        "pooled": "32/61",
+        "reserved": "63/122"
+      },
+      {
+        "context": "1/40",
+        "pooled": "31/60",
+        "reserved": "4/15"
+      },
+      {
+        "context": "1/59",
+        "pooled": "30/59",
+        "reserved": "31/177"
+      },
+      {
+        "context": "1/58",
+        "pooled": "3/8",
+        "reserved": "31/232"
+      },
+      {
+        "context": "1/57",
+        "pooled": "3/10",
+        "reserved": "31/285"
+      },
+      {
+        "context": "1/56",
+        "pooled": "1/4",
+        "reserved": "31/336"
+      },
+      {
+        "context": "1/55",
+        "pooled": "3/14",
+        "reserved": "31/385"
+      },
+      {
+        "context": "1/54",
+        "pooled": "3/16",
+        "reserved": "31/432"
+      },
+      {
+        "context": "1/53",
+        "pooled": "1/6",
+        "reserved": "31/477"
+      },
+      {
+        "context": "1/52",
+        "pooled": "3/20",
+        "reserved": "31/520"
+      },
+      {
+        "context": "1/51",
+        "pooled": "3/22",
+        "reserved": "31/561"
+      },
+      {
+        "context": "1/50",
+        "pooled": "1/8",
+        "reserved": "31/600"
+      },
+      {
+        "context": "1/49",
+        "pooled": "3/26",
+        "reserved": "31/637"
+      },
+      {
+        "context": "1/48",
+        "pooled": "3/28",
+        "reserved": "31/672"
+      },
+      {
+        "context": "1/47",
+        "pooled": "1/10",
+        "reserved": "31/705"
+      },
+      {
+        "context": "1/46",
+        "pooled": "3/32",
+        "reserved": "31/736"
+      },
+      {
+        "context": "1/45",
+        "pooled": "3/34",
+        "reserved": "31/765"
+      },
+      {
+        "context": "1/44",
+        "pooled": "1/12",
+        "reserved": "31/792"
+      },
+      {
+        "context": "1/43",
+        "pooled": "3/38",
+        "reserved": "31/817"
+      },
+      {
+        "context": "41/840",
+        "pooled": "3/40",
+        "reserved": "31/840"
+      },
+      {
+        "context": "83/1722",
+        "pooled": "1/14",
+        "reserved": "31/861"
+      },
+      {
+        "context": "21/440",
+        "pooled": "3/44",
+        "reserved": "31/880"
+      },
+      {
+        "context": "31/897",
+        "pooled": "3/46",
+        "reserved": "31/897"
+      },
+      {
+        "context": "31/912",
+        "pooled": "1/16",
+        "reserved": "31/912"
+      },
+      {
+        "context": "31/925",
+        "pooled": "3/50",
+        "reserved": "31/925"
+      },
+      {
+        "context": "31/936",
+        "pooled": "3/52",
+        "reserved": "31/936"
+      },
+      {
+        "context": "31/945",
+        "pooled": "1/18",
+        "reserved": "31/945"
+      },
+      {
+        "context": "31/952",
+        "pooled": "3/56",
+        "reserved": "31/952"
+      },
+      {
+        "context": "31/957",
+        "pooled": "3/58",
+        "reserved": "31/957"
+      },
+      {
+        "context": "31/960",
+        "pooled": "1/20",
+        "reserved": "31/960"
+      },
+      {
+        "context": "1/31",
+        "pooled": "3/62",
+        "reserved": "1/31"
+      },
+      {
+        "context": "31/960",
+        "pooled": "3/64",
+        "reserved": "31/960"
+      },
+      {
+        "context": "31/957",
+        "pooled": "1/22",
+        "reserved": "1/66"
+      },
+      {
+        "context": "31/952",
+        "pooled": "3/68",
+        "reserved": "1/68"
+      },
+      {
+        "context": "31/945",
+        "pooled": "3/70",
+        "reserved": "1/70"
+      },
+      {
+        "context": "31/936",
+        "pooled": "1/24",
+        "reserved": "1/72"
+      },
+      {
+        "context": "31/925",
+        "pooled": "3/74",
+        "reserved": "1/74"
+      },
+      {
+        "context": "31/912",
+        "pooled": "3/76",
+        "reserved": "1/76"
+      },
+      {
+        "context": "31/897",
+        "pooled": "1/26",
+        "reserved": "1/78"
+      },
+      {
+        "context": "21/440",
+        "pooled": "3/80",
+        "reserved": "1/80"
+      },
+      {
+        "context": "83/1722",
+        "pooled": "3/82",
+        "reserved": "1/82"
+      },
+      {
+        "context": "41/840",
+        "pooled": "1/28",
+        "reserved": "1/84"
+      },
+      {
+        "context": "1/43",
+        "pooled": "3/86",
+        "reserved": "1/86"
+      },
+      {
+        "context": "1/44",
+        "pooled": "3/88",
+        "reserved": "1/88"
+      },
+      {
+        "context": "1/45",
+        "pooled": "1/30",
+        "reserved": "1/90"
+      },
+      {
+        "context": "1/46",
+        "pooled": "3/92",
+        "reserved": "1/92"
+      },
+      {
+        "context": "1/47",
+        "pooled": "3/94",
+        "reserved": "1/94"
+      },
+      {
+        "context": "1/48",
+        "pooled": "1/32",
+        "reserved": "1/96"
+      },
+      {
+        "context": "1/49",
+        "pooled": "3/98",
+        "reserved": "1/98"
+      },
+      {
+        "context": "1/50",
+        "pooled": "3/100",
+        "reserved": "1/100"
+      },
+      {
+        "context": "1/51",
+        "pooled": "1/34",
+        "reserved": "1/102"
+      },
+      {
+        "context": "1/52",
+        "pooled": "3/104",
+        "reserved": "1/104"
+      },
+      {
+        "context": "1/53",
+        "pooled": "3/106",
+        "reserved": "1/106"
+      },
+      {
+        "context": "1/54",
+        "pooled": "1/36",
+        "reserved": "1/108"
+      },
+      {
+        "context": "1/55",
+        "pooled": "3/110",
+        "reserved": "1/110"
+      },
+      {
+        "context": "1/56",
+        "pooled": "3/112",
+        "reserved": "1/112"
+      },
+      {
+        "context": "1/57",
+        "pooled": "1/38",
+        "reserved": "1/114"
+      },
+      {
+        "context": "1/58",
+        "pooled": "3/116",
+        "reserved": "1/116"
+      },
+      {
+        "context": "1/59",
+        "pooled": "3/118",
+        "reserved": "1/118"
+      },
+      {
+        "context": "1/40",
+        "pooled": "1/40",
+        "reserved": "1/60"
+      },
+      {
+        "context": "3/122",
+        "pooled": "3/122",
+        "reserved": "1/61"
+      }
+    ]
+  },
+  "conditional": [
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1",
+        "reserved": "1"
+      },
+      "usual": {
+        "context": "3/61",
+        "pooled": "3/61",
+        "reserved": "2/61"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1",
+        "reserved": "1/2"
+      },
+      "usual": {
+        "context": "1/20",
+        "pooled": "1/30",
+        "reserved": "1/30"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1",
+        "reserved": "1/3"
+      },
+      "usual": {
+        "context": "2/59",
+        "pooled": "1/59",
+        "reserved": "1/59"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/4",
+        "reserved": "1/4"
+      },
+      "usual": {
+        "context": "1/29",
+        "pooled": "0",
+        "reserved": "1/58"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/5",
+        "reserved": "1/5"
+      },
+      "usual": {
+        "context": "2/57",
+        "pooled": "0",
+        "reserved": "1/57"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1/2",
+        "reserved": "1/6"
+      },
+      "usual": {
+        "context": "1/28",
+        "pooled": "0",
+        "reserved": "1/56"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/7",
+        "reserved": "1/7"
+      },
+      "usual": {
+        "context": "2/55",
+        "pooled": "0",
+        "reserved": "1/55"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/8",
+        "reserved": "1/8"
+      },
+      "usual": {
+        "context": "1/27",
+        "pooled": "0",
+        "reserved": "1/54"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1/3",
+        "reserved": "1/9"
+      },
+      "usual": {
+        "context": "2/53",
+        "pooled": "0",
+        "reserved": "1/53"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/10",
+        "reserved": "1/10"
+      },
+      "usual": {
+        "context": "1/26",
+        "pooled": "0",
+        "reserved": "1/52"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/11",
+        "reserved": "1/11"
+      },
+      "usual": {
+        "context": "2/51",
+        "pooled": "0",
+        "reserved": "1/51"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1/4",
+        "reserved": "1/12"
+      },
+      "usual": {
+        "context": "1/25",
+        "pooled": "0",
+        "reserved": "1/50"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/13",
+        "reserved": "1/13"
+      },
+      "usual": {
+        "context": "2/49",
+        "pooled": "0",
+        "reserved": "1/49"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/14",
+        "reserved": "1/14"
+      },
+      "usual": {
+        "context": "1/24",
+        "pooled": "0",
+        "reserved": "1/48"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1/5",
+        "reserved": "1/15"
+      },
+      "usual": {
+        "context": "2/47",
+        "pooled": "0",
+        "reserved": "1/47"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/16",
+        "reserved": "1/16"
+      },
+      "usual": {
+        "context": "1/23",
+        "pooled": "0",
+        "reserved": "1/46"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/17",
+        "reserved": "1/17"
+      },
+      "usual": {
+        "context": "2/45",
+        "pooled": "0",
+        "reserved": "1/45"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "1/6",
+        "reserved": "1/18"
+      },
+      "usual": {
+        "context": "1/22",
+        "pooled": "0",
+        "reserved": "1/44"
+      }
+    },
+    {
+      "rare": {
+        "context": "0",
+        "pooled": "3/19",
+        "reserved": "1/19"
+      },
+      "usual": {
+        "context": "2/43",
+        "pooled": "0",
+        "reserved": "1/43"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/20",
+        "pooled": "3/20",
+        "reserved": "1/20"
+      },
+      "usual": {
+        "context": "1/21",
+        "pooled": "0",
+        "reserved": "1/42"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/21",
+        "pooled": "1/7",
+        "reserved": "1/21"
+      },
+      "usual": {
+        "context": "2/41",
+        "pooled": "0",
+        "reserved": "1/41"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/22",
+        "pooled": "3/22",
+        "reserved": "1/22"
+      },
+      "usual": {
+        "context": "1/20",
+        "pooled": "0",
+        "reserved": "1/40"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/23",
+        "pooled": "3/23",
+        "reserved": "1/23"
+      },
+      "usual": {
+        "context": "1/39",
+        "pooled": "0",
+        "reserved": "1/39"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/24",
+        "pooled": "1/8",
+        "reserved": "1/24"
+      },
+      "usual": {
+        "context": "1/38",
+        "pooled": "0",
+        "reserved": "1/38"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/25",
+        "pooled": "3/25",
+        "reserved": "1/25"
+      },
+      "usual": {
+        "context": "1/37",
+        "pooled": "0",
+        "reserved": "1/37"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/26",
+        "pooled": "3/26",
+        "reserved": "1/26"
+      },
+      "usual": {
+        "context": "1/36",
+        "pooled": "0",
+        "reserved": "1/36"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/27",
+        "pooled": "1/9",
+        "reserved": "1/27"
+      },
+      "usual": {
+        "context": "1/35",
+        "pooled": "0",
+        "reserved": "1/35"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/28",
+        "pooled": "3/28",
+        "reserved": "1/28"
+      },
+      "usual": {
+        "context": "1/34",
+        "pooled": "0",
+        "reserved": "1/34"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/29",
+        "pooled": "3/29",
+        "reserved": "1/29"
+      },
+      "usual": {
+        "context": "1/33",
+        "pooled": "0",
+        "reserved": "1/33"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/30",
+        "pooled": "1/10",
+        "reserved": "1/30"
+      },
+      "usual": {
+        "context": "1/32",
+        "pooled": "0",
+        "reserved": "1/32"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/31",
+        "pooled": "3/31",
+        "reserved": "1/31"
+      },
+      "usual": {
+        "context": "1/31",
+        "pooled": "0",
+        "reserved": "1/31"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/32",
+        "pooled": "3/32",
+        "reserved": "1/32"
+      },
+      "usual": {
+        "context": "1/30",
+        "pooled": "0",
+        "reserved": "1/30"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/33",
+        "pooled": "1/11",
+        "reserved": "1/33"
+      },
+      "usual": {
+        "context": "1/29",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/34",
+        "pooled": "3/34",
+        "reserved": "1/34"
+      },
+      "usual": {
+        "context": "1/28",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/35",
+        "pooled": "3/35",
+        "reserved": "1/35"
+      },
+      "usual": {
+        "context": "1/27",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/36",
+        "pooled": "1/12",
+        "reserved": "1/36"
+      },
+      "usual": {
+        "context": "1/26",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/37",
+        "pooled": "3/37",
+        "reserved": "1/37"
+      },
+      "usual": {
+        "context": "1/25",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/38",
+        "pooled": "3/38",
+        "reserved": "1/38"
+      },
+      "usual": {
+        "context": "1/24",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/39",
+        "pooled": "1/13",
+        "reserved": "1/39"
+      },
+      "usual": {
+        "context": "1/23",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/20",
+        "pooled": "3/40",
+        "reserved": "1/40"
+      },
+      "usual": {
+        "context": "1/22",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/41",
+        "pooled": "3/41",
+        "reserved": "1/41"
+      },
+      "usual": {
+        "context": "1/21",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/21",
+        "pooled": "1/14",
+        "reserved": "1/42"
+      },
+      "usual": {
+        "context": "1/20",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/43",
+        "pooled": "3/43",
+        "reserved": "1/43"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/22",
+        "pooled": "3/44",
+        "reserved": "1/44"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/45",
+        "pooled": "1/15",
+        "reserved": "1/45"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/23",
+        "pooled": "3/46",
+        "reserved": "1/46"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/47",
+        "pooled": "3/47",
+        "reserved": "1/47"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/24",
+        "pooled": "1/16",
+        "reserved": "1/48"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/49",
+        "pooled": "3/49",
+        "reserved": "1/49"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/25",
+        "pooled": "3/50",
+        "reserved": "1/50"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/51",
+        "pooled": "1/17",
+        "reserved": "1/51"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/26",
+        "pooled": "3/52",
+        "reserved": "1/52"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/53",
+        "pooled": "3/53",
+        "reserved": "1/53"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/27",
+        "pooled": "1/18",
+        "reserved": "1/54"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/55",
+        "pooled": "3/55",
+        "reserved": "1/55"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/28",
+        "pooled": "3/56",
+        "reserved": "1/56"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/57",
+        "pooled": "1/19",
+        "reserved": "1/57"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/29",
+        "pooled": "3/58",
+        "reserved": "1/58"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "2/59",
+        "pooled": "3/59",
+        "reserved": "1/59"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "1/20",
+        "pooled": "1/20",
+        "reserved": "1/30"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    },
+    {
+      "rare": {
+        "context": "3/61",
+        "pooled": "3/61",
+        "reserved": "2/61"
+      },
+      "usual": {
+        "context": "0",
+        "pooled": "0",
+        "reserved": "0"
+      }
+    }
+  ]
+}

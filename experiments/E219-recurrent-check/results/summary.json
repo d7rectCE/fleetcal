@@ -1,0 +1,939 @@
+{
+  "plan": {
+    "horizon": 240,
+    "stride": 6,
+    "alpha": 0.05,
+    "mode": "standalone",
+    "rule": "fixed90",
+    "first_mass": 0.5,
+    "recovery": 18,
+    "delta": 0.025
+  },
+  "hashes": {
+    "plan0.json": "52bb5f98c10c6eeeae0a6a5ab8e33dfc300a4ffa5b01ba8fc23ead29a75c6b33",
+    "facts0.jsonl": "dcda4743ac1d8618a4ee4847c2ad1354d3a02b2e14015680c6ed507b17913b2c",
+    "plan1.json": "725d76b3745f5e7670953c5cd51ea72d9b354a31ac0d996be0017f961f5113e4",
+    "facts1.jsonl": "649a55d379be8368d42c9332c4d058854b163aef94af3055bd23b586e65bd2c8",
+    "protocol.json": "dfa8fb6735fc4594c2f0ad6684e09cc182bc4a26f509cd9b85b0267016728d0f",
+    "run.py": "cc690a89a2d843765fea4275cba90ae8aba82515df406f0fa557d2e59dec0c73",
+    "episodes.py": "b592277d95662c42c86c6927fd2921ac003c4e70bf846122af479eb8effce066",
+    "recurrent.py": "2b58c572583cbf6f9b0bd2e4e0f2a122557e97dfa82538695752bbd1c30fd262"
+  },
+  "pilot_paths": 20,
+  "path_count": 2240000,
+  "simulations": [
+    {
+      "seed": 219016,
+      "cells": [
+        {
+          "case": "unit",
+          "k": 6,
+          "paths": 80000,
+          "length": 240,
+          "any": 551,
+          "releases": 552,
+          "extra": 1,
+          "multiple": 1,
+          "mean": 0.0069,
+          "upper": 0.00786212604579445,
+          "api_checks": 2
+        },
+        {
+          "case": "quarter",
+          "k": 6,
+          "paths": 80000,
+          "length": 240,
+          "any": 280,
+          "releases": 280,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0035,
+          "upper": 0.004197629525400916,
+          "api_checks": 2
+        },
+        {
+          "case": "dependent",
+          "k": 6,
+          "paths": 80000,
+          "length": 240,
+          "any": 540,
+          "releases": 540,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00675,
+          "upper": 0.007714808325329164,
+          "api_checks": 2
+        },
+        {
+          "case": "unit100",
+          "k": 100,
+          "paths": 400000,
+          "length": 240,
+          "any": 123,
+          "releases": 123,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0003075,
+          "upper": 0.00039891925692004933,
+          "api_checks": 2
+        },
+        {
+          "case": "KCLT",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 196,
+          "releases": 196,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0049,
+          "upper": 0.006073814990350454,
+          "api_checks": 2
+        },
+        {
+          "case": "KCLE",
+          "k": 6,
+          "paths": 40000,
+          "length": 239,
+          "any": 222,
+          "releases": 222,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00555,
+          "upper": 0.006795498135085324,
+          "api_checks": 2
+        },
+        {
+          "case": "KBNA",
+          "k": 6,
+          "paths": 40000,
+          "length": 239,
+          "any": 229,
+          "releases": 229,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.005725,
+          "upper": 0.00698911634731404,
+          "api_checks": 2
+        },
+        {
+          "case": "KCVG",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 239,
+          "releases": 239,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.005975,
+          "upper": 0.007265258956158576,
+          "api_checks": 2
+        },
+        {
+          "case": "KDEN",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 81,
+          "releases": 81,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.002025,
+          "upper": 0.0028060693960272284,
+          "api_checks": 2
+        },
+        {
+          "case": "KRDU",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 228,
+          "releases": 228,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0057,
+          "upper": 0.006961473037846873,
+          "api_checks": 2
+        },
+        {
+          "case": "KSAN",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 118,
+          "releases": 118,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00295,
+          "upper": 0.0038762056978356046,
+          "api_checks": 2
+        },
+        {
+          "case": "KMDW",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 175,
+          "releases": 175,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.004375,
+          "upper": 0.005487597233473928,
+          "api_checks": 2
+        },
+        {
+          "case": "KOKC",
+          "k": 6,
+          "paths": 40000,
+          "length": 238,
+          "any": 250,
+          "releases": 250,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00625,
+          "upper": 0.007568433123436707,
+          "api_checks": 2
+        },
+        {
+          "case": "KMCI",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 225,
+          "releases": 225,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.005625,
+          "upper": 0.006878510455578931,
+          "api_checks": 2
+        },
+        {
+          "case": "KTPA",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 173,
+          "releases": 173,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.004325,
+          "upper": 0.005431591614223114,
+          "api_checks": 2
+        },
+        {
+          "case": "KSLC",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 0,
+          "releases": 0,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0,
+          "upper": 0.00016288099972225708,
+          "api_checks": 1
+        }
+      ],
+      "fleet_upper": {
+        "unit": 0.047172756274766706,
+        "quarter": 0.025185777152405497,
+        "dependent": 0.046288849951974985,
+        "unit100": 0.039891925692004934,
+        "magnitudes0": 0.036891230862782495,
+        "magnitudes1": 0.02940521912427054
+      },
+      "paths": 1120000
+    },
+    {
+      "seed": 219116,
+      "cells": [
+        {
+          "case": "unit",
+          "k": 6,
+          "paths": 80000,
+          "length": 240,
+          "any": 510,
+          "releases": 511,
+          "extra": 1,
+          "multiple": 1,
+          "mean": 0.0063875,
+          "upper": 0.007312564669656344,
+          "api_checks": 2
+        },
+        {
+          "case": "quarter",
+          "k": 6,
+          "paths": 80000,
+          "length": 240,
+          "any": 292,
+          "releases": 292,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00365,
+          "upper": 0.004361998672720731,
+          "api_checks": 2
+        },
+        {
+          "case": "dependent",
+          "k": 6,
+          "paths": 80000,
+          "length": 240,
+          "any": 556,
+          "releases": 557,
+          "extra": 1,
+          "multiple": 1,
+          "mean": 0.0069625,
+          "upper": 0.007929059471353958,
+          "api_checks": 2
+        },
+        {
+          "case": "unit100",
+          "k": 100,
+          "paths": 400000,
+          "length": 240,
+          "any": 113,
+          "releases": 113,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0002825,
+          "upper": 0.00037052080257786213,
+          "api_checks": 2
+        },
+        {
+          "case": "KCLT",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 224,
+          "releases": 224,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0056,
+          "upper": 0.006850845257306452,
+          "api_checks": 2
+        },
+        {
+          "case": "KCLE",
+          "k": 6,
+          "paths": 40000,
+          "length": 239,
+          "any": 228,
+          "releases": 228,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0057,
+          "upper": 0.006961473037846873,
+          "api_checks": 2
+        },
+        {
+          "case": "KBNA",
+          "k": 6,
+          "paths": 40000,
+          "length": 239,
+          "any": 206,
+          "releases": 206,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00515,
+          "upper": 0.006351882821379366,
+          "api_checks": 2
+        },
+        {
+          "case": "KCVG",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 253,
+          "releases": 253,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.006325,
+          "upper": 0.007651016120101545,
+          "api_checks": 2
+        },
+        {
+          "case": "KDEN",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 68,
+          "releases": 68,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0017,
+          "upper": 0.0024227860714863877,
+          "api_checks": 2
+        },
+        {
+          "case": "KRDU",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 242,
+          "releases": 242,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00605,
+          "upper": 0.007348001744091465,
+          "api_checks": 2
+        },
+        {
+          "case": "KSAN",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 121,
+          "releases": 121,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.003025,
+          "upper": 0.003961955379201844,
+          "api_checks": 2
+        },
+        {
+          "case": "KMDW",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 205,
+          "releases": 205,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.005125,
+          "upper": 0.006324105159000069,
+          "api_checks": 2
+        },
+        {
+          "case": "KOKC",
+          "k": 6,
+          "paths": 40000,
+          "length": 238,
+          "any": 230,
+          "releases": 231,
+          "extra": 1,
+          "multiple": 1,
+          "mean": 0.005775,
+          "upper": 0.007016754273276943,
+          "api_checks": 2
+        },
+        {
+          "case": "KMCI",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 240,
+          "releases": 240,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.006,
+          "upper": 0.007292844896475667,
+          "api_checks": 2
+        },
+        {
+          "case": "KTPA",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 150,
+          "releases": 150,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.00375,
+          "upper": 0.0047850260484748695,
+          "api_checks": 2
+        },
+        {
+          "case": "KSLC",
+          "k": 6,
+          "paths": 40000,
+          "length": 240,
+          "any": 0,
+          "releases": 0,
+          "extra": 0,
+          "multiple": 0,
+          "mean": 0.0,
+          "upper": 0.00016288099972225708,
+          "api_checks": 1
+        }
+      ],
+      "fleet_upper": {
+        "unit": 0.04387538801793806,
+        "quarter": 0.026171992036324386,
+        "dependent": 0.04757435682812375,
+        "unit100": 0.03705208025778621,
+        "magnitudes0": 0.03758600505221209,
+        "magnitudes1": 0.02954356675615165
+      },
+      "paths": 1120000
+    }
+  ],
+  "max_upper": 0.04757435682812375,
+  "null_result": "pass",
+  "observed_stress": {
+    "sustained2": {
+      "issued": 9,
+      "more_than_one": 7,
+      "timely_pairs": null,
+      "target_and_receipt_hours": {
+        "KCLT": [
+          [
+            76,
+            76.93675361111111
+          ],
+          [
+            176,
+            176.94796
+          ]
+        ],
+        "KCLE": [
+          [
+            102,
+            102.87656888888888
+          ],
+          [
+            202,
+            202.90298055555556
+          ]
+        ],
+        "KBNA": [
+          [
+            80,
+            80.94117527777777
+          ],
+          [
+            175,
+            175.94876805555555
+          ]
+        ],
+        "KCVG": [],
+        "KDEN": [
+          [
+            56,
+            56.93808861111111
+          ],
+          [
+            175,
+            175.94840666666667
+          ]
+        ],
+        "KRDU": [
+          [
+            74,
+            74.90242611111111
+          ],
+          [
+            173,
+            173.9025352777778
+          ]
+        ],
+        "KSAN": [
+          [
+            49,
+            49.90307361111111
+          ]
+        ],
+        "KMDW": [
+          [
+            75,
+            75.94199222222223
+          ]
+        ],
+        "KOKC": [],
+        "KMCI": [],
+        "KTPA": [
+          [
+            36,
+            36.94122055555555
+          ],
+          [
+            214,
+            214.9417938888889
+          ]
+        ],
+        "KSLC": [
+          [
+            51,
+            51.978225
+          ],
+          [
+            182,
+            182.98096944444444
+          ]
+        ]
+      }
+    },
+    "sustained4": {
+      "issued": 12,
+      "more_than_one": 1,
+      "timely_pairs": null,
+      "target_and_receipt_hours": {
+        "KCLT": [
+          [
+            37,
+            37.94809444444444
+          ]
+        ],
+        "KCLE": [
+          [
+            32,
+            32.90298222222222
+          ]
+        ],
+        "KBNA": [
+          [
+            31,
+            31.93855138888889
+          ]
+        ],
+        "KCVG": [
+          [
+            26,
+            26.938538333333334
+          ]
+        ],
+        "KDEN": [
+          [
+            29,
+            29.940295833333334
+          ],
+          [
+            171,
+            171.94772333333333
+          ]
+        ],
+        "KRDU": [
+          [
+            40,
+            40.90274888888889
+          ]
+        ],
+        "KSAN": [
+          [
+            31,
+            31.902265833333335
+          ]
+        ],
+        "KMDW": [
+          [
+            28,
+            28.94194388888889
+          ]
+        ],
+        "KOKC": [
+          [
+            124,
+            124.94085666666666
+          ]
+        ],
+        "KMCI": [
+          [
+            45,
+            45.94851111111111
+          ]
+        ],
+        "KTPA": [
+          [
+            27,
+            27.951662777777777
+          ]
+        ],
+        "KSLC": [
+          [
+            29,
+            29.971815555555555
+          ]
+        ]
+      }
+    },
+    "sustained8": {
+      "issued": 12,
+      "more_than_one": 0,
+      "timely_pairs": null,
+      "target_and_receipt_hours": {
+        "KCLT": [
+          [
+            21,
+            21.94868
+          ]
+        ],
+        "KCLE": [
+          [
+            28,
+            28.90291388888889
+          ]
+        ],
+        "KBNA": [
+          [
+            27,
+            27.952288888888887
+          ]
+        ],
+        "KCVG": [
+          [
+            23,
+            23.939921944444446
+          ]
+        ],
+        "KDEN": [
+          [
+            28,
+            28.941595833333334
+          ]
+        ],
+        "KRDU": [
+          [
+            32,
+            32.9026575
+          ]
+        ],
+        "KSAN": [
+          [
+            24,
+            24.902692777777776
+          ]
+        ],
+        "KMDW": [
+          [
+            28,
+            28.94194388888889
+          ]
+        ],
+        "KOKC": [
+          [
+            75,
+            75.94017166666667
+          ]
+        ],
+        "KMCI": [
+          [
+            39,
+            39.97477
+          ]
+        ],
+        "KTPA": [
+          [
+            23,
+            23.941303055555554
+          ]
+        ],
+        "KSLC": [
+          [
+            24,
+            24.974626944444445
+          ]
+        ]
+      }
+    },
+    "two8_gap12": {
+      "issued": 12,
+      "more_than_one": 1,
+      "timely_pairs": 1,
+      "target_and_receipt_hours": {
+        "KCLT": [
+          [
+            21,
+            21.94868
+          ]
+        ],
+        "KCLE": [
+          [
+            28,
+            28.90291388888889
+          ]
+        ],
+        "KBNA": [
+          [
+            27,
+            27.952288888888887
+          ]
+        ],
+        "KCVG": [
+          [
+            23,
+            23.939921944444446
+          ],
+          [
+            125,
+            125.94238166666666
+          ]
+        ],
+        "KDEN": [
+          [
+            28,
+            28.941595833333334
+          ]
+        ],
+        "KRDU": [
+          [
+            32,
+            32.9026575
+          ]
+        ],
+        "KSAN": [
+          [
+            24,
+            24.902692777777776
+          ]
+        ],
+        "KMDW": [
+          [
+            28,
+            28.94194388888889
+          ]
+        ],
+        "KOKC": [
+          [
+            75,
+            75.94017166666667
+          ]
+        ],
+        "KMCI": [
+          [
+            39,
+            39.97477
+          ]
+        ],
+        "KTPA": [
+          [
+            23,
+            23.941303055555554
+          ]
+        ],
+        "KSLC": [
+          [
+            24,
+            24.974626944444445
+          ]
+        ]
+      }
+    },
+    "two8_gap36": {
+      "issued": 12,
+      "more_than_one": 12,
+      "timely_pairs": 12,
+      "target_and_receipt_hours": {
+        "KCLT": [
+          [
+            21,
+            21.94868
+          ],
+          [
+            139,
+            139.94201555555554
+          ]
+        ],
+        "KCLE": [
+          [
+            28,
+            28.90291388888889
+          ],
+          [
+            139,
+            139.90230472222223
+          ]
+        ],
+        "KBNA": [
+          [
+            27,
+            27.952288888888887
+          ],
+          [
+            145,
+            145.9423747222222
+          ]
+        ],
+        "KCVG": [
+          [
+            23,
+            23.939921944444446
+          ],
+          [
+            150,
+            150.94443055555556
+          ]
+        ],
+        "KDEN": [
+          [
+            28,
+            28.941595833333334
+          ],
+          [
+            147,
+            147.94428666666667
+          ]
+        ],
+        "KRDU": [
+          [
+            32,
+            32.9026575
+          ],
+          [
+            141,
+            141.90364222222223
+          ]
+        ],
+        "KSAN": [
+          [
+            24,
+            24.902692777777776
+          ],
+          [
+            143,
+            143.90347944444446
+          ]
+        ],
+        "KMDW": [
+          [
+            28,
+            28.94194388888889
+          ],
+          [
+            141,
+            141.93918916666667
+          ]
+        ],
+        "KOKC": [
+          [
+            75,
+            75.94017166666667
+          ],
+          [
+            147,
+            147.94449833333334
+          ]
+        ],
+        "KMCI": [
+          [
+            39,
+            39.97477
+          ],
+          [
+            154,
+            154.94182166666667
+          ]
+        ],
+        "KTPA": [
+          [
+            23,
+            23.941303055555554
+          ],
+          [
+            151,
+            151.93995833333332
+          ]
+        ],
+        "KSLC": [
+          [
+            24,
+            24.974626944444445
+          ],
+          [
+            142,
+            143.00231277777777
+          ]
+        ]
+      }
+    }
+  },
+  "field_false_count_known": false
+}

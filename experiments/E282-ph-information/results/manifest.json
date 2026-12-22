@@ -1,0 +1,23 @@
+{
+  "28201-ar.npy": "2c5ba7bd3069d6c6eb90fa57c1f84d344b1c9aea9b9ec8f70b18b0b9d00413ea",
+  "28201-before.npy": "71b951a58061a1140a39a62b50c62aa70f4e2ce59ea188571ceae99914f8baf1",
+  "28201-null.npy": "e34bd900cae7b1b128ab82dff8787ed9ebf811064c2a67711eedc1eacdf26ae2",
+  "28201-ramp.npy": "45b682fb22297fc2bf3aa478cc86c32e76b2f21ed9b86aa7371ecec15334ad01",
+  "28201-step.npy": "dd28b0836a306e5ac5e5eedd3a986beb4d9c26fa05d5a67cbd3d1f1a921d5505",
+  "28201-variance.npy": "d0034e25e6ca744f59f4ae8dd8273c0183c2085b22b898266261e4c830164951",
+  "28202-ar.npy": "22456c9d04c37affb8161bd0d6d3863e033d3dc2ceba5549bbe436a6fa62bd64",
+  "28202-before.npy": "26bee078c8ba7a3888425dcc3cabd98baa8fb38e3728aab56c4e965e550b7652",
+  "28202-null.npy": "e847ac6f81cc506ae1caac7a27ce8f2bf86905f4d331dc7b4553d31dff21a296",
+  "28202-ramp.npy": "cf81699b647bb49a3ee7a71e9d93b2bcf4ed993e9a4a894f211b65008fcfcb65",
+  "28202-step.npy": "d144c31488fbc6fb19f0360c0e4ab58513229e0b01ebd80f8a989eab3c1e4a8b",
+  "28202-variance.npy": "3b653b1ac2cfa9afea01fc1df66cbe5fffaf2f3b0f07a3a58620cf47b08b713b",
+  "docs/research/architecture-720/ph-information.md": "fbb50e8a498ab205d5804ef206c593075ee94686a07866133b80fe21f3bdbbaf",
+  "experiments/E282-ph-information/README.md": "2b64876c1188f65390fb213d1e5b0fd2422f50bb8dc913ea411c458227599bd3",
+  "experiments/E282-ph-information/ph282.py": "5478289fd60d7327bc0517fe3d7cb117e77a4ad2d83795415e4b139507f78535",
+  "experiments/E282-ph-information/run.py": "ef5bfea6210f4a12a0a480140a8c373d75a943e926caf03170537a3188fcfccf",
+  "experiments/E282-ph-information/test_ph282.py": "eb8f7afefcdc3f1b6b371db1f7c44a6965808ba12063e4a7a96c17e0b02d9aab",
+  "fleetcal/_river_score.py": "c1ef97d88dba0984a88030f5cb7c46ab16158c456b53b485556d5769dbcc25b1",
+  "fleetcal/river_flag.py": "9c72ac5bad9b2cda3495e01e3d1adecf59f65ebe1ed7843ad906dc8b4f61b21d",
+  "fleetcal/river_score.py": "7405633279202a7691672669ec34cf3c049ed88e78f53136777eb9226cc83efa",
+  "summary.json": "65136ec1bbbad0f33d11a9e38acc32c63c9b3ca4855411639ee757b10f4cf4b6"
+}

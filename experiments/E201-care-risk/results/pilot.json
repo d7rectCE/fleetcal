@@ -1,0 +1,17 @@
+{
+  "flat": {
+    "flags": null,
+    "followup96": null,
+    "standalone": null
+  },
+  "large_with_flag": {
+    "flags": 60,
+    "followup96": 60,
+    "standalone": 5
+  },
+  "rise_after_flag": {
+    "flags": null,
+    "followup96": 29,
+    "standalone": 29
+  }
+}

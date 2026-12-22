@@ -1,0 +1,70 @@
+{
+  "alpha_per_address": 0.0005,
+  "artifacts": {
+    "report/REPORT.md": "9cbaad036c0a621da3328c778cb55b287d16fe48144bbb0c1e9bd75dfb4d1260",
+    "report/outcomes.png": "be3f5ea7f81e955d67cef01da7c051545773e69ffacb820625d8e271c8f42bb7",
+    "results/202016-duration.npy": "4a3215a49eef9136eac7988b2c98ade5e3715824469aaeb78d9a52406375a3ac",
+    "results/202016-iid.npy": "b95577de37fe383ef9dac26b1b2bbdfcb97420b7901db5ad55201a0b770c4e16",
+    "results/202016-stationary.npy": "ecfcd3b279603e245595d11c4da50f30b652da0b0fdae4625b4ac798aef1aec1",
+    "results/202016-strong.npy": "15ee2af7e75d4976f814dcadd43336580e43050001d1cec6d158eb24b216ceb5",
+    "results/202116-duration.npy": "82b0a2667df2564e62d909844e6c0dca365b45f53b5c0c183ee3ac2bef8c6f0e",
+    "results/202116-iid.npy": "96a3daeff80dc5f8f66a716b845bd89787c0c71fc08bc6b83adefcc52b6f7bd4",
+    "results/202116-stationary.npy": "f55ca4549f87ff503015bc63935666992080ce92ff9deaf760be5ad167728a75",
+    "results/202116-strong.npy": "c9b4bfea1d78c306eb0225f17fad8ad4d47812ca8173e6e1e3dc9217d66aef19",
+    "results/pilot.json": "8e1122154ed676e0b9b3b0f0dfb8f3002c03c91b620b518548913a86d61451f6",
+    "results/summary.json": "1f895d8e165e409fe3aae475cb9726e1824bc6b216521527fa4b0913facbbc61"
+  },
+  "columns": [
+    "PH+0",
+    "PH+96",
+    "standalone",
+    "PH",
+    "scan E200",
+    "mean",
+    "PH+0 onset end",
+    "PH+96 onset end",
+    "standalone onset end",
+    "reference opportunities"
+  ],
+  "inputs": {
+    "experiments/E200-immediate-risk/reproduce.py": "1d4bb15a28fa0e5ccdf2f150d5c6a0f8e41a753b4e57231d6de09e8f0addc545",
+    "experiments/E202-incident-onsets/README.md": "5aae90e7165d6670ccb4d3f5b0ca2f0afa83ef0866d07f53975909beb8087884",
+    "experiments/E202-incident-onsets/reproduce.py": "87217b25196463be0ccfe09dccb4941e9322562333b095cd76dc8cb3b3815392",
+    "fleetcal/incidents.py": "04bc073107e6eceb406735012cd1161ea46b77c7d73d30fefaccb313525a0fac",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3"
+  },
+  "no_release": 0,
+  "samples_per_seed": {
+    "duration": 40000,
+    "iid": 40000,
+    "stationary": 40000,
+    "strong": 4000
+  },
+  "seeds": [
+    202016,
+    202116
+  ],
+  "state": "complete",
+  "verdicts": {
+    "PH+0": {
+      "192": "опровергнута",
+      "576": "опровергнута"
+    },
+    "PH+96": {
+      "192": "опровергнута",
+      "576": "подтверждена"
+    },
+    "standalone": {
+      "192": "опровергнута",
+      "576": "подтверждена"
+    }
+  },
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

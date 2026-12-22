@@ -1,0 +1,828 @@
+{
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "primary": "full_flags",
+  "H": 720,
+  "rho": 45,
+  "quota": "1/2000",
+  "network": {
+    "count": 272,
+    "index_sha256": "cbea66d93262dddd80bfdfad9d2e2fc27e9b500ef37d0fea44c5a512a6a7704d",
+    "datasets": {
+      "NDF": 140,
+      "INDO": 132
+    },
+    "attempts_before_success": 0,
+    "rows": 400708,
+    "raw_bytes": 68735668,
+    "gz_bytes": 3439516,
+    "first_utc": "2026-12-17T01:00:14.981338Z",
+    "last_utc": "2026-12-17T01:04:04.497318Z",
+    "elapsed_s": 229.51598
+  },
+  "journal_seconds_without_network": {
+    "new": 57.028551,
+    "previous": 54.390189
+  },
+  "groups": {
+    "new": {
+      "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+      "kind": "new",
+      "available": 8,
+      "growth": 7,
+      "prefix_per_branch": 5760,
+      "grid_valid": 5760,
+      "unresolved": 0,
+      "policies": {
+        "E242_flags": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 1,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 7,
+            "no_matching_flag": 0,
+            "success": 0
+          },
+          "timely_first": 0,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 0,
+          "admitted_window": 0,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 0,
+          "all_published_96h": 0,
+          "reveal_96h": 0,
+          "success_dates": [],
+          "first_status": {
+            "late": 5,
+            "none": 3
+          },
+          "success_publication_96h": 0,
+          "success_reveal_96h": 0,
+          "penalty": {
+            "n": 8,
+            "sum": 1536,
+            "mean": 192.0
+          },
+          "timely_only": {
+            "n": 0,
+            "sum": 0,
+            "mean_fraction": null
+          }
+        },
+        "E242_standalone": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 1,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 7,
+            "no_matching_flag": 0,
+            "success": 0
+          },
+          "timely_first": 0,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 0,
+          "admitted_window": 0,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 0,
+          "all_published_96h": 0,
+          "reveal_96h": 0,
+          "success_dates": [],
+          "first_status": {
+            "late": 5,
+            "none": 3
+          },
+          "success_publication_96h": 0,
+          "success_reveal_96h": 0,
+          "penalty": {
+            "n": 8,
+            "sum": 1536,
+            "mean": 192.0
+          },
+          "timely_only": {
+            "n": 0,
+            "sum": 0,
+            "mean_fraction": null
+          }
+        },
+        "cheap_flags": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 1,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 6,
+            "no_matching_flag": 0,
+            "success": 1
+          },
+          "timely_first": 1,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 1,
+          "admitted_window": 1,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 1,
+          "all_published_96h": 1,
+          "reveal_96h": 1,
+          "success_dates": [
+            "2023-04-15"
+          ],
+          "first_status": {
+            "late": 6,
+            "timely": 1,
+            "none": 1
+          },
+          "success_publication_96h": 1,
+          "success_reveal_96h": 1,
+          "penalty": {
+            "n": 8,
+            "sum": 1515,
+            "mean": 189.375
+          },
+          "timely_only": {
+            "n": 1,
+            "sum": 171,
+            "mean_fraction": "171"
+          }
+        },
+        "cheap_standalone": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 1,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 6,
+            "no_matching_flag": 0,
+            "success": 1
+          },
+          "timely_first": 1,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 1,
+          "admitted_window": 1,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 1,
+          "all_published_96h": 1,
+          "reveal_96h": 1,
+          "success_dates": [
+            "2023-04-15"
+          ],
+          "first_status": {
+            "late": 6,
+            "timely": 1,
+            "none": 1
+          },
+          "success_publication_96h": 1,
+          "success_reveal_96h": 1,
+          "penalty": {
+            "n": 8,
+            "sum": 1515,
+            "mean": 189.375
+          },
+          "timely_only": {
+            "n": 1,
+            "sum": 171,
+            "mean_fraction": "171"
+          }
+        },
+        "full_flags": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 1,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 5,
+            "no_matching_flag": 0,
+            "success": 2
+          },
+          "timely_first": 2,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 2,
+          "admitted_window": 2,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 2,
+          "all_published_96h": 2,
+          "reveal_96h": 2,
+          "success_dates": [
+            "2023-04-15",
+            "2025-04-15"
+          ],
+          "first_status": {
+            "late": 5,
+            "timely": 2,
+            "none": 1
+          },
+          "success_publication_96h": 2,
+          "success_reveal_96h": 2,
+          "penalty": {
+            "n": 8,
+            "sum": 1408,
+            "mean": 176.0
+          },
+          "timely_only": {
+            "n": 2,
+            "sum": 256,
+            "mean_fraction": "128"
+          }
+        },
+        "full_standalone": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 1,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 5,
+            "no_matching_flag": 0,
+            "success": 2
+          },
+          "timely_first": 2,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 2,
+          "admitted_window": 2,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 2,
+          "all_published_96h": 2,
+          "reveal_96h": 2,
+          "success_dates": [
+            "2023-04-15",
+            "2025-04-15"
+          ],
+          "first_status": {
+            "late": 5,
+            "timely": 2,
+            "none": 1
+          },
+          "success_publication_96h": 2,
+          "success_reveal_96h": 2,
+          "penalty": {
+            "n": 8,
+            "sum": 1405,
+            "mean": 175.625
+          },
+          "timely_only": {
+            "n": 2,
+            "sum": 253,
+            "mean_fraction": "253/2"
+          }
+        }
+      },
+      "contrasts": {
+        "E242_flags->cheap_flags": {
+          "current": 0,
+          "switched": 2,
+          "gains": [
+            "2023-04-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-04-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-04-15"
+          ]
+        },
+        "E242_standalone->cheap_standalone": {
+          "current": 0,
+          "switched": 4,
+          "gains": [
+            "2023-04-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-04-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-04-15"
+          ]
+        },
+        "cheap_flags->full_flags": {
+          "current": 0,
+          "switched": 19,
+          "gains": [
+            "2025-04-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2025-04-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2025-04-15"
+          ]
+        },
+        "cheap_standalone->full_standalone": {
+          "current": 0,
+          "switched": 70,
+          "gains": [
+            "2025-04-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2025-04-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2025-04-15"
+          ]
+        },
+        "E242_flags->full_flags": {
+          "current": 0,
+          "switched": 21,
+          "gains": [
+            "2023-04-15",
+            "2025-04-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-04-15",
+            "2025-04-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-04-15",
+            "2025-04-15"
+          ]
+        },
+        "E242_standalone->full_standalone": {
+          "current": 0,
+          "switched": 74,
+          "gains": [
+            "2023-04-15",
+            "2025-04-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-04-15",
+            "2025-04-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-04-15",
+            "2025-04-15"
+          ]
+        },
+        "E242_standalone->E242_flags": {
+          "removed_current": 0,
+          "removed_switched": 0,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        },
+        "cheap_standalone->cheap_flags": {
+          "removed_current": 0,
+          "removed_switched": 2,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        },
+        "full_standalone->full_flags": {
+          "removed_current": 0,
+          "removed_switched": 53,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        }
+      },
+      "verdict": "fail"
+    },
+    "previous": {
+      "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+      "kind": "previous",
+      "available": 8,
+      "growth": 8,
+      "prefix_per_branch": 5674,
+      "grid_valid": 5684,
+      "unresolved": 0,
+      "policies": {
+        "E242_flags": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 0,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 5,
+            "no_matching_flag": 0,
+            "success": 3
+          },
+          "timely_first": 3,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 3,
+          "admitted_window": 3,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 3,
+          "all_published_96h": 3,
+          "reveal_96h": 3,
+          "success_dates": [
+            "2023-06-15",
+            "2024-02-15",
+            "2025-06-15"
+          ],
+          "first_status": {
+            "incomplete": 1,
+            "none": 2,
+            "timely": 3,
+            "late": 2
+          },
+          "success_publication_96h": 3,
+          "success_reveal_96h": 3,
+          "penalty": {
+            "n": 8,
+            "sum": 1263,
+            "mean": 157.875
+          },
+          "timely_only": {
+            "n": 3,
+            "sum": 303,
+            "mean_fraction": "101"
+          }
+        },
+        "E242_standalone": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 0,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 5,
+            "no_matching_flag": 0,
+            "success": 3
+          },
+          "timely_first": 3,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 3,
+          "admitted_window": 3,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 3,
+          "all_published_96h": 3,
+          "reveal_96h": 3,
+          "success_dates": [
+            "2023-06-15",
+            "2024-02-15",
+            "2025-06-15"
+          ],
+          "first_status": {
+            "incomplete": 1,
+            "none": 2,
+            "timely": 3,
+            "late": 2
+          },
+          "success_publication_96h": 3,
+          "success_reveal_96h": 3,
+          "penalty": {
+            "n": 8,
+            "sum": 1262,
+            "mean": 157.75
+          },
+          "timely_only": {
+            "n": 3,
+            "sum": 302,
+            "mean_fraction": "302/3"
+          }
+        },
+        "cheap_flags": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 0,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 5,
+            "no_matching_flag": 0,
+            "success": 3
+          },
+          "timely_first": 3,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 3,
+          "admitted_window": 3,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 3,
+          "all_published_96h": 3,
+          "reveal_96h": 3,
+          "success_dates": [
+            "2023-06-15",
+            "2024-02-15",
+            "2025-06-15"
+          ],
+          "first_status": {
+            "incomplete": 1,
+            "none": 2,
+            "timely": 3,
+            "late": 2
+          },
+          "success_publication_96h": 3,
+          "success_reveal_96h": 3,
+          "penalty": {
+            "n": 8,
+            "sum": 1257,
+            "mean": 157.125
+          },
+          "timely_only": {
+            "n": 3,
+            "sum": 297,
+            "mean_fraction": "99"
+          }
+        },
+        "cheap_standalone": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 0,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 5,
+            "no_matching_flag": 0,
+            "success": 3
+          },
+          "timely_first": 3,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 3,
+          "admitted_window": 3,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 3,
+          "all_published_96h": 3,
+          "reveal_96h": 3,
+          "success_dates": [
+            "2023-06-15",
+            "2024-02-15",
+            "2025-06-15"
+          ],
+          "first_status": {
+            "incomplete": 1,
+            "none": 2,
+            "timely": 3,
+            "late": 2
+          },
+          "success_publication_96h": 3,
+          "success_reveal_96h": 3,
+          "penalty": {
+            "n": 8,
+            "sum": 1253,
+            "mean": 156.625
+          },
+          "timely_only": {
+            "n": 3,
+            "sum": 293,
+            "mean_fraction": "293/3"
+          }
+        },
+        "full_flags": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 0,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 4,
+            "no_matching_flag": 0,
+            "success": 4
+          },
+          "timely_first": 4,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 4,
+          "admitted_window": 4,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 4,
+          "all_published_96h": 4,
+          "reveal_96h": 4,
+          "success_dates": [
+            "2023-02-15",
+            "2023-06-15",
+            "2024-02-15",
+            "2025-06-15"
+          ],
+          "first_status": {
+            "incomplete": 1,
+            "none": 1,
+            "timely": 4,
+            "late": 2
+          },
+          "success_publication_96h": 4,
+          "success_reveal_96h": 4,
+          "penalty": {
+            "n": 8,
+            "sum": 1178,
+            "mean": 147.25
+          },
+          "timely_only": {
+            "n": 4,
+            "sum": 410,
+            "mean_fraction": "205/2"
+          }
+        },
+        "full_standalone": {
+          "reasons": {
+            "unavailable": 0,
+            "no_growth": 0,
+            "early": 0,
+            "current_by_T": 0,
+            "no_crossing": 4,
+            "no_matching_flag": 0,
+            "success": 4
+          },
+          "timely_first": 4,
+          "early_first": 0,
+          "current_by_T": 0,
+          "observed_window": 4,
+          "admitted_window": 4,
+          "lost_first_slot": 0,
+          "missed_OR": 0,
+          "publication_96h": 4,
+          "all_published_96h": 4,
+          "reveal_96h": 4,
+          "success_dates": [
+            "2023-02-15",
+            "2023-06-15",
+            "2024-02-15",
+            "2025-06-15"
+          ],
+          "first_status": {
+            "incomplete": 1,
+            "none": 1,
+            "timely": 4,
+            "late": 2
+          },
+          "success_publication_96h": 4,
+          "success_reveal_96h": 4,
+          "penalty": {
+            "n": 8,
+            "sum": 1163,
+            "mean": 145.375
+          },
+          "timely_only": {
+            "n": 4,
+            "sum": 395,
+            "mean_fraction": "395/4"
+          }
+        }
+      },
+      "contrasts": {
+        "E242_flags->cheap_flags": {
+          "current": 0,
+          "switched": 5,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        },
+        "E242_standalone->cheap_standalone": {
+          "current": 0,
+          "switched": 14,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        },
+        "cheap_flags->full_flags": {
+          "current": 0,
+          "switched": 3,
+          "gains": [
+            "2023-02-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-02-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-02-15"
+          ]
+        },
+        "cheap_standalone->full_standalone": {
+          "current": 0,
+          "switched": 27,
+          "gains": [
+            "2023-02-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-02-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-02-15"
+          ]
+        },
+        "E242_flags->full_flags": {
+          "current": 0,
+          "switched": 8,
+          "gains": [
+            "2023-02-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-02-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-02-15"
+          ]
+        },
+        "E242_standalone->full_standalone": {
+          "current": 0,
+          "switched": 41,
+          "gains": [
+            "2023-02-15"
+          ],
+          "losses": [],
+          "added_admitted_window": [
+            "2023-02-15"
+          ],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": [
+            "2023-02-15"
+          ]
+        },
+        "E242_standalone->E242_flags": {
+          "removed_current": 0,
+          "removed_switched": 180,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        },
+        "cheap_standalone->cheap_flags": {
+          "removed_current": 0,
+          "removed_switched": 189,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        },
+        "full_standalone->full_flags": {
+          "removed_current": 0,
+          "removed_switched": 213,
+          "gains": [],
+          "losses": [],
+          "added_admitted_window": [],
+          "added_lost_first_slot": [],
+          "added_current_by_T": [],
+          "added_early_first": [],
+          "added_timely_first": []
+        }
+      },
+      "verdict": "retrospective"
+    }
+  }
+}

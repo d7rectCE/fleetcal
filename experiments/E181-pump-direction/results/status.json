@@ -1,0 +1,29 @@
+{
+  "artifacts": {
+    "report/flow.png": "c2f979f3345b40cb89a3fc8c8432f8ada9f13475d7a7ecbf07df116204472a30",
+    "results/records.json": "1c2c6422db2332e7ace230a87ba54cf50578627b30e0b61346852cf6625d15d5",
+    "results/summary.json": "3bdf7c07a2282f442b9b6a530a869f5ed997fa1846ab62eaa9beabca843c64b0"
+  },
+  "inputs": {
+    "E179_pump": "c8112d1ee731fca66c12da4db36e8430c9df9dab06b8cd203f5e126663f43667",
+    "profile": "867987ca884b2f0fd607ad3918329eba887d095af2befa21122cea518eaa584a",
+    "zip": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2"
+  },
+  "sources": {
+    "experiments/E179-real-null-audit/reproduce.py": "f5ecd7d66b72e680323a86728f549c769ab62619021605787572dfb2fbe0dc1d",
+    "experiments/E181-pump-direction/reproduce.py": "f7c123717746ece179e5dc8ba6a12a18e2c40d4a95f1baa5765ca2829f4d8bb8",
+    "fleetcal/detectors.py": "b8e4a7f4a5a9db562de0f4553a05a5f5e7022267a8805a49ff9498a85b9e02a4",
+    "fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.2.0",
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

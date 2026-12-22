@@ -1,0 +1,20 @@
+{
+  "artifacts": {
+    "report/stability.png": "6db71d939a28d3b72809bde5802090f218153a6a5917c5bfff44a34d07e34bef",
+    "results/records.json": "fa07e00037189779a0a93427dc3a246940a41cb23a9347d1c4ae8968346fcd15",
+    "results/summary.json": "0f83c6aff223f2a50b174b7fafccc889854bae395df44d4e167e91da0866158a"
+  },
+  "inputs": {
+    "E181_records": "1c2c6422db2332e7ace230a87ba54cf50578627b30e0b61346852cf6625d15d5"
+  },
+  "sources": {
+    "reproduce.py": "35627a302f2dee3cc747f5c666ef9fafd38b34378bb62f6b9d9b92837fdf43bd"
+  },
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

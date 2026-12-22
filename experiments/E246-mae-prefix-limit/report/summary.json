@@ -1,0 +1,1478 @@
+{
+  "H": 720,
+  "K": 100,
+  "alpha": "1/20",
+  "certificate": {
+    "MW_units": true,
+    "base": 64,
+    "by_L": "U<=1/L<2000",
+    "covered": "all upper bounds strictly below 2000",
+    "decimal_precision": 48,
+    "grid": "lambda = 3D/V * index/(64*2^level), left index for each split cell",
+    "max_level": 24,
+    "max_nodes": 4096,
+    "unit": "S<=0",
+    "unresolved": "possible (conservative upper count)",
+    "witness": "certified lower bound at one rational node >=2000"
+  },
+  "days": [
+    "2022-04-15",
+    "2022-11-15",
+    "2023-04-15",
+    "2023-11-15",
+    "2024-04-15",
+    "2024-11-15",
+    "2025-04-15",
+    "2025-11-15"
+  ],
+  "deviations": [],
+  "episodes": [
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 77,
+              "first": 366,
+              "window": 0
+            },
+            "standalone": {
+              "all": 355,
+              "first": 366,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 78,
+              "first": 365,
+              "window": 0
+            },
+            "standalone": {
+              "all": 356,
+              "first": 365,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 79,
+              "first": 363,
+              "window": 0
+            },
+            "standalone": {
+              "all": 360,
+              "first": 361,
+              "window": 0
+            }
+          }
+        }
+      },
+      "anchor": "2022-04-14T23:00:00Z",
+      "available": 192,
+      "day": "2022-04-15",
+      "growth": true,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": true,
+            "count": 35,
+            "first": {
+              "published": "2022-04-15T17:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "37/2",
+              "reveal": "2022-04-15T17:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "37/2",
+              "tick": 181
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 2,
+            "excluded": 43,
+            "first": {
+              "published": "2022-04-18T08:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "163/2",
+              "reveal": "2022-04-18T08:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "163/2",
+              "tick": 307
+            },
+            "unresolved": 0,
+            "witnesses": 2
+          },
+          "eligible": 45,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2022-04-19T12:30:00Z",
+              "published_by_96h": false,
+              "published_hours": "219/2",
+              "reveal": "2022-04-19T12:30:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "219/2",
+              "tick": 363
+            }
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": true,
+            "count": 145,
+            "first": {
+              "published": "2022-04-15T16:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "35/2",
+              "reveal": "2022-04-15T16:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "35/2",
+              "tick": 179
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 24,
+            "excluded": 168,
+            "first": {
+              "published": "2022-04-18T07:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "161/2",
+              "reveal": "2022-04-18T07:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "161/2",
+              "tick": 305
+            },
+            "unresolved": 0,
+            "witnesses": 24
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2022-04-19T11:30:00Z",
+              "published_by_96h": false,
+              "published_hours": "217/2",
+              "reveal": "2022-04-19T11:30:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "217/2",
+              "tick": 361
+            }
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 91585,
+        "F": 121218,
+        "N": 90080
+      }
+    },
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 5,
+              "first": 672,
+              "window": 0
+            },
+            "standalone": {
+              "all": 43,
+              "first": 670,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 15,
+              "first": 603,
+              "window": 0
+            },
+            "standalone": {
+              "all": 136,
+              "first": 585,
+              "window": 0
+            }
+          }
+        }
+      },
+      "anchor": "2022-11-15T00:00:00Z",
+      "available": 192,
+      "day": "2022-11-15",
+      "growth": true,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": true,
+            "count": 6,
+            "first": {
+              "published": "2022-11-18T07:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "159/2",
+              "reveal": "2022-11-18T07:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "159/2",
+              "tick": 303
+            }
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 23,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 23,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2022-11-24T13:30:00Z",
+              "published_by_96h": false,
+              "published_hours": "459/2",
+              "reveal": "2022-11-24T13:30:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "459/2",
+              "tick": 603
+            }
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": true,
+            "count": 44,
+            "first": {
+              "published": "2022-11-17T23:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "143/2",
+              "reveal": "2022-11-17T23:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "143/2",
+              "tick": 287
+            }
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 192,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2022-11-24T04:30:00Z",
+              "published_by_96h": false,
+              "published_hours": "441/2",
+              "reveal": "2022-11-24T04:30:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "441/2",
+              "tick": 585
+            }
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 77296,
+        "F": 97461,
+        "N": 78093
+      }
+    },
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 69,
+              "first": 357,
+              "window": 0
+            },
+            "standalone": {
+              "all": 323,
+              "first": 355,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 77,
+              "first": 316,
+              "window": 2
+            },
+            "standalone": {
+              "all": 341,
+              "first": 316,
+              "window": 4
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 85,
+              "first": 309,
+              "window": 8
+            },
+            "standalone": {
+              "all": 414,
+              "first": 307,
+              "window": 30
+            }
+          }
+        }
+      },
+      "anchor": "2023-04-14T23:00:00Z",
+      "available": 192,
+      "day": "2023-04-15",
+      "growth": true,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": true,
+            "count": 27,
+            "first": {
+              "published": "2023-04-15T19:00:00Z",
+              "published_by_96h": true,
+              "published_hours": "20",
+              "reveal": "2023-04-15T19:00:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "20",
+              "tick": 184
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 11,
+            "excluded": 33,
+            "first": {
+              "published": "2023-04-18T06:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "159/2",
+              "reveal": "2023-04-18T06:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "159/2",
+              "tick": 303
+            },
+            "unresolved": 0,
+            "witnesses": 11
+          },
+          "eligible": 44,
+          "registered": {
+            "crossings": 8,
+            "current": null,
+            "success": true,
+            "switched": {
+              "published": "2023-04-18T09:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "165/2",
+              "reveal": "2023-04-18T09:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "165/2",
+              "tick": 309
+            }
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": true,
+            "count": 121,
+            "first": {
+              "published": "2023-04-15T18:00:00Z",
+              "published_by_96h": true,
+              "published_hours": "19",
+              "reveal": "2023-04-15T18:00:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "19",
+              "tick": 182
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 34,
+            "excluded": 158,
+            "first": {
+              "published": "2023-04-18T06:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "159/2",
+              "reveal": "2023-04-18T06:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "159/2",
+              "tick": 303
+            },
+            "unresolved": 0,
+            "witnesses": 34
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 30,
+            "current": null,
+            "success": true,
+            "switched": {
+              "published": "2023-04-18T08:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "163/2",
+              "reveal": "2023-04-18T08:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "163/2",
+              "tick": 307
+            }
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 80419,
+        "F": 116545,
+        "N": 77819
+      }
+    },
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        }
+      },
+      "anchor": "2023-11-15T00:00:00Z",
+      "available": 192,
+      "day": "2023-11-15",
+      "growth": false,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": false,
+            "count": 0,
+            "first": null
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 14,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 14,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": null
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": false,
+            "count": 0,
+            "first": null
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 192,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": null
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 81972,
+        "F": 67224,
+        "N": 77884
+      }
+    },
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 54,
+              "first": 366,
+              "window": 0
+            },
+            "standalone": {
+              "all": 316,
+              "first": 365,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 57,
+              "first": 363,
+              "window": 0
+            },
+            "standalone": {
+              "all": 344,
+              "first": 362,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 63,
+              "first": 357,
+              "window": 0
+            },
+            "standalone": {
+              "all": 365,
+              "first": 356,
+              "window": 0
+            }
+          }
+        }
+      },
+      "anchor": "2024-04-14T23:00:00Z",
+      "available": 192,
+      "day": "2024-04-15",
+      "growth": true,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": true,
+            "count": 21,
+            "first": {
+              "published": "2024-04-16T09:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "69/2",
+              "reveal": "2024-04-16T09:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "69/2",
+              "tick": 213
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 12,
+            "excluded": 38,
+            "first": {
+              "published": "2024-04-18T08:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "163/2",
+              "reveal": "2024-04-18T08:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "163/2",
+              "tick": 307
+            },
+            "unresolved": 0,
+            "witnesses": 12
+          },
+          "eligible": 50,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2024-04-19T09:30:00Z",
+              "published_by_96h": false,
+              "published_hours": "213/2",
+              "reveal": "2024-04-19T09:30:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "213/2",
+              "tick": 357
+            }
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": true,
+            "count": 72,
+            "first": {
+              "published": "2024-04-16T08:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "67/2",
+              "reveal": "2024-04-16T08:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "67/2",
+              "tick": 211
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 30,
+            "excluded": 162,
+            "first": {
+              "published": "2024-04-18T08:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "163/2",
+              "reveal": "2024-04-18T08:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "163/2",
+              "tick": 307
+            },
+            "unresolved": 0,
+            "witnesses": 30
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2024-04-19T09:00:00Z",
+              "published_by_96h": false,
+              "published_hours": "106",
+              "reveal": "2024-04-19T09:00:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "106",
+              "tick": 356
+            }
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 113219,
+        "F": 146273,
+        "N": 112776
+      }
+    },
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 75,
+              "first": 375,
+              "window": 0
+            },
+            "standalone": {
+              "all": 354,
+              "first": 367,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 76,
+              "first": 366,
+              "window": 0
+            },
+            "standalone": {
+              "all": 355,
+              "first": 366,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 77,
+              "first": 363,
+              "window": 0
+            },
+            "standalone": {
+              "all": 359,
+              "first": 362,
+              "window": 0
+            }
+          }
+        }
+      },
+      "anchor": "2024-11-15T00:00:00Z",
+      "available": 192,
+      "day": "2024-11-15",
+      "growth": true,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": true,
+            "count": 3,
+            "first": {
+              "published": "2024-11-17T00:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "97/2",
+              "reveal": "2024-11-17T00:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "97/2",
+              "tick": 241
+            }
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 15,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 15,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2024-11-19T13:30:00Z",
+              "published_by_96h": false,
+              "published_hours": "219/2",
+              "reveal": "2024-11-19T13:30:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "219/2",
+              "tick": 363
+            }
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": true,
+            "count": 49,
+            "first": {
+              "published": "2024-11-16T20:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "89/2",
+              "reveal": "2024-11-16T20:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "89/2",
+              "tick": 233
+            }
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 192,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2024-11-19T13:00:00Z",
+              "published_by_96h": false,
+              "published_hours": "109",
+              "reveal": "2024-11-19T13:00:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "109",
+              "tick": 362
+            }
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 66215,
+        "F": 72752,
+        "N": 65000
+      }
+    },
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 8,
+              "first": 526,
+              "window": 0
+            },
+            "standalone": {
+              "all": 79,
+              "first": 525,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 52,
+              "first": 237,
+              "window": 13
+            },
+            "standalone": {
+              "all": 257,
+              "first": 236,
+              "window": 44
+            }
+          }
+        }
+      },
+      "anchor": "2025-04-14T23:00:00Z",
+      "available": 192,
+      "day": "2025-04-15",
+      "growth": true,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": true,
+            "count": 39,
+            "first": {
+              "published": "2025-04-16T10:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "71/2",
+              "reveal": "2025-04-16T10:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "71/2",
+              "tick": 215
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 21,
+            "excluded": 31,
+            "first": {
+              "published": "2025-04-16T20:00:00Z",
+              "published_by_96h": true,
+              "published_hours": "45",
+              "reveal": "2025-04-16T20:00:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "45",
+              "tick": 234
+            },
+            "unresolved": 0,
+            "witnesses": 21
+          },
+          "eligible": 52,
+          "registered": {
+            "crossings": 13,
+            "current": null,
+            "success": true,
+            "switched": {
+              "published": "2025-04-16T21:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "93/2",
+              "reveal": "2025-04-16T21:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "93/2",
+              "tick": 237
+            }
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": true,
+            "count": 118,
+            "first": {
+              "published": "2025-04-16T10:30:00Z",
+              "published_by_96h": true,
+              "published_hours": "71/2",
+              "reveal": "2025-04-16T10:30:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "71/2",
+              "tick": 215
+            }
+          },
+          "U": {
+            "contributes": true,
+            "count": 69,
+            "excluded": 123,
+            "first": {
+              "published": "2025-04-16T19:00:00Z",
+              "published_by_96h": true,
+              "published_hours": "44",
+              "reveal": "2025-04-16T19:00:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "44",
+              "tick": 232
+            },
+            "unresolved": 0,
+            "witnesses": 69
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 44,
+            "current": null,
+            "success": true,
+            "switched": {
+              "published": "2025-04-16T21:00:00Z",
+              "published_by_96h": true,
+              "published_hours": "46",
+              "reveal": "2025-04-16T21:00:00Z",
+              "reveal_by_96h": true,
+              "reveal_hours": "46",
+              "tick": 236
+            }
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 116237,
+        "F": 143475,
+        "N": 113867
+      }
+    },
+    {
+      "E245_audit": {
+        "current": {
+          "E242": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            },
+            "standalone": {
+              "all": 0,
+              "first": null,
+              "window": 0
+            }
+          }
+        },
+        "switched": {
+          "E242": {
+            "flags": {
+              "all": 11,
+              "first": 660,
+              "window": 0
+            },
+            "standalone": {
+              "all": 61,
+              "first": 660,
+              "window": 0
+            }
+          },
+          "cheap": {
+            "flags": {
+              "all": 12,
+              "first": 659,
+              "window": 0
+            },
+            "standalone": {
+              "all": 66,
+              "first": 654,
+              "window": 0
+            }
+          },
+          "full": {
+            "flags": {
+              "all": 17,
+              "first": 648,
+              "window": 0
+            },
+            "standalone": {
+              "all": 96,
+              "first": 617,
+              "window": 0
+            }
+          }
+        }
+      },
+      "anchor": "2025-11-15T00:00:00Z",
+      "available": 192,
+      "day": "2025-11-15",
+      "growth": true,
+      "modes": {
+        "flags": {
+          "L": {
+            "contributes": false,
+            "count": 0,
+            "first": null
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 24,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 24,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2025-11-25T12:00:00Z",
+              "published_by_96h": false,
+              "published_hours": "252",
+              "reveal": "2025-11-25T12:00:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "252",
+              "tick": 648
+            }
+          }
+        },
+        "standalone": {
+          "L": {
+            "contributes": false,
+            "count": 0,
+            "first": null
+          },
+          "U": {
+            "contributes": false,
+            "count": 0,
+            "excluded": 192,
+            "first": null,
+            "unresolved": 0,
+            "witnesses": 0
+          },
+          "eligible": 192,
+          "registered": {
+            "crossings": 0,
+            "current": null,
+            "success": false,
+            "switched": {
+              "published": "2025-11-24T20:30:00Z",
+              "published_by_96h": false,
+              "published_hours": "473/2",
+              "reveal": "2025-11-24T20:30:00Z",
+              "reveal_by_96h": false,
+              "reveal_hours": "473/2",
+              "tick": 617
+            }
+          }
+        }
+      },
+      "sum_mw_window": {
+        "B": 102049,
+        "F": 104593,
+        "N": 101229
+      }
+    }
+  ],
+  "goal": 4,
+  "primary": "U with current OR",
+  "q": "1/2000",
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "threshold": 2000,
+  "totals": {
+    "L_below_four": false,
+    "U_status": {
+      "by_L": 604,
+      "covered": 392,
+      "unit": 383,
+      "witness": 157
+    },
+    "checked_E245_events": 11520,
+    "checked_first_slots": 96,
+    "episodes": 8,
+    "growth": 7,
+    "max_nodes": 67,
+    "modes": {
+      "flags": {
+        "L": {
+          "dates": [
+            "2022-04-15",
+            "2022-11-15",
+            "2023-04-15",
+            "2024-04-15",
+            "2024-11-15",
+            "2025-04-15"
+          ],
+          "prefixes": 131,
+          "upper": 6
+        },
+        "U": {
+          "dates": [
+            "2022-04-15",
+            "2023-04-15",
+            "2024-04-15",
+            "2025-04-15"
+          ],
+          "excluded": 221,
+          "prefixes": 46,
+          "unresolved": 0,
+          "upper": 4,
+          "witnesses": 46
+        },
+        "eligible": 267,
+        "registered": {
+          "crossings": 21,
+          "success": 2,
+          "success_revealed_by_96h": 2
+        }
+      },
+      "standalone": {
+        "L": {
+          "dates": [
+            "2022-04-15",
+            "2022-11-15",
+            "2023-04-15",
+            "2024-04-15",
+            "2024-11-15",
+            "2025-04-15"
+          ],
+          "prefixes": 549,
+          "upper": 6
+        },
+        "U": {
+          "dates": [
+            "2022-04-15",
+            "2023-04-15",
+            "2024-04-15",
+            "2025-04-15"
+          ],
+          "excluded": 1379,
+          "prefixes": 157,
+          "unresolved": 0,
+          "upper": 4,
+          "witnesses": 157
+        },
+        "eligible": 1536,
+        "registered": {
+          "crossings": 74,
+          "success": 2,
+          "success_revealed_by_96h": 2
+        }
+      }
+    },
+    "nodes": 26889,
+    "prefixes": 1536,
+    "primary_below_four": false,
+    "unresolved": []
+  },
+  "window": [
+    145,
+    336
+  ]
+}

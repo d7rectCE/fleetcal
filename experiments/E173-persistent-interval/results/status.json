@@ -1,0 +1,55 @@
+{
+  "all_pass": true,
+  "code": {
+    "checks.py": "c7670ae1fc3c444b44a8f391270594d8b16649b96e630eb47c4a356ea27bfe07",
+    "persistent.py": "7f2f00b74572c72a2d405e0d18686fe2f6004092741f8598ada468b802a8932d",
+    "reporting.py": "62939c0f46dbc3741ca59880670adcd72922fcdb38df4ff3decdf35628a095db",
+    "reproduce.py": "e2fc08e32b03f9effccf8b3cd4111ef88181a87f616c85a1beceb2cd778ecf68"
+  },
+  "direct_address_ticks": 2999160,
+  "episodes": 843,
+  "extra": true,
+  "inputs": {
+    "experiments/E170-monitor-transfer/report/summary.csv": "e1dc91527aecbdb561db5ab813265b9d87352cfb937bf97754dbd426f87a15e5",
+    "experiments/E170-monitor-transfer/results/Bike_A.npz": "ef3bb2a6273f675563da0d2ddcb08ad74f64820bcb42e60b6b298d90f6b51196",
+    "experiments/E170-monitor-transfer/results/Bike_B.npz": "125621b5a1347f53b02fde21d35a0d57da5d5d7749a05191d70e0571fc213b73",
+    "experiments/E170-monitor-transfer/results/Bike_C.npz": "da115c00fb2c5dd3a0941bb89964349efb2c52daf73896191f4c5efe9e0aaf11",
+    "experiments/E170-monitor-transfer/results/Bike_times.npz": "92389aa2d7a772783b1e908ef7cb6e241dcbad0686046d1f88e9953f49c9c969",
+    "experiments/E170-monitor-transfer/results/Kelmarsh_A.npz": "80f75e94c9ca75d51083d91c3750ab31104596dbdb01fa36d5e48335dceabbf8",
+    "experiments/E170-monitor-transfer/results/Kelmarsh_B.npz": "e3dbb02f0001dc1533c46fa00f4fb7d238c2347430d2b5c7904366d1c2505c24",
+    "experiments/E170-monitor-transfer/results/Kelmarsh_C.npz": "699911b4b840ae65795edc83e2698de2259766255e186a0edb744b706d1735a4",
+    "experiments/E170-monitor-transfer/results/Kelmarsh_times.npz": "4baad7a427d952fe6944fb60f5edc391059fc21f57ff4c7d46ae5d6173e38396",
+    "experiments/E170-monitor-transfer/results/Penmanshiel_A.npz": "f70373838a7d0817cf178d1df3820c501a35f42302d72207e1b742d84555291c",
+    "experiments/E170-monitor-transfer/results/Penmanshiel_B.npz": "9ffac901979832f7e902f060660db4883cb1c95d759264e18fe320e4737c454b",
+    "experiments/E170-monitor-transfer/results/Penmanshiel_C.npz": "2f4a558b3aed9898644080c767ccea48dd241146b35af118fe15e1755917783e",
+    "experiments/E170-monitor-transfer/results/Penmanshiel_times.npz": "8efc8e1483c8ab368c89457325c3f73b664a0a1fd3fcb22c4d59425a2648b686",
+    "experiments/E170-monitor-transfer/results/metadata.json": "3ac2c25dbeedebc0ed953790d6d1995e2f9c0b7e6a05120be94ce3d818bd1087",
+    "experiments/E170-monitor-transfer/results/status.json": "6ad0fefd7f09642e76c095236b6ca9aff103c8baaafe8579afe5f9f4361e6d3a",
+    "experiments/E171-bike-width/report/summary.csv": "b672cb53eb993809b07839100a934c1950a131558b07ec74106da25372f64652",
+    "experiments/E171-bike-width/results/paths.npz": "89c94087b8635242c3095bc70971f21237d7ead567e80311aae29dc46b7425dc",
+    "experiments/E171-bike-width/results/status.json": "d7af14c018b9f6ccee639f49841a5268a5639d799661e2271cee7760ab6d7aa8",
+    "fleetcal/confirmation.py": "747438d53e74a1fb84358471fedd405082b1c3cbe42cf4d34ba9ffbcba19fb99"
+  },
+  "outputs": {
+    "report/checks.csv": "a0e9f341924dc4260f0e2831b12c0e836eeccad492173732569d485663579608",
+    "report/episodes.csv": "8b3e9ddb9910bf997b9d118f343958ad3fdccd9404b519b428a30a274957cffc",
+    "report/intervals.png": "e3e09b09ab72e26de5a8178cf8b1205bf63a8987dd61564bdc286505883f11ed",
+    "report/summary.csv": "bf31138361a51a2b9915cd2ed6c4427cf8041e68a05d0a1bebb1da33127cbb83",
+    "report/workload.csv": "f82cd72cfc71795141485f4362d1812b0bcbbc1222d95f74a25451370652ef56",
+    "results/ledgers.npz": "ed155baf9cd71418cfaaf3fd8a6668362bca9d23ad0b28a5073994dca42a3d5b"
+  },
+  "paths": 21,
+  "primary": {
+    "Calendar": true,
+    "Kelmarsh": true,
+    "Penmanshiel": true
+  },
+  "protocol": "3e8e4c62b8558dfde11aafa9a7381363e24f94dbbe2c6bd8976c3aff1ed928da",
+  "state": "complete",
+  "summaries": 51,
+  "versions": {
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "river": "0.26.1"
+  }
+}

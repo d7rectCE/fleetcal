@@ -1,0 +1,22 @@
+{
+  "state": "complete",
+  "pilot": false,
+  "source": {
+    "protocol.json": "33f89ffdd1c7acf15fdcf9a5c4189b4f4beabe5c409388a2754a45ad1eefba6d",
+    "audit.py": "199ae11e47a08125f4786a360663932cd3ba91102941bc6d11c6e5362071123a",
+    "risk.py": "81266262307a2f9f915ae4bec2a909d8fab1eeca0318204aa606a1e461ea0f21",
+    "run.py": "b03a0ab73e1e9442cea42a07fa77703104301ef90aff4dfaee42b6ee85bf4a4e",
+    "test_risk.py": "61cebe52a156053a69699f432459359169ac0293e5ec2050c5693908b16c22bb",
+    "witnesses.py": "f376968b8ad7b5659511a29c2528ec84064960a7514463e44d6190375d14d911",
+    "../E229-record-tail/record.py": "a4c332e747cb4319279fd2712bc69b63ec30286af929d77de76c72b99aad582e"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1"
+  },
+  "outputs": {
+    "summary.json": "abaf3ade203c0639d8a51286dd2e060622a943115232d0d095254421a130163c",
+    "rows.json": "5a5ba6cfc391f365202fb0d35b320df70ce9db9b5a3347a35f65061a63fa5d83"
+  }
+}

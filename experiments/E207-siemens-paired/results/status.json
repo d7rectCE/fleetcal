@@ -1,0 +1,26 @@
+{
+  "state": "complete",
+  "archive": {
+    "url": "https://data.mendeley.com/datasets/99jzmh9658/1",
+    "zip_sha256": "da43c707e3783e4767fd614855960338b0e417c9fe35139918eb6f80515cf6ee",
+    "csv_sha256": "53e8568743216d556856ed69b388f6750fbfa0b8c59ad31f970515ac9eb10e62"
+  },
+  "protocol_sha256": "86063ddcb160c30f0121553122f3d97b4de60bd8999253b448510f522ec5eb07",
+  "source_sha256": {
+    "reproduce.py": "4517c89c8d5400f623a2391d9ad63c0728fb7c08fc1b011e267773c91c1a4e0f",
+    "paired.py": "c618c591adf1de9221fa8da53267e9ec63204207092fd40e4afe8474c66b5c02",
+    "risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3"
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "river": "0.26.1",
+    "matplotlib": "3.11.2"
+  },
+  "artifacts": {
+    "results/summary.json": "b2abc4bb39e250c35e485340109dfa7f664d91f39f41f18ba8f1c9e08200b13d",
+    "report/REPORT.md": "03ff51b4c71d8133be1907cbd6a66e26ca11585263f23429c453320ce87a760c",
+    "report/deadlines.png": "d8ffa96095d00283caf8143f8b7dea04b0ce9a695665095f4ca522432d4e51f2"
+  }
+}

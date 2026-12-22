@@ -1,0 +1,21 @@
+{
+  "addresses": [
+    "KPIT",
+    "KBUF",
+    "KIND",
+    "KMKE",
+    "KORF",
+    "KJAX"
+  ],
+  "scale": 4,
+  "guard_mode": "bias",
+  "horizon": 240,
+  "stride": 6,
+  "delta": 0.025,
+  "rule": "fixed90",
+  "first_mass": 0.5,
+  "alpha": 0.05,
+  "mode": "standalone",
+  "recovery": 12,
+  "guard_limit": 0.1
+}

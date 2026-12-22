@@ -1,0 +1,151 @@
+{
+  "cases": {
+    "alternating": {
+      "reference": {
+        "D": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        },
+        "W": {
+          "sha256": "d40b598ce6b883b94ac32e7a039175a30fd4fc701a6a168143afcd4692c15b6f",
+          "upper": "0.000270179088555"
+        },
+        "p": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        },
+        "p0": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        }
+      },
+      "switch": {
+        "D": {
+          "sha256": "1058df0289d712891d0635dfcce45eb8a8520441e09b4e74bcbe755fd7931edd",
+          "upper": "4.05033793723E-865"
+        },
+        "W": {
+          "sha256": "8c189a88fc0835d17420367dc9ff3e4ad815e7d92c6807ac3aa5c9ea4b5ca52f",
+          "upper": "0.00000243818089351"
+        },
+        "p": {
+          "sha256": "b51349b17b4fd738713ac2a6a841ea34b6fc586067e6c73f896163be898fa594",
+          "upper": "1.36732436129E-858"
+        },
+        "p0": {
+          "sha256": "29749d8a88903f1f10d5f3db9b370ef0f323be617d7df301f1d60909ac382b73",
+          "upper": "1.66121305767E-859"
+        }
+      }
+    },
+    "constant": {
+      "reference": {
+        "D": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        },
+        "W": {
+          "sha256": "982955a849e3431f49a4ad324bd21e37ee946b337b2f0baedd159bb4b5d4d77f",
+          "upper": "0.00332448278127"
+        },
+        "p": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        },
+        "p0": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        }
+      },
+      "switch": {
+        "D": {
+          "sha256": "f2174d28c45fa2b3ffcffefd93c9f7c865429e4a856babaaf5aa64f9263902d9",
+          "upper": "1.82640595379E-40"
+        },
+        "W": {
+          "sha256": "b8b304e093543b9a7be1f72ed77252bdbd17f862c987076f1b0936c4506543d2",
+          "upper": "0.000781355128180"
+        },
+        "p": {
+          "sha256": "2240d7d02a3513f667bc50207ea5a57439b126f35e7add1aaf9417eb8fc54e35",
+          "upper": "5.29857311648E-37"
+        },
+        "p0": {
+          "sha256": "41aca2843cb4e8d2a75af42c817b4261683e8c15f4c688963c61c0b3b0b2533f",
+          "upper": "2.33748507934E-37"
+        }
+      }
+    },
+    "two_runs": {
+      "reference": {
+        "D": {
+          "sha256": "20a410165ce75e46d1b18a67ff2eba7b173810e42c1faf3c587b72c0a83128ac",
+          "upper": "0.000697401888642"
+        },
+        "W": {
+          "sha256": "3103ee4eb821b2e1b9bb2af8788976492c46a67730c26ccc7698daa8922e7912",
+          "upper": "7.78639552164E-8"
+        },
+        "p": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        },
+        "p0": {
+          "sha256": "253d950f11ebdbeb4c2d54c57803deb69869b832a2e03010620d462a85d15290",
+          "upper": "1"
+        }
+      },
+      "switch": {
+        "D": {
+          "sha256": "50ba9b74e70411eff905c18cd85833be6f943a4484e87a95ab1f81086892e3a0",
+          "upper": "2.79197947011E-97"
+        },
+        "W": {
+          "sha256": "05b61570a63ec4aa58106fbe97d8fb0d712f2bf0bc3296a822ccdb076f124e11",
+          "upper": "2.91732720977E-8"
+        },
+        "p": {
+          "sha256": "247f9225fa84477662b224553dbaa0fe7ff34297a81ae2c9e31ad28a1b74deaa",
+          "upper": "3.37505679287E-89"
+        },
+        "p0": {
+          "sha256": "6da2f0ecb6795b542dfc2b186024e784d28a48c4144143416da9183f00cb71e1",
+          "upper": "9.57033362856E-90"
+        }
+      }
+    }
+  },
+  "checks": {
+    "all_ranks_cdf_checks": 140,
+    "alternative_split": "floor(n/2)",
+    "component_normalizations": 98,
+    "lengths": [
+      2,
+      8
+    ],
+    "null_centers": 4,
+    "starting_bits": [
+      0,
+      1
+    ],
+    "words": 508
+  },
+  "passed": true,
+  "protocol": "32dad13b046eef8b1f950e181d757f0b923c1eca506f864d0e807c82010aa33d",
+  "sqlite_T": {
+    "Север": {
+      "candidate": true,
+      "cli": true,
+      "dump_sha256": "0e3be43b9151cd3f70a7937b58436f748f8c983e96468708d5eb80230a1207da",
+      "originals": 720,
+      "retry": true
+    },
+    "Юг": {
+      "candidate": false,
+      "cli": false,
+      "dump_sha256": "ea5350def2f9083c5efcb797766b61bcd8f343dd4f658119956f9108c3e609fc",
+      "originals": 720,
+      "retry": true
+    }
+  }
+}

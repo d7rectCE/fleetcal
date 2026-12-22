@@ -1,0 +1,67 @@
+{
+  "block_size": 50,
+  "fields": [
+    "r",
+    "v",
+    "fdp",
+    "peak",
+    "outside",
+    "unaffected",
+    "duplicates",
+    "max_batch",
+    "bad_outside",
+    "n_repeat_addresses",
+    "target",
+    "raw",
+    "mean",
+    "raw_inside",
+    "mean_inside",
+    "r1",
+    "r2",
+    "r3",
+    "h24",
+    "h192",
+    "h576",
+    "h640",
+    "late192",
+    "late576",
+    "one576",
+    "two576",
+    "wait576",
+    "wait192",
+    "conditional_total",
+    "from_old_flag",
+    "raw576",
+    "mean576",
+    "fresh_first",
+    "fresh_any",
+    "fresh_first_native",
+    "late_fresh_first",
+    "late_fresh_any",
+    "suppressed"
+  ],
+  "inputs": {
+    "experiments/E165-stream-pvalue/stream.py": "a508d562935825687a391b0192294dbc703fb819d9a2423ead96744d86ee4417",
+    "experiments/E169-repeat-supfdr/engine.py": "ed053f4431bfc8d28dc01c80aef2cbfd3df4aad988237aa6c57dc091f1d0fe6a",
+    "experiments/E170-monitor-transfer/results/status.json": "6ad0fefd7f09642e76c095236b6ca9aff103c8baaafe8579afe5f9f4361e6d3a",
+    "experiments/E172-recovery-gate/gate.py": "767808234520b22845a2ce1f72c780a4dd784cd3e04c4f451447c9d0241494ce",
+    "experiments/E172-recovery-gate/paired.py": "42386cfae7c09946ceb544d3d18a4fc21e53484202465e48bbf5bb7f03c50fd5",
+    "experiments/E172-recovery-gate/reproduce.py": "17cd845d01c3612a8725520cf91baa505ac744161a822c68c91a0891af8ea92a",
+    "fleetcal/confirmation.py": "747438d53e74a1fb84358471fedd405082b1c3cbe42cf4d34ba9ffbcba19fb99"
+  },
+  "modes": [
+    "stepup",
+    "gated"
+  ],
+  "n": 5000,
+  "seeds": [
+    172014,
+    172915
+  ],
+  "versions": [
+    "3.12.10",
+    "2.3.5",
+    "0.68.1",
+    "0.26.1"
+  ]
+}

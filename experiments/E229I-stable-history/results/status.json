@@ -1,0 +1,19 @@
+{
+  "state": "complete",
+  "pilot": false,
+  "source": {
+    "run.py": "14318b36f7065707d657159470e708811a80bf3ea28041778bc1b27e7c8cc39a",
+    "output_rank.py": "5bbf377d736ffcee056074e2cbe1877bd92b8ee0d2ae439ae40d9686d3f25088",
+    "protocol.json": "c7f4e939026583af0cc3cde6abc530aee2a21b82f806a0084d508362267b5a21"
+  },
+  "input": {
+    "status.json": "3f37832117a5f8c47b13c5083b40788b1d974adda0a25f823f613c88e148ed4c",
+    "summary.json": "b64a7837181029f089affacb9c9656ab6d99125dc6bd633d19afa95d2fb9d401",
+    "events.json": "3c0d528ebb2e6fe4cb5b8dd8a1cd9ab85305991e71ac357f55ff803b24c1c6b8",
+    "markers.json": "ff1215763036f76e145bd1d4b3eec7da17f9475bd8641c8116250e67347310bc"
+  },
+  "outputs": {
+    "summary.json": "fad6560d3b6e1dc3ea5f4939c43534c8e370ce9c9afc51615cf478e7ba2dbe71",
+    "trace.json": "2228677fc980ea7d079351dca0e552b687c0817b1ba29a51e034298620c6154f"
+  }
+}

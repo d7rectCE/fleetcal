@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "report/addresses.csv": "5ac43073875c444a88d82873bd1fa78ba414f5e2379ee4be520d19b187b513e0",
+    "report/minima.png": "c22cfeabae2d7fb39861e10f5356f986190e4621de1ed4c4b07d6a95a5c1ec21",
+    "results/summary.json": "f3d600adbbc633d81802bc057ef3377b62d81df6db84018c7d53a4509163976b"
+  },
+  "hash_scope": "SHA-256 LF-normalized, README before results right trimmed",
+  "sources": {
+    "experiments/E182-ar-phase/reproduce.py": "8d70f1b9f03609bc9ac66efe49401f2140145d0b56ae2b15b47b05f115cf8e5b",
+    "experiments/E184-sum-ranks/reproduce.py": "2fe81f74303b429a3390307cd8ea551da5fb1669f56b253d494f458f0a3215e3",
+    "experiments/E187-symmetric-ranks/reproduce.py": "fddd3a5bb577b1f364389079674998379ca27bdc8ed61ff96e1b22f896aad6c5",
+    "experiments/E187-symmetric-ranks/results/summary.json": "463c446c83d6c378635d3f27b64b61e4e134e54fac2e1698abd66a90efab2f3b",
+    "experiments/E190-shorter-bank/README.md": "ad949c87fc79616b0f98962f454d806d09f24382eb007f91090b567a844f204b",
+    "experiments/E190-shorter-bank/reproduce.py": "5f43485e292baffb1032d9d6929001e2df759bf6584e61e235fbc0e91355eaef",
+    "fleetcal/detectors.py": "b8e4a7f4a5a9db562de0f4553a05a5f5e7022267a8805a49ff9498a85b9e02a4",
+    "fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "fleetcal/online.py": "3f35768e031b856a22e9b6a1af00bf40ade68f16da8d24d3fa89d3a50beb965f",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670",
+    "fleetcal/phases.py": "28b7cd72a6ed610cc2fb2be9d9e9fca48b47dafae52ee983e43b2e4a0859b24b",
+    "fleetcal/ranksums.py": "59618f7e789ac7de6cbba94559a3ea1b65c93e65c1ed381176c8b359009e24bd",
+    "fleetcal/signed_ranks.py": "0dc4fce9b02c3e9e0dde89b2a2a42c6597bf7b8d65c30b26716c84eb35e0e0a5"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.2.0",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

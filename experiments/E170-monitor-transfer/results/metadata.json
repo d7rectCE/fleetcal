@@ -1,0 +1,123 @@
+{
+  "Bike": {
+    "blocks": 5,
+    "calendar_hours": 8784,
+    "common_hours": 8699,
+    "excluded_hours": 85,
+    "files": {
+      "uci-275.zip": {
+        "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401"
+      }
+    },
+    "gap_count": 15,
+    "internal_missing_hours": 85,
+    "leading_missing_hours": 0,
+    "max_gap_missing_hours": 71,
+    "names": [
+      "casual",
+      "registered"
+    ],
+    "observations": 8443,
+    "remainder": 763,
+    "site": "Bike",
+    "trailing_missing_hours": 0,
+    "train_days": 243,
+    "train_year": 2011
+  },
+  "Kelmarsh": {
+    "blocks": 16,
+    "calendar_hours": 26304,
+    "common_hours": 25678,
+    "excluded_hours": 626,
+    "files": {
+      "Kelmarsh_01.csv.gz": {
+        "available_hours": 25963,
+        "sha256": "13c952d7b401f83acd472d46fb943bb6ae7ff47f8a3311a167c63ac3a4863e38"
+      },
+      "Kelmarsh_02.csv.gz": {
+        "available_hours": 26053,
+        "sha256": "3ba7de337440cc77f0f65365b04a4414a7449a5c5fe0140ce0bfe51f6bbf180e"
+      },
+      "Kelmarsh_03.csv.gz": {
+        "available_hours": 25950,
+        "sha256": "14dfd3d1fdd106d33819f4616834f6d0923786515aba7c94996136057f760745"
+      },
+      "Kelmarsh_04.csv.gz": {
+        "available_hours": 26017,
+        "sha256": "ac5d196eb0bbcca4dec9dd25577505cb9b27cd150a0e2c18ffd1a628c2e6d97c"
+      },
+      "Kelmarsh_05.csv.gz": {
+        "available_hours": 25937,
+        "sha256": "21efd336e42216ea1bf3b267ac043513b503b619a57d583216d915f264804e3b"
+      }
+    },
+    "first_fact_utc": "2020-01-01T03:00:00",
+    "gap_count": 51,
+    "internal_missing_hours": 624,
+    "last_fact_utc": "2023-01-01T00:00:00",
+    "leading_missing_hours": 2,
+    "manifest_sha256": "7ee91b6ed730c91c580e1666235b9c30db788f165f713eebdf6f3d16cd3536c8",
+    "max_gap_missing_hours": 174,
+    "names": [
+      "Kelmarsh_01",
+      "Kelmarsh_02",
+      "Kelmarsh_03",
+      "Kelmarsh_04",
+      "Kelmarsh_05"
+    ],
+    "observations": 25422,
+    "prediction": "prediction_healthy_soft_ridge_spline",
+    "remainder": 846,
+    "site": "Kelmarsh",
+    "trailing_missing_hours": 0,
+    "train_year": 2019
+  },
+  "Penmanshiel": {
+    "blocks": 15,
+    "calendar_hours": 26304,
+    "common_hours": 24596,
+    "excluded_hours": 1708,
+    "files": {
+      "Penmanshiel_11.csv.gz": {
+        "available_hours": 24911,
+        "sha256": "de296533a9e8730bc2d97310d43d314bb6326960ecf1e944f6a7c13b17a82e1b"
+      },
+      "Penmanshiel_12.csv.gz": {
+        "available_hours": 25707,
+        "sha256": "4d82e0528caaec208c050391aaf99badb4a657806e1313d5e8772f1725acc59b"
+      },
+      "Penmanshiel_13.csv.gz": {
+        "available_hours": 25518,
+        "sha256": "4bc0587bcc73e9b9e6942da13c403eac95a5468dbb52649b8b7bbab5cc11fc66"
+      },
+      "Penmanshiel_14.csv.gz": {
+        "available_hours": 25716,
+        "sha256": "8969b94e87aa3e41c7dc8eb530fa26939d9bf514eb0744c7fca78cd6518480cd"
+      },
+      "Penmanshiel_15.csv.gz": {
+        "available_hours": 25670,
+        "sha256": "d40473adc31cfae9d0be7e3083243b612c767c48e95ba61ea57fc08519dfca2c"
+      }
+    },
+    "first_fact_utc": "2020-01-01T03:00:00",
+    "gap_count": 46,
+    "internal_missing_hours": 1706,
+    "last_fact_utc": "2023-01-01T00:00:00",
+    "leading_missing_hours": 2,
+    "manifest_sha256": "7ee91b6ed730c91c580e1666235b9c30db788f165f713eebdf6f3d16cd3536c8",
+    "max_gap_missing_hours": 649,
+    "names": [
+      "Penmanshiel_11",
+      "Penmanshiel_12",
+      "Penmanshiel_13",
+      "Penmanshiel_14",
+      "Penmanshiel_15"
+    ],
+    "observations": 24340,
+    "prediction": "prediction_healthy_soft_ridge_spline",
+    "remainder": 1300,
+    "site": "Penmanshiel",
+    "trailing_missing_hours": 0,
+    "train_year": 2019
+  }
+}

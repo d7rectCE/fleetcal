@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>После флага · Калькулятор E166</title>
+<style>
+  :root { color-scheme:light; --bg:#f4f4ef; --paper:#fff; --ink:#172e32; --soft:#506467;
+    --line:#d3dcd7; --green:#00695a; --wash:#e6f4ee; --amber:#875007; }
+  * { box-sizing:border-box }
+  body { margin:0; color:var(--ink); background:var(--bg); font:16px/1.5 "Segoe UI",Arial,sans-serif;
+    font-variant-numeric:tabular-nums }
+  main { width:min(1020px,94%); margin:auto; padding:24px 0 42px }
+  nav, .row, .subhead { display:flex; align-items:center; justify-content:space-between; gap:12px }
+  nav { padding:0 0 15px; border-bottom:1px solid var(--line); font-size:14px }
+  nav strong { letter-spacing:.06em }
+  nav strong span { color:var(--green); margin-left:12px }
+  a, button { color:var(--green); text-underline-offset:4px; font-weight:600 }
+  a:hover, button:hover { color:var(--ink) }
+  :focus-visible { outline:3px solid #009c86; outline-offset:3px }
+  h1, h2, p, dl, dd { margin:0 }
+  h1 { font:normal clamp(33px,4.8vw,52px)/1.07 Georgia,serif; letter-spacing:-.03em; margin:30px 0 12px }
+  h2 { font-size:20px; letter-spacing:-.02em; line-height:1.3 }
+  .intro { max-width:790px; margin-bottom:23px; color:var(--soft); font-size:17px }
+  .sheet { display:grid; grid-template-columns:42% 58%; border:1px solid var(--line); border-radius:15px;
+    background:var(--paper); overflow:hidden; box-shadow:0 3px 8px #112e2210 }
+  form, .result { min-width:0; padding:clamp(18px,3vw,30px) }
+  form { background:#fafbf8; border-right:1px solid var(--line) }
+  button { padding:4px 0; cursor:pointer; font:600 14px "Segoe UI",sans-serif; border:none;
+    background:none; text-decoration:underline; text-underline-offset:4px }
+  .subhead { flex-wrap:wrap; margin-bottom:14px }
+  .row { font-size:15px; min-height:59px }
+  .row span { max-width:65% }
+  i { font:italic 1.07em Georgia,serif }
+  input { font:600 18px "Segoe UI",sans-serif; color:var(--ink); background:white; text-align:right;
+    border:1px solid #aebfba; border-radius:7px; padding:8px; width:min(115px,44%); min-width:0 }
+  input:invalid { border:2px solid #b45937; background:#fff6ee }
+  .caption, .note { color:var(--soft); font-size:14px; line-height:1.52 }
+  .caption { border-top:1px solid var(--line); margin-top:17px; padding-top:14px }
+  #error { color:#9c3816; font-size:14px }
+  #error:not(:empty) { margin-top:9px }
+  .result { display:flex; flex-direction:column; justify-content:center }
+  .heading { display:flex; align-items:center; gap:10px; color:var(--green) }
+  .heading::before { content:""; width:11px; height:11px; border-radius:50%; background:currentColor; flex:none }
+  .waiting .heading { color:var(--amber) }
+  .numbers { display:grid; grid-template-columns:1fr 1fr; gap:16px 18px; margin:19px 0 }
+  dt { font-size:14px; color:var(--soft) }
+  dd { font-size:clamp(21px,2.4vw,27px); font-weight:600; line-height:1.3; letter-spacing:-.03em;
+    overflow-wrap:anywhere; margin-top:2px }
+  .main-value { color:var(--green) }
+  .waiting .main-value { color:var(--amber) }
+  .measure { padding:14px 16px; border-radius:9px; background:var(--wash); color:#154a40; margin-bottom:14px }
+  .waiting .measure { background:#faf1df; color:#754710 }
+  .bar { position:relative; background:#ffffff; height:9px; margin:12px 0 8px; border-radius:5px }
+  #fill { height:100%; border-radius:5px; background:#138470 }
+  .waiting #fill { background:#b78029 }
+  #tick { position:absolute; top:-4px; bottom:-4px; width:2px; background:var(--ink) }
+  .legend { display:flex; justify-content:space-between; font-size:13px }
+  .explain { margin:18px 0 0; line-height:1.55; font-size:15px }
+  details { margin-top:17px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:14px 0 }
+  summary { color:var(--green); cursor:pointer; font-weight:600 }
+  details p { margin:12px 0 5px; max-width:900px }
+  .math { font:18px/1.65 Georgia,serif; overflow-wrap:anywhere }
+  aside { margin-top:23px; display:grid; grid-template-columns:1fr 1fr; gap:14px 26px; font-size:15px }
+  aside h2, aside .note { grid-column:1/-1 }
+  aside strong { display:block; font-size:16px; margin-bottom:4px }
+  [hidden] { display:none !important }
+  @media(max-width:780px) {
+    .sheet, aside { grid-template-columns:1fr }
+    form { border-right:0; border-bottom:1px solid var(--line) }
+    main { width:92% }
+    .row { min-height:52px }
+    h1 { margin-top:22px }
+    .numbers { gap:16px 10px }
+  }
+  @media(max-width:410px) {
+    .numbers { grid-template-columns:1fr; gap:11px }
+    .numbers > div { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0 6px }
+    .row { font-size:14px }
+    .sheet { border-radius:9px }
+  }
+  @media print { body { background:white } main { width:100%; padding:0 } button { display:none } }
+</style>
+</head>
+<body>
+<main>
+  <nav aria-label="Материалы эксперимента">
+    <strong>fleetcal <span>E166</span></strong>
+    <a href="REPORT.md">Открыть отчёт ↗</a>
+  </nav>
+  <h1>Хватает ли ошибок для подтверждения?</h1>
+  <p class="intro">Детектор уже подал флаг. Проверяем, превысил ли средний риск ошибки заданный допуск на отрезке после флага. Само наблюдение, вызвавшее флаг, пропускаем.</p>
+  <section class="sheet" aria-label="Калькулятор адресного решения">
+    <form id="form" autocomplete="off">
+      <div class="subhead"><h2>Одна модель</h2><button id="reset" type="button">Вернуть пример</button></div>
+      <label class="row"><span>Прогнозы после флага <i>n</i></span>
+        <input id="n" type="number" step="1" min="1" max="1000000" value="60" required inputmode="numeric"></label>
+      <label class="row"><span>Из них с ошибкой <i>m</i></span>
+        <input id="m" type="number" step="1" min="0" max="60" value="23" required inputmode="numeric"></label>
+      <label class="row"><span>Номер флага <i>j</i></span>
+        <input id="j" type="number" step="1" min="1" max="1000000" value="6" required inputmode="numeric"></label>
+      <label class="row"><span>Моделей в парке <i>K</i></span>
+        <input id="k" type="number" step="1" min="1" max="1000000" value="5" required inputmode="numeric"></label>
+      <p role="alert" id="error"></p>
+      <p class="caption" id="context"></p>
+    </form>
+    <div class="result" aria-live="polite">
+      <div id="output">
+        <h2 class="heading" id="verdict"></h2>
+        <dl class="numbers">
+          <div><dt>Исправленное локальное <i>p</i></dt><dd class="main-value" id="local"></dd></div>
+          <div><dt>Порог 0,05 / <i>K</i></dt><dd id="threshold"></dd></div>
+          <div><dt>Наблюдаемая доля ошибок</dt><dd id="rate"></dd></div>
+          <div><dt>Допустимый средний риск</dt><dd id="bound"></dd></div>
+        </dl>
+        <div class="measure">
+          <strong id="required"></strong>
+          <div class="bar" aria-hidden="true"><div id="fill"></div><span id="tick"></span></div>
+          <div class="legend"><span>0</span><span id="legend"></span><span id="right"></span></div>
+        </div>
+        <p class="note"><i>p</i> отдельного флага <strong id="single"></strong>. Поправка за выбор флага умножает его на <strong id="multiplier"></strong> с ограничением сверху единицей.</p>
+      </div>
+      <p id="missing" hidden>После исправления полей расчёт обновится автоматически.</p>
+      <noscript>Для расчёта включите JavaScript в браузере. Страница работает без подключения к сети.</noscript>
+    </div>
+  </section>
+  <p class="explain"><strong>Как читать результат.</strong> Вероятности ошибки перед каждым прогнозом неизвестны. Их среднее сравнивают с допуском 15 % + 0,30 / <i>n</i>. Наблюдаемая частота служит для проверки. Значение <i>p</i> не показывает вероятность исправности модели.</p>
+  <p class="explain">Здесь рассчитан вклад одного флага. В полном потоке выбирают наименьшее исправленное <i>p</i> по всем флагам модели на текущий момент и учитывают только первое решение. По суммарному числу ошибок нельзя восстановить время первого пересечения.</p>
+  <details>
+    <summary>Формулы и условия расчёта</summary>
+    <p>Параметры фиксированы. При <i>b</i> = 0,15, <i>c</i> = 0,30 и <i>r</i> = 0,40 получаем λ = (<i>r</i> − <i>b</i>) / [<i>b</i>(1 − <i>b</i>)] = 100/51. Ошибка умножает свидетельство на 8/3, верный прогноз — на 12/17.</p>
+    <p class="math">E = exp(−10/17) · (8/3)<sup>m</sup> · (12/17)<sup>n−m</sup><br>
+      p<sub>флаг</sub> = min(1, 1/E) &nbsp; · &nbsp; p<sub>лок</sub> = min(1, j(j+1)/E)</p>
+    <p>Порог пройден при <i>p</i><sub>лок</sub> ≤ 0,05 / <i>K</i>. Минимум ошибок — наименьшее целое <i>m</i> от 0 до <i>n</i>, удовлетворяющее этому условию. Калькулятор работает с логарифмами и сравнивает значения до округления. Для крайне малых <i>p</i> выводится верхняя граница.</p>
+    <p>В архиве ошибкой считается выход наблюдения за прогнозный интервал. Время начала задаёт причинный флаг. Бюджет, состав парка и правило проверки выбирают заранее. Нельзя подбирать параметры или начало отрезка по уже увиденным ошибкам ради нужного вывода.</p>
+  </details>
+  <aside aria-label="Архивная иллюстрация">
+    <h2>Почему парк подал сигнал раньше</h2>
+    <p><strong>08.08.2011 · 06:00 · Парк</strong>В отдельной общей проверке сумма свидетельств пяти моделей достигла 111,505. Получилось <i>p</i> ≈ 5 / 111,505 ≈ 0,04484 при пороге 0,05. Минимальное локальное <i>p</i> равнялось 0,01271. Ни одна модель ещё не прошла порог 0,01.</p>
+    <p><strong>08.08.2011 · 07:00 · NZDUSD</strong>В адресной проверке на следующей отметке шестой флаг дал 23 ошибки за 60 прогнозов. После поправки <i>p</i> ≈ 0,00477. Парк и отдельные модели проверялись раздельно, у каждого режима свой бюджет.</p>
+    <p class="note">Это ретроспективный пример с исходными метками времени. Архив уже изучали ранее, поэтому он служит иллюстрацией. Изменения в калькуляторе не меняют архивные результаты. <a href="REPORT.md#пять-архивных-рядов">Разбор в отчёте ↗</a></p>
+  </aside>
+</main>
+<script>
+"use strict";
+const get = id => document.getElementById(id);
+const set = (id, value) => { get(id).textContent = value; };
+const fmt = (x, digits = 0) => x.toLocaleString("ru-RU", {maximumFractionDigits: digits});
+const percent = x => fmt(x * 100, 2) + " %";
+function probability(logP, digits) {
+  if (logP >= 0) return "1";
+  if (logP < -100 * Math.LN10) return "< 10⁻¹⁰⁰";
+  if (logP < -6 * Math.LN10) {
+    const exponent = Math.floor(logP / Math.LN10);
+    return fmt(Math.exp(logP - exponent * Math.LN10), 4) + " × 10^(" + exponent + ")";
+  }
+  return fmt(Math.exp(logP), logP < -4 * Math.LN10 ? 10 : logP < -3 * Math.LN10 ? 8 : digits);
+}
+function evaluate(n, m, j, k) {
+  const yes = Math.log(8 / 3), no = Math.log(12 / 17);
+  const correction = j * (j + 1), cutoff = 0.05 / k;
+  const logE = count => -10 / 17 + count * yes + (n - count) * no;
+  const target = Math.log(correction) - Math.log(cutoff);
+  let minimum = Math.max(0, Math.ceil((target + 10 / 17 - n * no) / (yes - no)));
+  if (minimum > 0 && logE(minimum - 1) >= target) minimum--;
+  if (logE(minimum) < target) minimum++;
+  return {minimum, correction, cutoff, pass:logE(m) >= target,
+    flagLog:Math.min(0, -logE(m)), localLog:Math.min(0, Math.log(correction) - logE(m))};
+}
+function render() {
+  const [n,m,j,k] = ["n","m","j","k"].map(id => get(id).valueAsNumber);
+  get("m").max = Number.isInteger(n) && n > 0 && n <= 1000000 ? String(n) : "1000000";
+  const valid = ["n","m","j","k"].every(id => get(id).validity.valid);
+  get("output").hidden = !valid;
+  get("missing").hidden = valid;
+  set("context", n === 60 && m === 23 && j === 6 && k === 5 ?
+    "Архивный пример NZDUSD. Шестой флаг Page–Hinkley поступил 03.08.2011 в 18:00. Считаем только следующие 60 наблюдений." :
+    "Учебный расчёт. Вводите целые числа до 1 000 000. Флаги нумеруются с единицы по порядку поступления.");
+  set("error", valid ? "" : m > n ? "Число ошибок не может превышать число прогнозов." :
+    "Нужны целые значения от 1 до 1 000 000. Для ошибок допускается и 0.");
+  if (!valid) return;
+  const r = evaluate(n,m,j,k);
+  const feasible = r.minimum <= n;
+  get("output").classList.toggle("waiting", !r.pass);
+  set("verdict", r.pass ? "Этот флаг проходит локальный порог" : "Этот флаг пока не проходит порог");
+  set("single", probability(r.flagLog, 8));
+  set("local", probability(r.localLog, 5));
+  set("multiplier", fmt(r.correction));
+  set("threshold", fmt(r.cutoff, 12));
+  set("rate", percent(m/n));
+  set("bound", percent(0.15 + 0.30/n));
+  set("required", feasible ? "Минимум для решения — " + fmt(r.minimum) + " из " + fmt(n) :
+    "При таком числе прогнозов порог недостижим");
+  get("fill").style.width = 100 * m / n + "%";
+  get("tick").hidden = !feasible;
+  get("tick").style.left = "calc(" + (100 * Math.min(r.minimum,n)/n) + "% - 1px)";
+  set("legend", "Ошибок " + fmt(m) + (feasible ? " · черта на " + fmt(r.minimum) : ""));
+  set("right", fmt(n));
+}
+get("form").addEventListener("input", render);
+get("form").addEventListener("submit", event => event.preventDefault());
+get("reset").addEventListener("click", () => {get("form").reset(); render();});
+render();
+</script>
+</body>
+</html>

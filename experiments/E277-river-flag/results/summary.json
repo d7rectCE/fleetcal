@@ -1,0 +1,3194 @@
+{
+  "versions": [
+    "2.3.5",
+    "0.68.1",
+    "3.1.1",
+    "1.18.1",
+    "0.26.1"
+  ],
+  "inputs": {
+    "experiments/E277-river-flag/README.md": "24632cc24b0e27b0fea6f5c81b7e0a36f58fd00d6a8934db241d330f76be6d58",
+    "experiments/E277-river-flag/run.py": "d41f84df3a353362d71d28d02aaddaaaa96636e50a4453b41df1469d0bc9ca5b",
+    "experiments/E277-river-flag/field.py": "5f7b77fdc43a3c99e178829b0c9a7f43afd3bb415e1d6ffd3d49d35a789ea852",
+    "experiments/E277-river-flag/model.py": "8597afdf9aa9ab510d2f75f9b1e3a18989ccea57a0724ee42b815f272945d27f",
+    "fleetcal/river_flag.py": "9c72ac5bad9b2cda3495e01e3d1adecf59f65ebe1ed7843ad906dc8b4f61b21d",
+    "fleetcal/_river_score.py": "c1ef97d88dba0984a88030f5cb7c46ab16158c456b53b485556d5769dbcc25b1",
+    "fleetcal/river_score.py": "7405633279202a7691672669ec34cf3c049ed88e78f53136777eb9226cc83efa",
+    "fleetcal/__init__.py": "623f9d3cae600ec9c492c0df7672e621069d1831ec66a06d1d1f9d99717d5b12",
+    "experiments/E276-river-score/audit.py": "4fa4f42f14bd22fea354bec83f48a3bc21c0164f67c9b45166559a96017d8c7e",
+    "experiments/E276-river-score/results/nyiso.jsonl": "fa0adff99a56ee17d56335e2849f5645abd331516bc2b8c5ae2e2ab371a55e43",
+    "experiments/E276-river-score/results/summary.json": "80ba2f9300713bdcf7746a8b433f7f7f8974f4cad295e4b91200728d362fa6ea",
+    "experiments/E03-scada-residuals/results/Kelmarsh_01.csv.gz": "13c952d7b401f83acd472d46fb943bb6ae7ff47f8a3311a167c63ac3a4863e38",
+    "experiments/E03-scada-residuals/results/Kelmarsh_02.csv.gz": "3ba7de337440cc77f0f65365b04a4414a7449a5c5fe0140ce0bfe51f6bbf180e",
+    "experiments/E03-scada-residuals/results/Kelmarsh_03.csv.gz": "14dfd3d1fdd106d33819f4616834f6d0923786515aba7c94996136057f760745",
+    "experiments/E03-scada-residuals/results/Kelmarsh_04.csv.gz": "ac5d196eb0bbcca4dec9dd25577505cb9b27cd150a0e2c18ffd1a628c2e6d97c",
+    "experiments/E03-scada-residuals/results/Kelmarsh_05.csv.gz": "21efd336e42216ea1bf3b267ac043513b503b619a57d583216d915f264804e3b",
+    "experiments/E03-scada-residuals/results/Kelmarsh_06.csv.gz": "3a0260862de252cd8356475069891f2a8033bfdc54c9cd72934cabe8f1f7d102",
+    "experiments/E03-scada-residuals/results/Penmanshiel_01.csv.gz": "d6b6a6135785e6a45ad46cfa13e8a7763ba81fce40e6a440d27ff5882b572484",
+    "experiments/E03-scada-residuals/results/Penmanshiel_02.csv.gz": "4e543e02b7457efa3cfbf57272b179184e409324d6f39e0092780d3ce1a6fe7a",
+    "experiments/E03-scada-residuals/results/Penmanshiel_04.csv.gz": "fe0d2108db970481dd047987864f585abdd307d1f0e4cd9326c90fa7e4a2c634",
+    "experiments/E03-scada-residuals/results/Penmanshiel_05.csv.gz": "f437e6ffd290c5755251bf99b66e21d8c8d9dc905bf3696b1233f989c9507ce7",
+    "experiments/E03-scada-residuals/results/Penmanshiel_06.csv.gz": "7fe56ea836a4223d5c279ba6fb9cfa498ad760afb432f1ec440621db7071963f",
+    "experiments/E03-scada-residuals/results/Penmanshiel_07.csv.gz": "3928aa2c2af97f4949a292850beb60529c9b1729224807c5e7a845fe011f7305",
+    "experiments/E03-scada-residuals/results/Penmanshiel_08.csv.gz": "2ab5d6d3137b265ff55d222d235db8fb77811db84ecec2163e849817ba0f067a",
+    "experiments/E03-scada-residuals/results/Penmanshiel_09.csv.gz": "be517938922b1d7c45dadb88cc41afa1f4b8ab9758ec92ac914317a6e7aaacf1",
+    "experiments/E03-scada-residuals/results/Penmanshiel_10.csv.gz": "ea2f4706d006510ca8d3399c09361ba4ee59c52dd4f82a918dbc455b41ee8cab",
+    "experiments/E03-scada-residuals/results/Penmanshiel_11.csv.gz": "de296533a9e8730bc2d97310d43d314bb6326960ecf1e944f6a7c13b17a82e1b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_12.csv.gz": "4d82e0528caaec208c050391aaf99badb4a657806e1313d5e8772f1725acc59b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_13.csv.gz": "4bc0587bcc73e9b9e6942da13c403eac95a5468dbb52649b8b7bbab5cc11fc66",
+    "experiments/E03-scada-residuals/results/Penmanshiel_14.csv.gz": "8969b94e87aa3e41c7dc8eb530fa26939d9bf514eb0744c7fca78cd6518480cd",
+    "experiments/E03-scada-residuals/results/Penmanshiel_15.csv.gz": "d40473adc31cfae9d0be7e3083243b612c767c48e95ba61ea57fc08519dfca2c"
+  },
+  "synthetic": {
+    "27601-scale20": {
+      "used": 40359,
+      "flags": 40000,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 3944,
+            "n": 40000,
+            "ci": [
+              0.09437501461732392,
+              0.10294199269526787
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 1906,
+            "n": 40000,
+            "ci": [
+              0.044651468980131545,
+              0.05078060348999163
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 397,
+            "n": 40000,
+            "ci": [
+              0.008563453603965716,
+              0.01143054953571315
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 205,
+            "n": 40000,
+            "ci": [
+              0.004161227147127944,
+              0.006234843340813234
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 36,
+            "n": 40000,
+            "ci": [
+              0.0005297524464669994,
+              0.0014206379146343977
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 18,
+            "n": 40000,
+            "ci": [
+              0.00020515089004158343,
+              0.0008473488589501058
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 4483,
+        "unique": 975,
+        "median": 0.5333333333333333,
+        "proposals": [
+          16.0,
+          154.0,
+          49438.0
+        ],
+        "accepted": [
+          15.0,
+          152.0,
+          47999.0
+        ],
+        "reasons": [
+          39992,
+          8,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27601-ar_neg": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27601-iid": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27601-ar": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27601-strong": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27601-student": {
+      "used": 40000,
+      "flags": 65,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 10,
+            "n": 65,
+            "ci": [
+              0.07632157840000044,
+              0.26478350859941274
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 5,
+            "n": 65,
+            "ci": [
+              0.025448467019043026,
+              0.170456290488925
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 2,
+            "n": 65,
+            "ci": [
+              0.0037482622195128806,
+              0.10677032057439899
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 1,
+            "n": 65,
+            "ci": [
+              0.00038942889109722063,
+              0.08276308774446635
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 1,
+            "n": 65,
+            "ci": [
+              0.00038942889109722063,
+              0.08276308774446635
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 1,
+            "n": 65,
+            "ci": [
+              0.00038942889109722063,
+              0.08276308774446635
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 8,
+        "unique": 33,
+        "median": 0.5333333333333333,
+        "proposals": [
+          17.0,
+          277.99999999999994,
+          39422.0
+        ],
+        "accepted": [
+          15.0,
+          251.19999999999985,
+          38461.0
+        ],
+        "reasons": [
+          65,
+          0,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27601-season": {
+      "used": 40000,
+      "flags": 5,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 0,
+            "n": 5,
+            "ci": [
+              0,
+              0.5218237501049814
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 0,
+            "n": 5,
+            "ci": [
+              0,
+              0.5218237501049814
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 0,
+            "n": 5,
+            "ci": [
+              0,
+              0.5218237501049814
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 0,
+            "n": 5,
+            "ci": [
+              0,
+              0.5218237501049814
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 0,
+            "n": 5,
+            "ci": [
+              0,
+              0.5218237501049814
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 0,
+            "n": 5,
+            "ci": [
+              0,
+              0.5218237501049814
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 0,
+        "unique": 4,
+        "median": 0.42105263157894735,
+        "proposals": [
+          21.0,
+          64.2,
+          66.0
+        ],
+        "accepted": [
+          19.0,
+          64.2,
+          66.0
+        ],
+        "reasons": [
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27601-variance": {
+      "used": 40000,
+      "flags": 22,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 2,
+            "n": 22,
+            "ci": [
+              0.011205586024150994,
+              0.29161274155393346
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 1,
+            "n": 22,
+            "ci": [
+              0.0011501475265735751,
+              0.22844439766763341
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 0,
+            "n": 22,
+            "ci": [
+              0,
+              0.15437251281557454
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 0,
+            "n": 22,
+            "ci": [
+              0,
+              0.15437251281557454
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 0,
+            "n": 22,
+            "ci": [
+              0,
+              0.15437251281557454
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 0,
+            "n": 22,
+            "ci": [
+              0,
+              0.15437251281557454
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 4,
+        "unique": 14,
+        "median": 0.5166666666666666,
+        "proposals": [
+          16.0,
+          116.89999999999995,
+          568.0
+        ],
+        "accepted": [
+          15.5,
+          80.49999999999997,
+          327.0
+        ],
+        "reasons": [
+          22,
+          0,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27601-ddm": {
+      "used": 40000,
+      "flags": 246,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 14,
+            "n": 246,
+            "ci": [
+              0.03145932074954793,
+              0.09364352994424809
+            ],
+            "verdict": "bounded"
+          },
+          {
+            "q": 0.05,
+            "count": 6,
+            "n": 246,
+            "ci": [
+              0.009002214496993208,
+              0.052328621401975445
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 0,
+            "n": 246,
+            "ci": [
+              0,
+              0.014883573138216514
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 0,
+            "n": 246,
+            "ci": [
+              0,
+              0.014883573138216514
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 0,
+            "n": 246,
+            "ci": [
+              0,
+              0.014883573138216514
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 0,
+            "n": 246,
+            "ci": [
+              0,
+              0.014883573138216514
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 47,
+        "unique": 61,
+        "median": 0.5714285714285714,
+        "proposals": [
+          350.5,
+          3249.25,
+          16622.0
+        ],
+        "accepted": [
+          14.0,
+          86.75,
+          456.0
+        ],
+        "reasons": [
+          239,
+          0,
+          0,
+          7,
+          0
+        ],
+        "zero_accepted": 7
+      }
+    },
+    "27601-adwin": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27602-scale20": {
+      "used": 40364,
+      "flags": 40000,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 4064,
+            "n": 40000,
+            "ci": [
+              0.09731731625597984,
+              0.10599881032045129
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 2004,
+            "n": 40000,
+            "ci": [
+              0.04702767337231081,
+              0.053303666351777815
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 383,
+            "n": 40000,
+            "ci": [
+              0.008238518269575503,
+              0.011055618060230256
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 191,
+            "n": 40000,
+            "ci": [
+              0.0038466413233980046,
+              0.005849615740105428
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 37,
+            "n": 40000,
+            "ci": [
+              0.000548840927413122,
+              0.0014514738972148944
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 16,
+            "n": 40000,
+            "ci": [
+              0.0001724277574394174,
+              0.000780471456690351
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 4307,
+        "unique": 998,
+        "median": 0.5,
+        "proposals": [
+          16.0,
+          161.0,
+          53531.0
+        ],
+        "accepted": [
+          16.0,
+          160.0,
+          47999.0
+        ],
+        "reasons": [
+          39996,
+          4,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27602-ar_neg": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27602-iid": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27602-ar": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27602-strong": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    },
+    "27602-student": {
+      "used": 40000,
+      "flags": 61,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 8,
+            "n": 61,
+            "ci": [
+              0.05836050583974053,
+              0.24215868868336216
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 4,
+            "n": 61,
+            "ci": [
+              0.018154195975968394,
+              0.1594689546407105
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 3,
+            "n": 61,
+            "ci": [
+              0.010259315168320791,
+              0.13706922191589432
+            ],
+            "verdict": "above"
+          },
+          {
+            "q": 0.005,
+            "count": 1,
+            "n": 61,
+            "ci": [
+              0.00041495991283974033,
+              0.08798812292274527
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 0,
+            "n": 61,
+            "ci": [
+              0,
+              0.05868122393229261
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 0,
+            "n": 61,
+            "ci": [
+              0,
+              0.05868122393229261
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 7,
+        "unique": 36,
+        "median": 0.5,
+        "proposals": [
+          17.0,
+          713.0,
+          8546.0
+        ],
+        "accepted": [
+          16.0,
+          713.0,
+          5687.0
+        ],
+        "reasons": [
+          61,
+          0,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27602-season": {
+      "used": 40000,
+      "flags": 3,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 0,
+            "n": 3,
+            "ci": [
+              0,
+              0.7075982261787133
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 0,
+            "n": 3,
+            "ci": [
+              0,
+              0.7075982261787133
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 0,
+            "n": 3,
+            "ci": [
+              0,
+              0.7075982261787133
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 0,
+            "n": 3,
+            "ci": [
+              0,
+              0.7075982261787133
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 0,
+            "n": 3,
+            "ci": [
+              0,
+              0.7075982261787133
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 0,
+            "n": 3,
+            "ci": [
+              0,
+              0.7075982261787133
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 0,
+        "unique": 3,
+        "median": 0.8,
+        "proposals": [
+          13.0,
+          50.8,
+          55.0
+        ],
+        "accepted": [
+          10.0,
+          50.5,
+          55.0
+        ],
+        "reasons": [
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27602-variance": {
+      "used": 40000,
+      "flags": 15,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 0,
+            "n": 15,
+            "ci": [
+              0,
+              0.21801936091053403
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.05,
+            "count": 0,
+            "n": 15,
+            "ci": [
+              0,
+              0.21801936091053403
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.01,
+            "count": 0,
+            "n": 15,
+            "ci": [
+              0,
+              0.21801936091053403
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 0,
+            "n": 15,
+            "ci": [
+              0,
+              0.21801936091053403
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 0,
+            "n": 15,
+            "ci": [
+              0,
+              0.21801936091053403
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 0,
+            "n": 15,
+            "ci": [
+              0,
+              0.21801936091053403
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 3,
+        "unique": 11,
+        "median": 0.6666666666666666,
+        "proposals": [
+          12.0,
+          81.2999999999999,
+          152.0
+        ],
+        "accepted": [
+          12.0,
+          36.39999999999995,
+          70.0
+        ],
+        "reasons": [
+          15,
+          0,
+          0,
+          0,
+          0
+        ],
+        "zero_accepted": 0
+      }
+    },
+    "27602-ddm": {
+      "used": 40000,
+      "flags": 236,
+      "stats": {
+        "rates": [
+          {
+            "q": 0.1,
+            "count": 10,
+            "n": 236,
+            "ci": [
+              0.020503595115597174,
+              0.07654280410151187
+            ],
+            "verdict": "bounded"
+          },
+          {
+            "q": 0.05,
+            "count": 3,
+            "n": 236,
+            "ci": [
+              0.002629203254728702,
+              0.03669795090078192
+            ],
+            "verdict": "bounded"
+          },
+          {
+            "q": 0.01,
+            "count": 0,
+            "n": 236,
+            "ci": [
+              0,
+              0.015509317501757434
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.005,
+            "count": 0,
+            "n": 236,
+            "ci": [
+              0,
+              0.015509317501757434
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.001,
+            "count": 0,
+            "n": 236,
+            "ci": [
+              0,
+              0.015509317501757434
+            ],
+            "verdict": "unresolved"
+          },
+          {
+            "q": 0.0005,
+            "count": 0,
+            "n": 236,
+            "ci": [
+              0,
+              0.015509317501757434
+            ],
+            "verdict": "unresolved"
+          }
+        ],
+        "ones": 47,
+        "unique": 52,
+        "median": 0.6153846153846154,
+        "proposals": [
+          402.0,
+          2593.5,
+          12729.0
+        ],
+        "accepted": [
+          13.0,
+          68.75,
+          630.0
+        ],
+        "reasons": [
+          230,
+          0,
+          0,
+          6,
+          0
+        ],
+        "zero_accepted": 6
+      }
+    },
+    "27602-adwin": {
+      "used": 40000,
+      "flags": 0,
+      "stats": null
+    }
+  },
+  "field": {
+    "CAPITL": {
+      "n": 720,
+      "start": "2025-01-01 00:00 local",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 24,
+          "flags": 24,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 24,
+          "flags": 24,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 660,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 660,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.06407979914854557,
+          0.375767882076893,
+          1.6730665181483086,
+          3.696226251244042,
+          0.6437240992694484
+        ],
+        "numerators": [
+          9945,
+          4213,
+          1758,
+          264,
+          5483
+        ],
+        "reject": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "CENTRL": {
+      "n": 720,
+      "start": "2025-01-01 00:00 local",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 24,
+          "flags": 24,
+          "old_less": 0,
+          "new_less": 1,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 24,
+          "flags": 24,
+          "old_less": 0,
+          "new_less": 1,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.02677458285662666,
+          0.3104600832036767,
+          2.8830473405072525,
+          0.6516764457519315,
+          0.8704664475805686
+        ],
+        "numerators": [
+          8128,
+          2634,
+          2435,
+          4305,
+          4583
+        ],
+        "reject": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "WEST": {
+      "n": 720,
+      "start": "2025-01-01 00:00 local",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 24,
+          "flags": 24,
+          "old_less": 1,
+          "new_less": 2,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 24,
+          "flags": 24,
+          "old_less": 1,
+          "new_less": 2,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 3,
+          "old_less": 2,
+          "new_less": 1,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 3,
+          "old_less": 2,
+          "new_less": 1,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.07099018269414092,
+          0.08192332486189433,
+          1.7125023170929048,
+          1.4414948616312984,
+          12.543124510576888
+        ],
+        "numerators": [
+          134,
+          8346,
+          4740,
+          3093,
+          1
+        ],
+        "reject": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      }
+    },
+    "Kelmarsh_01": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.10066849032151355,
+          0.4599244838446451,
+          0.98036770914664,
+          0.9396300656145513,
+          0.8309282534428917
+        ],
+        "numerators": [
+          536,
+          1,
+          2869,
+          3878,
+          4431
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Kelmarsh_02": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.03253689257646813,
+          0.15113960464539275,
+          0.8044456528693856,
+          5.924036708330618,
+          2.7248500669991813
+        ],
+        "numerators": [
+          2517,
+          8,
+          3922,
+          29,
+          694
+        ],
+        "reject": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Kelmarsh_03": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 1
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 1
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.04443757468712293,
+          0.11147609383368394,
+          0.2587320109906174,
+          2.330228713860947,
+          2.103524730071854
+        ],
+        "numerators": [
+          1434,
+          54,
+          9772,
+          967,
+          1188
+        ],
+        "reject": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Kelmarsh_04": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 1
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 1
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.005891169694680002,
+          0.17863288061154156,
+          0.8383611651793151,
+          3.632574453306688,
+          4.070288856699619
+        ],
+        "numerators": [
+          8334,
+          1,
+          3832,
+          299,
+          149
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Kelmarsh_05": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 1,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 1,
+          "new_pass": 0,
+          "zero": 1
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.10088155191576001,
+          0.2627487438575242,
+          1.4653939348326586,
+          6.782046394987276,
+          0.6795067943915001
+        ],
+        "numerators": [
+          94,
+          2,
+          2840,
+          18,
+          5100
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Kelmarsh_06": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.0616475856189932,
+          0.12218994934713524,
+          1.1714138817291375,
+          3.996416765694619,
+          0.19125587400935729
+        ],
+        "numerators": [
+          257,
+          7,
+          4889,
+          190,
+          8282
+        ],
+        "reject": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_01": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.08740633682663124,
+          0.4561229426141555,
+          0.053090659848070154,
+          0.272123347557681,
+          0.770233416103963
+        ],
+        "numerators": [
+          769,
+          1,
+          9865,
+          7583,
+          4571
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_02": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.0958322430090281,
+          0.44771011961442186,
+          0.15803320012980085,
+          0.7968627338191254,
+          2.2051116257752597
+        ],
+        "numerators": [
+          1211,
+          1,
+          9319,
+          4595,
+          1127
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_04": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.1079055057080265,
+          0.4848243770766863,
+          0.07145602917888458,
+          1.245979806208311,
+          3.2513667258099304
+        ],
+        "numerators": [
+          149,
+          1,
+          9799,
+          2801,
+          418
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_05": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.09486173665443404,
+          0.5275443642093312,
+          0.10335141559686281,
+          0.5870993816969303,
+          1.694210724718289
+        ],
+        "numerators": [
+          344,
+          1,
+          9805,
+          5527,
+          1872
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_06": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.1564124542160071,
+          0.474632973297974,
+          0.6888145090399727,
+          1.3250890573712581,
+          0.11633131194469115
+        ],
+        "numerators": [
+          25,
+          1,
+          2389,
+          2676,
+          8937
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_07": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.156966472643657,
+          0.4681220641249888,
+          0.6496974271318856,
+          1.0679966580657378,
+          0.15664504252697498
+        ],
+        "numerators": [
+          49,
+          1,
+          3107,
+          3495,
+          8620
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_08": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.09870299457457957,
+          0.35147109053078585,
+          0.8289992919304392,
+          0.731106510996824,
+          2.4358659815462147
+        ],
+        "numerators": [
+          1949,
+          1,
+          3806,
+          4866,
+          849
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_09": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.10236862204030991,
+          0.4508784165805397,
+          0.6844903750215239,
+          5.7561837253512635,
+          0.3553490351511073
+        ],
+        "numerators": [
+          1184,
+          1,
+          2203,
+          37,
+          7127
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_10": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.09164463400100235,
+          0.4924702533367939,
+          0.25264651696155077,
+          2.1784398078253275,
+          0.21742220239161725
+        ],
+        "numerators": [
+          226,
+          1,
+          8211,
+          1151,
+          8097
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_11": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.12025281583543643,
+          0.42650306999010035,
+          0.907342157299866,
+          2.834524178231618,
+          1.0848874471143972
+        ],
+        "numerators": [
+          17,
+          1,
+          3433,
+          589,
+          3376
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_12": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 630,
+          "flags": 2,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 630,
+          "flags": 2,
+          "old_less": 1,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.09857953502476037,
+          0.4391075507269194,
+          0.5233779325568775,
+          5.60087964526889,
+          2.0551285952460603
+        ],
+        "numerators": [
+          830,
+          1,
+          8230,
+          47,
+          1351
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_13": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.09142504626372909,
+          0.35864644650091004,
+          0.5618102576976544,
+          0.46809029714029293,
+          0.849610978514761
+        ],
+        "numerators": [
+          760,
+          1,
+          7444,
+          6271,
+          4207
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_14": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.0887961551400459,
+          0.4435116984343971,
+          0.7135580774335027,
+          2.3154850971295105,
+          0.07367047064354892
+        ],
+        "numerators": [
+          95,
+          1,
+          6739,
+          974,
+          9351
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    },
+    "Penmanshiel_15": {
+      "n": 720,
+      "start": "2022-01-01 01:00:00+00:00",
+      "streams": [
+        {
+          "detector": "PageHinkley",
+          "seed": 28001,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "PageHinkley",
+          "seed": 28002,
+          "scored": 691,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28001,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "DDM",
+          "seed": 28002,
+          "scored": 690,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28001,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        },
+        {
+          "detector": "ADWIN",
+          "seed": 28002,
+          "scored": 22,
+          "flags": 0,
+          "old_less": 0,
+          "new_less": 0,
+          "old_pass": 0,
+          "new_pass": 0,
+          "zero": 0
+        }
+      ],
+      "null": {
+        "statistics": [
+          0.09195082936642161,
+          0.3317824660621516,
+          0.822197223833702,
+          4.574098876679159,
+          0.563851737212758
+        ],
+        "numerators": [
+          166,
+          1,
+          2045,
+          116,
+          5684
+        ],
+        "reject": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      }
+    }
+  },
+  "outputs": {
+    "27601-scale20.npy": "7455e35710cbd3121dec0447e14afa5faa536ee399cc473913fd5d60a1e68d3f",
+    "27601-ar_neg.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27601-iid.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27601-ar.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27601-strong.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27601-student.npy": "ae12b18a5c3936199b1d88d6d8e34e6569256dca4f424b025b1ce45d8fca87ca",
+    "27601-season.npy": "096e2afbc10ce7ea916e785fb1a67180220e1f3f30099adc58957f699823531f",
+    "27601-variance.npy": "08db76ac3d2c3e477c204a464e0179a654c97262804f351b2e34ff9f37cca080",
+    "27601-ddm.npy": "faa69ba10036b3bdca4ddb0890eaf9d5dd4def767a6c0f2d5b4464b89d40cb03",
+    "27601-adwin.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27602-scale20.npy": "4ad28cec262c0aa99a873ad026b147de84eef883f12a41176ad6d54c5a4e2b0a",
+    "27602-ar_neg.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27602-iid.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27602-ar.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27602-strong.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "27602-student.npy": "055f36f61538304fd0726de3cd195603c8a5724a5de3ff2654b0cb515cddcd44",
+    "27602-season.npy": "0773969050ba5d5eadce3ddeed706472292ad91ce4273b0c1c4bade549746352",
+    "27602-variance.npy": "9ec8a5152a0e7c428b6c205ee0256712003cf5a8d24bd149b74979b866b827cb",
+    "27602-ddm.npy": "5333a569bdecb3156a23604952a8171f53803d4c6c934ddcc20ac9127ab3ed86",
+    "27602-adwin.npy": "08dd38f2ba161e2f6324634d484c4440b251da727ebbc4aad1d806c5331f33ff",
+    "flags.jsonl": "f94adbf48104dc4fc64040270e704e0eff0c834de3c6ffd28ef58fb4cf360b0c"
+  }
+}

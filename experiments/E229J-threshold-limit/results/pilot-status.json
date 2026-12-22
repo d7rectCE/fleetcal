@@ -1,0 +1,12 @@
+{
+  "state": "complete",
+  "pilot": true,
+  "source": {
+    "run.py": "e612536353c7b70193c5dea1d01b1045e73283914a8859f4c28cabb933055deb",
+    "protocol.json": "3bb1f7fb1b796aaf8fadd91d37ffaa705e56938e563f675c8c21c43e5b7c63bc"
+  },
+  "input": {},
+  "outputs": {
+    "pilot.json": "6901bfa5ef17cb73428971041c2290c93aa168c513397f58a99db8224a34e9e9"
+  }
+}

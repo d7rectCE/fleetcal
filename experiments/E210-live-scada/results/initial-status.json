@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "diagnostic_rows": 1020,
+    "paths": 720
+  },
+  "inputs": {
+    "experiments/E03-scada-residuals/results/Kelmarsh_01.csv.gz": "13c952d7b401f83acd472d46fb943bb6ae7ff47f8a3311a167c63ac3a4863e38",
+    "experiments/E03-scada-residuals/results/Kelmarsh_02.csv.gz": "3ba7de337440cc77f0f65365b04a4414a7449a5c5fe0140ce0bfe51f6bbf180e",
+    "experiments/E03-scada-residuals/results/Kelmarsh_03.csv.gz": "14dfd3d1fdd106d33819f4616834f6d0923786515aba7c94996136057f760745",
+    "experiments/E03-scada-residuals/results/Kelmarsh_04.csv.gz": "ac5d196eb0bbcca4dec9dd25577505cb9b27cd150a0e2c18ffd1a628c2e6d97c",
+    "experiments/E03-scada-residuals/results/Kelmarsh_05.csv.gz": "21efd336e42216ea1bf3b267ac043513b503b619a57d583216d915f264804e3b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_11.csv.gz": "de296533a9e8730bc2d97310d43d314bb6326960ecf1e944f6a7c13b17a82e1b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_12.csv.gz": "4d82e0528caaec208c050391aaf99badb4a657806e1313d5e8772f1725acc59b",
+    "experiments/E03-scada-residuals/results/Penmanshiel_13.csv.gz": "4bc0587bcc73e9b9e6942da13c403eac95a5468dbb52649b8b7bbab5cc11fc66",
+    "experiments/E03-scada-residuals/results/Penmanshiel_14.csv.gz": "8969b94e87aa3e41c7dc8eb530fa26939d9bf514eb0744c7fca78cd6518480cd",
+    "experiments/E03-scada-residuals/results/Penmanshiel_15.csv.gz": "d40473adc31cfae9d0be7e3083243b612c767c48e95ba61ea57fc08519dfca2c",
+    "experiments/E03-scada-residuals/results/manifest.json": "7ee91b6ed730c91c580e1666235b9c30db788f165f713eebdf6f3d16cd3536c8",
+    "experiments/E170-monitor-transfer/scada_inputs.py": "4930e819676407a0b8a13066967f14051dc4a6fb2cd232404dff6649719f6280",
+    "experiments/E210-live-scada/replay.py": "565159635aadb158ac9bbcca7ab27181278af46c5643f89f41568b5800927935",
+    "experiments/E210-live-scada/reporting.py": "68325b9900e1ebe902a7e3222567d2416b163f8e3d2a706ef79e4212203c5d47",
+    "experiments/E210-live-scada/reproduce.py": "a25c9c1b100a7907e4e0277e9f7260b52c45ef0a2cad279909cf9ecc2081698f",
+    "fleetcal/incidents.py": "04bc073107e6eceb406735012cd1161ea46b77c7d73d30fefaccb313525a0fac",
+    "fleetcal/live.py": "d21ad5ffdd0ef7799b054766ea1eb3a5a03a6120df837a5e8d3d8b9f0a318dcb",
+    "fleetcal/online.py": "3f35768e031b856a22e9b6a1af00bf40ade68f16da8d24d3fa89d3a50beb965f",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3",
+    "uv.lock": "517a48bacfab9fe839a30fea3e084e63439faf9db9a84ab0eeed690ef84943af"
+  },
+  "outputs": {
+    "report/REPORT.md": "2933c7cc47192f260eb4c45c22d9b891d0459f8f29f2cab653c0688b0e48778b",
+    "report/comparison.png": "9cb07358570b438d9cee897aafc107fa7b893cca0242ed6ce0703f3b1ff07e9e",
+    "report/summary.csv": "98d9f7740f1fee9c2bb69ce2e7d8645a1784474e137123a13d1ae3cff209ad13",
+    "report/workload.csv": "a858168a6a3650b5243a33fc8f45a018c5041d3f5a8b7c9f99fc21dd94b8a919",
+    "results/decisions.csv.gz": "0b51dc167d2a9307b066733ed844692ce1031d9edbe6133a00147b1d47d57e68",
+    "results/input.json": "0b95b44a6e2c4f33ed8c4720a488747d64e557ba0c26bf4d119c40c7e4a99c5b",
+    "results/paths.csv": "bbc802046aa25a3a784b3fa2f90f1bd09183ea41b25f350a12c0975c3a9396f7",
+    "results/pilot.json": "d56a7fd470613d2d5deaf23580152e33daf6d30c00eb18c165a29e7e70c73177"
+  },
+  "protocol_sha256": "0bfc93abd7fec423a490c12dd8a56257318aa32f34d4d6e8ee41875237e7fc04",
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

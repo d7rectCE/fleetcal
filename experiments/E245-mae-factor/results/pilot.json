@@ -1,0 +1,54 @@
+{
+  "protocol": "c99af53e99d550625f47042d993f83ba7b814fdcc59ca594e137b06c49179054",
+  "python": "3.12.10",
+  "river": "0.26.1",
+  "equal": 8,
+  "constant_first": {
+    "E242": {
+      "flags": null,
+      "standalone": 90
+    },
+    "cheap": {
+      "flags": 78,
+      "standalone": 78
+    },
+    "full": {
+      "flags": 78,
+      "standalone": 63
+    }
+  },
+  "mixed": {
+    "2022-04-15": {
+      "anchor": "2022-04-14T23:00:00Z",
+      "delayed": 2,
+      "gap": 5,
+      "prefix": 4,
+      "valid": 5,
+      "cuts_at_145": {
+        "N": "2022-04-14T22:30:00Z",
+        "B": "2022-04-14T21:30:00Z",
+        "F": "2022-04-14T13:00:00Z"
+      }
+    },
+    "2022-11-15": {
+      "anchor": "2022-11-15T00:00:00Z",
+      "delayed": 2,
+      "gap": 5,
+      "prefix": 4,
+      "valid": 5,
+      "cuts_at_145": {
+        "N": "2022-11-14T23:30:00Z",
+        "B": "2022-11-14T22:30:00Z",
+        "F": "2022-11-14T13:00:00Z"
+      }
+    }
+  },
+  "sha256": {
+    "fleetcal/mae_factor.py": "bbeed0f696e1947920416a4690fe6fcf15280b03fa55cb061872c7a933e15724",
+    "docs/research/mae-factor.md": "233bed6057cb6700258c87af9af7bd6b7ba64e8174248966598e43712fea6f37",
+    "experiments/E242-mae-limit/mae_exact.py": "63d959ca59f1059e2173826d8a3aa4f1638ce513ab41c1c3a08bfeb352953ff8",
+    "experiments/E245-mae-factor/factor_grid.py": "c7a2eae71a25b110fe15effac12ad12c773722542331777c49369d050e57795c",
+    "experiments/E245-mae-factor/factor_path.py": "b41b6e52bd7370dcd46609cffb7187eb3507c134813a194eed3a86c132d138eb",
+    "experiments/E245-mae-factor/factor_gate.py": "5080b03754efd036df944c4a37c12a888d4a6a5774461434a856c94af97f2a2a"
+  }
+}

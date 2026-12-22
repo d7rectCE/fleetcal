@@ -1,0 +1,80 @@
+{
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "protocol": "041bc466dda8a69e660b7ce2144fc68718639c7deb8ea058781cb24e6ff3660d",
+  "H": 720,
+  "T": 336,
+  "C": 145,
+  "rate_per_MW": "8919247/19976275456",
+  "threshold": 2000,
+  "q": "1/2000",
+  "K": 100,
+  "alpha": "1/20",
+  "network": {
+    "count": 276,
+    "index_sha256": "2fbf446920e22070adfbf9da7460311fd9a88f57a4cc1a5297d61c791e241505",
+    "datasets": {
+      "NDF": 142,
+      "INDO": 134
+    },
+    "attempts_before_success": 0,
+    "rows": 406438,
+    "raw_bytes": 69718458,
+    "gz_bytes": 3482563,
+    "first_request_utc": "2026-12-17T02:16:10.629415+00:00",
+    "last_response_utc": "2026-12-17T02:19:50.967444+00:00",
+    "elapsed_s": 220.338029,
+    "transfer_us": 213903524
+  },
+  "primary": "switched current OR, one issue, no current issue through T",
+  "standalone": "timing diagnostic only",
+  "deviations": [],
+  "totals": {
+    "verdict": "fail",
+    "episodes": 8,
+    "available": 8,
+    "growth": 6,
+    "successes": 3,
+    "success_dates": [
+      "2026-03-15",
+      "2026-04-15",
+      "2026-09-15"
+    ],
+    "reasons": {
+      "unavailable": 0,
+      "unresolved": 0,
+      "no_growth": 2,
+      "early": 0,
+      "current_by_T": 0,
+      "no_crossing": 3,
+      "no_matching_flag": 0,
+      "success": 3
+    },
+    "prefix_per_branch": 5760,
+    "grid_valid": 5760,
+    "unresolved_ticks": 0,
+    "status_by_arm": {
+      "current": {
+        "none": 8
+      },
+      "switched": {
+        "late": 4,
+        "timely": 3,
+        "none": 1
+      }
+    },
+    "unchanged_any": 0,
+    "penalty_sum": 1244,
+    "penalty_mean": "311/2",
+    "counts": {
+      "early": 0,
+      "late": 4,
+      "current_by_T": 0,
+      "timely": 3,
+      "timely_publication": 3,
+      "timely_buffered": 3,
+      "timely_all_published": 3
+    },
+    "success_publication_96h": 3,
+    "success_reveal_96h": 3
+  }
+}

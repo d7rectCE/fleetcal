@@ -1,0 +1,1488 @@
+{
+  "kind": "descriptive_reuse_not_level_validation",
+  "primary": {
+    "anchors": 10,
+    "at_least_one_ready_tick": 8,
+    "methods": {
+      "raw_adwin": {
+        "matched": 4,
+        "signals": 20,
+        "unmatched": 16
+      },
+      "raw_ddm": {
+        "matched": 0,
+        "signals": 29,
+        "unmatched": 29
+      },
+      "raw_ph": {
+        "matched": 0,
+        "signals": 467,
+        "unmatched": 467
+      },
+      "raw_or": {
+        "matched": 4,
+        "signals": 515,
+        "unmatched": 511
+      },
+      "continuous_adwin": {
+        "matched": 4,
+        "signals": 50,
+        "unmatched": 46
+      },
+      "continuous_ddm": {
+        "matched": 0,
+        "signals": 27,
+        "unmatched": 27
+      },
+      "continuous_ph": {
+        "matched": 1,
+        "signals": 439,
+        "unmatched": 438
+      },
+      "continuous_or": {
+        "matched": 5,
+        "signals": 516,
+        "unmatched": 511
+      },
+      "severity": {
+        "matched": 0,
+        "signals": 12,
+        "unmatched": 12
+      },
+      "recent32": {
+        "matched": 0,
+        "signals": 36,
+        "unmatched": 36
+      },
+      "binary": {
+        "matched": 0,
+        "signals": 0,
+        "unmatched": 0
+      }
+    },
+    "screen": "insufficient_native_opportunity"
+  },
+  "legacy_width": {
+    "anchors": 10,
+    "at_least_one_ready_tick": 8,
+    "methods": {
+      "raw_adwin": {
+        "matched": 4,
+        "signals": 20,
+        "unmatched": 16
+      },
+      "raw_ddm": {
+        "matched": 0,
+        "signals": 29,
+        "unmatched": 29
+      },
+      "raw_ph": {
+        "matched": 7,
+        "signals": 467,
+        "unmatched": 460
+      },
+      "raw_or": {
+        "matched": 7,
+        "signals": 515,
+        "unmatched": 508
+      },
+      "continuous_adwin": {
+        "matched": 4,
+        "signals": 50,
+        "unmatched": 46
+      },
+      "continuous_ddm": {
+        "matched": 0,
+        "signals": 27,
+        "unmatched": 27
+      },
+      "continuous_ph": {
+        "matched": 2,
+        "signals": 439,
+        "unmatched": 437
+      },
+      "continuous_or": {
+        "matched": 6,
+        "signals": 516,
+        "unmatched": 510
+      },
+      "severity": {
+        "matched": 0,
+        "signals": 12,
+        "unmatched": 12
+      },
+      "recent32": {
+        "matched": 0,
+        "signals": 36,
+        "unmatched": 36
+      },
+      "binary": {
+        "matched": 0,
+        "signals": 0,
+        "unmatched": 0
+      }
+    },
+    "screen": "inspect_calibration"
+  },
+  "streams": {
+    "abrupt_balanced": {
+      "n_test": 50800,
+      "errors": 23750,
+      "last_period_complete": false,
+      "192": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 5,
+            "matched": 1,
+            "unmatched": 4
+          },
+          "raw_ddm": {
+            "signals": 10,
+            "matched": 0,
+            "unmatched": 10
+          },
+          "raw_ph": {
+            "signals": 101,
+            "matched": 0,
+            "unmatched": 101
+          },
+          "raw_or": {
+            "signals": 116,
+            "matched": 1,
+            "unmatched": 115
+          },
+          "continuous_adwin": {
+            "signals": 9,
+            "matched": 1,
+            "unmatched": 8
+          },
+          "continuous_ddm": {
+            "signals": 3,
+            "matched": 0,
+            "unmatched": 3
+          },
+          "continuous_ph": {
+            "signals": 102,
+            "matched": 1,
+            "unmatched": 101
+          },
+          "continuous_or": {
+            "signals": 114,
+            "matched": 2,
+            "unmatched": 112
+          },
+          "severity": {
+            "signals": 1,
+            "matched": 0,
+            "unmatched": 1
+          },
+          "recent32": {
+            "signals": 4,
+            "matched": 0,
+            "unmatched": 4
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 14352,
+            "until_exclusive": 14544,
+            "period": 18,
+            "bank_ready_at_onset": false,
+            "eligible_ticks": 0,
+            "pre_error": [
+              176,
+              192
+            ],
+            "post_error": [
+              175,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": 48,
+              "continuous_or": 48,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          },
+          {
+            "index": 19500,
+            "until_exclusive": 19692,
+            "period": 25,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              132,
+              192
+            ],
+            "post_error": [
+              91,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          },
+          {
+            "index": 33240,
+            "until_exclusive": 33432,
+            "period": 44,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              133,
+              192
+            ],
+            "post_error": [
+              104,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          },
+          {
+            "index": 38682,
+            "until_exclusive": 38874,
+            "period": 51,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              184,
+              192
+            ],
+            "post_error": [
+              91,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 37,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": 37,
+              "continuous_adwin": 37,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 37,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          },
+          {
+            "index": 39510,
+            "until_exclusive": 39702,
+            "period": 53,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              100,
+              192
+            ],
+            "post_error": [
+              84,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          }
+        ]
+      },
+      "1000": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 5,
+            "matched": 1,
+            "unmatched": 4
+          },
+          "raw_ddm": {
+            "signals": 10,
+            "matched": 0,
+            "unmatched": 10
+          },
+          "raw_ph": {
+            "signals": 101,
+            "matched": 3,
+            "unmatched": 98
+          },
+          "raw_or": {
+            "signals": 116,
+            "matched": 3,
+            "unmatched": 113
+          },
+          "continuous_adwin": {
+            "signals": 9,
+            "matched": 1,
+            "unmatched": 8
+          },
+          "continuous_ddm": {
+            "signals": 3,
+            "matched": 0,
+            "unmatched": 3
+          },
+          "continuous_ph": {
+            "signals": 102,
+            "matched": 2,
+            "unmatched": 100
+          },
+          "continuous_or": {
+            "signals": 114,
+            "matched": 3,
+            "unmatched": 111
+          },
+          "severity": {
+            "signals": 1,
+            "matched": 0,
+            "unmatched": 1
+          },
+          "recent32": {
+            "signals": 4,
+            "matched": 0,
+            "unmatched": 4
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 14352,
+            "until_exclusive": 15352,
+            "period": 18,
+            "bank_ready_at_onset": false,
+            "eligible_ticks": 0,
+            "pre_error": [
+              176,
+              192
+            ],
+            "post_error": [
+              175,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": 48,
+              "continuous_or": 48,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          },
+          {
+            "index": 19500,
+            "until_exclusive": 20500,
+            "period": 25,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 1000,
+            "pre_error": [
+              132,
+              192
+            ],
+            "post_error": [
+              91,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          },
+          {
+            "index": 33240,
+            "until_exclusive": 34240,
+            "period": 44,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 1000,
+            "pre_error": [
+              133,
+              192
+            ],
+            "post_error": [
+              104,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": 443,
+              "raw_or": 443,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": 445,
+              "continuous_or": 445,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          },
+          {
+            "index": 38682,
+            "until_exclusive": 39510,
+            "period": 51,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 828,
+            "pre_error": [
+              184,
+              192
+            ],
+            "post_error": [
+              91,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 37,
+              "raw_ddm": null,
+              "raw_ph": 327,
+              "raw_or": 37,
+              "continuous_adwin": 37,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 37,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          },
+          {
+            "index": 39510,
+            "until_exclusive": 40510,
+            "period": 53,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 1000,
+            "pre_error": [
+              100,
+              192
+            ],
+            "post_error": [
+              84,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": 594,
+              "raw_or": 594,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "gradual_balanced": {
+      "n_test": 22102,
+      "errors": 16374,
+      "last_period_complete": false,
+      "192": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 5,
+            "matched": 0,
+            "unmatched": 5
+          },
+          "raw_ddm": {
+            "signals": 6,
+            "matched": 0,
+            "unmatched": 6
+          },
+          "raw_ph": {
+            "signals": 31,
+            "matched": 0,
+            "unmatched": 31
+          },
+          "raw_or": {
+            "signals": 42,
+            "matched": 0,
+            "unmatched": 42
+          },
+          "continuous_adwin": {
+            "signals": 7,
+            "matched": 0,
+            "unmatched": 7
+          },
+          "continuous_ddm": {
+            "signals": 3,
+            "matched": 0,
+            "unmatched": 3
+          },
+          "continuous_ph": {
+            "signals": 32,
+            "matched": 0,
+            "unmatched": 32
+          },
+          "continuous_or": {
+            "signals": 42,
+            "matched": 0,
+            "unmatched": 42
+          },
+          "severity": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "recent32": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 14028,
+            "until_exclusive": 14220,
+            "period": 17,
+            "bank_ready_at_onset": false,
+            "eligible_ticks": 0,
+            "pre_error": [
+              133,
+              192
+            ],
+            "post_error": [
+              157,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          }
+        ]
+      },
+      "1000": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 5,
+            "matched": 0,
+            "unmatched": 5
+          },
+          "raw_ddm": {
+            "signals": 6,
+            "matched": 0,
+            "unmatched": 6
+          },
+          "raw_ph": {
+            "signals": 31,
+            "matched": 0,
+            "unmatched": 31
+          },
+          "raw_or": {
+            "signals": 42,
+            "matched": 0,
+            "unmatched": 42
+          },
+          "continuous_adwin": {
+            "signals": 7,
+            "matched": 0,
+            "unmatched": 7
+          },
+          "continuous_ddm": {
+            "signals": 3,
+            "matched": 0,
+            "unmatched": 3
+          },
+          "continuous_ph": {
+            "signals": 32,
+            "matched": 0,
+            "unmatched": 32
+          },
+          "continuous_or": {
+            "signals": 42,
+            "matched": 0,
+            "unmatched": 42
+          },
+          "severity": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "recent32": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 14028,
+            "until_exclusive": 15028,
+            "period": 17,
+            "bank_ready_at_onset": false,
+            "eligible_ticks": 0,
+            "pre_error": [
+              133,
+              192
+            ],
+            "post_error": [
+              157,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          }
+        ]
+      }
+    },
+    "incremental_abrupt_balanced": {
+      "n_test": 77938,
+      "errors": 52428,
+      "last_period_complete": false,
+      "192": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 7,
+            "matched": 2,
+            "unmatched": 5
+          },
+          "raw_ddm": {
+            "signals": 7,
+            "matched": 0,
+            "unmatched": 7
+          },
+          "raw_ph": {
+            "signals": 144,
+            "matched": 0,
+            "unmatched": 144
+          },
+          "raw_or": {
+            "signals": 157,
+            "matched": 2,
+            "unmatched": 155
+          },
+          "continuous_adwin": {
+            "signals": 14,
+            "matched": 2,
+            "unmatched": 12
+          },
+          "continuous_ddm": {
+            "signals": 8,
+            "matched": 0,
+            "unmatched": 8
+          },
+          "continuous_ph": {
+            "signals": 125,
+            "matched": 0,
+            "unmatched": 125
+          },
+          "continuous_or": {
+            "signals": 147,
+            "matched": 2,
+            "unmatched": 145
+          },
+          "severity": {
+            "signals": 9,
+            "matched": 0,
+            "unmatched": 9
+          },
+          "recent32": {
+            "signals": 9,
+            "matched": 0,
+            "unmatched": 9
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 26568,
+            "until_exclusive": 26760,
+            "period": 35,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              192,
+              192
+            ],
+            "post_error": [
+              70,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 55,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": 55,
+              "continuous_adwin": 23,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 23,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          },
+          {
+            "index": 53364,
+            "until_exclusive": 53556,
+            "period": 72,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              192,
+              192
+            ],
+            "post_error": [
+              69,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 27,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": 27,
+              "continuous_adwin": 43,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 43,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          }
+        ]
+      },
+      "1000": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 7,
+            "matched": 2,
+            "unmatched": 5
+          },
+          "raw_ddm": {
+            "signals": 7,
+            "matched": 0,
+            "unmatched": 7
+          },
+          "raw_ph": {
+            "signals": 144,
+            "matched": 2,
+            "unmatched": 142
+          },
+          "raw_or": {
+            "signals": 157,
+            "matched": 2,
+            "unmatched": 155
+          },
+          "continuous_adwin": {
+            "signals": 14,
+            "matched": 2,
+            "unmatched": 12
+          },
+          "continuous_ddm": {
+            "signals": 8,
+            "matched": 0,
+            "unmatched": 8
+          },
+          "continuous_ph": {
+            "signals": 125,
+            "matched": 0,
+            "unmatched": 125
+          },
+          "continuous_or": {
+            "signals": 147,
+            "matched": 2,
+            "unmatched": 145
+          },
+          "severity": {
+            "signals": 9,
+            "matched": 0,
+            "unmatched": 9
+          },
+          "recent32": {
+            "signals": 9,
+            "matched": 0,
+            "unmatched": 9
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 26568,
+            "until_exclusive": 27568,
+            "period": 35,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 1000,
+            "pre_error": [
+              192,
+              192
+            ],
+            "post_error": [
+              70,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 55,
+              "raw_ddm": null,
+              "raw_ph": 655,
+              "raw_or": 55,
+              "continuous_adwin": 23,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 23,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          },
+          {
+            "index": 53364,
+            "until_exclusive": 54364,
+            "period": 72,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 1000,
+            "pre_error": [
+              192,
+              192
+            ],
+            "post_error": [
+              69,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 27,
+              "raw_ddm": null,
+              "raw_ph": 778,
+              "raw_or": 27,
+              "continuous_adwin": 43,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 43,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "incremental_reoccurring_balanced": {
+      "n_test": 77938,
+      "errors": 58584,
+      "last_period_complete": false,
+      "192": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 3,
+            "matched": 1,
+            "unmatched": 2
+          },
+          "raw_ddm": {
+            "signals": 6,
+            "matched": 0,
+            "unmatched": 6
+          },
+          "raw_ph": {
+            "signals": 119,
+            "matched": 0,
+            "unmatched": 119
+          },
+          "raw_or": {
+            "signals": 128,
+            "matched": 1,
+            "unmatched": 127
+          },
+          "continuous_adwin": {
+            "signals": 15,
+            "matched": 1,
+            "unmatched": 14
+          },
+          "continuous_ddm": {
+            "signals": 10,
+            "matched": 0,
+            "unmatched": 10
+          },
+          "continuous_ph": {
+            "signals": 97,
+            "matched": 0,
+            "unmatched": 97
+          },
+          "continuous_or": {
+            "signals": 122,
+            "matched": 1,
+            "unmatched": 121
+          },
+          "severity": {
+            "signals": 2,
+            "matched": 0,
+            "unmatched": 2
+          },
+          "recent32": {
+            "signals": 16,
+            "matched": 0,
+            "unmatched": 16
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 26568,
+            "until_exclusive": 26760,
+            "period": 35,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              192,
+              192
+            ],
+            "post_error": [
+              126,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": null,
+              "continuous_adwin": 55,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 55,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [],
+              "recent32": [],
+              "binary": []
+            }
+          },
+          {
+            "index": 53364,
+            "until_exclusive": 53556,
+            "period": 72,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 192,
+            "pre_error": [
+              177,
+              192
+            ],
+            "post_error": [
+              73,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 27,
+              "raw_ddm": null,
+              "raw_ph": null,
+              "raw_or": 27,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          }
+        ]
+      },
+      "1000": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 3,
+            "matched": 1,
+            "unmatched": 2
+          },
+          "raw_ddm": {
+            "signals": 6,
+            "matched": 0,
+            "unmatched": 6
+          },
+          "raw_ph": {
+            "signals": 119,
+            "matched": 2,
+            "unmatched": 117
+          },
+          "raw_or": {
+            "signals": 128,
+            "matched": 2,
+            "unmatched": 126
+          },
+          "continuous_adwin": {
+            "signals": 15,
+            "matched": 1,
+            "unmatched": 14
+          },
+          "continuous_ddm": {
+            "signals": 10,
+            "matched": 0,
+            "unmatched": 10
+          },
+          "continuous_ph": {
+            "signals": 97,
+            "matched": 0,
+            "unmatched": 97
+          },
+          "continuous_or": {
+            "signals": 122,
+            "matched": 1,
+            "unmatched": 121
+          },
+          "severity": {
+            "signals": 2,
+            "matched": 0,
+            "unmatched": 2
+          },
+          "recent32": {
+            "signals": 16,
+            "matched": 0,
+            "unmatched": 16
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": [
+          {
+            "index": 26568,
+            "until_exclusive": 27568,
+            "period": 35,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 1000,
+            "pre_error": [
+              192,
+              192
+            ],
+            "post_error": [
+              126,
+              192
+            ],
+            "lag": {
+              "raw_adwin": null,
+              "raw_ddm": null,
+              "raw_ph": 320,
+              "raw_or": 320,
+              "continuous_adwin": 55,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": 55,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          },
+          {
+            "index": 53364,
+            "until_exclusive": 54364,
+            "period": 72,
+            "bank_ready_at_onset": true,
+            "eligible_ticks": 1000,
+            "pre_error": [
+              177,
+              192
+            ],
+            "post_error": [
+              73,
+              192
+            ],
+            "lag": {
+              "raw_adwin": 27,
+              "raw_ddm": null,
+              "raw_ph": 745,
+              "raw_or": 27,
+              "continuous_adwin": null,
+              "continuous_ddm": null,
+              "continuous_ph": null,
+              "continuous_or": null,
+              "severity": null,
+              "recent32": null,
+              "binary": null
+            },
+            "gate_reasons": {
+              "severity": [
+                "rank"
+              ],
+              "recent32": [
+                "rank"
+              ],
+              "binary": [
+                "rank"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "incremental_balanced": {
+      "n_test": 54970,
+      "errors": 44526,
+      "last_period_complete": false,
+      "192": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "raw_ddm": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "raw_ph": {
+            "signals": 72,
+            "matched": 0,
+            "unmatched": 72
+          },
+          "raw_or": {
+            "signals": 72,
+            "matched": 0,
+            "unmatched": 72
+          },
+          "continuous_adwin": {
+            "signals": 5,
+            "matched": 0,
+            "unmatched": 5
+          },
+          "continuous_ddm": {
+            "signals": 3,
+            "matched": 0,
+            "unmatched": 3
+          },
+          "continuous_ph": {
+            "signals": 83,
+            "matched": 0,
+            "unmatched": 83
+          },
+          "continuous_or": {
+            "signals": 91,
+            "matched": 0,
+            "unmatched": 91
+          },
+          "severity": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "recent32": {
+            "signals": 7,
+            "matched": 0,
+            "unmatched": 7
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": []
+      },
+      "1000": {
+        "by_method": {
+          "raw_adwin": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "raw_ddm": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "raw_ph": {
+            "signals": 72,
+            "matched": 0,
+            "unmatched": 72
+          },
+          "raw_or": {
+            "signals": 72,
+            "matched": 0,
+            "unmatched": 72
+          },
+          "continuous_adwin": {
+            "signals": 5,
+            "matched": 0,
+            "unmatched": 5
+          },
+          "continuous_ddm": {
+            "signals": 3,
+            "matched": 0,
+            "unmatched": 3
+          },
+          "continuous_ph": {
+            "signals": 83,
+            "matched": 0,
+            "unmatched": 83
+          },
+          "continuous_or": {
+            "signals": 91,
+            "matched": 0,
+            "unmatched": 91
+          },
+          "severity": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          },
+          "recent32": {
+            "signals": 7,
+            "matched": 0,
+            "unmatched": 7
+          },
+          "binary": {
+            "signals": 0,
+            "matched": 0,
+            "unmatched": 0
+          }
+        },
+        "anchors": []
+      }
+    }
+  }
+}

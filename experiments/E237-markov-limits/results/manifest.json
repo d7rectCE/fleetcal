@@ -1,0 +1,152 @@
+{
+  "start": "2026-12-17T01:57:01+05:00",
+  "end": "2026-12-17T01:57:29+05:00",
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "numba": "0.68.1"
+    },
+    "sha256": {
+      "experiments/E237-markov-limits/results/protocol.md": "07f65278753011b51f9b3b2fbfe775b7b0bcb0ff5e9920174a2dbb8c1e8df063",
+      "docs/research/markov-selective/night/terminal.json": "e82c6dfe1842e0b274bd9da87b0706427cc692ca03dca5576ad84fbf0ac7689e",
+      "experiments/E236-markov-stream/report/summary.json": "09be8eff6f394f1953eb40dd8077f26b7ce89e8521a68072ee79d3cf390f2d82",
+      "experiments/E236-markov-stream/results/protocol.md": "3b3cad510d83ee34be7d37131aa802f3a20620bbd4435b368a5fdc4c6987395f",
+      "experiments/E237-markov-limits/plan_level.py": "9b337673cc2565c7f26511b39df3ed701778fb5a8e6bc6a49aed75522bd71440",
+      "experiments/E237-markov-limits/local_ceiling.py": "8e7551f4e5ceabcc314db8562464ee0252499101e60b5599ac84e65ad54c6bd5",
+      "experiments/E237-markov-limits/tiny_tree.py": "5c2a95b5df936b0bd1ae42b061a8c85bf213cce2c7187aa8d37e416d05cda35f",
+      "experiments/E237-markov-limits/limit_stats.py": "8a5d33284250435ea0fded5fe8b7736310cd861e23026d6163b4b01a97a9281d",
+      "experiments/E237-markov-limits/limit_report.py": "b7182ee500b3cad0373dd1d13e2e1b968afcbbda93b715cb618ef4623b5ddb0d",
+      "experiments/E237-markov-limits/reproduce.py": "ce6f0c5de1c464795699b46dad23673275b38afc6aa86788d8b2f34a06dc3f7c",
+      "experiments/E237-markov-limits/test_limits.py": "e8f3c0c1fc7a61495cc3a7becd57286e5a0b0aa0057e4a0617c4bdb8ccc66980",
+      "tools/markov_terminal.py": "67cbdcbb9ffbce89ddd033f7577f9c35f1222694175aa1cf254a47697ee19e62",
+      "tools/markov_terminal_bounds.py": "290a91465caad7aa516d5bf0f895df7a798a777e00321e6beeb620c9a566d8fd",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2"
+    }
+  },
+  "pilot_sha256": "a3719cca7edc8b2c8642b021f2fca641e9b26ac64c8c5714ca137eb16aed83a5",
+  "level_sha256": "d9ec4fcdee234946857043bb64c29b24675124fa48a10a7ca16bcead7bd0e7d0",
+  "cells": [
+    {
+      "file": "main-23711.npz",
+      "info": {
+        "seed": 23711,
+        "n": 100000,
+        "draw_sha256": "a04c235abd7adcc0053ac30972544d334497362231da5396b86e4bfc73d9043a",
+        "onset_draw_sha256": "23136dd0c8aa8a7477c0ff7bef5cde1f6ddb6174b186ff4d31e5951a498e6655",
+        "checks": [
+          {
+            "s": 503,
+            "ticks": 720,
+            "max_relative_mass_error": 4.973799150320701e-14,
+            "max_absolute_Z_error": 9.992007221626409e-16,
+            "selected_errors": {
+              "1": 2.298161660974074e-14,
+              "192": 2.90878432451791e-14,
+              "193": 2.90878432451791e-14,
+              "503": 4.030109579389318e-14,
+              "529": 4.163336342344337e-14,
+              "530": 4.1744385725905886e-14,
+              "694": 4.8960835385969403e-14,
+              "720": 4.973799150320701e-14
+            }
+          }
+        ]
+      },
+      "bytes": 95000738,
+      "sha256": "4c352eaa9595eb21b3d6a6074655f446c4c80b0eefd661d1f8005d1b88916369",
+      "arrays": {
+        "bits": {
+          "shape": [
+            100000,
+            180
+          ],
+          "dtype": "|u1",
+          "sha256": "7eb66c2d54b7843ea6267ad1111af0102787cb223b5c79b817e1f7ef7560dad8"
+        },
+        "onset": {
+          "shape": [
+            100000
+          ],
+          "dtype": "<u2",
+          "sha256": "dffa11188ab65664960ce898fcc460735bbf527a17863771481e0fa7d9bb6d72"
+        },
+        "z": {
+          "shape": [
+            100000,
+            3,
+            16,
+            2
+          ],
+          "dtype": "<f8",
+          "sha256": "9ba301b3b45ef25cb7e4ca26ae451821f66d3bd92bc118d66fca035473c3dfea"
+        }
+      },
+      "core_seconds": 2.750257200008491,
+      "seconds": 4.380037499999162
+    },
+    {
+      "file": "main-23712.npz",
+      "info": {
+        "seed": 23712,
+        "n": 100000,
+        "draw_sha256": "3ee02c57545da9891f24b34858b264556f02e19e626ea3ff1ac27b9cfd092c9e",
+        "onset_draw_sha256": "aa140d389eafe864ca8835a6060a052a4e0fa1d382218b617e1e393be7cf9db4",
+        "checks": [
+          {
+            "s": 34,
+            "ticks": 720,
+            "max_relative_mass_error": 5.306866057708248e-14,
+            "max_absolute_Z_error": 4.829470157119431e-15,
+            "selected_errors": {
+              "1": 2.475797344914099e-14,
+              "34": 2.5868196473766147e-14,
+              "192": 3.086420008457935e-14,
+              "193": 3.097522238704187e-14,
+              "225": 3.2307490016592055e-14,
+              "529": 4.440892098500626e-14,
+              "530": 4.451994328746878e-14,
+              "720": 5.306866057708248e-14
+            }
+          }
+        ]
+      },
+      "bytes": 95000738,
+      "sha256": "f05c59e97ed8227db70350b19159970c0d5fccea577ec7bcc75dad104f80e46f",
+      "arrays": {
+        "bits": {
+          "shape": [
+            100000,
+            180
+          ],
+          "dtype": "|u1",
+          "sha256": "dcf1de2edadfa58426be43a3d718477d5e42968a0e28f235ef75a658442bdbb4"
+        },
+        "onset": {
+          "shape": [
+            100000
+          ],
+          "dtype": "<u2",
+          "sha256": "452ef1b2b6310c0fe95207c54d7e7146b78c72578595d2fe3c4fef97b0e73486"
+        },
+        "z": {
+          "shape": [
+            100000,
+            3,
+            16,
+            2
+          ],
+          "dtype": "<f8",
+          "sha256": "629d02c7d8f729b742c4f4c22921014c5597321cb3fcf520b15f4207a2f1a5c7"
+        }
+      },
+      "core_seconds": 2.7483471000159625,
+      "seconds": 4.384992200008128
+    }
+  ],
+  "max_workers": 2,
+  "level_seconds": 22.61526419999427,
+  "main_seconds": 5.528168199991342
+}

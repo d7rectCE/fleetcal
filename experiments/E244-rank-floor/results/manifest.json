@@ -1,0 +1,41 @@
+{
+  "algorithm": "inclusive weighted ranks, deterministic exact arithmetic",
+  "inputs_relative_to_code": {
+    "docs/research/markov-selective/rank-floor.md": "35e3709ad98582271d60fce780fd2d83773029c50cd7fe89584c88f5e61c485e",
+    "experiments/E243-reference-audit/report/summary.json": "d97347b3a93b298819023fe87400017bd53c03d6366cf71c7f1f113958bbef74",
+    "experiments/E243-reference-audit/results/2022-08-29-current.jsonl.gz": "7a7e3a27dc611cedb65986f59c68c9e27df7d61fe11e785701cc4b5f8385647e",
+    "experiments/E243-reference-audit/results/2022-08-29-switched.jsonl.gz": "daad7a3a8ff2c94c9182e7ea6303d84acf0d3c01acad399521cbfc2a19653f96",
+    "experiments/E243-reference-audit/results/2022-12-25-current.jsonl.gz": "2a72e7026c33c906ce6587b1951523012ce39b050145e100905a7c1280568a40",
+    "experiments/E243-reference-audit/results/2022-12-25-switched.jsonl.gz": "0d4c2d5d0745a964a3ef05f42c64fb88ee242119c1db0fbd7ea125f59483fbc2",
+    "experiments/E243-reference-audit/results/2023-08-28-current.jsonl.gz": "66af70075fd30e5c784f7ede11f6bb67e532b6200527b1aee7e6ec6daf75bbb7",
+    "experiments/E243-reference-audit/results/2023-08-28-switched.jsonl.gz": "ab91156b25b29332a48de59830561c3ff8ac3f993214ed11b4bac34f4b4da1cf",
+    "experiments/E243-reference-audit/results/2023-12-25-current.jsonl.gz": "c6cd6f001cf7ad18c708f2643e74986aa09e47d8242ae0d440bb0897b97e6bf4",
+    "experiments/E243-reference-audit/results/2023-12-25-switched.jsonl.gz": "282c8b9bfea85371012af0d17abaf6a33a1b9c963be00782d792e7e80b22c8ec",
+    "experiments/E243-reference-audit/results/2024-08-26-current.jsonl.gz": "0ede213d95efba314dae7bf0f2f8731004c19d1e5de9a6b2417bb7a36e2cc858",
+    "experiments/E243-reference-audit/results/2024-08-26-switched.jsonl.gz": "b5d6417b68ea6db485401c084d024d1bf7a7ff9d1e305494fff645f78238c204",
+    "experiments/E243-reference-audit/results/2024-12-25-current.jsonl.gz": "09e3f8491b58c9859fcc6e1631e44a4d7e1adb88dddde4a4ca408590734bf94d",
+    "experiments/E243-reference-audit/results/2024-12-25-switched.jsonl.gz": "aaa3d854dd04b8be64a95b79b0c6c7409306b45e4dee06f7c6cfd51487efee6f",
+    "experiments/E243-reference-audit/results/2025-08-25-current.jsonl.gz": "7e2d5669d9cdbd5bdf28a5366686fb409328215e763454dc90b39ab2a0824035",
+    "experiments/E243-reference-audit/results/2025-08-25-switched.jsonl.gz": "a8c5d462b43236675a5b2c0b091ab74e972124a1d0b8937cc198b57da264c112",
+    "experiments/E243-reference-audit/results/2025-12-25-current.jsonl.gz": "1ec89b738c14aead271cc48d65b008c1baaf83c756920b695112009793b84e37",
+    "experiments/E243-reference-audit/results/2025-12-25-switched.jsonl.gz": "a76772c2e0fa19b641e55dae5b8114cbf3387abdff98710ac2b072957cb0839e",
+    "experiments/E243-reference-audit/results/clock.jsonl.gz": "37ad5586fb8153aedf0ca7df024de4a1c9367f9dc1ff595f6cee9adfbfd4b8f0",
+    "experiments/E243-reference-audit/results/episodes.json": "78f2965fbbe34fb271a2251b30ad5a4ab2ae1444dcac1fd52b0b0380fd765e81",
+    "experiments/E243-reference-audit/results/manifest.json": "11baf0273195e1587b5dea3ae2aad763961f8d584a06db2c0756c6ffde9e4d70",
+    "experiments/E243-reference-audit/results/protocol.md": "32dad13b046eef8b1f950e181d757f0b923c1eca506f864d0e807c82010aa33d",
+    "experiments/E244-rank-floor/limits.py": "a736e51501a593e6914bbec029f3a57897326ae5d8846cfc9185c25f65079029",
+    "experiments/E244-rank-floor/pilot.py": "ea99f4b3231b81096ca3af2b98ed57fbce354900e2026368d01448b28a529416",
+    "experiments/E244-rank-floor/rank_floor.py": "35005e1ea239101164f28baaca2d6d20fb4bc3613afbd8bcc6c54ef03310f562",
+    "experiments/E244-rank-floor/reproduce.py": "df6d067e0f6076d2bcf3a432a197db6c97c252f074b209655ea41ea60f3e5262",
+    "experiments/E244-rank-floor/test_floor.py": "2f9c71d2d7143eb21c758d28c616fcaf8413277159d4d87a0782e90a830f4b48"
+  },
+  "outputs_relative_to_experiment": {
+    "report/REPORT.md": "75a40b97acbd03a9ffedae81e6532e1416d725933a18d4587918c34bc891b7b5",
+    "report/summary.json": "24714d57fa01368f3b058db7b5c7611aaed9d478be965fcc437d7050ba496d22",
+    "results/masses.json": "37e5c066e7b85bac94a62012f4db4fcc5ec06559ddd21ca0b0c8887755a759dd",
+    "results/pilot.json": "c74a2b1073b5a0304056eecbe207f0e60053e371d86194ecc6110fc8acf4bd2e",
+    "results/protocol.md": "695cff0aff4f498c584af8b6309808abef778d94a5357513aebb040a681a90b7"
+  },
+  "protocol": "695cff0aff4f498c584af8b6309808abef778d94a5357513aebb040a681a90b7",
+  "python": "3.12.10"
+}

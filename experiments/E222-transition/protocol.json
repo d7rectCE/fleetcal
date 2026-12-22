@@ -1,0 +1,27 @@
+{
+  "previous": "E221 development selected an 18-fact window. It retained the ability to see separated large faults, but missed every short return in the development set (0/42 at a 12 h gap). E220 signed guard had too many weak duplicates. Add one fast path only for an initially very large disagreement. The hypothesis, budget, score, loss, release threshold, slow return and grid are fixed. Avoid changing the working hypothesis to improve detection.",
+  "data": "Same E218 issue, label and AWC receipt protocol. Use 54 previously observed E216-E221 stations for development only. Two untouched station groups from the same time period. Same two forecasters as E218. Retain all matched facts in receipt order. Calendar dates shared and changes synthetic. No real null or fault labels. PH24 secondary, E221 policy on same stations as diagnostic.",
+  "cohorts": [
+    [
+      "KPBI",
+      "KFLL",
+      "KRSW",
+      "KSRQ",
+      "KCHS",
+      "KSAV"
+    ],
+    [
+      "KBOI",
+      "KGEG",
+      "KRNO",
+      "KICT",
+      "KDSM",
+      "KTUL"
+    ]
+  ],
+  "parameters": "Use E218 scale 4 C, delta=.025, fixed90, first_mass=.5, step=6, H=240 facts per address, K=6, alpha=.05. Preserve E221 W=18 A=.35 B=.4 unconditional slow recovery. Following each release measure initial severity as mean spread on the FIRST 8 strictly post-alert arrivals. If >=high, allow rearm additionally when spread and loss are both sufficiently small on the most recent Wf facts, at least 8+Wf after that release. No reuse of starts or release on the recovery tick. Screen Wf=3,4,5,6,8,10 high=.70,.80,.85,.90,.95,.975,1. fast_spread=.20,.25,.30,.35,.40,.45,.50 fast_loss=.30,.40,.50,.60,.75,1. In that order. 1764 options.",
+  "cases": "All E221 scenarios. Percentage with timely pairs for two-step faults. Percentage with any repeat for sustained intervention. Number with any alert for natural or simultaneous model+control shift. Require both the target and the receipt of the first and second alerts within their own windows. Every release counted separately in audit. For +8 gap12 report first and second alert lag by receipt with misses charged 72 hours.",
+  "selection": "On old 54, eligible if no additional addresses with a repeat for EACH sustained setting vs slow-only E221 and no fewer timely pairs on +4 and +8 standard gap. Maximize timely pairs for gap12, gap36, minimum then sum of both weak signs, two4, two8, higher initial severity threshold, longer fast window, lower fast spread and loss. If none retain E221. Fixed before loading evaluation facts.",
+  "test": "12 validation stations. Require >=200 observations each, <=3 with natural alerts. <=2/12 with >1 alert for each sustained +/-2, <=1/12 for sustained +4 and +8. Timely pairs >=8/12 with gap12 and >=10/12 with gap36 for +8. On standard gap require >=10/12 for +8 and >=8/12 for +4. Check weak criteria >=6/12 for each sign separately even if missed. The upper limit based on probability of any alarm in E219 uses unchanged first issuance and conditional restart under its same pointwise null scenarios only. No transfer of observed false count to AWC or new magnitudes.",
+  "checks": "Before opening validation data compare pilot release times of quiet, sustained and repeated cases with public API. Full validation via API with matching all standalone times, full PH24 trace, compare to prior E221 on same addresses. Save only JSON/JSONL. Run from code via python -X utf8 experiments/E222-transition/run.py --pilot, fetch.py then run.py [--verify]."
+}

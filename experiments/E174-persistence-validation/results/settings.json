@@ -1,0 +1,72 @@
+{
+  "block_size": 50,
+  "fields": [
+    "r",
+    "v",
+    "fdp",
+    "peak",
+    "outside",
+    "unaffected",
+    "duplicates",
+    "max_batch",
+    "bad_outside",
+    "n_repeat_addresses",
+    "target",
+    "raw",
+    "mean",
+    "raw_inside",
+    "mean_inside",
+    "r1",
+    "r2",
+    "r3",
+    "h24",
+    "h192",
+    "h576",
+    "h640",
+    "late192",
+    "late576",
+    "one576",
+    "two576",
+    "wait576",
+    "wait192",
+    "conditional_total",
+    "from_old_flag",
+    "raw576",
+    "mean576",
+    "old192",
+    "old576",
+    "fresh192",
+    "fresh576",
+    "third_old192",
+    "third_old576",
+    "third_fresh192",
+    "third_fresh576",
+    "third_raw64",
+    "third_wait192",
+    "third_wait576"
+  ],
+  "inputs": {
+    "experiments/E165-stream-pvalue/stream.py": "a508d562935825687a391b0192294dbc703fb819d9a2423ead96744d86ee4417",
+    "experiments/E169-repeat-supfdr/engine.py": "ed053f4431bfc8d28dc01c80aef2cbfd3df4aad988237aa6c57dc091f1d0fe6a",
+    "experiments/E173-persistent-interval/checks.py": "c7670ae1fc3c444b44a8f391270594d8b16649b96e630eb47c4a356ea27bfe07",
+    "experiments/E173-persistent-interval/persistent.py": "7f2f00b74572c72a2d405e0d18686fe2f6004092741f8598ada468b802a8932d",
+    "experiments/E174-persistence-validation/reproduce.py": "4bf79881030db1d0600b37d59fe5c1ac138cc6ba96323f63a2d0dba519c2f37a",
+    "experiments/E174-persistence-validation/validate.py": "74612c8efe1069a0ac41a03a3fe57b598a9d96b6a7fc0007ac245abb8e773fd1",
+    "fleetcal/confirmation.py": "747438d53e74a1fb84358471fedd405082b1c3cbe42cf4d34ba9ffbcba19fb99"
+  },
+  "lengths": [
+    1,
+    128
+  ],
+  "n": 5000,
+  "seeds": [
+    174014,
+    174915
+  ],
+  "versions": [
+    "3.12.10",
+    "2.3.5",
+    "0.68.1",
+    "0.26.1"
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "md5": "16e40b93890d43a18946bafbd6aa3577",
+  "first_history": "2021-06-22 19:40:00",
+  "last_screen": "2021-06-13 23:50:00",
+  "n": 1200,
+  "complete": 1200,
+  "raw": {
+    "id": 24,
+    "random26711": 17,
+    "random26712": 20,
+    "rates": 18,
+    "dependence": 18,
+    "joint": 14
+  },
+  "paired": {
+    "26331": {
+      "model": {
+        "timely": 978,
+        "early": 0,
+        "late": 179,
+        "none": 43
+      },
+      "id": {
+        "timely": 216,
+        "early": 0,
+        "late": 314,
+        "none": 670,
+        "gained": 0,
+        "lost": 0
+      },
+      "random26711": {
+        "timely": 210,
+        "early": 0,
+        "late": 309,
+        "none": 681,
+        "gained": 38,
+        "lost": 44
+      },
+      "random26712": {
+        "timely": 215,
+        "early": 0,
+        "late": 314,
+        "none": 671,
+        "gained": 43,
+        "lost": 44
+      },
+      "rates": {
+        "timely": 202,
+        "early": 0,
+        "late": 318,
+        "none": 680,
+        "gained": 41,
+        "lost": 55
+      },
+      "dependence": {
+        "timely": 213,
+        "early": 0,
+        "late": 314,
+        "none": 673,
+        "gained": 41,
+        "lost": 44
+      },
+      "joint": {
+        "timely": 209,
+        "early": 0,
+        "late": 304,
+        "none": 687,
+        "gained": 50,
+        "lost": 57
+      }
+    },
+    "26332": {
+      "model": {
+        "timely": 976,
+        "early": 0,
+        "late": 177,
+        "none": 47
+      },
+      "id": {
+        "timely": 232,
+        "early": 0,
+        "late": 284,
+        "none": 684,
+        "gained": 0,
+        "lost": 0
+      },
+      "random26711": {
+        "timely": 203,
+        "early": 0,
+        "late": 319,
+        "none": 678,
+        "gained": 38,
+        "lost": 67
+      },
+      "random26712": {
+        "timely": 218,
+        "early": 0,
+        "late": 321,
+        "none": 661,
+        "gained": 41,
+        "lost": 55
+      },
+      "rates": {
+        "timely": 201,
+        "early": 0,
+        "late": 323,
+        "none": 676,
+        "gained": 42,
+        "lost": 73
+      },
+      "dependence": {
+        "timely": 211,
+        "early": 0,
+        "late": 321,
+        "none": 668,
+        "gained": 38,
+        "lost": 59
+      },
+      "joint": {
+        "timely": 201,
+        "early": 0,
+        "late": 322,
+        "none": 677,
+        "gained": 37,
+        "lost": 68
+      }
+    }
+  },
+  "transfer_pass": false
+}

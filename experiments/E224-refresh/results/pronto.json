@@ -1,0 +1,3473 @@
+{
+  "source": "pronto",
+  "previously_evaluated": true,
+  "address_budget_count": 4,
+  "missing_slots": 0,
+  "input_hashes": {
+    "experiments/E224-refresh/run.py": "d8079b3a0cfb47a0291183f7bbb5b1c1303bd6bee67a81a87056ca41633e5851",
+    "experiments/E224-refresh/protocol.json": "c94f4f3fc4fe91322495cb8bead7461596da4a836537125b154bc1bff4bc46b2",
+    "experiments/E224-refresh/models.py": "6ea8b5ffa56e2b14193ca6e99f4afa9b4f7b4da9b443d97698db57f69bb6d032",
+    "experiments/E223-transfer/results/pronto.json": "0d4c6cf1cb5bd1d5fbd7fa5d3f086f7e585d24333050660f614e25efdddde24c"
+  },
+  "stats": {
+    "standalone": {
+      "streams": 4,
+      "observations": 59404,
+      "scored": 58380,
+      "flags": 0,
+      "marks": 71,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 10,
+      "unmatched": 10,
+      "repeated_inside": 0,
+      "rotation_hits": 1.4651769481520531,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": 0.0,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "air_and_water_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "air_blockage": {
+          "hits": 0,
+          "marks": 17
+        },
+        "air_leakage": {
+          "hits": 0,
+          "marks": 16
+        },
+        "air_leakage+airflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint": {
+          "hits": 0,
+          "marks": 12
+        },
+        "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 3
+        },
+        "diverted_flow": {
+          "hits": 0,
+          "marks": 14
+        },
+        "waterflow_setpoint": {
+          "hits": 0,
+          "marks": 6
+        }
+      },
+      "screen_pass": false,
+      "blocked_at_mark": 71,
+      "within_60_samples": 0
+    },
+    "PH24": {
+      "streams": 4,
+      "observations": 59404,
+      "scored": 58380,
+      "flags": 38,
+      "marks": 71,
+      "no_opportunity": 0,
+      "hits": 5,
+      "releases": 26,
+      "unmatched": 21,
+      "repeated_inside": 0,
+      "rotation_hits": 3.1255815812985968,
+      "fraction_of_marks": 0.07042253521126761,
+      "matched_per_release": 0.19230769230769232,
+      "median_hit_lag_samples": 14.0,
+      "by_kind": {
+        "air_and_water_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "air_blockage": {
+          "hits": 0,
+          "marks": 17
+        },
+        "air_leakage": {
+          "hits": 1,
+          "marks": 16
+        },
+        "air_leakage+airflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint": {
+          "hits": 2,
+          "marks": 12
+        },
+        "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 3
+        },
+        "diverted_flow": {
+          "hits": 0,
+          "marks": 14
+        },
+        "waterflow_setpoint": {
+          "hits": 2,
+          "marks": 6
+        }
+      },
+      "screen_pass": false,
+      "blocked_at_mark": 27,
+      "within_60_samples": 5
+    },
+    "original_standalone": {
+      "streams": 4,
+      "observations": 59404,
+      "scored": 58380,
+      "flags": 0,
+      "marks": 71,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 4,
+      "unmatched": 4,
+      "repeated_inside": 0,
+      "rotation_hits": 0.4847883114162579,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": 0.0,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "air_and_water_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "air_blockage": {
+          "hits": 0,
+          "marks": 17
+        },
+        "air_leakage": {
+          "hits": 0,
+          "marks": 16
+        },
+        "air_leakage+airflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint": {
+          "hits": 0,
+          "marks": 12
+        },
+        "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 3
+        },
+        "diverted_flow": {
+          "hits": 0,
+          "marks": 14
+        },
+        "waterflow_setpoint": {
+          "hits": 0,
+          "marks": 6
+        }
+      },
+      "screen_pass": false,
+      "blocked_at_mark": 71,
+      "within_60_samples": 0
+    },
+    "original_PH24": {
+      "streams": 4,
+      "observations": 59404,
+      "scored": 58380,
+      "flags": 5,
+      "marks": 71,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 3,
+      "unmatched": 3,
+      "repeated_inside": 0,
+      "rotation_hits": 0.31798536783490056,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": 0.0,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "air_and_water_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "air_blockage": {
+          "hits": 0,
+          "marks": 17
+        },
+        "air_leakage": {
+          "hits": 0,
+          "marks": 16
+        },
+        "air_leakage+airflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint": {
+          "hits": 0,
+          "marks": 12
+        },
+        "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 3
+        },
+        "diverted_flow": {
+          "hits": 0,
+          "marks": 14
+        },
+        "waterflow_setpoint": {
+          "hits": 0,
+          "marks": 6
+        }
+      },
+      "screen_pass": false,
+      "blocked_at_mark": 45,
+      "within_60_samples": 0
+    }
+  },
+  "streams": [
+    {
+      "name": "PRONTO-2017-09-07",
+      "n": 18601,
+      "horizon": 18345,
+      "scored": 18345,
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "minute",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 310,
+        "adjacent_complete_scada_minutes": 309,
+        "adjacent_intervention_minutes": 1,
+        "marked_minutes": 26,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "3ec29fa2f83745e1934d251a5e98be52039fb06a34358b4d378c5dc4ffb4ba45"
+        }
+      },
+      "standalone": {
+        "events": [
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 75,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 73,
+            "p_value": 0.011912958114468629,
+            "fleet_p_value": 0.04765183245787452,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 330,
+            "loss": 0.37620067596435547,
+            "control": 0.17920950154406878
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 93,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 348,
+            "loss": 0.32793428526346463,
+            "control": 0.2835332207625707
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 230,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 97,
+            "last_start": 229,
+            "p_value": 0.012010445469955104,
+            "fleet_p_value": 0.048041781879820424,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 485,
+            "loss": 0.3756499918141025,
+            "control": 0.2249679036164899
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 248,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 2,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 503,
+            "loss": 0.24224679968085128,
+            "control": 0.19974383725927197
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 368,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 253,
+            "last_start": 367,
+            "p_value": 0.01217005567373328,
+            "fleet_p_value": 0.04868022269493313,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 623,
+            "loss": 0.4203980728867938,
+            "control": 0.18690239812204945
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 642,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 3,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 897,
+            "loss": 0.22363768011383195,
+            "control": 0.20395138882452096
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 815,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 643,
+            "last_start": 811,
+            "p_value": 0.012330384411643696,
+            "fleet_p_value": 0.04932153764657479,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 4,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1070,
+            "loss": 0.41988671381755766,
+            "control": 0.17897390273410238
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 833,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 4,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 1088,
+            "loss": 0.2547312110100242,
+            "control": 0.22912892309914185
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 975,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 835,
+            "last_start": 973,
+            "p_value": 0.012249210242272233,
+            "fleet_p_value": 0.04899684096908894,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 5,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1230,
+            "loss": 0.3450419463668399,
+            "control": 0.1570046819607546
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 1134,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 5,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 1389,
+            "loss": 0.18933170754972756,
+            "control": 0.2327932179002139
+          },
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 1316,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1135,
+            "last_start": 1315,
+            "p_value": 0.012467751193867681,
+            "fleet_p_value": 0.04987100477547073,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 6,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1571,
+            "loss": 0.31750954261060904,
+            "control": 0.19585119903032233
+          }
+        ],
+        "windows": [
+          {
+            "index": 4320,
+            "end_exclusive": 4440,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 6540,
+            "end_exclusive": 6660,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 6900,
+            "end_exclusive": 7020,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 7380,
+            "end_exclusive": 7500,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 7860,
+            "end_exclusive": 7980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 8340,
+            "end_exclusive": 8460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 8880,
+            "end_exclusive": 9000,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 9420,
+            "end_exclusive": 9540,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 9900,
+            "end_exclusive": 9960,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.019623875715453803
+          },
+          {
+            "index": 9960,
+            "end_exclusive": 10080,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 10860,
+            "end_exclusive": 10980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 11340,
+            "end_exclusive": 11460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 11820,
+            "end_exclusive": 11940,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 12300,
+            "end_exclusive": 12420,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 12780,
+            "end_exclusive": 12900,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 13260,
+            "end_exclusive": 13380,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 13740,
+            "end_exclusive": 13860,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 14220,
+            "end_exclusive": 14340,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 14700,
+            "end_exclusive": 14820,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 15060,
+            "end_exclusive": 15180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 15660,
+            "end_exclusive": 15780,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 15960,
+            "end_exclusive": 16080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 16380,
+            "end_exclusive": 16500,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 16740,
+            "end_exclusive": 16860,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 17040,
+            "end_exclusive": 17160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          },
+          {
+            "index": 17340,
+            "end_exclusive": 17460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.039247751430907606
+          }
+        ],
+        "flags": 0,
+        "releases": 6,
+        "mean_losses": [
+          0.5471760317760934,
+          0.08532004976456416
+        ]
+      },
+      "PH24": {
+        "events": [],
+        "windows": [
+          {
+            "index": 4320,
+            "end_exclusive": 4440,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 6540,
+            "end_exclusive": 6660,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 6900,
+            "end_exclusive": 7020,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 7380,
+            "end_exclusive": 7500,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 7860,
+            "end_exclusive": 7980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 8340,
+            "end_exclusive": 8460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 8880,
+            "end_exclusive": 9000,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 9420,
+            "end_exclusive": 9540,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 9900,
+            "end_exclusive": 9960,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 9960,
+            "end_exclusive": 10080,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 10860,
+            "end_exclusive": 10980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 11340,
+            "end_exclusive": 11460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 11820,
+            "end_exclusive": 11940,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 12300,
+            "end_exclusive": 12420,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 12780,
+            "end_exclusive": 12900,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 13260,
+            "end_exclusive": 13380,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 13740,
+            "end_exclusive": 13860,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 14220,
+            "end_exclusive": 14340,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 14700,
+            "end_exclusive": 14820,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 15060,
+            "end_exclusive": 15180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 15660,
+            "end_exclusive": 15780,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 15960,
+            "end_exclusive": 16080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 16380,
+            "end_exclusive": 16500,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 16740,
+            "end_exclusive": 16860,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 17040,
+            "end_exclusive": 17160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 17340,
+            "end_exclusive": 17460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ],
+        "flags": 0,
+        "releases": 0,
+        "mean_losses": [
+          0.375994530514301,
+          0.08532004976456416
+        ]
+      }
+    },
+    {
+      "name": "PRONTO-2017-09-11",
+      "n": 22801,
+      "horizon": 22545,
+      "scored": 22545,
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "minute",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 380,
+        "adjacent_complete_scada_minutes": 379,
+        "adjacent_intervention_minutes": 1,
+        "marked_minutes": 28,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "1d210163647600b7bb4273e1a01476508b8390cb84fbeed189f1978d91c703af"
+        }
+      },
+      "standalone": {
+        "events": [
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 38,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 37,
+            "p_value": 0.01185027537107904,
+            "fleet_p_value": 0.04740110148431617,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 293,
+            "loss": 0.34836769104003906,
+            "control": 0.06843893074300729
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 56,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 311,
+            "loss": 0.03655447200756609,
+            "control": 0.022369282409304195
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 203,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 61,
+            "last_start": 199,
+            "p_value": 0.01045397559710165,
+            "fleet_p_value": 0.04181590238840661,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 458,
+            "loss": 0.3656436806355734,
+            "control": 0.10187570111417725
+          }
+        ],
+        "windows": [
+          {
+            "index": 2460,
+            "end_exclusive": 2580,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 3840,
+            "end_exclusive": 3960,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 5340,
+            "end_exclusive": 5460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 5460,
+            "end_exclusive": 5580,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 6960,
+            "end_exclusive": 7080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 7440,
+            "end_exclusive": 7560,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 8640,
+            "end_exclusive": 8760,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 9240,
+            "end_exclusive": 9360,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 9480,
+            "end_exclusive": 9540,
+            "kind": "waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "air_leakage+airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 10020,
+            "end_exclusive": 10140,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 11460,
+            "end_exclusive": 11580,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 12420,
+            "end_exclusive": 12540,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 12840,
+            "end_exclusive": 12960,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 13500,
+            "end_exclusive": 13620,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 17400,
+            "end_exclusive": 17520,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 17820,
+            "end_exclusive": 17940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 18180,
+            "end_exclusive": 18300,
+            "kind": "airflow_setpoint+diverted_flow+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 18660,
+            "end_exclusive": 18780,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 19260,
+            "end_exclusive": 19380,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 19860,
+            "end_exclusive": 19980,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 20280,
+            "end_exclusive": 20400,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 20820,
+            "end_exclusive": 20940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 21180,
+            "end_exclusive": 21300,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          },
+          {
+            "index": 21600,
+            "end_exclusive": 21720,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.010645375914836993
+          }
+        ],
+        "flags": 0,
+        "releases": 2,
+        "mean_losses": [
+          0.5395822748805756,
+          0.04454928234106446
+        ]
+      },
+      "PH24": {
+        "events": [
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 1105,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1105,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 1105,
+            "p_value": 2.439786491513686e-92,
+            "fleet_p_value": 9.759145966054779e-92,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1360,
+            "loss": 0.41404151916503906,
+            "control": 0.12520962042535508
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 1172,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 1427,
+            "loss": 0.054987504684943386,
+            "control": 0.05234920295472344
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 2805,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 2805,
+            "status": "released",
+            "first_start": 1177,
+            "last_start": 2803,
+            "p_value": 3.165098556571479e-07,
+            "fleet_p_value": 1.2660394226285917e-06,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3060,
+            "loss": 0.31774548805492986,
+            "control": 0.05472449832339701
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 2823,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 2,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 3078,
+            "loss": 0.1094945643451754,
+            "control": 0.05511093839544666
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 3031,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 3031,
+            "status": "released",
+            "first_start": 2827,
+            "last_start": 3031,
+            "p_value": 1.6207062079847203e-05,
+            "fleet_p_value": 6.482824831938882e-05,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3286,
+            "loss": 0.24579091173088458,
+            "control": 0.0528186746923781
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 3176,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 3,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 3431,
+            "loss": 0.15728930358033047,
+            "control": 0.1399118884989725
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 3531,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 3531,
+            "status": "released",
+            "first_start": 3181,
+            "last_start": 3529,
+            "p_value": 2.946063942736372e-09,
+            "fleet_p_value": 1.1784255770945491e-08,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 4,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3786,
+            "loss": 0.3677727079381551,
+            "control": 0.08452628848083728
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 3694,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 4,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 3949,
+            "loss": 0.12157777720130987,
+            "control": 0.11241119754931171
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 4832,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 4832,
+            "status": "released",
+            "first_start": 3697,
+            "last_start": 4831,
+            "p_value": 3.86196802883311e-30,
+            "fleet_p_value": 1.5447872115332498e-29,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 5,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 5087,
+            "loss": 0.23174119455026387,
+            "control": 0.0032502808654406366
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 4850,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 5,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 5105,
+            "loss": 0.0029850669753786405,
+            "control": 0.0007487471244376682
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 4999,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 4999,
+            "status": "monitoring",
+            "first_start": 4855,
+            "last_start": 4999,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": false,
+            "releases": 5,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 5254,
+            "loss": 0.24824227716029165,
+            "control": 0.009967741449903991
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 5728,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 5728,
+            "status": "released",
+            "first_start": 4855,
+            "last_start": 5725,
+            "p_value": 8.557012790871686e-51,
+            "fleet_p_value": 3.422805116348687e-50,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 6,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 5983,
+            "loss": 0.37324227436145657,
+            "control": 0.07387479862915439
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 5791,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 6,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 6046,
+            "loss": 0.07996878569491249,
+            "control": 0.08872260007818057
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 7772,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 7772,
+            "status": "released",
+            "first_start": 5797,
+            "last_start": 7771,
+            "p_value": 1.609410821179986e-58,
+            "fleet_p_value": 6.437643284719968e-58,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 7,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 8027,
+            "loss": 0.2869722355540317,
+            "control": 0.03231616160349154
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 7790,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 7,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 8045,
+            "loss": 0.06888557582972846,
+            "control": 0.052558745181233206
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 9265,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 9265,
+            "status": "released",
+            "first_start": 7795,
+            "last_start": 9265,
+            "p_value": 1.0854357508173163e-25,
+            "fleet_p_value": 4.34174300326925e-25,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 8,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9520,
+            "loss": 0.3105424533567972,
+            "control": 0.02895602011078526
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 9283,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 8,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 9538,
+            "loss": 0.05267114536335884,
+            "control": 0.012391873427946037
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 9394,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 9394,
+            "status": "monitoring",
+            "first_start": 9289,
+            "last_start": 9391,
+            "p_value": 0.5940176932272598,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": false,
+            "releases": 8,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9649,
+            "loss": 0.31976402032413354,
+            "control": 0.07394093385557442
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 9415,
+            "flags": [],
+            "last_flag": 9394,
+            "status": "released",
+            "first_start": 9289,
+            "last_start": 9391,
+            "p_value": 0.010676544211424034,
+            "fleet_p_value": 0.042706176845696144,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 9,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9670,
+            "loss": 0.31976402032413354,
+            "control": 0.05180039560590084
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 9566,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 9,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9821,
+            "loss": 0.328846806525174,
+            "control": 0.03153816726036439
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 10109,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 9,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 10364,
+            "loss": 0.30525403746039187,
+            "control": 0.0018826974498040055
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 12784,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 9,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 13039,
+            "loss": 0.3052587999791813,
+            "control": 0.0076062276468613355
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 13248,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 9,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 13503,
+            "loss": 0.3677588411913593,
+            "control": 0.031016211961340988
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 21741,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 9,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 21996,
+            "loss": 0.07120331390410982,
+            "control": 0.035253638913916224
+          }
+        ],
+        "windows": [
+          {
+            "index": 2460,
+            "end_exclusive": 2580,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 1,
+            "delay": 0,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 3840,
+            "end_exclusive": 3960,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 5340,
+            "end_exclusive": 5460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 5460,
+            "end_exclusive": 5580,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 6960,
+            "end_exclusive": 7080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 7440,
+            "end_exclusive": 7560,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 8640,
+            "end_exclusive": 8760,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 9240,
+            "end_exclusive": 9360,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 9480,
+            "end_exclusive": 9540,
+            "kind": "waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 1,
+            "delay": 40,
+            "rotation": 0.023952095808383235
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "air_leakage+airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 10020,
+            "end_exclusive": 10140,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 11460,
+            "end_exclusive": 11580,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 12420,
+            "end_exclusive": 12540,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 12840,
+            "end_exclusive": 12960,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 13500,
+            "end_exclusive": 13620,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 17400,
+            "end_exclusive": 17520,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 17820,
+            "end_exclusive": 17940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 18180,
+            "end_exclusive": 18300,
+            "kind": "airflow_setpoint+diverted_flow+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 18660,
+            "end_exclusive": 18780,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 19260,
+            "end_exclusive": 19380,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 19860,
+            "end_exclusive": 19980,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 20280,
+            "end_exclusive": 20400,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 20820,
+            "end_exclusive": 20940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 21180,
+            "end_exclusive": 21300,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          },
+          {
+            "index": 21600,
+            "end_exclusive": 21720,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04790419161676647
+          }
+        ],
+        "flags": 14,
+        "releases": 9,
+        "mean_losses": [
+          0.21770926028730098,
+          0.04454928234106446
+        ]
+      }
+    },
+    {
+      "name": "PRONTO-2017-09-12",
+      "n": 14401,
+      "horizon": 14145,
+      "scored": 14145,
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "minute",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 240,
+        "adjacent_complete_scada_minutes": 239,
+        "adjacent_intervention_minutes": 0,
+        "marked_minutes": 16,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "c97fd28ea57dd99d6c2338061358a09a428e1ece17cf2b8fadee18376ed20a0f"
+        }
+      },
+      "standalone": {
+        "events": [
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 41,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 37,
+            "p_value": 0.012433732687803211,
+            "fleet_p_value": 0.04973493075121285,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 296,
+            "loss": 0.35205650329589844,
+            "control": 0.15225605598179248
+          }
+        ],
+        "windows": [
+          {
+            "index": 2160,
+            "end_exclusive": 2280,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 2640,
+            "end_exclusive": 2760,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 3540,
+            "end_exclusive": 3660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 4140,
+            "end_exclusive": 4260,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 4800,
+            "end_exclusive": 4920,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 5640,
+            "end_exclusive": 5760,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 6720,
+            "end_exclusive": 6840,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 9060,
+            "end_exclusive": 9180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 10200,
+            "end_exclusive": 10320,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 10740,
+            "end_exclusive": 10860,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 11220,
+            "end_exclusive": 11340,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 12480,
+            "end_exclusive": 12600,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          }
+        ],
+        "flags": 0,
+        "releases": 1,
+        "mean_losses": [
+          0.5331203636911246,
+          0.04384931217721842
+        ]
+      },
+      "PH24": {
+        "events": [
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 1309,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1309,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 1309,
+            "p_value": 1.6558950480127222e-113,
+            "fleet_p_value": 6.623580192050913e-113,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1564,
+            "loss": 0.41382408142089844,
+            "control": 0.03697871479514428
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 1327,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 1582,
+            "loss": 0.10341918849587713,
+            "control": 0.08802583500105639
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 1541,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1541,
+            "status": "released",
+            "first_start": 1333,
+            "last_start": 1537,
+            "p_value": 0.0012648619574085937,
+            "fleet_p_value": 0.005059447829634376,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1796,
+            "loss": 0.23450845538953374,
+            "control": 0.05442770555868735
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 1559,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 2,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 1814,
+            "loss": 0.07665256947056226,
+            "control": 0.04273877060813196
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 1880,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1880,
+            "status": "released",
+            "first_start": 1561,
+            "last_start": 1879,
+            "p_value": 3.477104134720201e-10,
+            "fleet_p_value": 1.3908416538880808e-09,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2135,
+            "loss": 0.4491791823371091,
+            "control": 0.0963967160949508
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 2205,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2460,
+            "loss": 0.2453898084097934,
+            "control": 0.11395064301812124
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 2580,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2835,
+            "loss": 0.2832382181595683,
+            "control": 0.031022362658956547
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 2769,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 3,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 3024,
+            "loss": 0.09447231697484906,
+            "control": 0.17803338671005461
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 3417,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 3417,
+            "status": "released",
+            "first_start": 2773,
+            "last_start": 3415,
+            "p_value": 2.787324882990929e-13,
+            "fleet_p_value": 1.1149299531963718e-12,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 4,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3672,
+            "loss": 0.3237929697849751,
+            "control": 0.03630105681489876
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 3435,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 4,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 3690,
+            "loss": 0.10978677298724726,
+            "control": 0.0534219666844137
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 3881,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 3881,
+            "status": "released",
+            "first_start": 3439,
+            "last_start": 3877,
+            "p_value": 0.0006407684975218724,
+            "fleet_p_value": 0.00256307399008749,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 5,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 4136,
+            "loss": 0.35498719276869883,
+            "control": 0.08621970038567746
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 3899,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 5,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 4154,
+            "loss": 0.05860880916255108,
+            "control": 0.03773677309618617
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 4068,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 4068,
+            "status": "released",
+            "first_start": 3901,
+            "last_start": 4063,
+            "p_value": 2.7403770032549394e-05,
+            "fleet_p_value": 0.0001096150801301976,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 6,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 4323,
+            "loss": 0.2914370140122258,
+            "control": 0.07566692780502844
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 4220,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 6,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 4475,
+            "loss": 0.17044385615376778,
+            "control": 0.11355198780258395
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 4558,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 4558,
+            "status": "released",
+            "first_start": 4225,
+            "last_start": 4555,
+            "p_value": 2.6582978528026665e-06,
+            "fleet_p_value": 1.0633191411210668e-05,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 7,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 4813,
+            "loss": 0.3891692168042973,
+            "control": 0.11734512179231445
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 4628,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 7,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 4883,
+            "loss": 0.09051986731799064,
+            "control": 0.11428586574885843
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 5399,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 5399,
+            "status": "released",
+            "first_start": 4633,
+            "last_start": 5395,
+            "p_value": 2.490199226094775e-18,
+            "fleet_p_value": 9.960796904379067e-18,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 8,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 5654,
+            "loss": 0.24041950129401754,
+            "control": 0.049275083292582914
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 5417,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 8,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 5672,
+            "loss": 0.04525437337113953,
+            "control": 0.010695453292419404
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 6489,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 6489,
+            "status": "released",
+            "first_start": 5419,
+            "last_start": 6487,
+            "p_value": 2.116055598038541e-21,
+            "fleet_p_value": 8.464222392154136e-21,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 9,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 6744,
+            "loss": 0.22003728188072227,
+            "control": 0.0011657870686784505
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 6507,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 9,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 6762,
+            "loss": 0.0010706620821717024,
+            "control": 0.0002518933073288076
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 7783,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 7783,
+            "status": "released",
+            "first_start": 6511,
+            "last_start": 7783,
+            "p_value": 2.2643963838469327e-19,
+            "fleet_p_value": 9.057585535387702e-19,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 10,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 8038,
+            "loss": 0.2979964044937736,
+            "control": 0.07514990160020468
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 7801,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 10,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 8056,
+            "loss": 0.011726211712688056,
+            "control": 0.0038762514354363843
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 9214,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 9214,
+            "status": "released",
+            "first_start": 7807,
+            "last_start": 9211,
+            "p_value": 2.34126498491734e-51,
+            "fleet_p_value": 9.365059939669396e-51,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 11,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9469,
+            "loss": 0.2348874871024994,
+            "control": 0.03383401026976626
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 9232,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 11,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 9487,
+            "loss": 0.05454570014939957,
+            "control": 0.024216062539683003
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 9386,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 9386,
+            "status": "monitoring",
+            "first_start": 9235,
+            "last_start": 9385,
+            "p_value": 0.2821310813387212,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": false,
+            "releases": 11,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9641,
+            "loss": 0.3381313378792681,
+            "control": 0.11546603409796513
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 9409,
+            "flags": [],
+            "last_flag": 9386,
+            "status": "released",
+            "first_start": 9235,
+            "last_start": 9385,
+            "p_value": 0.012370357184290802,
+            "fleet_p_value": 0.04948142873716321,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 12,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9664,
+            "loss": 0.20308676407217283,
+            "control": 0.04575628987496763
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 10074,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 12,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 10329,
+            "loss": 0.19833218396712726,
+            "control": 0.003854588444361447
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 10588,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 12,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 10843,
+            "loss": 0.2608321839629733,
+            "control": 0.00047851681222918605
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 12342,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 12,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 12597,
+            "loss": 0.3428122262123174,
+            "control": 0.059714004100162636
+          },
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 13544,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 12,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 13799,
+            "loss": 0.39520139211624167,
+            "control": 0.03495709627139242
+          }
+        ],
+        "windows": [
+          {
+            "index": 2160,
+            "end_exclusive": 2280,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 2640,
+            "end_exclusive": 2760,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 3540,
+            "end_exclusive": 3660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 4140,
+            "end_exclusive": 4260,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 4800,
+            "end_exclusive": 4920,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 1,
+            "delay": 13,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 5640,
+            "end_exclusive": 5760,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 1,
+            "delay": 14,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 6720,
+            "end_exclusive": 6840,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 1,
+            "delay": 24,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 9060,
+            "end_exclusive": 9180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 10200,
+            "end_exclusive": 10320,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 10740,
+            "end_exclusive": 10860,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 11220,
+            "end_exclusive": 11340,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          },
+          {
+            "index": 12480,
+            "end_exclusive": 12600,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10180275715800637
+          }
+        ],
+        "flags": 18,
+        "releases": 12,
+        "mean_losses": [
+          0.20338179995409664,
+          0.04384931217721842
+        ]
+      }
+    },
+    {
+      "name": "PRONTO-2018-06-26",
+      "n": 3601,
+      "horizon": 3345,
+      "scored": 3345,
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "second-rounded Excel day",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 60,
+        "adjacent_complete_scada_minutes": 59,
+        "adjacent_intervention_minutes": 0,
+        "marked_minutes": 1,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "7306e4911963e112cee20abc778d3c981c835c464ed04df71b22597c4b7e2fda"
+        }
+      },
+      "standalone": {
+        "events": [
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 44,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 43,
+            "p_value": 0.011658722663675746,
+            "fleet_p_value": 0.04663489065470299,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 299,
+            "loss": 0.32857704162597656,
+            "control": 0.08455622602151436
+          }
+        ],
+        "windows": [
+          {
+            "index": 2040,
+            "end_exclusive": 2160,
+            "kind": "air_and_water_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03587443946188341
+          }
+        ],
+        "flags": 0,
+        "releases": 1,
+        "mean_losses": [
+          0.3653445459630701,
+          0.0408504915686969
+        ]
+      },
+      "PH24": {
+        "events": [
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 571,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 571,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 571,
+            "p_value": 5.679086661212292e-53,
+            "fleet_p_value": 2.271634664484925e-52,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 826,
+            "loss": 0.39132118225097656,
+            "control": 0.046450241464283296
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 589,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 844,
+            "loss": 0.1037295861814185,
+            "control": 0.08070256436880631
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 741,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 741,
+            "status": "released",
+            "first_start": 595,
+            "last_start": 739,
+            "p_value": 1.7257172187587656e-06,
+            "fleet_p_value": 6.902868875035064e-06,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 996,
+            "loss": 0.3946539276828934,
+            "control": 0.09069291358215582
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 1713,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 2,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 1968,
+            "loss": 0.0790677571397483,
+            "control": 0.02287960474445428
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 1908,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1908,
+            "status": "released",
+            "first_start": 1717,
+            "last_start": 1903,
+            "p_value": 1.0548270278559622e-05,
+            "fleet_p_value": 4.2193081114238496e-05,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2163,
+            "loss": 0.28973135646787046,
+            "control": 0.0628964805029098
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 1926,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 3,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 2181,
+            "loss": 0.015215819946900964,
+            "control": 0.025378431340280793
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 2398,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 2398,
+            "status": "released",
+            "first_start": 1927,
+            "last_start": 2395,
+            "p_value": 0.0001642770782713989,
+            "fleet_p_value": 0.0006571083130855957,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 4,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2653,
+            "loss": 0.11266358337342894,
+            "control": 0.0017254326231333213
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 2416,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 4,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 2671,
+            "loss": 0.057673882530114184,
+            "control": 0.025258118276268688
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 2970,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 2970,
+            "status": "monitoring",
+            "first_start": 2419,
+            "last_start": 2965,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": false,
+            "releases": 4,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3225,
+            "loss": 0.367163088666018,
+            "control": 0.05661533314379677
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 2991,
+            "flags": [],
+            "last_flag": 2970,
+            "status": "released",
+            "first_start": 2419,
+            "last_start": 2965,
+            "p_value": 0.011447872946650893,
+            "fleet_p_value": 0.04579149178660358,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 5,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3246,
+            "loss": 0.49216308866601777,
+            "control": 0.08336665665188407
+          },
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 3178,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 5,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3433,
+            "loss": 0.408237399231103,
+            "control": 0.0009475488979054464
+          }
+        ],
+        "windows": [
+          {
+            "index": 2040,
+            "end_exclusive": 2160,
+            "kind": "air_and_water_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.17937219730941703
+          }
+        ],
+        "flags": 6,
+        "releases": 5,
+        "mean_losses": [
+          0.18941142449329304,
+          0.0408504915686969
+        ]
+      }
+    }
+  ]
+}

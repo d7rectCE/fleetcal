@@ -1,0 +1,385 @@
+{
+  "csv": {
+    "Site1_Staging_Fault.csv": "beecd357268e02e6e8084ee267c0549e909302db4c6ff099c4fe88ec8c1f2d3f",
+    "Site1_Unfaulted.csv": "30986a9b02ebdeb17b977a7831d50fc6963bd704dcecb4b9547971464bede6ba",
+    "Site2_Undercharged40.csv": "205d2069444804abfdb8a9096c34e41b6b0a34bb8d1b6c43ba93ab1c19d3ead7",
+    "Site2_Unfaulted.csv": "7e482f6bb6fb28f17ceb58a51a0426bc8028be9be9d90fb0231d074caa8d1f38"
+  },
+  "inputs": {
+    "experiments/E09-rtu-labelled-transfer/results/full/run.json": "3b04f5172b45c7e018a9ad53c9a812d4f4aee4d3472af39e6517a86addd88956",
+    "experiments/E09-rtu-labelled-transfer/run.py": "f4951428cee28638ecae212d5543a037f32ca2e00954bc473e6e1aeceb7cee3f",
+    "experiments/E281-field-triage/README.md": "4dc1fba4a2f99b85a11c91bbd002ba2a1f0efc4415c8a9e100311a5fbf417866",
+    "experiments/E281-field-triage/run.py": "3dbc8f75e8cb416ff7157fbee863bad8b99e949db1081cad3c6965abbe5dc8b2",
+    "fleetcal/__init__.py": "623f9d3cae600ec9c492c0df7672e621069d1831ec66a06d1d1f9d99717d5b12",
+    "fleetcal/_river_score.py": "c1ef97d88dba0984a88030f5cb7c46ab16158c456b53b485556d5769dbcc25b1",
+    "fleetcal/readiness.py": "9683ff2d353266657568d534c825cf51eba9cabdc5fd859f0bfb0def47931e45",
+    "fleetcal/river_flag.py": "9c72ac5bad9b2cda3495e01e3d1adecf59f65ebe1ed7843ad906dc8b4f61b21d",
+    "fleetcal/river_score.py": "7405633279202a7691672669ec34cf3c049ed88e78f53136777eb9226cc83efa"
+  },
+  "outputs": {
+    "Colchester-28101-fault-days.jsonl": "14f35d0074a4e4c9a1ba5e41f64e7e47e02e60d3e062b136381ebea3fd7dab70",
+    "Colchester-28101-fault-flags.jsonl": "b844261dfb0db60072a27e5f0bc8ed28d3b08b337bd6301098e7e75fc69856bd",
+    "Colchester-28101-normal-days.jsonl": "a5a49d695df04110336358364a0acd5cb80c800d64b239c781744a49efc682d6",
+    "Colchester-28101-normal-flags.jsonl": "2acbe6a5489d21de86727bdb5321b6e3f26c40d4bb43a02cca2526813f0bd31a",
+    "Colchester-28102-fault-days.jsonl": "9342edc97867b6be7a5faf42317d912648c18318d1e9f3b76cad7ee63051a417",
+    "Colchester-28102-fault-flags.jsonl": "88075806264f0dc4764f22fe570faa8e22cb39f88522258c03829847debfdf96",
+    "Colchester-28102-normal-days.jsonl": "871669357d39e97e110f4149ca5ac46553fa32bdff64c2d30e2143171a495479",
+    "Colchester-28102-normal-flags.jsonl": "8f437eb0aa5ee7218cb1a32b7c008c600973f8ed3cbbcd4dfa0403aee6bfd486",
+    "Colchester-cooling_split.jsonl": "74bb48a6442a89d2820ea9d70b5c350b71448771bc34b720c506e2968cf6256d",
+    "Colchester-suction_2.jsonl": "d1c5a1abae819b5b69f9d2578190794dda1f1ad10a0ee7f8ea37dfbf8bd354ff",
+    "Milford-28101-fault-days.jsonl": "434547388ae13ae91847749a8649ff2b53c648e3112b4f8c0749f589dda13f16",
+    "Milford-28101-fault-flags.jsonl": "efae34c4af142379dcf27cad4ea95901518b891214c722f3096315ea5f77d9ca",
+    "Milford-28101-normal-days.jsonl": "eb6517225266ea9a429202dc530c7f478194033a351ac436ff2aaec4af5e930c",
+    "Milford-28101-normal-flags.jsonl": "35a40fd43d114b62d98a3a6ad50a5f8a5e8cc6c35caf62e32d45c8489a9d0d71",
+    "Milford-28102-fault-days.jsonl": "a93b2f1d1914b958a567eda78d99d39ecaabeb2c9b1729cbdb309bcc74b94e80",
+    "Milford-28102-fault-flags.jsonl": "b446ecff730e2e98817eead938001175bd9476c666fb04530c71a303e289f5df",
+    "Milford-28102-normal-days.jsonl": "70b842a81d1a8404497b487033ae5dc651b4b11a76f29ee2203e716eee016eab",
+    "Milford-28102-normal-flags.jsonl": "e250875da58426a86ce1948dc9ee96b0e0f29b88b48038af5e1004beeedec9f1",
+    "Milford-cooling_split.jsonl": "52aa3d667fe8acbc46efb6d4b2a5b06b734ccca0851f5631f6fd8484296174e8",
+    "Milford-suction_2.jsonl": "cea4df6d21ee5d0e26ecefae2dae9dc0bf30d0731edece0120da3765a3cb0019"
+  },
+  "quota": "1/1200",
+  "sites": {
+    "Colchester": {
+      "reference": {
+        "cooling_split": {
+          "auto_suppress": false,
+          "checks": {
+            "ar_lag2": {
+              "p_fraction": "1011/10000",
+              "reject": false,
+              "statistic": 0.12595292746266162
+            },
+            "season": {
+              "p_fraction": "1719/10000",
+              "reject": false,
+              "statistic": 3.0370645215690195
+            },
+            "squared_lag1": {
+              "p_fraction": "13/10000",
+              "reject": true,
+              "statistic": 0.38314669712050964
+            }
+          },
+          "cycle": 144,
+          "detector": "ph",
+          "minimum": 432,
+          "n": 432,
+          "offset": 1923,
+          "start": "2020-09-04 08:30:00",
+          "status": "incompatible",
+          "step": 600,
+          "streams": 4,
+          "threshold": "1/240"
+        },
+        "suction_2": {
+          "auto_suppress": false,
+          "checks": {
+            "ar_lag2": {
+              "p_fraction": "81/2500",
+              "reject": false,
+              "statistic": 0.10373998809973647
+            },
+            "season": {
+              "p_fraction": "173/1250",
+              "reject": false,
+              "statistic": 1.5055353539854543
+            },
+            "squared_lag1": {
+              "p_fraction": "29/2000",
+              "reject": false,
+              "statistic": 0.4174565910837896
+            }
+          },
+          "cycle": 144,
+          "detector": "ph",
+          "minimum": 432,
+          "n": 432,
+          "offset": 1923,
+          "start": "2020-09-04 08:30:00",
+          "status": "no_rejection",
+          "step": 600,
+          "streams": 4,
+          "threshold": "1/240"
+        }
+      },
+      "series": {
+        "28101": {
+          "fault": {
+            "calendar": 29,
+            "complete": 28,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 20,
+              "manual_reference": 20,
+              "manual_resolution": 0,
+              "native": 26,
+              "priority": 0,
+              "routine": 23
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 22,
+              "manual_reference": 22,
+              "manual_resolution": 0,
+              "native": 54,
+              "priority": 0,
+              "routine": 32
+            }
+          },
+          "normal": {
+            "calendar": 122,
+            "complete": 119,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 94,
+              "manual_reference": 94,
+              "manual_resolution": 0,
+              "native": 110,
+              "priority": 0,
+              "routine": 72
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 103,
+              "manual_reference": 103,
+              "manual_resolution": 0,
+              "native": 199,
+              "priority": 0,
+              "routine": 96
+            }
+          },
+          "verdict": "fail"
+        },
+        "28102": {
+          "fault": {
+            "calendar": 29,
+            "complete": 28,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 20,
+              "manual_reference": 20,
+              "manual_resolution": 0,
+              "native": 26,
+              "priority": 0,
+              "routine": 23
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 22,
+              "manual_reference": 22,
+              "manual_resolution": 0,
+              "native": 54,
+              "priority": 0,
+              "routine": 32
+            }
+          },
+          "normal": {
+            "calendar": 122,
+            "complete": 119,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 94,
+              "manual_reference": 94,
+              "manual_resolution": 0,
+              "native": 110,
+              "priority": 0,
+              "routine": 72
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 103,
+              "manual_reference": 103,
+              "manual_resolution": 0,
+              "native": 199,
+              "priority": 0,
+              "routine": 96
+            }
+          },
+          "verdict": "fail"
+        }
+      }
+    },
+    "Milford": {
+      "reference": {
+        "cooling_split": {
+          "auto_suppress": false,
+          "checks": {
+            "ar_lag2": {
+              "p_fraction": "8161/10000",
+              "reject": false,
+              "statistic": 0.010901803847264175
+            },
+            "season": {
+              "p_fraction": "587/2500",
+              "reject": false,
+              "statistic": 2.468448495028079
+            },
+            "squared_lag1": {
+              "p_fraction": "1",
+              "reject": false,
+              "statistic": 0.022106535939603447
+            }
+          },
+          "cycle": 144,
+          "detector": "ph",
+          "minimum": 432,
+          "n": 432,
+          "offset": 505,
+          "start": "2021-08-24 12:10:00",
+          "status": "no_rejection",
+          "step": 600,
+          "streams": 4,
+          "threshold": "1/240"
+        },
+        "suction_2": {
+          "auto_suppress": false,
+          "checks": {
+            "ar_lag2": {
+              "p_fraction": "2421/10000",
+              "reject": false,
+              "statistic": 0.042366383492627765
+            },
+            "season": {
+              "p_fraction": "4327/5000",
+              "reject": false,
+              "statistic": 2.9071307675556417
+            },
+            "squared_lag1": {
+              "p_fraction": "1",
+              "reject": false,
+              "statistic": 0.010554411574306435
+            }
+          },
+          "cycle": 144,
+          "detector": "ph",
+          "minimum": 432,
+          "n": 432,
+          "offset": 505,
+          "start": "2021-08-24 12:10:00",
+          "status": "no_rejection",
+          "step": 600,
+          "streams": 4,
+          "threshold": "1/240"
+        }
+      },
+      "series": {
+        "28101": {
+          "fault": {
+            "calendar": 61,
+            "complete": 59,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 51,
+              "priority": 0,
+              "routine": 51
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 59,
+              "priority": 0,
+              "routine": 59
+            }
+          },
+          "normal": {
+            "calendar": 18,
+            "complete": 10,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 8,
+              "priority": 0,
+              "routine": 8
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 9,
+              "priority": 0,
+              "routine": 9
+            }
+          },
+          "verdict": "fail"
+        },
+        "28102": {
+          "fault": {
+            "calendar": 61,
+            "complete": 59,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 51,
+              "priority": 0,
+              "routine": 51
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 59,
+              "priority": 0,
+              "routine": 59
+            }
+          },
+          "normal": {
+            "calendar": 18,
+            "complete": 10,
+            "days": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 8,
+              "priority": 0,
+              "routine": 8
+            },
+            "flags": {
+              "e276": 0,
+              "e277": 0,
+              "manual_or_priority": 0,
+              "manual_reference": 0,
+              "manual_resolution": 0,
+              "native": 9,
+              "priority": 0,
+              "routine": 9
+            }
+          },
+          "verdict": "fail"
+        }
+      }
+    }
+  },
+  "versions": [
+    "2.3.5",
+    "3.1.1",
+    "0.26.1"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "artifacts": {
+    "report/addresses.csv": "8f2f452401aea91ad748a52059a906715b3a1dceca9d4c342202679f7694563f",
+    "report/minima.png": "36bade203a90e13db8bc06e5813d0135530cb5633cd9e09ab0653f8592c6e932",
+    "results/summary.json": "952c6017d2002c53eb8cd8ff03e535ea97aa7229ff8affc02721c19f387097eb"
+  },
+  "hash_scope": "SHA-256 LF-normalized, README through pre-results section",
+  "sources": {
+    "experiments/E182-ar-phase/reproduce.py": "8d70f1b9f03609bc9ac66efe49401f2140145d0b56ae2b15b47b05f115cf8e5b",
+    "experiments/E182-ar-phase/results/summary.json": "1fbab297b52f4888cc8d7bed05ecd53205e00e1156a38a167b77f8d4640f9217",
+    "experiments/E184-sum-ranks/README.md": "d2929505b8dfeee871d856aa1f3862e043206fc92789459bfd628d6af57bbf9a",
+    "experiments/E184-sum-ranks/reproduce.py": "2fe81f74303b429a3390307cd8ea551da5fb1669f56b253d494f458f0a3215e3",
+    "fleetcal/detectors.py": "b8e4a7f4a5a9db562de0f4553a05a5f5e7022267a8805a49ff9498a85b9e02a4",
+    "fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "fleetcal/online.py": "3f35768e031b856a22e9b6a1af00bf40ade68f16da8d24d3fa89d3a50beb965f",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670",
+    "fleetcal/phases.py": "28b7cd72a6ed610cc2fb2be9d9e9fca48b47dafae52ee983e43b2e4a0859b24b",
+    "fleetcal/ranksums.py": "59618f7e789ac7de6cbba94559a3ea1b65c93e65c1ed381176c8b359009e24bd"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.2.0",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

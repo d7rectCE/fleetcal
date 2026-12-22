@@ -1,0 +1,4 @@
+{
+  "stage": "Development selected and validated, before new forecast reconstruction or evaluation. No station replacement.",
+  "reason": "KPBI query returned HTTP 204 and zero bytes for hours=360,336,300,252,240 ending 2026-12-16T00:00:00Z, then 204 again while KFLL and KORF returned HTTP 200. No claim about the cause. Treat any persistently empty response as unavailable, record it per station and preserve all six addresses in each plan. Missing sites contribute no alarms, no timely pairs and fail coverage. Report coverage with every aggregate, absence of repeated alerts for unavailable sites is not evidence of success. All numerical deadlines and thresholds unchanged."
+}

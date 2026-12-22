@@ -1,0 +1,18 @@
+{
+  "inputs": {
+    "E04-dependent-calibration/scenarios.py": "c2ca08d6f2e933b13de26ca21a53d5f24408f44053f24c66ab05ece081867536",
+    "E04E-calendar-seasonality/calendar_experiment.py": "3af54de97737b09657098813102b2f68f9b30a51fea4e88a32ff65c54a0bdcf3",
+    "E04I-calendar-envelope/calendar_envelope.py": "d30be8e0be605086fed2342831f03343cfc5a5fc4d6c80b846ee13ada34eb15e",
+    "E195-scale-limit/reproduce.py": "38dbfa73800578634b95cf6bb544b7b99e7f59e9c57755b2216b19745f6fa0a1",
+    "E270-seasonal-limit/README.md": "96b96173024f121525edbf664f26aeb63f3d52dbf6d271756b65cdfd8c1b1994",
+    "E270-seasonal-limit/run.py": "ecf2a6791d0299d48ebc6ce0e0aa286cb22ee13fe423337ea5a7a885d0a50572"
+  },
+  "outputs": {
+    "27011-0.npy": "d39969d3a0a4793bb0d394ca06ab62c52f73a1570ee38fc48069fb17b4213ebf",
+    "27011-1.npy": "bcdb5fce975dcb2dbe44b0157e83045a8098231370412ed89876497a76ea6d83",
+    "27012-0.npy": "03578543d12bc9a8aced267757f258e256aaebf906d72259d359bc39a7184485",
+    "27012-1.npy": "bf24ca25ec42541f716d4432cbf359e1d3b7347e16f5f0f4ca14f1312e37d5cc",
+    "pilot.json": "a60aac5aa6a4eddd222e746d8fda927fe09c8568d6d0dbb281f8915efd3f2206",
+    "summary.json": "8a65c0e428a0f23b735a597f07bb7bafe4d8539f8dac17c6a4f60adf3dc1bd59"
+  }
+}

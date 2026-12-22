@@ -1,0 +1,19 @@
+{
+  "state": "complete",
+  "pilot": true,
+  "source": {
+    "run.py": "d2b46fc0cf1a403c0e4323a1e5583924aef2959de94fad4cae4d3c5aff52befd",
+    "sensor.py": "022f07f7143a30a3d3b1579521382a37503e6de23b428b57a2c84b002ddc370c",
+    "fetch.py": "988f0005656fd00d4d28e6c5ba8cbdf291750b9495983ff7c359ea5cadf6990d",
+    "protocol.json": "74cf434fd211fc36448e429ded2fd9fe3f77247d6c6671f33d51e63917d91043",
+    "../E229E-output-replay/replay.py": "f7451b707e2162a53fc6b5b835486ef5c4446bc6be7eed4cf48e1f8173fdbdbc",
+    "../E229G-direction/run.py": "d9f44cba6d345dbe4abfa101c7d8e00c690d1957e0d7bf25250c271921b565bb",
+    "../E229G-direction/fetch.py": "12a5606f6326bc63bf1d458887277cf9e1eabf2ef18f1010d84a52b61dec0fda",
+    "../E229G-direction/protocol.json": "8b39c7a4ff23fc6a2c638497b8ea287866d5a6b951885478e37167de3210f4c8",
+    "../../fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472"
+  },
+  "input": {},
+  "outputs": {
+    "pilot.json": "c46c3ecd986772cc90061c008beedb26ff6dd00408a65703890b8401d67d4ed6"
+  }
+}

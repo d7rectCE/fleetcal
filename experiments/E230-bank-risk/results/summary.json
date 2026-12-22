@@ -1,0 +1,3952 @@
+{
+  "pilot": false,
+  "design_full_only": {
+    "n_per_seed": 400000,
+    "rows": 720,
+    "tail": 1.736111111111111e-05,
+    "expected_at_nominal": 200.0,
+    "max_hits_for_pass": 143,
+    "min_hits_for_violation": 262,
+    "pass_probability_half_q_per_seed": 0.9999790910193428,
+    "violation_probability_double_q_per_seed": 0.9999999999999271,
+    "family": "95% simultaneous CP for marginal crossing and P_bank(R>q) in all scenario/seed/rule rows"
+  },
+  "observed_rows": 720,
+  "analytic_witnesses": {
+    "pi": 1,
+    "B_except_quantized": 60,
+    "target": 0.0005,
+    "sufficient_for_both": "On a strict record s>=T/6, point <=(6/7)^60. G_60>46 by gamma survival at 46, exp(46/6)>2000. Thus guard also passes. Requires k=B=60.",
+    "gamma_survival_at_46_lower": 0.972706652009983,
+    "exp_46_over_6_lower": 2135.945807828766,
+    "fixed_exp": {
+      "event": "All 60 observations <=0.5. Then T<=30. Any query >5 passes both.",
+      "bank_probability": 4.95055430351746e-25,
+      "conditional_risk_at_least": 0.006737946999085467,
+      "interpretation": "Positive-measure set, not a typical bank. Even guard is not a guarantee for every bank."
+    },
+    "iid_mix": {
+      "event": "All historical scales 1, T<=120 and max<=20. Markov and union bound give >=1/2-60 exp(-20) given scales. New scale 30 and score>20 with probability 0.02 exp(-2/3). Use e>2 and exp(-2/3)>1/3.",
+      "both_marginal_lower": 0.0009917303014577552
+    },
+    "bank_switch": {
+      "event": "Same event, historical light scale drawn only once. Scale of query independent.",
+      "both_marginal_lower": 0.0032662928263346353
+    },
+    "clusters6": {
+      "event": "Independent test Exp(1) larger than sum of ten unique independent Exp(1) reference scores. Integral E exp(-sum)=2^-10. Each reference repeated six times. Both pass.",
+      "both_marginal_lower": 0.0009765625
+    },
+    "quantized": {
+      "B": 12,
+      "event": "All 12 latent X<1, new X>=1. Probability (1-exp(-1))^12 exp(-1). Observed marks 1/64 and new >=65/64.",
+      "point_marginal_lower": 0.001407307798252378,
+      "first_new_score": 1.015625,
+      "point_at_first": "8916100448256/43439888521963583647921",
+      "bins_at_first": "1/13",
+      "scope": "This refutes unguarded point on rounded data. No claim that every point quantizer fails."
+    }
+  },
+  "panel": {
+    "rule": "E229D K=100, B=19, L=1. All healthy. One release iff all past panels flagless and query panel flags. If any-flag probability is r, iid risk r(1-r)^19 is maximal at 1/20. Given an empty bank risk is r. Repeating one panel 19 times gives r(1-r). Synchronized addresses can all flag together. No local q or mixed-fleet claim.",
+    "max_EV_iid": 0.01886768012676538,
+    "rows": [
+      {
+        "pi": "0.0001",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "8.269512773451E-1",
+        "EV_given_empty": "9.950661308629E-3",
+        "EV_19_iid": "8.228712079600E-3",
+        "EV_19_copies_independent_query": "9.851645648150E-3"
+      },
+      {
+        "pi": "0.0001",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "9.981017090314E-1",
+        "EV_given_empty": "1.000000000000E-4",
+        "EV_19_iid": "9.981017090314E-5",
+        "EV_19_copies_independent_query": "9.999000000000E-5"
+      },
+      {
+        "pi": "0.01",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "5.091781224876E-9",
+        "EV_given_empty": "6.339676587268E-1",
+        "EV_19_iid": "3.228024621883E-9",
+        "EV_19_copies_independent_query": "2.320526664153E-1"
+      },
+      {
+        "pi": "0.01",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "8.261686238356E-1",
+        "EV_given_empty": "1.000000000000E-2",
+        "EV_19_iid": "8.261686238356E-3",
+        "EV_19_copies_independent_query": "9.900000000000E-3"
+      },
+      {
+        "pi": "0.10",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "1.150185622952E-87",
+        "EV_given_empty": "9.999734386011E-1",
+        "EV_19_iid": "1.150155072412E-87",
+        "EV_19_copies_independent_query": "2.656069337968E-5"
+      },
+      {
+        "pi": "0.10",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "1.350851717673E-1",
+        "EV_given_empty": "1.000000000000E-1",
+        "EV_19_iid": "1.350851717673E-2",
+        "EV_19_copies_independent_query": "9.000000000000E-2"
+      },
+      {
+        "pi": "0.30",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "4.855970358555E-295",
+        "EV_given_empty": "1.000000000000E+0",
+        "EV_19_iid": "4.855970358555E-295",
+        "EV_19_copies_independent_query": "3.234476509625E-16"
+      },
+      {
+        "pi": "0.30",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "1.139889518537E-3",
+        "EV_given_empty": "3.000000000000E-1",
+        "EV_19_iid": "3.419668555612E-4",
+        "EV_19_copies_independent_query": "2.100000000000E-1"
+      },
+      {
+        "pi": "0.55",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "1.269919444981E-659",
+        "EV_given_empty": "1.000000000000E+0",
+        "EV_19_iid": "1.269919444981E-659",
+        "EV_19_copies_independent_query": "2.095324917040E-35"
+      },
+      {
+        "pi": "0.55",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "2.576545176836E-7",
+        "EV_given_empty": "5.500000000000E-1",
+        "EV_19_iid": "1.417099847260E-7",
+        "EV_19_copies_independent_query": "2.475000000000E-1"
+      }
+    ]
+  },
+  "gamma_audit": {
+    "k_checked": 120,
+    "max_abs_error": 1.4210854715202004e-13
+  },
+  "pilot_checks": null,
+  "baselines": {
+    "rank_hits": 0,
+    "native_probability": "pi",
+    "remark": "No flag means no application"
+  },
+  "independent_bank_query_pairs": 128000000,
+  "primary": [
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false,
+      "rows": [
+        {
+          "seed": 23001,
+          "B": 60,
+          "pi": 0.55,
+          "model": "exp",
+          "mode": "point",
+          "rule": "E229",
+          "n": 400000,
+          "test_flags": 220212,
+          "empty_banks": 0,
+          "empty_fraction": 0.0,
+          "empty_probability": 1.558657976916834e-21,
+          "hits": 216,
+          "marginal": 0.00054,
+          "EV": 0.054,
+          "mean_R": 0.0004963466824841812,
+          "bad_banks_count": 113889,
+          "bad_banks": 0.2847225,
+          "R_quantiles": [
+            0.00023706223259668824,
+            0.001195012864537417,
+            0.0018079523573122287,
+            0.0038124153180962624,
+            0.008327092926658812,
+            0.03437702539245073
+          ],
+          "retained_null_fraction": 1.0,
+          "analytic": {
+            "marginal": 0.0004989324504457503,
+            "bad_banks": 0.28623408274014633
+          },
+          "marginal_ci": [
+            0.0004011490637693847,
+            0.0007085417927990183
+          ],
+          "EV_ci": [
+            0.04011490637693847,
+            0.07085417927990183
+          ],
+          "bad_banks_ci": [
+            0.28177351891602087,
+            0.287684147063157
+          ]
+        },
+        {
+          "seed": 23002,
+          "B": 60,
+          "pi": 0.55,
+          "model": "exp",
+          "mode": "point",
+          "rule": "E229",
+          "n": 400000,
+          "test_flags": 219908,
+          "empty_banks": 0,
+          "empty_fraction": 0.0,
+          "empty_probability": 1.558657976916834e-21,
+          "hits": 213,
+          "marginal": 0.0005325,
+          "EV": 0.05325,
+          "mean_R": 0.0005005717757697932,
+          "bad_banks_count": 115041,
+          "bad_banks": 0.2876025,
+          "R_quantiles": [
+            0.00023859312673565867,
+            0.0012049240640431347,
+            0.0018329456481233392,
+            0.0038248928057111452,
+            0.008097939178498563,
+            0.028444604567364057
+          ],
+          "retained_null_fraction": 1.0,
+          "analytic": {
+            "marginal": 0.0004989324504457503,
+            "bad_banks": 0.28623408274014633
+          },
+          "marginal_ci": [
+            0.00039470686343176346,
+            0.00069998649358298
+          ],
+          "EV_ci": [
+            0.039470686343176346,
+            0.069998649358298
+          ],
+          "bad_banks_ci": [
+            0.2846445147103591,
+            0.2905729817993187
+          ]
+        }
+      ]
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true,
+      "rows": [
+        {
+          "seed": 23001,
+          "B": 60,
+          "pi": 0.55,
+          "model": "exp",
+          "mode": "point",
+          "rule": "guard",
+          "n": 400000,
+          "test_flags": 220212,
+          "empty_banks": 0,
+          "empty_fraction": 0.0,
+          "empty_probability": 1.558657976916834e-21,
+          "hits": 30,
+          "marginal": 7.5e-05,
+          "EV": 0.0075,
+          "mean_R": 6.559629255092695e-05,
+          "bad_banks_count": 7650,
+          "bad_banks": 0.019125,
+          "R_quantiles": [
+            1.866324372544428e-05,
+            0.00015784621895539684,
+            0.00027175063771770386,
+            0.0007120404625270039,
+            0.0019387040540920829,
+            0.013832565560548078
+          ],
+          "retained_null_fraction": 0.1388888888888889,
+          "analytic": {
+            "marginal": 6.605590228739579e-05,
+            "bad_banks": 0.019566213972427873
+          },
+          "marginal_ci": [
+            3.1116282352857524e-05,
+            0.00014900687889749548
+          ],
+          "EV_ci": [
+            0.003111628235285752,
+            0.014900687889749548
+          ],
+          "bad_banks_ci": [
+            0.01824129843053808,
+            0.020037033441052707
+          ]
+        },
+        {
+          "seed": 23002,
+          "B": 60,
+          "pi": 0.55,
+          "model": "exp",
+          "mode": "point",
+          "rule": "guard",
+          "n": 400000,
+          "test_flags": 219908,
+          "empty_banks": 0,
+          "empty_fraction": 0.0,
+          "empty_probability": 1.558657976916834e-21,
+          "hits": 36,
+          "marginal": 9e-05,
+          "EV": 0.009,
+          "mean_R": 6.630011589320367e-05,
+          "bad_banks_count": 7859,
+          "bad_banks": 0.0196475,
+          "R_quantiles": [
+            1.8799096679912283e-05,
+            0.00015938781148979182,
+            0.0002765674736510596,
+            0.0007170356119415229,
+            0.0019139061487339407,
+            0.010755272943578191
+          ],
+          "retained_null_fraction": 0.16901408450704225,
+          "analytic": {
+            "marginal": 6.605590228739579e-05,
+            "bad_banks": 0.019566213972427873
+          },
+          "marginal_ci": [
+            4.077162317657408e-05,
+            0.0001693053307111067
+          ],
+          "EV_ci": [
+            0.004077162317657408,
+            0.01693053307111067
+          ],
+          "bad_banks_ci": [
+            0.018751861049083336,
+            0.020571439305457167
+          ]
+        }
+      ]
+    }
+  ],
+  "analytic_outside_ci": [],
+  "decisions": [
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "exp",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "weibull",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 12,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 30,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 60,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "geometric",
+      "B": 120,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 1,
+      "mode": "bins",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "quantized",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "iid_mix",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "shared_all",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "unresolved",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "bank_switch",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 12,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 30,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 60,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.0001,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "pass",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.01,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "pass",
+      "bad_banks": "pass",
+      "joint_pass": true
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.3,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 0.55,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "E229",
+      "marginal": "violation",
+      "bad_banks": "violation",
+      "joint_pass": false
+    },
+    {
+      "model": "clusters6",
+      "B": 120,
+      "pi": 1,
+      "mode": "point",
+      "rule": "guard",
+      "marginal": "unresolved",
+      "bad_banks": "violation",
+      "joint_pass": false
+    }
+  ]
+}

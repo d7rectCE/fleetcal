@@ -1,0 +1,1137 @@
+{
+  "start": "2026-12-17T01:35:45+05:00",
+  "end": "2026-12-17T01:36:01+05:00",
+  "wall_seconds": 16.51373100001365,
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "river": "0.26.1",
+      "numba": "0.68.1"
+    },
+    "sha256": {
+      "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+      "docs/research/markov-selective/night/terminal.json": "e82c6dfe1842e0b274bd9da87b0706427cc692ca03dca5576ad84fbf0ac7689e",
+      "experiments/E236-markov-stream/results/protocol.md": "3b3cad510d83ee34be7d37131aa802f3a20620bbd4435b368a5fdc4c6987395f",
+      "docs/research/markov-selective/stream-design.md": "6281d0fba85562ecb8c4b2dfc2054c44356cebb5f41a366e89d812aef84371f9",
+      "experiments/E236-markov-stream/stream_core.py": "fe6d3626e74f458a268864c346289e75e0de6b9b9c08c76d4a14cc8eedc7ef2c",
+      "experiments/E236-markov-stream/stream_audit.py": "b71e28207a7d9bb41872520e1230d4dc6ffd8f0d88b82e20484d0c432d5b1b68",
+      "experiments/E236-markov-stream/stream_stats.py": "fecbf59a152c485bb2fdbc4f7dd2a8741d1008bba7e4f6f347fa29d4ce5a2fc0",
+      "experiments/E236-markov-stream/stream_report.py": "f62f129750020f01d829819d323263cd4bf2ff62737e58fccc477434863df367",
+      "experiments/E236-markov-stream/reproduce.py": "7c05243fea50f64e30fdfbebd1902b5dd4c094feab208a0c144af0afad857364",
+      "experiments/E236-markov-stream/test_stream_engine.py": "1dcecaaca535b8a81755c743226f33ca096ab153a209b9c6e46a3014ef4f4ab0",
+      "fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472",
+      "fleetcal/markov.py": "5e168fcaae266040bbaef416b021b9519ea13934342f5cc1dbdd1c3d3a05d6f7",
+      "fleetcal/_markov_exact.py": "1da28330a5050b0cac4c0e7d2b93eda994934151325d94b2d48082100b179b79",
+      "tools/markov_terminal.py": "67cbdcbb9ffbce89ddd033f7577f9c35f1222694175aa1cf254a47697ee19e62",
+      "tools/markov_terminal_bounds.py": "290a91465caad7aa516d5bf0f895df7a798a777e00321e6beeb620c9a566d8fd",
+      "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+      "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+      "tools/markov_selected.py": "1dfb6897fe3e810b23ec30899e40995ba16534fe5199d2bdf0d1bc4aa7f65835",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+      ".venv/Lib/site-packages/river/drift/adwin.py": "7642bb8fa92109ee0f51da25af4f4c5e8254643fc9eaa48120c8f3e317245313",
+      ".venv/Lib/site-packages/river/drift/binary/ddm.py": "87e0f09241146edb715bda46d3784972035e783ded8a1d6523bb4ea2da26184b",
+      ".venv/Lib/site-packages/river/drift/page_hinkley.py": "9722e459becb6e0845992d63e89582a179d93ef9506c9b0d5107d5fd1de2133d",
+      ".venv/Lib/site-packages/river/stats/mean.py": "3ceb9ab288b664231dce7336e3c2be2f7bb5de0e1fba8d88c5b2371d708310b8",
+      ".venv/Lib/site-packages/river/_river_rust.cp312-win_amd64.pyd": "6c83b482e02b01efe5d925554f7255800c1b0a521b08d8e03166ff8e19b19ffb"
+    }
+  },
+  "cells": [
+    {
+      "file": "pilot-23601-A.npz",
+      "info": {
+        "seed": 23601,
+        "law": "A",
+        "n": 2,
+        "draw_sha256": "0be792d73422e2ab6b8043c0904b4ffdf7c7fc0020aebdde08989ed89b544a6c",
+        "date_draw_sha256": null,
+        "flags": 77,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 7.116913525886994e-14
+            }
+          },
+          "planned": {
+            "classes": 2,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 2,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0007341999735217541,
+        "total_seconds": 0.7451015000115149,
+        "process_peak_bytes": 293998592
+      },
+      "bytes": 2452,
+      "arrays": {
+        "bits": {
+          "sha256": "bcd655d7314b57f30a1c396b55a242f371b181e8eb70b2241e84a5d32da013f2",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "603985c414119d3c0e5daa29a540f786ab85a250395805ebfb62d37b7eb2fec3",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "eba84283fad4b9a014fbc6e0422a72a6b30429b6772c9934f52e01dd36dd1471",
+          "shape": [
+            77
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d3df611a0ed2e328b050d285287637c60643ba96ec09e4aaefaad7f2cd114b77",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "78429afacca6eca9ad952384fd5e817a0071007beea614013a05550905a61128"
+    },
+    {
+      "file": "pilot-23601-B.npz",
+      "info": {
+        "seed": 23601,
+        "law": "B",
+        "n": 2,
+        "draw_sha256": "6a8663b15bf071b3d30abb0a7100bbd6bc2a819ae60fb01930ae766a740a8db7",
+        "date_draw_sha256": null,
+        "flags": 117,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          },
+          "planned": {
+            "classes": 2,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 2,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0008121999853756279,
+        "total_seconds": 0.8209141999832354,
+        "process_peak_bytes": 294010880
+      },
+      "bytes": 2532,
+      "arrays": {
+        "bits": {
+          "sha256": "8ae38a1019220cd65a16c1587b7c1ce8c5912ca1bef0657ab4b157de005f9a97",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "2936ae2d0275a34774ec6c77d58a0b9246c5991822e93b0055419b84aa6f160f",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "fcb26bac8f1d746e97f1adf8c0f2978aa18b2d8cff99f021f15f5ef8613686ec",
+          "shape": [
+            117
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d3df611a0ed2e328b050d285287637c60643ba96ec09e4aaefaad7f2cd114b77",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "961e337a25f71f8f9d006b9d22b9bcfaa57532420fa7c7918758af66e6235b9f"
+    },
+    {
+      "file": "pilot-23601-F.npz",
+      "info": {
+        "seed": 23601,
+        "law": "F",
+        "n": 2,
+        "draw_sha256": "b49c2c33f4d3142f564bc1b05abe3a95c281ea079fc5ddcbdfd13d7fc95f399c",
+        "date_draw_sha256": null,
+        "flags": 211,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.0029324469117900653,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 1.0437082326114136e-13
+            }
+          },
+          "planned": {
+            "classes": 2,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 2,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0007881000055931509,
+        "total_seconds": 2.0230142999789678,
+        "process_peak_bytes": 294109184
+      },
+      "bytes": 2720,
+      "arrays": {
+        "bits": {
+          "sha256": "ad5919d8d935b5c3ff218bb6797de620073397d2c91c5eba20c83f41fb6df684",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "6ada0d43142f2d0d4192c468b2a61901e8dfe1fba62ad60f4cef039f6fbfd0c9",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "d3283ddb3155877ac2d2cb091c0495208f82e3c1fd069320d45c04920b376f52",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "52f7f95fd9d4787473e1fe8c3c10b2597a2c6549ad58ddd37f187b215fb0a08b",
+          "shape": [
+            211
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "7348419f228f540e523b9cdef614c53da99e54b29e14eadaa58044887db22c84",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "13d60c6cad750474215297ef2c57735356858e3a0a4b468908fbfe8075f9ad2c",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "04c8ee1fc1e88aeee663509016db3f35a45175eb133a6bc4dfc748977d256175"
+    },
+    {
+      "file": "pilot-23601-U.npz",
+      "info": {
+        "seed": 23601,
+        "law": "U",
+        "n": 2,
+        "draw_sha256": "526fffbc6bde1377b8ea39e6413301442d468ee48f35c013d33c98029f04fca5",
+        "date_draw_sha256": "527701c0ce0cd16fc1d6a9cf25078203ca731140c8ef7b2ca870bfbd04b2c3e6",
+        "flags": 163,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.05957615756968104,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 1.6476493377769983e-13
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 9.726179314910281e-14
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0005433000042103231,
+        "total_seconds": 1.5424977999937255,
+        "process_peak_bytes": 294125568
+      },
+      "bytes": 2624,
+      "arrays": {
+        "bits": {
+          "sha256": "4232cc1dd4bffdc64d84826721426789e35cbe697c5a00410fc3a30448b547f1",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "32c4a14acf644e0af76859059b9262a0fdaa516c1d6c8e9366f77b9d166a3bfa",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "7ba4e41c08312ca8efd855ba55218f4803b39cb7c259aa6b397721aa51df8f84",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "d600826d92b70f8cfd27b68e4b03735324bef77750bc6538d5bc2ebaccd9d641",
+          "shape": [
+            163
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "3b60a49b4a90bf9c937f352065b442fae7fd1077c16aff5e44154c5b9aeb41a0",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "5ddd45ee1d7ec0efbb711dd032989d281f7c9ab018890ba1c407d2ee82d14136",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "866998cd80ba0199445d0f07a33af4839287cc4b8fb4d93065088ee91c140d68"
+    },
+    {
+      "file": "pilot-23601-M.npz",
+      "info": {
+        "seed": 23601,
+        "law": "M",
+        "n": 2,
+        "draw_sha256": "7d018f7fc0d09e6c2708f092da159a8a5b9441c9fcb2e88a025c4a65cc589a24",
+        "date_draw_sha256": "90b53611c29ea1f554ffde65594f62dd52584e060dcdc9c4816cc4d52e403d3c",
+        "flags": 229,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.0025761300746751647,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 1.2211740846713155e-13
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.000473899970529601,
+        "total_seconds": 0.663496799999848,
+        "process_peak_bytes": 294125568
+      },
+      "bytes": 2548,
+      "arrays": {
+        "bits": {
+          "sha256": "110c6408efa7a09876886b1f64c3311c022a857d1a11490a944de4c560b53296",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "e72a2f1c8aeb5626f05b904c7040d7f182d71e8d1b19625573e2d2de30b6507e",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "f540d828e67fd32701e66c92d8273e11fd977082e03a96eb8b08df15ace1f9d8",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "32ebd4dd254c8d7ddfc032422678f7b4451072855fd80678359e3c4387c8d1b6",
+          "shape": [
+            229
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "debb8bcf09953669e29d1a3dcfd98f8ddf611b99031a823bcaa5035055ade0c5",
+          "shape": [
+            1,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "4a32ea05c52a8db0dd23ac1b8b58ab0d6552d16cc6ae74576e3d4f525c889901",
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "ff04e1a303158d71131f99f7b44cb97f51f805a0c0a8b0153ea9d44d34082e75"
+    },
+    {
+      "file": "pilot-23601-C.npz",
+      "info": {
+        "seed": 23601,
+        "law": "C",
+        "n": 2,
+        "draw_sha256": "51df16fc06fbd2b6fcfb3955fbe9c9fdf5b542bca78229ad3e99afb66e032a9d",
+        "date_draw_sha256": null,
+        "flags": 76,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 7.17164995227786e-14
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0005504000000655651,
+        "total_seconds": 0.9190234999987297,
+        "process_peak_bytes": 294125568
+      },
+      "bytes": 2450,
+      "arrays": {
+        "bits": {
+          "sha256": "6ba92e930ae4cc22c0b7b915ffabee42af9e05d031c42d1096e2ce575c92daff",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "60991703360cb74b024f59853b4e0e52dd0f20076379443ed68a6ecf694f0595",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "96919aaa313618898450ae02b0b03a4e1608bd961e5f706e0e666b4ceb44c18a",
+          "shape": [
+            76
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d3df611a0ed2e328b050d285287637c60643ba96ec09e4aaefaad7f2cd114b77",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "6204e113111e12165235494edcc200c39e416932e48eaf08a5ad8e61c2955241"
+    },
+    {
+      "file": "pilot-23602-A.npz",
+      "info": {
+        "seed": 23602,
+        "law": "A",
+        "n": 2,
+        "draw_sha256": "2b2b60c96a811f965f316611a733a54fe9120d42774b14fa272b3ac236258ea6",
+        "date_draw_sha256": null,
+        "flags": 79,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 3.425397355254097e-14
+            }
+          },
+          "planned": {
+            "classes": 2,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 2,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0007066999969538301,
+        "total_seconds": 0.7556548999855295,
+        "process_peak_bytes": 294125568
+      },
+      "bytes": 2456,
+      "arrays": {
+        "bits": {
+          "sha256": "1b96ca374b4829d535f607331ad11cd8b7ff6f8f8590be3888f463c0b49b323a",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "43ce552dc4a06f3796a5503a0c3c29520e23c7f95274a4a290c779df27980725",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "13bce4b355762bb9be92f9b0b64c949f21151634e025d09b37b101d510585b92",
+          "shape": [
+            79
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d3df611a0ed2e328b050d285287637c60643ba96ec09e4aaefaad7f2cd114b77",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "b65b95b59f4673e2f66802482a3de14d6667ddb143041dc7718a9979b16b272c"
+    },
+    {
+      "file": "pilot-23602-B.npz",
+      "info": {
+        "seed": 23602,
+        "law": "B",
+        "n": 2,
+        "draw_sha256": "42d729a4485bfc11054b181c58c8e8583bab4c81e311ff85b3b5d63dd0a72a2b",
+        "date_draw_sha256": null,
+        "flags": 104,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 5.760045119213385e-14
+            }
+          },
+          "planned": {
+            "classes": 2,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 2,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0008357999904546887,
+        "total_seconds": 0.8438242999836802,
+        "process_peak_bytes": 294129664
+      },
+      "bytes": 2506,
+      "arrays": {
+        "bits": {
+          "sha256": "379c834d3f173f644b65a298ddc996f08966eb3a07c100efe407f80fcb12745a",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "5a52cd7cfae5f741d493c1d84b892a7db1ce19c5998d017a1546911b5ef4abe2",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "b6a906da8d00a8d904003f46c858391b97202d387a5e7763d5e61424a3a9c4d5",
+          "shape": [
+            104
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d3df611a0ed2e328b050d285287637c60643ba96ec09e4aaefaad7f2cd114b77",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "78a1258418f7c17b304297f46c9c3b9a02e0208ad9e634823740b8d005ff35ff"
+    },
+    {
+      "file": "pilot-23602-F.npz",
+      "info": {
+        "seed": 23602,
+        "law": "F",
+        "n": 2,
+        "draw_sha256": "738876a1c4170e8321c8f405e5caf24a1c862154812012b9a7a746fa04cb4aec",
+        "date_draw_sha256": null,
+        "flags": 266,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.016526869186238358,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 1.29765477971588e-13
+            }
+          },
+          "planned": {
+            "classes": 2,
+            "exact_paths": 0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 2,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0007345000049099326,
+        "total_seconds": 2.031121499981964,
+        "process_peak_bytes": 294133760
+      },
+      "bytes": 2830,
+      "arrays": {
+        "bits": {
+          "sha256": "07db652a9a103d2decc397dda6bc0ce2598619c04773c42880f3fe75d8cd002f",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "6ada0d43142f2d0d4192c468b2a61901e8dfe1fba62ad60f4cef039f6fbfd0c9",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "1f5e35a3b93333ca6545a67e6efbd26760e4eed7dfe3795311d125cf216f9320",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "5d0db07ea2bd06bf5ae92d750568550f94490393d9f60cf095b1b65b68970d81",
+          "shape": [
+            266
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "fe545b4f79b619a99962f6f97778d02c1638518f2310f0832a388e12aeba8e43",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "1a38c127ba2022bca8820e546aab6b6abc91484f0dac77f0fb1618812b1c8a3d",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "121de89022abfb29d89179d19417c9a3bbd2776f25f414e1d82295dc37f44c12"
+    },
+    {
+      "file": "pilot-23602-U.npz",
+      "info": {
+        "seed": 23602,
+        "law": "U",
+        "n": 2,
+        "draw_sha256": "1ac13375fe27c06575644f60709aafe3e62f1bd90c32a8220728091b893962ef",
+        "date_draw_sha256": "ef3e496c9d643f13bb0b5967e098e5988c96a15af24bafdca2eed3452e88f3f8",
+        "flags": 190,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.03698860829113593,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 1.348599889644211e-13
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 6.560647967529535e-14
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.000552300043636933,
+        "total_seconds": 1.4342816999997012,
+        "process_peak_bytes": 294178816
+      },
+      "bytes": 2678,
+      "arrays": {
+        "bits": {
+          "sha256": "23f256b3f010156a27214c4c13431ea191a4018c2ea4da4b95a789e5bb76c131",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "286bbc6dd16293fb1ff9cd8da3f1c178a2db231cd31740a9c58e30ee97ba14c6",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "94522a3da5d77cbe023191f95703ee700b0cd33f3002cc678dc38deed3821180",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "dcac8deffc05c58216643d1921e0f7045cf2f75b6890ab89ae1d4f7610c867cb",
+          "shape": [
+            190
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "4670ad046afc604bd58aa6ca51601a8aa19234582e1a678891d844dea710c177",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "1a1a79c786661606ce12931eaed5fa32bf120e89bbc91ef50731264bb08eb7b4",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "025f7742adf938882ee05304482129d48de7962f0d3e696d7bdf33cfdee48edf"
+    },
+    {
+      "file": "pilot-23602-M.npz",
+      "info": {
+        "seed": 23602,
+        "law": "M",
+        "n": 2,
+        "draw_sha256": "08a3d527cefa6e1948b3bd0f5496f56b3c83af3dfc57c7a138fe326e6996ae4a",
+        "date_draw_sha256": "cf82e75b8c18c5ff3362dcf53572c26e871884cf24ff88ecb6513987c9875c5b",
+        "flags": 200,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 0.15324837906903876,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 1.2715996482774295e-13
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0005204999761190265,
+        "total_seconds": 0.7012344000104349,
+        "process_peak_bytes": 294178816
+      },
+      "bytes": 2490,
+      "arrays": {
+        "bits": {
+          "sha256": "128d4d0d3f27989e106eab60a4402a00d0779c6d692c28fc728837d180d4e880",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "839039153fa91ac59c0d0c259d718e21d928acbec9a219823a313a74dc3a7815",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "1d6dc6267e66e0ef353bf2724df71997c9433d4c01398f80df63320175c576c2",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "b2344eeec9d90a9f02b1d8b47e134b117aecdb87b677c81ea6ba5b1b626000c5",
+          "shape": [
+            200
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "2db47ef1e28d290b1d6a2e16a695bae5003ec5cca183f9ef0c24fc46ef31c3ae",
+          "shape": [
+            1,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "899464c37237ec4b91e486594dfd4029ccf3b765c60c8e8e4b8bfcbcfb86a450",
+          "shape": [
+            1,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "73ec57cb2b0383f4e7931ffea2e00e16cb3ad6768b3a6c1707321a7fa134e02e"
+    },
+    {
+      "file": "pilot-23602-C.npz",
+      "info": {
+        "seed": 23602,
+        "law": "C",
+        "n": 2,
+        "draw_sha256": "ac3f9e91293fa969ed82d4eb2504ce0ddffc8799da7e136bf8ede15108f524ac",
+        "date_draw_sha256": null,
+        "flags": 91,
+        "direct_flags_rows": 2,
+        "direct_draw_rows": 2,
+        "modes": {
+          "continuous": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 6.678678797695726e-14
+            }
+          },
+          "continuous_01": {
+            "near_ticks": 0,
+            "exact_paths": 0,
+            "closest_gap_capped": 1.0,
+            "audit": {
+              "ticks": 1440,
+              "fixed": 0,
+              "checked_require_flag": true,
+              "max_relative_error": 0.0
+            }
+          }
+        }
+      },
+      "cost": {
+        "core_seconds": 0.0006282000103965402,
+        "total_seconds": 0.9098115999950096,
+        "process_peak_bytes": 294182912
+      },
+      "bytes": 2480,
+      "arrays": {
+        "bits": {
+          "sha256": "dc5135ac1e8c599b80779c98a7364c01c6d3b0f06b688adf0da974f4bdd9550d",
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1"
+        },
+        "onset": {
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "shape": [
+            2
+          ],
+          "dtype": "<u2"
+        },
+        "offsets": {
+          "sha256": "41715457c400dcb04c4374c5d68e812f55b5fd89ada1780370ddd756e856e782",
+          "shape": [
+            11
+          ],
+          "dtype": "<u4"
+        },
+        "tick": {
+          "sha256": "b87a23f409a9ada1f6a98226c6f2e33bb91cd2567e854c7e96258685742a0151",
+          "shape": [
+            91
+          ],
+          "dtype": "<u2"
+        },
+        "cross": {
+          "sha256": "d3df611a0ed2e328b050d285287637c60643ba96ec09e4aaefaad7f2cd114b77",
+          "shape": [
+            2,
+            2,
+            90
+          ],
+          "dtype": "|u1"
+        },
+        "first": {
+          "sha256": "d4817aa5497628e7c77e6b606107042bbba3130888c5f47a375e6179be789fbb",
+          "shape": [
+            2,
+            2,
+            7
+          ],
+          "dtype": "<u2"
+        }
+      },
+      "sha256": "f72ccfd38f1278ca10429bd32451183ad4b551643bb94c267ee2594318b11bc1"
+    }
+  ],
+  "forecast": {
+    "core_max_pair": 0.0008357999904546887,
+    "audit_max_pair": 2.031121499981964,
+    "seconds": 719.952298469143,
+    "bytes": 643360000
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "horizon": 720,
+  "fleet_size": 100,
+  "nominal_fleet_expected_releases": 0.05,
+  "single_address_level": 0.0005,
+  "batch_size": 500,
+  "cp_tail_per_bound": 0.003125,
+  "cp_scope": "16 probability bounds per side, simultaneous at least .95 for each side separately",
+  "maximum_releases_per_path": 22,
+  "pilot": false,
+  "input_hash_encoding": "concatenated C-order little-endian float64 paths, no header",
+  "output_hash_encoding": "complete NPY file, little-endian int32",
+  "sources": {
+    "experiments/E225-local/protocol.json": "0105fe99feede2ff661296fbe272859ff7ea138f773106381471114bc06cb889",
+    "fleetcal/local.py": "8b10770700c6adc03f26fc886eb9abe4deef785d1aeccf14a80bf08aae0d8cfb",
+    "experiments/E225-local/nulls.py": "bc689f4cc8581ff725160b7e107f4cb84afb04ed5a2d262a9c03e4d639e4c3ed"
+  },
+  "cells": [
+    {
+      "seed": 22501,
+      "scenario_index": 0,
+      "scenario": "iid_discrete",
+      "inside_guarantee": true,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "input_sha256": "e2e8d86349157f2d272419bb5642b9330064bc61255493aea8e4fa9c8edcf9e4",
+      "output_file": "22501-iid_discrete.npy",
+      "output_sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+    },
+    {
+      "seed": 22501,
+      "scenario_index": 1,
+      "scenario": "gaussian_ar09",
+      "inside_guarantee": true,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 1,
+        "estimate": 2.5e-05,
+        "lower": 7.824732216186963e-08,
+        "upper": 0.00019901338969167352
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 7.824732216186963e-06,
+        "upper": 0.32271635654576647,
+        "conditional_restart_upper": 0.01991129461647559
+      },
+      "fleet_expected_releases_empirical": 0.0025,
+      "releases": 1,
+      "max_observed_releases": 1,
+      "input_sha256": "54fbd80d55635e8fdf1dee8289d7132e5c3dda596acc2ff4c94e4a7f654e936f",
+      "output_file": "22501-gaussian_ar09.npy",
+      "output_sha256": "23a4d3b8e1c4baccf1c68afec1e31560e9fe8637f18468342814009cec72c6f1"
+    },
+    {
+      "seed": 22501,
+      "scenario_index": 2,
+      "scenario": "gaussian_walk",
+      "inside_guarantee": true,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "input_sha256": "e8c8fd4412908f507adc34efd2111cefea621fcc971d7ac4fe292be27e9dd918",
+      "output_file": "22501-gaussian_walk.npy",
+      "output_sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+    },
+    {
+      "seed": 22501,
+      "scenario_index": 3,
+      "scenario": "student3_ar09",
+      "inside_guarantee": false,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 21006,
+        "estimate": 0.52515,
+        "lower": 0.518307242183306,
+        "upper": 0.5319860538691854
+      },
+      "at_least_two": {
+        "hits": 5207,
+        "estimate": 0.130175,
+        "lower": 0.1256114308103835,
+        "upper": 0.13483727057762884
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 51.8307242183306,
+        "upper": 336.3568735999391
+      },
+      "fleet_expected_releases_empirical": 67.33749999999999,
+      "releases": 26935,
+      "max_observed_releases": 5,
+      "input_sha256": "20cecdd083a9d2f5234ff4d16f5c39b843fa54243d59078bb5dc5de62912b597",
+      "output_file": "22501-student3_ar09.npy",
+      "output_sha256": "fa86ca5a44f2928dc1ccee50efe3e12caf3de99454c4950f22cb2ea0b0e534ca"
+    },
+    {
+      "seed": 22502,
+      "scenario_index": 0,
+      "scenario": "iid_discrete",
+      "inside_guarantee": true,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.0,
+        "upper": 0.31723478031834196,
+        "conditional_restart_upper": 0.014426976229857745
+      },
+      "fleet_expected_releases_empirical": 0.0,
+      "releases": 0,
+      "max_observed_releases": 0,
+      "input_sha256": "2f0b321594ed3adaf08e0e95a4a35fa42b9823efbfbea9c90bddcb300125ac8c",
+      "output_file": "22502-iid_discrete.npy",
+      "output_sha256": "fb5f030478ed431b7f1d9df69d82e15022ef3ff3b8f08324d383fc89015a366d"
+    },
+    {
+      "seed": 22502,
+      "scenario_index": 1,
+      "scenario": "gaussian_ar09",
+      "inside_guarantee": true,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 1,
+        "estimate": 2.5e-05,
+        "lower": 7.824732216186963e-08,
+        "upper": 0.00019901338969167352
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 7.824732216186963e-06,
+        "upper": 0.32271635654576647,
+        "conditional_restart_upper": 0.01991129461647559
+      },
+      "fleet_expected_releases_empirical": 0.0025,
+      "releases": 1,
+      "max_observed_releases": 1,
+      "input_sha256": "a39b06fb78467fd5f69c359d9306af51158c0d9959d8c37467246908ce571d25",
+      "output_file": "22502-gaussian_ar09.npy",
+      "output_sha256": "994d6b301072e8f3b9fb1d09a7c56aecea6180a28617e117469c017df33f6f34"
+    },
+    {
+      "seed": 22502,
+      "scenario_index": 2,
+      "scenario": "gaussian_walk",
+      "inside_guarantee": true,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 9,
+        "estimate": 0.000225,
+        "lower": 7.274851154744466e-05,
+        "upper": 0.0005198183675073078
+      },
+      "at_least_two": {
+        "hits": 0,
+        "estimate": 0.0,
+        "lower": 0.0,
+        "upper": 0.00014419762741742817
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 0.007274851154744466,
+        "upper": 0.3547968543273299,
+        "conditional_restart_upper": 0.05200784067106631
+      },
+      "fleet_expected_releases_empirical": 0.0225,
+      "releases": 9,
+      "max_observed_releases": 1,
+      "input_sha256": "d60068f8be5a5de4d4b170c5e3652f183ad2fbce8193f3c5a94420b86b2fc212",
+      "output_file": "22502-gaussian_walk.npy",
+      "output_sha256": "8f330e70a129c044af9fe8976bcfcc0cf8e749ca9b521c3c854a08c16962ea8b"
+    },
+    {
+      "seed": 22502,
+      "scenario_index": 3,
+      "scenario": "student3_ar09",
+      "inside_guarantee": false,
+      "paths": 40000,
+      "at_least_one": {
+        "hits": 21094,
+        "estimate": 0.52735,
+        "lower": 0.5205085300821406,
+        "upper": 0.5341841795372391
+      },
+      "at_least_two": {
+        "hits": 5199,
+        "estimate": 0.129975,
+        "lower": 0.12541446420422941,
+        "upper": 0.13463429080420206
+      },
+      "fleet_expected_releases_bounds": {
+        "lower": 52.05085300821406,
+        "upper": 336.1504286425482
+      },
+      "fleet_expected_releases_empirical": 67.50500000000001,
+      "releases": 27002,
+      "max_observed_releases": 5,
+      "input_sha256": "79f471bf8d8fd38f5252ed795f47449eceefa4120fd53693c50f64497bd4f2a8",
+      "output_file": "22502-student3_ar09.npy",
+      "output_sha256": "f0091b7fd0c2ad3fc450aba48475784d0532508c0aed76d4b9b8dd849061e552"
+    }
+  ]
+}

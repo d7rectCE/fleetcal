@@ -1,0 +1,15 @@
+{
+  "publish.py": "e0080f36d38418896de3dbbcd5fea09ec531389d35ebcbad0f9d64a342e45a75",
+  "diagnosis/README.md": "83412d0c85e13514a4a702ea1be787c1565cee4547769dd46766a4b28e13f9cb",
+  "diagnosis/check.py": "21b09d077153438d6ab3ba1c83322613ae6899d0cdef94b5c18583fce2c00f75",
+  "diagnosis/check.py.orig": "3babb7651be5689b5baef138554beb12bd01baa8b282dfd8b8fabdd25d8289e9",
+  "diagnosis/scores.py": "615af59195462a2b44039f84ea9de3a81fb4b780aaf4d685cc358b7925197de3",
+  "report/coverage.json": "d3036adbc34889718c7f64f16ea9a1a5f06a1aa86023b5bf84c5b5bfaa12d50a",
+  "report/bdg2-scores.json": "a12812f19a0b152850e637d025bd597398d795711e4574878957cc16320940ec",
+  "report/dwd-scores.json": "554efe94fde4af3c784e865a41ff083c4f94cf8d90a6cc4b60c5f95dbf56bea8",
+  "report/sdwpf-scores.json": "3abad3841046039327b922e58fbde0f2b2cdb5785c6017ad7959f6a87eda8a94",
+  "results/manifest.json": "676fb4b0b29ad3f705f51ef6f0e37b068b157988e93f95d76f4644c8df7d8c17",
+  "results/neighbor_check.json": "7132b49cea8a17f7a91f7e95abe01657d9642d16d0864107a506b944c34e41b8",
+  "report/summary.json": "9fea226d4803c1186a3ed552fbb16716b7c396bdc555d4f7726c672096e77abf",
+  "report/REPORT.md": "400c007a8add7ce4bc4f2b5aa6b8122c9123bad7adc523fc1b3404005cea8638"
+}

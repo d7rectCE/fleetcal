@@ -1,0 +1,235 @@
+{
+  "start": "2026-12-17T01:56:49+05:00",
+  "end": "2026-12-17T01:56:51+05:00",
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "numba": "0.68.1"
+    },
+    "sha256": {
+      "experiments/E237-markov-limits/results/protocol.md": "07f65278753011b51f9b3b2fbfe775b7b0bcb0ff5e9920174a2dbb8c1e8df063",
+      "docs/research/markov-selective/night/terminal.json": "e82c6dfe1842e0b274bd9da87b0706427cc692ca03dca5576ad84fbf0ac7689e",
+      "experiments/E236-markov-stream/report/summary.json": "09be8eff6f394f1953eb40dd8077f26b7ce89e8521a68072ee79d3cf390f2d82",
+      "experiments/E236-markov-stream/results/protocol.md": "3b3cad510d83ee34be7d37131aa802f3a20620bbd4435b368a5fdc4c6987395f",
+      "experiments/E237-markov-limits/plan_level.py": "9b337673cc2565c7f26511b39df3ed701778fb5a8e6bc6a49aed75522bd71440",
+      "experiments/E237-markov-limits/local_ceiling.py": "8e7551f4e5ceabcc314db8562464ee0252499101e60b5599ac84e65ad54c6bd5",
+      "experiments/E237-markov-limits/tiny_tree.py": "5c2a95b5df936b0bd1ae42b061a8c85bf213cce2c7187aa8d37e416d05cda35f",
+      "experiments/E237-markov-limits/limit_stats.py": "8a5d33284250435ea0fded5fe8b7736310cd861e23026d6163b4b01a97a9281d",
+      "experiments/E237-markov-limits/limit_report.py": "b7182ee500b3cad0373dd1d13e2e1b968afcbbda93b715cb618ef4623b5ddb0d",
+      "experiments/E237-markov-limits/reproduce.py": "ce6f0c5de1c464795699b46dad23673275b38afc6aa86788d8b2f34a06dc3f7c",
+      "experiments/E237-markov-limits/test_limits.py": "e8f3c0c1fc7a61495cc3a7becd57286e5a0b0aa0057e4a0617c4bdb8ccc66980",
+      "tools/markov_terminal.py": "67cbdcbb9ffbce89ddd033f7577f9c35f1222694175aa1cf254a47697ee19e62",
+      "tools/markov_terminal_bounds.py": "290a91465caad7aa516d5bf0f895df7a798a777e00321e6beeb620c9a566d8fd",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2"
+    }
+  },
+  "tiny": {
+    "plan": {
+      "cases": 84,
+      "word_evaluations": 9228,
+      "classes": 2940,
+      "equality_words": 394,
+      "nonconstant_tied_words": 4620
+    },
+    "local": [
+      {
+        "reference": 2,
+        "H": 4,
+        "window": 2,
+        "unchanged": false,
+        "path_dates": 192,
+        "deterministic_rules": "44127502627834341562081",
+        "max_error": 8.881784197001252e-16,
+        "null_cost_pairs": 57
+      },
+      {
+        "reference": 1,
+        "H": 3,
+        "window": 1,
+        "unchanged": false,
+        "path_dates": 48,
+        "deterministic_rules": "456976",
+        "max_error": 4.440892098500626e-16,
+        "null_cost_pairs": 57
+      },
+      {
+        "reference": 1,
+        "H": 3,
+        "window": 3,
+        "unchanged": false,
+        "path_dates": 16,
+        "deterministic_rules": "456976",
+        "max_error": 8.881784197001252e-16,
+        "null_cost_pairs": 57
+      },
+      {
+        "reference": 1,
+        "H": 3,
+        "window": 2,
+        "unchanged": true,
+        "path_dates": 32,
+        "deterministic_rules": "456976",
+        "max_error": 2.220446049250313e-16,
+        "null_cost_pairs": 57
+      }
+    ]
+  },
+  "cells": [
+    {
+      "file": "pilot-23701.npz",
+      "info": {
+        "seed": 23701,
+        "n": 2,
+        "draw_sha256": "c6a0d53c0341deacd8464bc46f064fa746023317d75931a7977e24bbfa0d45e4",
+        "onset_draw_sha256": "9d77bd2c8bfeaf1f71b3efc299a2047d7316fbb0700f97b97ec2108ab9f3dd5e",
+        "checks": [
+          {
+            "s": 340,
+            "ticks": 720,
+            "max_relative_mass_error": 5.3290705182007514e-14,
+            "max_absolute_Z_error": 1.0658141036401503e-14,
+            "selected_errors": {
+              "1": 2.631228568361621e-14,
+              "192": 3.3084646133829665e-14,
+              "193": 3.2862601528904634e-14,
+              "340": 3.752553823233029e-14,
+              "529": 4.5075054799781356e-14,
+              "530": 4.496403249731884e-14,
+              "531": 4.4853010194856324e-14,
+              "720": 5.3290705182007514e-14
+            }
+          },
+          {
+            "s": 494,
+            "ticks": 720,
+            "max_relative_mass_error": 5.306866057708248e-14,
+            "max_absolute_Z_error": 4.576894419017208e-14,
+            "selected_errors": {
+              "1": 2.609024107869118e-14,
+              "192": 3.3639757646142243e-14,
+              "193": 3.375077994860476e-14,
+              "494": 4.451994328746878e-14,
+              "529": 4.5852210917018965e-14,
+              "530": 4.574118861455645e-14,
+              "685": 5.184741524999481e-14,
+              "720": 5.306866057708248e-14
+            }
+          }
+        ]
+      },
+      "bytes": 2638,
+      "sha256": "1d2c612f52edc0510686dafbc23b9e0bbbe3ecd3a79207f4406629ef2270d0f6",
+      "arrays": {
+        "bits": {
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1",
+          "sha256": "fb818d6a3efbf114d71255dcb15e5a6e720eaa5bbb564d1ac00220b9c6c76861"
+        },
+        "onset": {
+          "shape": [
+            2
+          ],
+          "dtype": "<u2",
+          "sha256": "4dacf1f09e7ca95e02b94aae28cdf3d5b70b0fb4295754641f4f7331592b1bc4"
+        },
+        "z": {
+          "shape": [
+            2,
+            3,
+            16,
+            2
+          ],
+          "dtype": "<f8",
+          "sha256": "5786fb674f702306bbef57d8ad852f21a1c56c8b31b2810fd979b7a02fa9d0ee"
+        }
+      },
+      "core_seconds": 4.3400010326877236e-05,
+      "seconds": 0.23304960000677966
+    },
+    {
+      "file": "pilot-23702.npz",
+      "info": {
+        "seed": 23702,
+        "n": 2,
+        "draw_sha256": "8ab8373e856dce28dd97a75061066a7193c7f16130c439b7261385a32d8dfb9a",
+        "onset_draw_sha256": "d6500dc6818e6699d82ef7d0572a06f44e4dd91f095973bb7bc308f71a9c7f8c",
+        "checks": [
+          {
+            "s": 511,
+            "ticks": 720,
+            "max_relative_mass_error": 5.362377208939506e-14,
+            "max_absolute_Z_error": 3.774758283725532e-15,
+            "selected_errors": {
+              "1": 2.631228568361621e-14,
+              "192": 3.2862601528904634e-14,
+              "193": 3.275157922644212e-14,
+              "511": 4.4853010194856324e-14,
+              "529": 4.5852210917018965e-14,
+              "530": 4.596323321948148e-14,
+              "702": 5.284661597215745e-14,
+              "720": 5.362377208939506e-14
+            }
+          },
+          {
+            "s": 17,
+            "ticks": 720,
+            "max_relative_mass_error": 5.218048215738236e-14,
+            "max_absolute_Z_error": 2.839395385478838e-14,
+            "selected_errors": {
+              "1": 2.4424906541753444e-14,
+              "17": 2.4646951146678475e-14,
+              "192": 3.219646771412954e-14,
+              "193": 3.2085445411667024e-14,
+              "208": 3.2862601528904634e-14,
+              "529": 4.496403249731884e-14,
+              "530": 4.5075054799781356e-14,
+              "720": 5.218048215738236e-14
+            }
+          }
+        ]
+      },
+      "bytes": 2638,
+      "sha256": "e45e85d730d121901d17dd5062effa8295bd0f63b6ed836d9121ebe3afc878db",
+      "arrays": {
+        "bits": {
+          "shape": [
+            2,
+            180
+          ],
+          "dtype": "|u1",
+          "sha256": "6b6a2613657e300394e15ec7b48b80b82d75e5ca0b9b3a55b72a6ddaf86c25c4"
+        },
+        "onset": {
+          "shape": [
+            2
+          ],
+          "dtype": "<u2",
+          "sha256": "101a32cd786b811d462cee840a09aca9b39aa2784da356ba9e5497ee93d7095e"
+        },
+        "z": {
+          "shape": [
+            2,
+            3,
+            16,
+            2
+          ],
+          "dtype": "<f8",
+          "sha256": "a09c8c1f2ca128b478d49e5f4a1f26dbff0afad402100eaed74798bced3e0aba"
+        }
+      },
+      "core_seconds": 5.0799979362636805e-05,
+      "seconds": 0.23894179999479093
+    }
+  ],
+  "forecast": {
+    "seconds": 307.6199969043955,
+    "bytes": 195000000
+  },
+  "seconds": 2.344675600004848
+}

@@ -1,0 +1,26 @@
+{
+  "addresses": [
+    "KBOI",
+    "KGEG",
+    "KRNO",
+    "KICT",
+    "KDSM",
+    "KTUL"
+  ],
+  "scale": 4,
+  "guard_mode": "transition",
+  "horizon": 240,
+  "stride": 6,
+  "delta": 0.025,
+  "rule": "fixed90",
+  "first_mass": 0.5,
+  "alpha": 0.05,
+  "mode": "standalone",
+  "recovery": 18,
+  "agreement_limit": 0.35,
+  "loss_limit": 0.4,
+  "fast_window": 10,
+  "high_spread": 0.975,
+  "fast_spread": 0.5,
+  "fast_loss": 0.4
+}

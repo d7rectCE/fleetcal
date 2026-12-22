@@ -1,0 +1,575 @@
+{
+  "profile": [
+    "fixed80",
+    0.5
+  ],
+  "recovery": 48,
+  "samples": {
+    "development": {
+      "addresses": {
+        "KSEA": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:56:23.115000+00:00",
+          "coefficients": [
+            3.552252637877117,
+            -0.372388887705998,
+            0.3779174354613318,
+            0.5246482665923651
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 36
+        },
+        "KORD": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:54:09.962000+00:00",
+          "coefficients": [
+            1.906663273424917,
+            -1.0401757397660718,
+            -0.07342477445905383,
+            0.8293488105760445
+          ],
+          "evaluated": 238,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 83
+        },
+        "KJFK": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:54:09.921000+00:00",
+          "coefficients": [
+            1.4569714831009213,
+            -1.1743713237094888,
+            -0.834283239792663,
+            0.8825354925712621
+          ],
+          "evaluated": 239,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 46
+        },
+        "KATL": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:56:17.484000+00:00",
+          "coefficients": [
+            1.8458205034889157,
+            -1.4120096330658498,
+            -0.8146843556420504,
+            0.9006441919791496
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 61
+        },
+        "KDFW": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:56:24.882000+00:00",
+          "coefficients": [
+            1.9891392044898382,
+            -1.5109753980225797,
+            -0.623246792335914,
+            0.8980537125495286
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 62
+        },
+        "KLAX": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:56:23.493000+00:00",
+          "coefficients": [
+            4.617424864675337,
+            -1.3174635733370847,
+            0.5382777070097828,
+            0.7176423008886142
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 64
+        }
+      },
+      "n": 1437,
+      "coverage_pass": true,
+      "receipt_delay_seconds_p50_p95_max": [
+        208.545,
+        304.4018000000002,
+        3216.326
+      ],
+      "variants": {
+        "natural/standalone": {
+          "alerts": 1,
+          "issues": {
+            "KSEA": [],
+            "KORD": [],
+            "KJFK": [],
+            "KATL": [],
+            "KDFW": [],
+            "KLAX": [
+              [
+                57,
+                57.95638805555556
+              ]
+            ]
+          },
+          "both_by_receipt": null,
+          "flags": 8
+        },
+        "natural/flags": {
+          "alerts": 1,
+          "issues": {
+            "KSEA": [],
+            "KORD": [],
+            "KJFK": [],
+            "KATL": [],
+            "KDFW": [],
+            "KLAX": [
+              [
+                88,
+                88.94159222222223
+              ]
+            ]
+          },
+          "both_by_receipt": null,
+          "flags": 8
+        },
+        "injected/standalone": {
+          "alerts": 12,
+          "issues": {
+            "KSEA": [
+              [
+                23,
+                23.941823333333332
+              ],
+              [
+                164,
+                164.9475138888889
+              ]
+            ],
+            "KORD": [
+              [
+                24,
+                24.902124444444443
+              ],
+              [
+                157,
+                157.90209777777778
+              ]
+            ],
+            "KJFK": [
+              [
+                21,
+                21.903452777777776
+              ],
+              [
+                159,
+                159.9030675
+              ]
+            ],
+            "KATL": [
+              [
+                22,
+                23.005367222222223
+              ],
+              [
+                161,
+                161.94512722222223
+              ]
+            ],
+            "KDFW": [
+              [
+                25,
+                25.940395
+              ],
+              [
+                157,
+                157.94632694444445
+              ]
+            ],
+            "KLAX": [
+              [
+                22,
+                22.942129722222223
+              ],
+              [
+                157,
+                157.9481863888889
+              ]
+            ]
+          },
+          "both_by_receipt": 6,
+          "flags": 19
+        },
+        "injected/flags": {
+          "alerts": 12,
+          "issues": {
+            "KSEA": [
+              [
+                29,
+                29.941813055555556
+              ],
+              [
+                164,
+                164.9475138888889
+              ]
+            ],
+            "KORD": [
+              [
+                29,
+                29.902148611111112
+              ],
+              [
+                166,
+                166.90157638888888
+              ]
+            ],
+            "KJFK": [
+              [
+                29,
+                29.902116944444444
+              ],
+              [
+                162,
+                162.90206416666666
+              ]
+            ],
+            "KATL": [
+              [
+                29,
+                29.939533055555554
+              ],
+              [
+                161,
+                161.94512722222223
+              ]
+            ],
+            "KDFW": [
+              [
+                29,
+                29.942053333333334
+              ],
+              [
+                167,
+                167.94361305555555
+              ]
+            ],
+            "KLAX": [
+              [
+                29,
+                29.942475555555557
+              ],
+              [
+                161,
+                161.94163972222222
+              ]
+            ]
+          },
+          "both_by_receipt": 6,
+          "flags": 19
+        }
+      }
+    },
+    "new": {
+      "addresses": {
+        "KBOS": {
+          "fit": 91,
+          "fit_last_receipt": "2026-12-05T22:58:06.311000+00:00",
+          "coefficients": [
+            1.0498027885905195,
+            -0.963300300821365,
+            -0.9816119754329587,
+            0.8942086813892189
+          ],
+          "evaluated": 235,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 51
+        },
+        "KPHL": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:58:13.615000+00:00",
+          "coefficients": [
+            1.4656201231635275,
+            -1.6864366385050613,
+            -1.2201475321687294,
+            0.8690117695467978
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 69
+        },
+        "KMSP": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:56:17.291000+00:00",
+          "coefficients": [
+            1.8420077742141236,
+            -1.1204147900032195,
+            0.0933689430616073,
+            0.7091000190651386
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 116
+        },
+        "KIAH": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:56:23.249000+00:00",
+          "coefficients": [
+            4.292565011567235,
+            -1.2704884384172037,
+            -0.7363160208907975,
+            0.8165045506241453
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 119
+        },
+        "KSFO": {
+          "fit": 91,
+          "fit_last_receipt": "2026-12-05T22:00:16.107000+00:00",
+          "coefficients": [
+            2.338054782869405,
+            -1.3566349079000497,
+            0.15443799922486434,
+            0.8133149029872431
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 52
+        },
+        "KPHX": {
+          "fit": 93,
+          "fit_last_receipt": "2026-12-05T22:54:09.998000+00:00",
+          "coefficients": [
+            4.040753096424531,
+            -1.3250333765453641,
+            0.3260828886445242,
+            0.7291936861507526
+          ],
+          "evaluated": 240,
+          "invalid": 0,
+          "superseded": 0,
+          "disagreements": 70
+        }
+      },
+      "n": 1435,
+      "coverage_pass": true,
+      "receipt_delay_seconds_p50_p95_max": [
+        244.948,
+        279.50739999999996,
+        1201.131
+      ],
+      "variants": {
+        "natural/standalone": {
+          "alerts": 3,
+          "issues": {
+            "KBOS": [
+              [
+                209,
+                209.96821972222222
+              ]
+            ],
+            "KPHL": [],
+            "KMSP": [],
+            "KIAH": [],
+            "KSFO": [
+              [
+                56,
+                57.001693055555556
+              ]
+            ],
+            "KPHX": [
+              [
+                65,
+                65.90181166666666
+              ]
+            ]
+          },
+          "both_by_receipt": null,
+          "flags": 13
+        },
+        "natural/flags": {
+          "alerts": 2,
+          "issues": {
+            "KBOS": [
+              [
+                209,
+                209.96821972222222
+              ]
+            ],
+            "KPHL": [],
+            "KMSP": [],
+            "KIAH": [],
+            "KSFO": [
+              [
+                212,
+                213.00241194444445
+              ]
+            ],
+            "KPHX": []
+          },
+          "both_by_receipt": null,
+          "flags": 14
+        },
+        "injected/standalone": {
+          "alerts": 12,
+          "issues": {
+            "KBOS": [
+              [
+                21,
+                21.969123055555556
+              ],
+              [
+                158,
+                158.97267
+              ]
+            ],
+            "KPHL": [
+              [
+                22,
+                22.9704225
+              ],
+              [
+                160,
+                160.97851083333333
+              ]
+            ],
+            "KMSP": [
+              [
+                29,
+                29.94236111111111
+              ],
+              [
+                160,
+                160.94054055555554
+              ]
+            ],
+            "KIAH": [
+              [
+                26,
+                26.93959277777778
+              ],
+              [
+                158,
+                158.94634416666668
+              ]
+            ],
+            "KSFO": [
+              [
+                23,
+                24.002962222222223
+              ],
+              [
+                164,
+                165.0017261111111
+              ]
+            ],
+            "KPHX": [
+              [
+                23,
+                23.902809444444443
+              ],
+              [
+                159,
+                159.9033275
+              ]
+            ]
+          },
+          "both_by_receipt": 6,
+          "flags": 19
+        },
+        "injected/flags": {
+          "alerts": 12,
+          "issues": {
+            "KBOS": [
+              [
+                29,
+                29.970828055555554
+              ],
+              [
+                161,
+                161.97271944444444
+              ]
+            ],
+            "KPHL": [
+              [
+                29,
+                29.972229166666665
+              ],
+              [
+                164,
+                164.9749688888889
+              ]
+            ],
+            "KMSP": [
+              [
+                29,
+                29.94236111111111
+              ],
+              [
+                161,
+                161.94257611111112
+              ]
+            ],
+            "KIAH": [
+              [
+                29,
+                29.941315833333334
+              ],
+              [
+                192,
+                192.943
+              ]
+            ],
+            "KSFO": [
+              [
+                29,
+                30.00273111111111
+              ],
+              [
+                164,
+                165.0017261111111
+              ]
+            ],
+            "KPHX": [
+              [
+                29,
+                29.902165555555555
+              ],
+              [
+                161,
+                161.9040263888889
+              ]
+            ]
+          },
+          "both_by_receipt": 6,
+          "flags": 19
+        }
+      }
+    }
+  },
+  "sources": {
+    "experiments/E216-rolling/field.py": "ee3fe009c410f1bcd8476acd3eb2699af200214e5349a641fae08068ba359b36",
+    "experiments/E216-rolling/protocol.json": "a2bd8b69e57999430d798a814cfba9bff543bd01c8e7bfe5ea1fbf89cdc382ab",
+    "experiments/E216-rolling/results/summary.json": "0d4c21cc249f199fee931993d08ab64abb53669fa6a1af7b00a7a3310922a5ae",
+    "experiments/E216-rolling/fetch.py": "12fcd42659b780117887ece1b25cd3a1f831e663a61808fffa9460c11ad747d8",
+    "experiments/E215-receipt/run.py": "f5dfad7c57da5be42a3edde56e51bdcc408f323161d9616ca6d17db098b92830",
+    "fleetcal/recurrent.py": "2b58c572583cbf6f9b0bd2e4e0f2a122557e97dfa82538695752bbd1c30fd262",
+    "fleetcal/episodes.py": "b592277d95662c42c86c6927fd2921ac003c4e70bf846122af479eb8effce066",
+    "experiments/E215-receipt/input/manifest.json": "ce86351bc13278cdeb67e620e93da7c23e323b158bd38567b4e3b7797ad41413",
+    "experiments/E215-receipt/input/early-manifest.json": "d803bcfc1c93eab950c9e6845d11a2f0f30579af14b464a5ee18cd896e7cadd4",
+    "experiments/E216-rolling/input/manifest.json": "1b46c29d2583a74b5adc19f76b013de4939650a2a6811a1bf360dd5aff0b6a53",
+    "experiments/E216-rolling/input/early-manifest.json": "f5efe2edf82adcf72b5bf204b7836b40c1c29511939b7a2d99b1cd9c08281932"
+  },
+  "files": {
+    "facts.jsonl": "77e4596af0c46e43fc1b3d2bddf1569e61069f16b8cfa1b46af4d0b04885ab38",
+    "events.jsonl": "b7dd3997696b40a741ab69ee0008bd437fe8baa2793898cfca1938e6fa03ea81"
+  }
+}

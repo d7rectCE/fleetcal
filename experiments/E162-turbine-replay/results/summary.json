@@ -1,0 +1,1744 @@
+{
+  "assets": [
+    {
+      "address": "Kelmarsh_01",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8523,
+      "mae": 0.06531033410326001,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Kelmarsh_02",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8612,
+      "mae": 0.06543178900829741,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Kelmarsh_03",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06629290880170617,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Kelmarsh_04",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8582,
+      "mae": 0.057935717069011516,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Kelmarsh_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.06570125052221193,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Kelmarsh_06",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.05558005508419906,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_01",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.07601719143368445,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_02",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8563,
+      "mae": 0.07654929857233317,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_04",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.07686095005570276,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8520,
+      "mae": 0.07287547059957278,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_06",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.07163887722661141,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_07",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8484,
+      "mae": 0.07087237312223311,
+      "periods": 11,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_08",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8586,
+      "mae": 0.07446215483679351,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_09",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8607,
+      "mae": 0.0714035364415491,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_10",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.07023689973409195,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_11",
+      "bank": 21,
+      "fits": 0,
+      "hours": 7878,
+      "mae": 0.07289466151742867,
+      "periods": 10,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_12",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8576,
+      "mae": 0.07684903502242008,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_13",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8605,
+      "mae": 0.07926703235346581,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_14",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8582,
+      "mae": 0.0788546110645254,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Penmanshiel_15",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8600,
+      "mae": 0.07630779653734188,
+      "periods": 12,
+      "policy": "persistence"
+    },
+    {
+      "address": "Kelmarsh_01",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8523,
+      "mae": 0.06713376669138622,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Kelmarsh_02",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8612,
+      "mae": 0.0687337957189508,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Kelmarsh_03",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06799116887404386,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Kelmarsh_04",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8582,
+      "mae": 0.06637927842886164,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Kelmarsh_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.06754820502243081,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Kelmarsh_06",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.058029479279955276,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_01",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.07824764405703871,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_02",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8563,
+      "mae": 0.07927026899322435,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_04",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.07875471782897056,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8520,
+      "mae": 0.07741690204576504,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_06",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.08317200603177202,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_07",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8484,
+      "mae": 0.07252493902553797,
+      "periods": 11,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_08",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8586,
+      "mae": 0.07733788966639198,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_09",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8607,
+      "mae": 0.07322908485474294,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_10",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.07143185748255954,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_11",
+      "bank": 21,
+      "fits": 0,
+      "hours": 7878,
+      "mae": 0.07574935335767366,
+      "periods": 10,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_12",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8576,
+      "mae": 0.08179705319952194,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_13",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8605,
+      "mae": 0.08320682000146973,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_14",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8582,
+      "mae": 0.08151125909147956,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Penmanshiel_15",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8600,
+      "mae": 0.08242337717471043,
+      "periods": 12,
+      "policy": "frozen"
+    },
+    {
+      "address": "Kelmarsh_01",
+      "bank": 23,
+      "fits": 11,
+      "hours": 8523,
+      "mae": 0.06787678123138803,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Kelmarsh_02",
+      "bank": 23,
+      "fits": 11,
+      "hours": 8612,
+      "mae": 0.06918410634304319,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Kelmarsh_03",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8602,
+      "mae": 0.06875707783340058,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Kelmarsh_04",
+      "bank": 23,
+      "fits": 11,
+      "hours": 8582,
+      "mae": 0.06985232577104337,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Kelmarsh_05",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8599,
+      "mae": 0.06855373473683743,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Kelmarsh_06",
+      "bank": 23,
+      "fits": 11,
+      "hours": 8575,
+      "mae": 0.05897428397059443,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_01",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8601,
+      "mae": 0.07930950195867581,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_02",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8563,
+      "mae": 0.07963331087566199,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_04",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8575,
+      "mae": 0.07919596740032947,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_05",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8520,
+      "mae": 0.0791546228536786,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_06",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8599,
+      "mae": 0.08171495822511074,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_07",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8484,
+      "mae": 0.07300166057816315,
+      "periods": 11,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_08",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8586,
+      "mae": 0.07695115922731012,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_09",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8607,
+      "mae": 0.07391667959658949,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_10",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8604,
+      "mae": 0.07226801926695682,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_11",
+      "bank": 21,
+      "fits": 11,
+      "hours": 7878,
+      "mae": 0.07612040735875375,
+      "periods": 10,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_12",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8576,
+      "mae": 0.08124898208100376,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_13",
+      "bank": 21,
+      "fits": 11,
+      "hours": 8605,
+      "mae": 0.08388071808855643,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_14",
+      "bank": 22,
+      "fits": 11,
+      "hours": 8582,
+      "mae": 0.08310445725081347,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Penmanshiel_15",
+      "bank": 21,
+      "fits": 11,
+      "hours": 8600,
+      "mae": 0.08193978737993901,
+      "periods": 12,
+      "policy": "each"
+    },
+    {
+      "address": "Kelmarsh_01",
+      "bank": 23,
+      "fits": 3,
+      "hours": 8523,
+      "mae": 0.06831943246669414,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Kelmarsh_02",
+      "bank": 23,
+      "fits": 3,
+      "hours": 8612,
+      "mae": 0.07107174080105604,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Kelmarsh_03",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8602,
+      "mae": 0.0688511346628674,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Kelmarsh_04",
+      "bank": 23,
+      "fits": 3,
+      "hours": 8582,
+      "mae": 0.06737061250892361,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Kelmarsh_05",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8599,
+      "mae": 0.06865916048793022,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Kelmarsh_06",
+      "bank": 23,
+      "fits": 3,
+      "hours": 8575,
+      "mae": 0.058915094342439835,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_01",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8601,
+      "mae": 0.0787622767078523,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_02",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8563,
+      "mae": 0.08007483006733317,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_04",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8575,
+      "mae": 0.07936507795341409,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_05",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8520,
+      "mae": 0.07896156672233896,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_06",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8599,
+      "mae": 0.08067979087640048,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_07",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8484,
+      "mae": 0.07325643576952816,
+      "periods": 11,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_08",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8586,
+      "mae": 0.07673605753488784,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_09",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8607,
+      "mae": 0.07425206588525742,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_10",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8604,
+      "mae": 0.07234891986922043,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_11",
+      "bank": 21,
+      "fits": 3,
+      "hours": 7878,
+      "mae": 0.07607392621673958,
+      "periods": 10,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_12",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8576,
+      "mae": 0.08157536450326781,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_13",
+      "bank": 21,
+      "fits": 3,
+      "hours": 8605,
+      "mae": 0.08423195214978722,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_14",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8582,
+      "mae": 0.08299931423793162,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Penmanshiel_15",
+      "bank": 21,
+      "fits": 3,
+      "hours": 8600,
+      "mae": 0.08376229226562337,
+      "periods": 12,
+      "policy": "cal3"
+    },
+    {
+      "address": "Kelmarsh_01",
+      "bank": 23,
+      "fits": 1,
+      "hours": 8523,
+      "mae": 0.06910285173850511,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Kelmarsh_02",
+      "bank": 23,
+      "fits": 1,
+      "hours": 8612,
+      "mae": 0.07387355250376766,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Kelmarsh_03",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06799116887404386,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Kelmarsh_04",
+      "bank": 23,
+      "fits": 1,
+      "hours": 8582,
+      "mae": 0.06576657954415992,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Kelmarsh_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.06754820502243081,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Kelmarsh_06",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.058029479279955276,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_01",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.07824764405703871,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_02",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8563,
+      "mae": 0.07927026899322435,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_04",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.07875471782897056,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8520,
+      "mae": 0.07741690204576504,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_06",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.08317200603177202,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_07",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8484,
+      "mae": 0.07252493902553797,
+      "periods": 11,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_08",
+      "bank": 22,
+      "fits": 1,
+      "hours": 8586,
+      "mae": 0.0770181066646794,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_09",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8607,
+      "mae": 0.07322908485474294,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_10",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.07143185748255954,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_11",
+      "bank": 21,
+      "fits": 0,
+      "hours": 7878,
+      "mae": 0.07574935335767366,
+      "periods": 10,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_12",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8576,
+      "mae": 0.08179705319952194,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_13",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8605,
+      "mae": 0.08320682000146973,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_14",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8582,
+      "mae": 0.08151125909147956,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Penmanshiel_15",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8600,
+      "mae": 0.08242337717471043,
+      "periods": 12,
+      "policy": "record"
+    },
+    {
+      "address": "Kelmarsh_01",
+      "bank": 23,
+      "fits": 3,
+      "hours": 8523,
+      "mae": 0.06886405695508212,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Kelmarsh_02",
+      "bank": 23,
+      "fits": 3,
+      "hours": 8612,
+      "mae": 0.07288796402819271,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Kelmarsh_03",
+      "bank": 22,
+      "fits": 2,
+      "hours": 8602,
+      "mae": 0.07104839391638992,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Kelmarsh_04",
+      "bank": 23,
+      "fits": 3,
+      "hours": 8582,
+      "mae": 0.07005144454017177,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Kelmarsh_05",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8599,
+      "mae": 0.07054448926065729,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Kelmarsh_06",
+      "bank": 23,
+      "fits": 2,
+      "hours": 8575,
+      "mae": 0.06166616449906757,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_01",
+      "bank": 22,
+      "fits": 1,
+      "hours": 8601,
+      "mae": 0.08012985515997212,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_02",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8563,
+      "mae": 0.08138308104901718,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_04",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8575,
+      "mae": 0.08065073579699211,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_05",
+      "bank": 22,
+      "fits": 2,
+      "hours": 8520,
+      "mae": 0.08407221645806123,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_06",
+      "bank": 22,
+      "fits": 4,
+      "hours": 8599,
+      "mae": 0.08185731400306959,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_07",
+      "bank": 22,
+      "fits": 2,
+      "hours": 8484,
+      "mae": 0.07397018461114575,
+      "periods": 11,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_08",
+      "bank": 22,
+      "fits": 1,
+      "hours": 8586,
+      "mae": 0.0770181066646794,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_09",
+      "bank": 22,
+      "fits": 2,
+      "hours": 8607,
+      "mae": 0.07488376574064871,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_10",
+      "bank": 22,
+      "fits": 1,
+      "hours": 8604,
+      "mae": 0.07315206096291284,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_11",
+      "bank": 21,
+      "fits": 2,
+      "hours": 7878,
+      "mae": 0.07700561006893712,
+      "periods": 10,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_12",
+      "bank": 22,
+      "fits": 3,
+      "hours": 8576,
+      "mae": 0.08501784568601818,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_13",
+      "bank": 21,
+      "fits": 2,
+      "hours": 8605,
+      "mae": 0.08508211503878858,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_14",
+      "bank": 22,
+      "fits": 2,
+      "hours": 8582,
+      "mae": 0.0836576017937382,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Penmanshiel_15",
+      "bank": 21,
+      "fits": 3,
+      "hours": 8600,
+      "mae": 0.08232754504907942,
+      "periods": 12,
+      "policy": "q90"
+    },
+    {
+      "address": "Kelmarsh_01",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8523,
+      "mae": 0.06713376669138622,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Kelmarsh_02",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8612,
+      "mae": 0.0687337957189508,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Kelmarsh_03",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06799116887404386,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Kelmarsh_04",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8582,
+      "mae": 0.06637927842886164,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Kelmarsh_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.06754820502243081,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Kelmarsh_06",
+      "bank": 23,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.058029479279955276,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_01",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.07824764405703871,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_02",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8563,
+      "mae": 0.07927026899322435,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_04",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8575,
+      "mae": 0.07875471782897056,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_05",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8520,
+      "mae": 0.07741690204576504,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_06",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8599,
+      "mae": 0.08317200603177202,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_07",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8484,
+      "mae": 0.07252493902553797,
+      "periods": 11,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_08",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8586,
+      "mae": 0.07733788966639198,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_09",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8607,
+      "mae": 0.07322908485474294,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_10",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.07143185748255954,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_11",
+      "bank": 21,
+      "fits": 0,
+      "hours": 7878,
+      "mae": 0.07574935335767366,
+      "periods": 10,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_12",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8576,
+      "mae": 0.08179705319952194,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_13",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8605,
+      "mae": 0.08320682000146973,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_14",
+      "bank": 22,
+      "fits": 0,
+      "hours": 8582,
+      "mae": 0.08151125909147956,
+      "periods": 12,
+      "policy": "dual"
+    },
+    {
+      "address": "Penmanshiel_15",
+      "bank": 21,
+      "fits": 0,
+      "hours": 8600,
+      "mae": 0.08242337717471043,
+      "periods": 12,
+      "policy": "dual"
+    }
+  ],
+  "coverage": [
+    {
+      "joint": 24,
+      "mask": "telemetry",
+      "max": 24,
+      "min": 24,
+      "n": 480,
+      "percent": 50,
+      "role": "bank"
+    },
+    {
+      "joint": 11,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 11,
+      "n": 239,
+      "percent": 50,
+      "role": "test"
+    },
+    {
+      "joint": 1,
+      "mask": "strict",
+      "max": 23,
+      "min": 12,
+      "n": 392,
+      "percent": 50,
+      "role": "bank"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 12,
+      "min": 0,
+      "n": 167,
+      "percent": 50,
+      "role": "test"
+    },
+    {
+      "joint": 23,
+      "mask": "telemetry",
+      "max": 24,
+      "min": 23,
+      "n": 466,
+      "percent": 80,
+      "role": "bank"
+    },
+    {
+      "joint": 11,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 11,
+      "n": 239,
+      "percent": 80,
+      "role": "test"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 12,
+      "min": 0,
+      "n": 88,
+      "percent": 80,
+      "role": "bank"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 3,
+      "min": 0,
+      "n": 33,
+      "percent": 80,
+      "role": "test"
+    },
+    {
+      "joint": 18,
+      "mask": "telemetry",
+      "max": 23,
+      "min": 21,
+      "n": 441,
+      "percent": 90,
+      "role": "bank"
+    },
+    {
+      "joint": 10,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 10,
+      "n": 237,
+      "percent": 90,
+      "role": "test"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 1,
+      "min": 0,
+      "n": 2,
+      "percent": 90,
+      "role": "bank"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 1,
+      "min": 0,
+      "n": 1,
+      "percent": 90,
+      "role": "test"
+    },
+    {
+      "joint": 17,
+      "mask": "telemetry",
+      "max": 23,
+      "min": 19,
+      "n": 427,
+      "percent": 95,
+      "role": "bank"
+    },
+    {
+      "joint": 6,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 9,
+      "n": 232,
+      "percent": 95,
+      "role": "test"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "percent": 95,
+      "role": "bank"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "percent": 95,
+      "role": "test"
+    },
+    {
+      "joint": 2,
+      "mask": "telemetry",
+      "max": 14,
+      "min": 9,
+      "n": 235,
+      "percent": 100,
+      "role": "bank"
+    },
+    {
+      "joint": 0,
+      "mask": "telemetry",
+      "max": 6,
+      "min": 4,
+      "n": 107,
+      "percent": 100,
+      "role": "test"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "percent": 100,
+      "role": "bank"
+    },
+    {
+      "joint": 0,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "n": 0,
+      "percent": 100,
+      "role": "test"
+    }
+  ],
+  "pandas": "3.1.1",
+  "records": [
+    {
+      "fits": 0,
+      "gain": 0.04942613373528848,
+      "hi": 0.05449677490385729,
+      "hours": 51493,
+      "last": 0,
+      "lo": 0.03375485386849575,
+      "mae": 0.06270867576478102,
+      "mae_after": 0.0609428955255257,
+      "policy": "persistence",
+      "request": 0,
+      "site": "Kelmarsh",
+      "win": 6
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51493,
+      "last": 0,
+      "lo": 0.0,
+      "mae": 0.0659692823359381,
+      "mae_after": 0.06444843541339379,
+      "policy": "frozen",
+      "request": 0,
+      "site": "Kelmarsh",
+      "win": 0
+    },
+    {
+      "fits": 66,
+      "gain": -0.018651650205630865,
+      "hi": -0.011867444956057405,
+      "hours": 51493,
+      "last": 6,
+      "lo": -0.021194402021900594,
+      "mae": 0.06719971831438452,
+      "mae_after": 0.06579122248942625,
+      "policy": "each",
+      "request": 72,
+      "site": "Kelmarsh",
+      "win": 0
+    },
+    {
+      "fits": 18,
+      "gain": -0.018623519394841415,
+      "hi": -0.015389222694347282,
+      "hours": 51493,
+      "last": 6,
+      "lo": -0.01986280758783021,
+      "mae": 0.0671978625449852,
+      "mae_after": 0.06578913114635886,
+      "policy": "cal3",
+      "request": 24,
+      "site": "Kelmarsh",
+      "win": 0
+    },
+    {
+      "fits": 3,
+      "gain": -0.016412039859585503,
+      "hi": -0.00414693130216226,
+      "hours": 51493,
+      "last": 0,
+      "lo": -0.02157879789723305,
+      "mae": 0.06705197282714377,
+      "mae_after": 0.06562990712949103,
+      "policy": "record",
+      "request": 3,
+      "site": "Kelmarsh",
+      "win": 1
+    },
+    {
+      "fits": 16,
+      "gain": -0.0486257100840799,
+      "hi": -0.04614333888022526,
+      "hours": 51493,
+      "last": 0,
+      "lo": -0.05329325242442362,
+      "mae": 0.06917708553326024,
+      "mae_after": 0.0679489096299876,
+      "policy": "q90",
+      "request": 16,
+      "site": "Kelmarsh",
+      "win": 0
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51493,
+      "last": 0,
+      "lo": 0.0,
+      "mae": 0.0659692823359381,
+      "mae_after": 0.06444843541339379,
+      "policy": "dual",
+      "request": 0,
+      "site": "Kelmarsh",
+      "win": 0
+    },
+    {
+      "fits": 0,
+      "gain": 0.04651448968717886,
+      "hi": 0.048590980863078226,
+      "hours": 119380,
+      "last": 0,
+      "lo": 0.03894768490926981,
+      "mae": 0.07464927775126816,
+      "mae_after": 0.07257898003105989,
+      "policy": "persistence",
+      "request": 0,
+      "site": "Penmanshiel",
+      "win": 14
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 119380,
+      "last": 0,
+      "lo": 0.0,
+      "mae": 0.07829094091506131,
+      "mae_after": 0.07629186632778796,
+      "policy": "frozen",
+      "request": 0,
+      "site": "Penmanshiel",
+      "win": 0
+    },
+    {
+      "fits": 154,
+      "gain": -0.004896625028163681,
+      "hi": -0.003562868679976683,
+      "hours": 119380,
+      "last": 14,
+      "lo": -0.006737189531576426,
+      "mae": 0.07867430229582448,
+      "mae_after": 0.0767105722616214,
+      "policy": "each",
+      "request": 168,
+      "site": "Penmanshiel",
+      "win": 4
+    },
+    {
+      "fits": 42,
+      "gain": -0.006392545792134996,
+      "hi": -0.005361998378557997,
+      "hours": 119380,
+      "last": 14,
+      "lo": -0.00937792690505157,
+      "mae": 0.07879141933997018,
+      "mae_after": 0.07683835473172032,
+      "policy": "cal3",
+      "request": 56,
+      "site": "Penmanshiel",
+      "win": 3
+    },
+    {
+      "fits": 1,
+      "gain": 0.00029175333330377917,
+      "hi": 0.00031572082617370434,
+      "hours": 119380,
+      "last": 0,
+      "lo": 0.0,
+      "mae": 0.07826809927208185,
+      "mae_after": 0.07626694025424682,
+      "policy": "record",
+      "request": 1,
+      "site": "Penmanshiel",
+      "win": 1
+    },
+    {
+      "fits": 31,
+      "gain": -0.022019392382635283,
+      "hi": -0.01715942007285509,
+      "hours": 119380,
+      "last": 0,
+      "lo": -0.025125410193604036,
+      "mae": 0.08001485986307576,
+      "mae_after": 0.07817440281953376,
+      "policy": "q90",
+      "request": 31,
+      "site": "Penmanshiel",
+      "win": 3
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 119380,
+      "last": 0,
+      "lo": 0.0,
+      "mae": 0.07829094091506131,
+      "mae_after": 0.07629186632778796,
+      "policy": "dual",
+      "request": 0,
+      "site": "Penmanshiel",
+      "win": 0
+    },
+    {
+      "fits": 0,
+      "gain": 0.04728698315854607,
+      "hi": 0.04882369935547082,
+      "hours": 170873,
+      "last": 0,
+      "lo": 0.041891878032604746,
+      "mae": 0.07106709715532203,
+      "mae_after": 0.06908815467939965,
+      "policy": "persistence",
+      "request": 0,
+      "site": "both",
+      "win": 20
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 170873,
+      "last": 0,
+      "lo": 0.0,
+      "mae": 0.07459444334132435,
+      "mae_after": 0.07273883705346972,
+      "policy": "frozen",
+      "request": 0,
+      "site": "both",
+      "win": 0
+    },
+    {
+      "fits": 220,
+      "gain": -0.008545995271406204,
+      "hi": -0.00650758713563504,
+      "hours": 170873,
+      "last": 20,
+      "lo": -0.010084867586527713,
+      "mae": 0.07523192710139248,
+      "mae_after": 0.07343476732996286,
+      "policy": "each",
+      "request": 240,
+      "site": "both",
+      "win": 4
+    },
+    {
+      "fits": 60,
+      "gain": -0.009637567196001395,
+      "hi": -0.008460240465244295,
+      "hours": 170873,
+      "last": 20,
+      "lo": -0.011975716929277569,
+      "mae": 0.07531335230147469,
+      "mae_after": 0.07352358765611187,
+      "policy": "cal3",
+      "request": 80,
+      "site": "both",
+      "win": 3
+    },
+    {
+      "fits": 4,
+      "gain": -0.004139959807233806,
+      "hi": -0.0007283838435805379,
+      "hours": 170873,
+      "last": 0,
+      "lo": -0.004762548695203428,
+      "mae": 0.07490326133860042,
+      "mae_after": 0.07307583031682009,
+      "policy": "record",
+      "request": 4,
+      "site": "both",
+      "win": 2
+    },
+    {
+      "fits": 47,
+      "gain": -0.029078361948243092,
+      "hi": -0.02596472108199932,
+      "hours": 170873,
+      "last": 0,
+      "lo": -0.03172843154558569,
+      "mae": 0.0767635275641311,
+      "mae_after": 0.0751067548626699,
+      "policy": "q90",
+      "request": 47,
+      "site": "both",
+      "win": 3
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 170873,
+      "last": 0,
+      "lo": 0.0,
+      "mae": 0.07459444334132435,
+      "mae_after": 0.07273883705346972,
+      "policy": "dual",
+      "request": 0,
+      "site": "both",
+      "win": 0
+    }
+  ],
+  "verdict": "fail"
+}

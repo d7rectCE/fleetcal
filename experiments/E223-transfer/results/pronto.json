@@ -1,0 +1,1940 @@
+{
+  "family": "pronto",
+  "budget": 0.05,
+  "width": 120,
+  "sources": {
+    "experiments/E223-transfer/run.py": "627998df111deba9b7538bff8eca26d20c5478b4deb26d70059cacd2c8d253ff",
+    "experiments/E223-transfer/protocol.json": "daf3a2c5297027f533427afcd9e595f9916740b7d6ca2b50112b4ba8b536a394",
+    "experiments/E223-transfer/signals.py": "f65e8ac305edf32e9be1d99c9b366415ceda26b3d40333d425f6177d03eb4611",
+    "experiments/E223-transfer/sources.py": "32a2596e54e92fa98a7497d5191cd2f74475977d27a1afc6c0182a724c80c29b",
+    "fleetcal/episodes.py": "b592277d95662c42c86c6927fd2921ac003c4e70bf846122af479eb8effce066",
+    "fleetcal/recurrent.py": "2b58c572583cbf6f9b0bd2e4e0f2a122557e97dfa82538695752bbd1c30fd262",
+    "fleetcal/live.py": "a61db1e4775f1c164e27c4fadbdc8edc6657d510b67f5f921c3b1b38a293e6b5",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3",
+    "fleetcal/paired.py": "c618c591adf1de9221fa8da53267e9ec63204207092fd40e4afe8474c66b5c02",
+    "experiments/E223-transfer/pronto.py": "499ff082905ef5e0f4875890fcb4b7b5460e36e6bf60016afe8dda7d8c744cf5",
+    "experiments/E223-transfer/pronto_fetch.py": "1db91a1b37d23154847f258ee645b85587d9cbebc091a38489dca8047d80f53d"
+  },
+  "input_files": {},
+  "stats": {
+    "standalone": {
+      "streams": 4,
+      "observations": 59404,
+      "scored": 58380,
+      "flags": 0,
+      "marks": 71,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 4,
+      "unmatched": 4,
+      "repeated_inside": 0,
+      "rotation_hits": 0.4847883114162579,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": 0.0,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "air_and_water_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "air_blockage": {
+          "hits": 0,
+          "marks": 17
+        },
+        "air_leakage": {
+          "hits": 0,
+          "marks": 16
+        },
+        "air_leakage+airflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint": {
+          "hits": 0,
+          "marks": 12
+        },
+        "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 3
+        },
+        "diverted_flow": {
+          "hits": 0,
+          "marks": 14
+        },
+        "waterflow_setpoint": {
+          "hits": 0,
+          "marks": 6
+        }
+      },
+      "screen_pass": false
+    },
+    "PH24": {
+      "streams": 4,
+      "observations": 59404,
+      "scored": 58380,
+      "flags": 5,
+      "marks": 71,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 3,
+      "unmatched": 3,
+      "repeated_inside": 0,
+      "rotation_hits": 0.31798536783490056,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": 0.0,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "air_and_water_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "air_blockage": {
+          "hits": 0,
+          "marks": 17
+        },
+        "air_leakage": {
+          "hits": 0,
+          "marks": 16
+        },
+        "air_leakage+airflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint": {
+          "hits": 0,
+          "marks": 12
+        },
+        "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 1
+        },
+        "airflow_setpoint+waterflow_setpoint": {
+          "hits": 0,
+          "marks": 3
+        },
+        "diverted_flow": {
+          "hits": 0,
+          "marks": 14
+        },
+        "waterflow_setpoint": {
+          "hits": 0,
+          "marks": 6
+        }
+      },
+      "screen_pass": false
+    }
+  },
+  "streams": [
+    {
+      "name": "PRONTO-2017-09-07",
+      "n": 18601,
+      "scored": 18345,
+      "horizon": 18345,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 1,
+        "trailing": 0
+      },
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "minute",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 310,
+        "adjacent_complete_scada_minutes": 309,
+        "adjacent_intervention_minutes": 1,
+        "marked_minutes": 26,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "3ec29fa2f83745e1934d251a5e98be52039fb06a34358b4d378c5dc4ffb4ba45"
+        }
+      },
+      "pair_sha256": "37c86a0c9af3bf62c5c1068eac1d0b4a9daaa2ce216d7dcdd0cb929c6f21a7fe",
+      "mean_losses": [
+        0.375994530514301,
+        0.08532004976456416
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "PRONTO-2017-09-07",
+            "tick": 75,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 73,
+            "p_value": 0.011912958114468629,
+            "fleet_p_value": 0.04765183245787452,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 330,
+            "loss": 0.37620067596435547,
+            "control": 0.17920950154406878
+          }
+        ],
+        "windows": [
+          {
+            "index": 4320,
+            "end_exclusive": 4440,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 6540,
+            "end_exclusive": 6660,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 6900,
+            "end_exclusive": 7020,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 7380,
+            "end_exclusive": 7500,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 7860,
+            "end_exclusive": 7980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 8340,
+            "end_exclusive": 8460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 8880,
+            "end_exclusive": 9000,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 9420,
+            "end_exclusive": 9540,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 9900,
+            "end_exclusive": 9960,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.003270645952575634
+          },
+          {
+            "index": 9960,
+            "end_exclusive": 10080,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 10860,
+            "end_exclusive": 10980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 11340,
+            "end_exclusive": 11460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 11820,
+            "end_exclusive": 11940,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 12300,
+            "end_exclusive": 12420,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 12780,
+            "end_exclusive": 12900,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 13260,
+            "end_exclusive": 13380,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 13740,
+            "end_exclusive": 13860,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 14220,
+            "end_exclusive": 14340,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 14700,
+            "end_exclusive": 14820,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 15060,
+            "end_exclusive": 15180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 15660,
+            "end_exclusive": 15780,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 15960,
+            "end_exclusive": 16080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 16380,
+            "end_exclusive": 16500,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 16740,
+            "end_exclusive": 16860,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 17040,
+            "end_exclusive": 17160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          },
+          {
+            "index": 17340,
+            "end_exclusive": 17460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006541291905151268
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 4320,
+            "end_exclusive": 4440,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 6540,
+            "end_exclusive": 6660,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 6900,
+            "end_exclusive": 7020,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 7380,
+            "end_exclusive": 7500,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 7860,
+            "end_exclusive": 7980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 8340,
+            "end_exclusive": 8460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 8880,
+            "end_exclusive": 9000,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 9420,
+            "end_exclusive": 9540,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 9900,
+            "end_exclusive": 9960,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 9960,
+            "end_exclusive": 10080,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 10860,
+            "end_exclusive": 10980,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 11340,
+            "end_exclusive": 11460,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 11820,
+            "end_exclusive": 11940,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 12300,
+            "end_exclusive": 12420,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 12780,
+            "end_exclusive": 12900,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 13260,
+            "end_exclusive": 13380,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 13740,
+            "end_exclusive": 13860,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 14220,
+            "end_exclusive": 14340,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 14700,
+            "end_exclusive": 14820,
+            "kind": "air_blockage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 15060,
+            "end_exclusive": 15180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 15660,
+            "end_exclusive": 15780,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 15960,
+            "end_exclusive": 16080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 16380,
+            "end_exclusive": 16500,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 16740,
+            "end_exclusive": 16860,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 17040,
+            "end_exclusive": 17160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 17340,
+            "end_exclusive": 17460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "PRONTO-2017-09-11",
+      "n": 22801,
+      "scored": 22545,
+      "horizon": 22545,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 1,
+        "trailing": 0
+      },
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "minute",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 380,
+        "adjacent_complete_scada_minutes": 379,
+        "adjacent_intervention_minutes": 1,
+        "marked_minutes": 28,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "1d210163647600b7bb4273e1a01476508b8390cb84fbeed189f1978d91c703af"
+        }
+      },
+      "pair_sha256": "9e5eecb4022de4c20d3aa2c78ec95b9315fdf2b1ebb9f714eb085e45afc65451",
+      "mean_losses": [
+        0.40903821197733115,
+        0.04454928234106446
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 38,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 37,
+            "p_value": 0.01185027537107904,
+            "fleet_p_value": 0.04740110148431617,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 293,
+            "loss": 0.34836769104003906,
+            "control": 0.06843893074300729
+          }
+        ],
+        "windows": [
+          {
+            "index": 2460,
+            "end_exclusive": 2580,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 3840,
+            "end_exclusive": 3960,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 5340,
+            "end_exclusive": 5460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 5460,
+            "end_exclusive": 5580,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 6960,
+            "end_exclusive": 7080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 7440,
+            "end_exclusive": 7560,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 8640,
+            "end_exclusive": 8760,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 9240,
+            "end_exclusive": 9360,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 9480,
+            "end_exclusive": 9540,
+            "kind": "waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0026613439787092482
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "air_leakage+airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 10020,
+            "end_exclusive": 10140,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 11460,
+            "end_exclusive": 11580,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 12420,
+            "end_exclusive": 12540,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 12840,
+            "end_exclusive": 12960,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 13500,
+            "end_exclusive": 13620,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 17400,
+            "end_exclusive": 17520,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 17820,
+            "end_exclusive": 17940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 18180,
+            "end_exclusive": 18300,
+            "kind": "airflow_setpoint+diverted_flow+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 18660,
+            "end_exclusive": 18780,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 19260,
+            "end_exclusive": 19380,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 19860,
+            "end_exclusive": 19980,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 20280,
+            "end_exclusive": 20400,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 20820,
+            "end_exclusive": 20940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 21180,
+            "end_exclusive": 21300,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 21600,
+            "end_exclusive": 21720,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 3,
+        "releases": 1,
+        "events": [
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 1105,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1105,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 1105,
+            "p_value": 2.439786491513686e-92,
+            "fleet_p_value": 9.759145966054779e-92,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1360,
+            "loss": 0.41404151916503906,
+            "control": 0.12520962042535508
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 5146,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 5401,
+            "loss": 0.41086769104003906,
+            "control": 0.1322970054888854
+          },
+          {
+            "address": "PRONTO-2017-09-11",
+            "tick": 17339,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0125,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 17594,
+            "loss": 0.41916847229003906,
+            "control": 0.045801064208797995
+          }
+        ],
+        "windows": [
+          {
+            "index": 2460,
+            "end_exclusive": 2580,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 3840,
+            "end_exclusive": 3960,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 5340,
+            "end_exclusive": 5460,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 5460,
+            "end_exclusive": 5580,
+            "kind": "airflow_setpoint+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 6960,
+            "end_exclusive": 7080,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 7440,
+            "end_exclusive": 7560,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 8640,
+            "end_exclusive": 8760,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 9240,
+            "end_exclusive": 9360,
+            "kind": "air_leakage",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 9480,
+            "end_exclusive": 9540,
+            "kind": "waterflow_setpoint",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0026613439787092482
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "air_leakage+airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 10020,
+            "end_exclusive": 10140,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 11460,
+            "end_exclusive": 11580,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 12420,
+            "end_exclusive": 12540,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 12840,
+            "end_exclusive": 12960,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 13500,
+            "end_exclusive": 13620,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 17400,
+            "end_exclusive": 17520,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 17820,
+            "end_exclusive": 17940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 18180,
+            "end_exclusive": 18300,
+            "kind": "airflow_setpoint+diverted_flow+waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 18660,
+            "end_exclusive": 18780,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 19260,
+            "end_exclusive": 19380,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 19860,
+            "end_exclusive": 19980,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 20280,
+            "end_exclusive": 20400,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 20820,
+            "end_exclusive": 20940,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 21180,
+            "end_exclusive": 21300,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          },
+          {
+            "index": 21600,
+            "end_exclusive": 21720,
+            "kind": "diverted_flow",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0053226879574184965
+          }
+        ]
+      }
+    },
+    {
+      "name": "PRONTO-2017-09-12",
+      "n": 14401,
+      "scored": 14145,
+      "horizon": 14145,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 1,
+        "trailing": 0
+      },
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "minute",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 240,
+        "adjacent_complete_scada_minutes": 239,
+        "adjacent_intervention_minutes": 0,
+        "marked_minutes": 16,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "c97fd28ea57dd99d6c2338061358a09a428e1ece17cf2b8fadee18376ed20a0f"
+        }
+      },
+      "pair_sha256": "efc3e14367a7dd228ecf4739f41a2527ec15193b694c41c3c4ea574a0bdd28dd",
+      "mean_losses": [
+        0.4050006200332615,
+        0.04384931217721842
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 41,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 37,
+            "p_value": 0.012433732687803211,
+            "fleet_p_value": 0.04973493075121285,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 296,
+            "loss": 0.35205650329589844,
+            "control": 0.15225605598179248
+          }
+        ],
+        "windows": [
+          {
+            "index": 2160,
+            "end_exclusive": 2280,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 2640,
+            "end_exclusive": 2760,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 3540,
+            "end_exclusive": 3660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 4140,
+            "end_exclusive": 4260,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 4800,
+            "end_exclusive": 4920,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 5640,
+            "end_exclusive": 5760,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 6720,
+            "end_exclusive": 6840,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 9060,
+            "end_exclusive": 9180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 10200,
+            "end_exclusive": 10320,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 10740,
+            "end_exclusive": 10860,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 11220,
+            "end_exclusive": 11340,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 12480,
+            "end_exclusive": 12600,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "PRONTO-2017-09-12",
+            "tick": 1309,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1309,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 1309,
+            "p_value": 1.6558950480127222e-113,
+            "fleet_p_value": 6.623580192050913e-113,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1564,
+            "loss": 0.41382408142089844,
+            "control": 0.03697871479514428
+          }
+        ],
+        "windows": [
+          {
+            "index": 2160,
+            "end_exclusive": 2280,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 2640,
+            "end_exclusive": 2760,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 3060,
+            "end_exclusive": 3180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 3540,
+            "end_exclusive": 3660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 4140,
+            "end_exclusive": 4260,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 4800,
+            "end_exclusive": 4920,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 5640,
+            "end_exclusive": 5760,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 6720,
+            "end_exclusive": 6840,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 8040,
+            "end_exclusive": 8160,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 9060,
+            "end_exclusive": 9180,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 9540,
+            "end_exclusive": 9660,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 10200,
+            "end_exclusive": 10320,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 10740,
+            "end_exclusive": 10860,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 11220,
+            "end_exclusive": 11340,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 11940,
+            "end_exclusive": 12060,
+            "kind": "waterflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          },
+          {
+            "index": 12480,
+            "end_exclusive": 12600,
+            "kind": "airflow_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008483563096500531
+          }
+        ]
+      }
+    },
+    {
+      "name": "PRONTO-2018-06-26",
+      "n": 3601,
+      "scored": 3345,
+      "horizon": 3345,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 1,
+        "trailing": 0
+      },
+      "meta": {
+        "tags": [
+          "FT305/OUT.CV",
+          "FT302/OUT.CV",
+          "FT305/AI2/OUT.CV",
+          "PT312/OUT.CV",
+          "FT102/OUT.CV",
+          "FT104/OUT.CV",
+          "FT102/AI3/OUT.CV",
+          "FT102/AI2/OUT.CV",
+          "PT417/OUT.CV",
+          "PT408/OUT.CV",
+          "PT403/OUT.CV",
+          "FT404/OUT.CV",
+          "FT406/OUT.CV",
+          "PT501/OUT.CV",
+          "LI502/OUT.CV",
+          "LI503/OUT.CV"
+        ],
+        "scada_timestamp_precision": "second-rounded Excel day",
+        "event_precision": "operator wall-clock minute, timezone unspecified",
+        "alignment": "first row of the next complete recorded minute",
+        "sample_rate_hz": 1,
+        "complete_scada_minutes": 60,
+        "adjacent_complete_scada_minutes": 59,
+        "adjacent_intervention_minutes": 0,
+        "marked_minutes": 1,
+        "unmapped_intervention_minutes": [],
+        "sha256": {
+          "operation_log": "36676c5e73b91b0d029e96643d7b3f9d7748df802c367fe785cee16734a2ab82",
+          "events": "8aef78f5109dcc84704fb464d6784ca64e4ac7ea2371a7ddf4413c7103af3203",
+          "process_csv": "7306e4911963e112cee20abc778d3c981c835c464ed04df71b22597c4b7e2fda"
+        }
+      },
+      "pair_sha256": "5f17cbbfc128f8ca9e591e353e23f2af8e7f09ef401b5ec4c454ae863b6a4778",
+      "mean_losses": [
+        0.41219619100938465,
+        0.0408504915686969
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 44,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 43,
+            "p_value": 0.011658722663675746,
+            "fleet_p_value": 0.04663489065470299,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 299,
+            "loss": 0.32857704162597656,
+            "control": 0.08455622602151436
+          }
+        ],
+        "windows": [
+          {
+            "index": 2040,
+            "end_exclusive": 2160,
+            "kind": "air_and_water_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03587443946188341
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "PRONTO-2018-06-26",
+            "tick": 571,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 571,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 571,
+            "p_value": 5.679086661212292e-53,
+            "fleet_p_value": 2.271634664484925e-52,
+            "level": 0.0125,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 826,
+            "loss": 0.39132118225097656,
+            "control": 0.046450241464283296
+          }
+        ],
+        "windows": [
+          {
+            "index": 2040,
+            "end_exclusive": 2160,
+            "kind": "air_and_water_setpoint",
+            "opportunities": 120,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03587443946188341
+          }
+        ]
+      }
+    }
+  ]
+}

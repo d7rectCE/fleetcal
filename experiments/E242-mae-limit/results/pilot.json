@@ -1,0 +1,70 @@
+{
+  "inputs": {
+    "experiments/E242-mae-limit/results/protocol.md": "0c6473d1786b50c0e208b97dda04a5d1c9ad7a1c54efb7d49803bc8cb42dc559",
+    "docs/research/forecast-mae.md": "057fb4ab2d19394c97e0c050c62bf71b8717f72d845c09f9d25251b33f1d3ccd",
+    "experiments/E242-mae-limit/mae_exact.py": "63d959ca59f1059e2173826d8a3aa4f1638ce513ab41c1c3a08bfeb352953ff8",
+    "experiments/E242-mae-limit/technical.py": "6858227528955ca9feef4c7ad83a4abf056957def5b26bb2552d75a4dcddb302",
+    "experiments/E242-mae-limit/test_mae_limit.py": "6536585e87d3ef56072edf8dfcb67aa5fe88367df8c565d71c18c6d157c15c4e",
+    "experiments/E242-mae-limit/reproduce.py": "ac5764c8589b707ead2145cec22671e406c81823f5125d0e7d6ad5a6c1ee095e",
+    "experiments/E242-mae-limit/mae_report.py": "91bc0c21db2b5466b27d9de207b6bb30ff4185bc3ba322b2ec0f99910a9fae71"
+  },
+  "checks": {
+    "cases": [
+      {
+        "case": 1,
+        "ticks": 420,
+        "u": "1",
+        "sigma": 145,
+        "first": {
+          "flags": 178,
+          "standalone": 178
+        },
+        "sha256": "2fc4ec5c8d294c3c9bfa8a9d6fb47592f416f14896765375adebe4f6d2a4a0b6"
+      },
+      {
+        "case": 2,
+        "ticks": 420,
+        "u": "1",
+        "sigma": 1,
+        "first": {
+          "flags": 121,
+          "standalone": 121
+        },
+        "sha256": "fe9afa165be0634b0df2d1fd37fc17cbd91be7ee4ae0a724892eacd644ea11fd"
+      },
+      {
+        "case": 3,
+        "ticks": 175,
+        "u": "1",
+        "sigma": 1,
+        "first": {
+          "flags": 40,
+          "standalone": 34
+        },
+        "sha256": "04b6775650e6da621dfb9a921ab1c0fd3cfb75fcc77c645f289e26e403df81ef"
+      }
+    ],
+    "constant_steps": {
+      "1": 34,
+      "1/2": 90,
+      "1/4": 293
+    },
+    "b60_b61": [
+      false,
+      true
+    ],
+    "power_lower_rational": "429214827375759228959871446257856629090452232329401154426615539125298074446164580625/534114718548507627655882916472239505181768455734891210660570982896084504679915378961",
+    "near_log": {
+      "lower": "152018049190841647229424129710225383817576092004931483644413274247922229/20000000000000000000000000000000000000000000000000000000000000000000000",
+      "upper": "380045122977104118073560324275563459543940230012328709111033185619805573/50000000000000000000000000000000000000000000000000000000000000000000000",
+      "orders": [
+        95,
+        98
+      ],
+      "direct_order": 115
+    },
+    "p_on_grid": "0.000500000000000000000000"
+  },
+  "seconds": 0.2114949999959208,
+  "python": "3.12.10"
+}

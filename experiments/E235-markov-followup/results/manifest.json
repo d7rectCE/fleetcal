@@ -1,0 +1,321 @@
+{
+  "start": "2026-12-17T00:39:03+05:00",
+  "end": "2026-12-17T00:39:27+05:00",
+  "seconds": 23.085300799983088,
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "river": "0.26.1",
+      "numba": "0.68.1"
+    },
+    "sha256": {
+      "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+      "experiments/E235-markov-followup/results/protocol.md": "527f5647d6136daedf06bbeb55e094b8e3e3da10d311b20950b905a60fce8911",
+      "tests/test_markov_followup.py": "8b5373c37020fce3355659d95540be026ef4ef4a1e0914c9f77bc27bd2013537",
+      "experiments/E235-markov-followup/delayed.py": "343385de3a866b3f03411b10d9755dd9419dae36faefb14e737e2f1edb1d4587",
+      "experiments/E235-markov-followup/measures.py": "1dd591951d39f9966748259446b7e984f62e2c5b5b4ab6d356cb3ceeeb35ca82",
+      "experiments/E235-markov-followup/publication.py": "e9584b8e0327e17914006b2a3bcbb8e89cdf15f162f1dcc1011d2ed242a7962b",
+      "experiments/E235-markov-followup/reproduce.py": "91bf73e0df268289887f96d542d2706bd33d97da20e4e7c7cdd5bcfeb0c5c8d4",
+      "experiments/E235-markov-followup/test_delayed.py": "ad4a3c8d2e332248bb1bb13f541c585111630c41fe7a1127e86909bf0a66ccaa",
+      "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+      "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+      "tools/markov_selected.py": "1dfb6897fe3e810b23ec30899e40995ba16534fe5199d2bdf0d1bc4aa7f65835",
+      "fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472",
+      ".venv/Lib/site-packages/river/drift/adwin.py": "7642bb8fa92109ee0f51da25af4f4c5e8254643fc9eaa48120c8f3e317245313",
+      ".venv/Lib/site-packages/river/drift/binary/ddm.py": "87e0f09241146edb715bda46d3784972035e783ded8a1d6523bb4ea2da26184b",
+      ".venv/Lib/site-packages/river/drift/page_hinkley.py": "9722e459becb6e0845992d63e89582a179d93ef9506c9b0d5107d5fd1de2133d",
+      ".venv/Lib/site-packages/river/stats/mean.py": "3ceb9ab288b664231dce7336e3c2be2f7bb5de0e1fba8d88c5b2371d708310b8",
+      ".venv/Lib/site-packages/river/_river_rust.cp312-win_amd64.pyd": "6c83b482e02b01efe5d925554f7255800c1b0a521b08d8e03166ff8e19b19ffb"
+    }
+  },
+  "pilot_sha256": "263909da67dad84ed70601e1b88f472045ed5bb12ef3ebf6c54860d54bbb67e0",
+  "workers": 3,
+  "cells": [
+    {
+      "file": "main-23511-A.npz",
+      "bytes": 13540340,
+      "sha256": "92cf603aa5f58dfb69f163a7b46a148635b16c6c57338f67c6274f81d6109f96",
+      "info": {
+        "seed": 23511,
+        "law": "A",
+        "n": 40000,
+        "stream_sha256": "65738fe61d2927c2a7b3e4617707679c0cdb68ff8cc126419399b679f2df5904",
+        "flags": 1579411,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 1371890,
+            "groups": 22294,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 1162454,
+            "groups": 23258,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 744491,
+            "groups": 23704,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 35,
+        "reference_rows": 8,
+        "audit": {
+          "rows": 1,
+          "comparisons": 81,
+          "unavailable": 18,
+          "max_relative_error": 1.0395907455032387e-15,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 3.345461399992928,
+        "grouped": 3.2694101000088267,
+        "audit": 0.35357880001538433
+      },
+      "elapsed_seconds": 6.993116400000872
+    },
+    {
+      "file": "main-23511-B.npz",
+      "bytes": 15502061,
+      "sha256": "59296e3a98cd3f61737813d568adde47f80eba8d76b55e8dddd024d0e35b9a04",
+      "info": {
+        "seed": 23511,
+        "law": "B",
+        "n": 40000,
+        "stream_sha256": "b799c832528c4c3f9afb9399fd050a337f798cdb0c53c443f10ecc5e231e29a2",
+        "flags": 2233201,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 1937726,
+            "groups": 30883,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 1643281,
+            "groups": 32188,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 1046850,
+            "groups": 32801,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 74,
+        "reference_rows": 8,
+        "audit": {
+          "rows": 1,
+          "comparisons": 117,
+          "unavailable": 54,
+          "max_relative_error": 5.730828414269889e-16,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 3.3514145000081044,
+        "grouped": 4.410853699984727,
+        "audit": 0.8753429000207689
+      },
+      "elapsed_seconds": 8.664891799999168
+    },
+    {
+      "file": "main-23511-D.npz",
+      "bytes": 36302330,
+      "sha256": "4f478a233809ae8e1c9e4976d395b74876fb90ea00faa35e84abbdfa1c8acbab",
+      "info": {
+        "seed": 23511,
+        "law": "D",
+        "n": 40000,
+        "stream_sha256": "1578867a1b16aafefa2c7bb48cb3c9c19970bc6d0d7611baad1dae8077fd48b9",
+        "flags": 4938262,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 4179572,
+            "groups": 36732,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 3420907,
+            "groups": 42638,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 1898940,
+            "groups": 47946,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 1409528,
+        "reference_rows": 8,
+        "audit": {
+          "rows": 1,
+          "comparisons": 248,
+          "unavailable": 160,
+          "max_relative_error": 1.0206906852998887e-15,
+          "releases": 72
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 3.3613086999976076,
+        "grouped": 6.897042900003726,
+        "audit": 2.290435700007947
+      },
+      "elapsed_seconds": 12.600372800021432
+    },
+    {
+      "file": "main-23512-A.npz",
+      "bytes": 13528718,
+      "sha256": "46b8b90fb9610c24f9c0938f5ea50059d39f337ba7c58a5f40312269ad06cd33",
+      "info": {
+        "seed": 23512,
+        "law": "A",
+        "n": 40000,
+        "stream_sha256": "80533e64a314f168b10e27973f86269a85d5f36b3a1477295c51dc4f4d852b25",
+        "flags": 1575567,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 1368444,
+            "groups": 22226,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 1160645,
+            "groups": 23388,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 743504,
+            "groups": 23755,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 25,
+        "reference_rows": 8,
+        "audit": {
+          "rows": 1,
+          "comparisons": 111,
+          "unavailable": 30,
+          "max_relative_error": 8.758223593684149e-16,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 2.701163699995959,
+        "grouped": 1.4184620000014547,
+        "audit": 0.46087080001598224
+      },
+      "elapsed_seconds": 4.605530100001488
+    },
+    {
+      "file": "main-23512-B.npz",
+      "bytes": 15498152,
+      "sha256": "2efafe8453e352505e2f65c3953f934d3cf3f2f65543ac7bdc9dd8306621ac5b",
+      "info": {
+        "seed": 23512,
+        "law": "B",
+        "n": 40000,
+        "stream_sha256": "cdfcfd0dad7d7bd63460ab60ed9d605b972978cd72c1bb4a7f46af3fd70e6008",
+        "flags": 2231997,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 1936401,
+            "groups": 30579,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 1639767,
+            "groups": 32105,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 1047166,
+            "groups": 32706,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 41,
+        "reference_rows": 8,
+        "audit": {
+          "rows": 1,
+          "comparisons": 99,
+          "unavailable": 72,
+          "max_relative_error": 6.402518250474653e-16,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 2.621663099998841,
+        "grouped": 2.603494800016051,
+        "audit": 0.5461345000076108
+      },
+      "elapsed_seconds": 5.797967999998946
+    },
+    {
+      "file": "main-23512-D.npz",
+      "bytes": 36303755,
+      "sha256": "702f825e1926d27c484652f279bdb979a8bff78fed26d22fabdbbadb697828f4",
+      "info": {
+        "seed": 23512,
+        "law": "D",
+        "n": 40000,
+        "stream_sha256": "041397bc9f0a5ec7f15537af8c2fa5b7ec16c907d00ab0b30171ca0edb2cb3ce",
+        "flags": 4936862,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 4181803,
+            "groups": 36979,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 3423921,
+            "groups": 42805,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 1899815,
+            "groups": 47787,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 1410153,
+        "reference_rows": 8,
+        "audit": {
+          "rows": 1,
+          "comparisons": 225,
+          "unavailable": 102,
+          "max_relative_error": 1.310799316149216e-15,
+          "releases": 18
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 2.669493399997009,
+        "grouped": 4.8177543000201695,
+        "audit": 2.487032899982296
+      },
+      "elapsed_seconds": 10.025597700005164
+    }
+  ]
+}

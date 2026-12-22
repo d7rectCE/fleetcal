@@ -1,0 +1,31 @@
+{
+  "state": "complete",
+  "versions": {
+    "Python": "3.12.10",
+    "NumPy": "2.3.5",
+    "SciPy": "1.18.1",
+    "Matplotlib": "3.11.2"
+  },
+  "method": "exact rational Neyman-Pearson with outward decimal rounding",
+  "decimal_places": 15,
+  "pilot": "3 small configurations, full rational bit-path enumeration, including LR ties",
+  "rows": {
+    "oracle": 60,
+    "paired": 60,
+    "sensitivity": 2,
+    "minima": 12
+  },
+  "inputs_sha256": {
+    "README.md (protocol, normalized LF, stripped at end)": "6068d763c009512f7bf078f4f5c303e956a366bd8dab8799a1ae58c79334154e",
+    "reproduce.py": "fa102fc73dbe18e7192448624faf63210182775e6b350da3cd31bc3a0fe73271",
+    "report_template.md": "5a0bd1da88cf44676705a40c9b4bf6838903b962d515336ae99952b7a05f1edd"
+  },
+  "outputs_sha256": {
+    "results/oracle.csv": "9c1766a63f5ae4f1fa3ef8ece224bf9db3ef1382893f99efeb799fc52d6a7d75",
+    "results/paired.csv": "442b0ce6c7320bf20bd4988974f6173fa7de7f54374d2162e305584c4249cc06",
+    "results/sensitivity.csv": "754fbecab3aef39a0b0a5c3ce97b6c6d06dd66ab6319710984bb729b3256c761",
+    "results/oracle_minima.csv": "5eb862ecf04b0a7f513cdb00828b81be76b18fe1e9bbc50d5a7733631b2c80fd",
+    "report/REPORT.md": "2d4606625fcde9091a77cf14ed6527e698ac961bfaed2e6475eeaccd730e55b4",
+    "report/power.png": "3cf6058c85b36fe0ed9a527a86feb845d8ccded4f42133229693acc733b36d0c"
+  }
+}

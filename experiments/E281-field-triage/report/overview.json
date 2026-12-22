@@ -1,0 +1,182 @@
+[
+  {
+    "site": "Colchester",
+    "seed": "28101",
+    "verdict": "fail",
+    "rank": {
+      "ph": {
+        "pairs": 2860,
+        "wins": 1714,
+        "ties": 0,
+        "auc": 0.5993006993006993
+      },
+      "flag": {
+        "pairs": 2860,
+        "wins": 1540,
+        "ties": 63,
+        "auc": 0.5494755244755245
+      },
+      "period": {
+        "pairs": 2860,
+        "wins": 1066,
+        "ties": 969,
+        "auc": 0.5421328671328671
+      }
+    },
+    "minimum_cutoff": "1",
+    "normal_days_deferred_at_cutoff": 0,
+    "normal": {
+      "complete": 119,
+      "calendar": 122,
+      "alerts": 199,
+      "days": 110,
+      "priority": 0,
+      "manual_or_priority": 94,
+      "routine_only": 16
+    },
+    "fault": {
+      "complete": 28,
+      "calendar": 29,
+      "alerts": 54,
+      "days": 26,
+      "priority": 0,
+      "manual_or_priority": 20,
+      "routine_only": 6
+    }
+  },
+  {
+    "site": "Colchester",
+    "seed": "28102",
+    "verdict": "fail",
+    "rank": {
+      "ph": {
+        "pairs": 2860,
+        "wins": 1714,
+        "ties": 0,
+        "auc": 0.5993006993006993
+      },
+      "flag": {
+        "pairs": 2860,
+        "wins": 1599,
+        "ties": 54,
+        "auc": 0.5685314685314685
+      },
+      "period": {
+        "pairs": 2860,
+        "wins": 1088,
+        "ties": 1026,
+        "auc": 0.5597902097902098
+      }
+    },
+    "minimum_cutoff": "1",
+    "normal_days_deferred_at_cutoff": 0,
+    "normal": {
+      "complete": 119,
+      "calendar": 122,
+      "alerts": 199,
+      "days": 110,
+      "priority": 0,
+      "manual_or_priority": 94,
+      "routine_only": 16
+    },
+    "fault": {
+      "complete": 28,
+      "calendar": 29,
+      "alerts": 54,
+      "days": 26,
+      "priority": 0,
+      "manual_or_priority": 20,
+      "routine_only": 6
+    }
+  },
+  {
+    "site": "Milford",
+    "seed": "28101",
+    "verdict": "fail",
+    "rank": {
+      "ph": {
+        "pairs": 408,
+        "wins": 234,
+        "ties": 0,
+        "auc": 0.5735294117647058
+      },
+      "flag": {
+        "pairs": 408,
+        "wins": 250,
+        "ties": 24,
+        "auc": 0.6421568627450981
+      },
+      "period": {
+        "pairs": 408,
+        "wins": 67,
+        "ties": 252,
+        "auc": 0.4730392156862745
+      }
+    },
+    "minimum_cutoff": "1",
+    "normal_days_deferred_at_cutoff": 0,
+    "normal": {
+      "complete": 10,
+      "calendar": 18,
+      "alerts": 9,
+      "days": 8,
+      "priority": 0,
+      "manual_or_priority": 0,
+      "routine_only": 8
+    },
+    "fault": {
+      "complete": 59,
+      "calendar": 61,
+      "alerts": 59,
+      "days": 51,
+      "priority": 0,
+      "manual_or_priority": 0,
+      "routine_only": 51
+    }
+  },
+  {
+    "site": "Milford",
+    "seed": "28102",
+    "verdict": "fail",
+    "rank": {
+      "ph": {
+        "pairs": 408,
+        "wins": 234,
+        "ties": 0,
+        "auc": 0.5735294117647058
+      },
+      "flag": {
+        "pairs": 408,
+        "wins": 211,
+        "ties": 27,
+        "auc": 0.5502450980392157
+      },
+      "period": {
+        "pairs": 408,
+        "wins": 62,
+        "ties": 258,
+        "auc": 0.4681372549019608
+      }
+    },
+    "minimum_cutoff": "1",
+    "normal_days_deferred_at_cutoff": 0,
+    "normal": {
+      "complete": 10,
+      "calendar": 18,
+      "alerts": 9,
+      "days": 8,
+      "priority": 0,
+      "manual_or_priority": 0,
+      "routine_only": 8
+    },
+    "fault": {
+      "complete": 59,
+      "calendar": 61,
+      "alerts": 59,
+      "days": 51,
+      "priority": 0,
+      "manual_or_priority": 0,
+      "routine_only": 51
+    }
+  }
+]

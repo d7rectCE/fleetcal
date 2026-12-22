@@ -1,0 +1,67 @@
+{
+  "protocol": "041bc466dda8a69e660b7ce2144fc68718639c7deb8ea058781cb24e6ff3660d",
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "rate_per_MW": "8919247/19976275456",
+  "threshold": 2000,
+  "q": "1/2000",
+  "sha256_relative_to_code": {
+    "experiments/E247-common-mixture/results/certificates.json": "3164b4a511f98cd0ff1fc80d074e30a29dd0ea158ee83ee033bac7f0845c84ff",
+    "experiments/E247-common-mixture/results/manifest.json": "1b89f2bbf7a7a546e8c26c4dbc925ff3a67eff3d189c9d7b89d6712e02a86cd0",
+    "experiments/E247-common-mixture/results/validation.json": "572704d46ee4722ffd536cea24d57b149376c8794bc8c7c6745cce6d1c63fec5",
+    "experiments/E245-mae-factor/results/2023-04-15.json.gz": "212b42af4a30c48208f8fa3dfa80da0f44e48a83e44bf3b091098b5d889734cf",
+    "experiments/E245-mae-factor/results/manifest.json": "a7efce651805d368e2a9d1e82841f95023c544dd981cc09abcd856382705f601",
+    "experiments/E241-forecast-gap/gap_grid.py": "02bf10d8a9a46acffc5251f991f240b798e31f812a1df79aa4f03433356d1817",
+    "experiments/E241-forecast-gap/gap_path.py": "b24f495c1546e8d19317383442584f7ec14cfd21db35988db5d760f0f8916536",
+    "experiments/E240-elexon-schedule/schedule.py": "4e90c0b43f4ae5c261429cfa579a496d2149bc762c55c70a47e4e7bf5a8b8a82",
+    "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+    "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+    "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+    "docs/research/mae-factor.md": "233bed6057cb6700258c87af9af7bd6b7ba64e8174248966598e43712fea6f37",
+    "experiments/E247-common-mixture/certificate.py": "19bb12ce8d88a49b1369e250a6fe41e0860be0c53ad5e8ab49c8b647c824ad87",
+    "experiments/E247-common-mixture/record.py": "e296a4a6143e0d392489e91c47576cf2f43a49e5d7de7e9128880b6790a3e4f7",
+    "experiments/E248-mae-forward/forward_gate.py": "3ab8d0345f23263a1b96f5d11221f843bf6c154aa6dc9c94e836c564e7192674",
+    "experiments/E248-mae-forward/forward_grid.py": "e01d5484fc6db7eb27dc7e0c13f6bf9fa2229ffebf0c298bd30c18314de98aed",
+    "experiments/E248-mae-forward/forward_rule.py": "bb0ecee9c88ec9deb1889cc166abf83dfee3aa12d694f23031b583833b0cfbe0",
+    "experiments/E248-mae-forward/forward_fetch.py": "5a46eba2747f362bc9deea5e5a5c68afdac142ea907c2286471a717078ffc69a",
+    "experiments/E248-mae-forward/forward_decision.py": "dddec0cbbe66ac1f3e3539d66e851f680a2b3f1b2ae3dcd30af83604ab219ce2",
+    "experiments/E248-mae-forward/results/protocol.md": "041bc466dda8a69e660b7ce2144fc68718639c7deb8ea058781cb24e6ff3660d",
+    "experiments/E248-mae-forward/results/requests.json": "65f969f34ca46d232bf82d0f8717ca9eeaf34a415fbf2388b160ad708fdfea08"
+  },
+  "python": "3.12.10",
+  "river": "0.26.1",
+  "equal": 12,
+  "constant": {
+    "flags": 17,
+    "standalone": 15
+  },
+  "mixed": {
+    "2026-02-15": {
+      "anchor": "2026-02-15T00:00:00Z",
+      "delayed": 2,
+      "gap": 5,
+      "prefix": 4,
+      "valid": 5,
+      "cuts_at_145": {
+        "N": "2026-02-14T23:30:00Z",
+        "B": "2026-02-14T22:30:00Z",
+        "F": "2026-02-14T13:00:00Z"
+      }
+    },
+    "2026-04-15": {
+      "anchor": "2026-04-14T23:00:00Z",
+      "delayed": 2,
+      "gap": 5,
+      "prefix": 4,
+      "valid": 5,
+      "cuts_at_145": {
+        "N": "2026-04-14T22:30:00Z",
+        "B": "2026-04-14T21:30:00Z",
+        "F": "2026-04-14T13:00:00Z"
+      }
+    }
+  },
+  "april_2023_by_336": {
+    "current": null,
+    "switched": 305
+  }
+}

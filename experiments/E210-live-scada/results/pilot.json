@@ -1,0 +1,39 @@
+{
+  "invalid_transitions_rejected": true,
+  "null": [
+    {
+      "families": 24,
+      "family_with_alert": {
+        "flags+0": 0,
+        "flags+96": 0,
+        "standalone": 0
+      },
+      "seed": 210014,
+      "upper_95_probability_any_alert": {
+        "flags+0": 0.11734615615494873,
+        "flags+96": 0.11734615615494873,
+        "standalone": 0.11734615615494873
+      }
+    },
+    {
+      "families": 24,
+      "family_with_alert": {
+        "flags+0": 0,
+        "flags+96": 1,
+        "standalone": 1
+      },
+      "seed": 210114,
+      "upper_95_probability_any_alert": {
+        "flags+0": 0.11734615615494873,
+        "flags+96": 0.18289246975564633,
+        "standalone": 0.18289246975564633
+      }
+    }
+  ],
+  "synthetic_step_alerts": {
+    "flags+0": 2,
+    "flags+96": 2,
+    "standalone": 2
+  },
+  "synthetic_step_flags": 6
+}

@@ -1,0 +1,32 @@
+{
+  "KDTW": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KDTW&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "fe4128202cbef7b3da36cfebb31cae7c010bab9b650d3553b23c0b9b759aa45e",
+    "records": 400
+  },
+  "KIAD": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KIAD&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "5395fa4c9125f86d450c6ea4e40fdea3c747cc49f20c1af7170d36991d4eea4f",
+    "records": 400
+  },
+  "KSTL": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KSTL&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "ddd034615f50feac0abc5aea2532479b51ce4c2c8dfd17b5522c3010680484ed",
+    "records": 400
+  },
+  "KBWI": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KBWI&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "2190ea336c4a1d99fd673a8abe56b83bc48dbdceecc68eb02963afd6ad87b7e1",
+    "records": 400
+  },
+  "KPDX": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KPDX&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "45e61ef11bef25af3f5982b6627f993f0f851d83b4ee31af129c45a76f53d98b",
+    "records": 400
+  },
+  "KLAS": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KLAS&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "d1a85307a513d24b4209cf1059fb50f48041e86a161dbf71530e2ad987db9913",
+    "records": 386
+  }
+}

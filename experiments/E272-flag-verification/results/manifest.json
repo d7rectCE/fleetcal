@@ -1,0 +1,24 @@
+{
+  "outputs": {
+    "27201-bank.npy": "a67636458fca7e717e799d073d08b8fb4d16b9704563c7da6ebd7b4ba072bb9f",
+    "27201-maxima.npy": "9df2501835abfe01fca3f786e070feb27ff9eda3c59e178e57f3516d732c3ede",
+    "27201-null.npy": "6c648548cdced714587b73fc671598f8aa450755e76e9419157df108b3a0be54",
+    "27201-ramp45.npy": "97ffc085d5ef979a5f72573c4efd6f851f8b6ba321c0d37584308e350b48ba94",
+    "27201-step25.npy": "f2c452ae63c3ff0f6e245cd7a8ce4a3435577e3564cae3cf494960536164aeea",
+    "27201-step45.npy": "5c6196e946bd71aa4206a2b0259acd358099e0d042ec8d56e0d4e9a8f87b2182",
+    "27202-bank.npy": "b7b683234c9d7e20a0e2fcca1a1c3cbc9dcd9720d8759b30657a689df80bc669",
+    "27202-maxima.npy": "0009eb49e0af268b1bf5888d6b1286bf813c32e297bd46c3c4fa74a81595e87f",
+    "27202-null.npy": "5130d022956b4f6f6eff6a0ce4259d34c3676cc2ca6f95ded15a9d4e08a38034",
+    "27202-ramp45.npy": "93bee5c2b6ccdd7c9a6786b72917008da2cfc417de52490257c36b40121fe270",
+    "27202-step25.npy": "36e82fb7b7a18153f4643bbeb4b519ba5f67fc3e5d61b635cd4584f9af4b5b2c",
+    "27202-step45.npy": "0de9acba5225d20a6c2633de3ad5c927ea67269984501db560c8809a228afafd",
+    "summary.json": "2ec526c326cdaaa371eea5d8274b3694a34fdf22f97661399c8090f6d7cffdc6"
+  },
+  "protocol": "96d6795a38a48b0cddbdf596a2bf459e524e5cfef707733ab6ad6fa856dd5028",
+  "sources": {
+    "experiments/E212-native-rate/run.py": "c5c645ba1682b1cc75dc1dbcebd269a3dc77ce5d26b17ebcaca068f1f99af4ee",
+    "experiments/E272-flag-verification/run.py": "3815b295dbeb9c6c95cdffa965aa89e06a3cb3996752b9a8e5f8d85ed86112f3",
+    "fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472",
+    "fleetcal/verify_flags.py": "eb0b18034f0417d84f7945a56550b95a0c86adff8d914ca04fe330e879095c0d"
+  }
+}

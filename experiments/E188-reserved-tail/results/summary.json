@@ -1,0 +1,1393 @@
+{
+  "gearbox": {
+    "cusum": {
+      "common_only": {
+        "false": [
+          0,
+          2
+        ],
+        "found": [
+          0,
+          18
+        ]
+      },
+      "context": {
+        "first": {
+          "both": false,
+          "budget": false,
+          "false": 3,
+          "first": "1/21",
+          "found": 18,
+          "grid": false,
+          "joint": false,
+          "power": false
+        },
+        "range": {
+          "false": [
+            2,
+            5
+          ],
+          "found": [
+            1,
+            18
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 1188,
+          "grid": 0,
+          "joint": 0,
+          "power": 0
+        }
+      },
+      "matched": {
+        "delta": {},
+        "total": 0
+      },
+      "passes_186": false,
+      "pooled": {
+        "first": {
+          "both": false,
+          "budget": false,
+          "false": 4,
+          "first": "1/61",
+          "found": 18,
+          "grid": false,
+          "joint": false,
+          "power": false
+        },
+        "range": {
+          "false": [
+            3,
+            6
+          ],
+          "found": [
+            18,
+            18
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 0,
+          "grid": 0,
+          "joint": 0,
+          "power": 0
+        }
+      },
+      "reserved": {
+        "first": {
+          "both": false,
+          "budget": true,
+          "false": 2,
+          "first": "1/7",
+          "found": 18,
+          "grid": false,
+          "inspection": {
+            "188001": {
+              "found": 1,
+              "interval": [
+                1,
+                7
+              ]
+            },
+            "188002": {
+              "found": 1,
+              "interval": [
+                1,
+                7
+              ]
+            }
+          },
+          "joint": false,
+          "power": false
+        },
+        "range": {
+          "false": [
+            0,
+            2
+          ],
+          "found": [
+            0,
+            18
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 1980,
+          "grid": 260,
+          "joint": 0,
+          "power": 0
+        }
+      }
+    },
+    "mean": {
+      "common_only": {
+        "false": [
+          0,
+          1
+        ],
+        "found": [
+          0,
+          18
+        ]
+      },
+      "context": {
+        "first": {
+          "both": false,
+          "budget": false,
+          "false": 3,
+          "first": "1/21",
+          "found": 17,
+          "grid": false,
+          "joint": false,
+          "power": false
+        },
+        "range": {
+          "false": [
+            2,
+            6
+          ],
+          "found": [
+            0,
+            21
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 1134,
+          "grid": 0,
+          "joint": 0,
+          "power": 0
+        }
+      },
+      "matched": {
+        "delta": {},
+        "total": 0
+      },
+      "passes_186": false,
+      "pooled": {
+        "first": {
+          "both": false,
+          "budget": true,
+          "false": 1,
+          "first": "1/61",
+          "found": 18,
+          "grid": false,
+          "joint": false,
+          "power": false
+        },
+        "range": {
+          "false": [
+            1,
+            1
+          ],
+          "found": [
+            18,
+            18
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 1980,
+          "grid": 0,
+          "joint": 0,
+          "power": 0
+        }
+      },
+      "reserved": {
+        "first": {
+          "both": false,
+          "budget": true,
+          "false": 1,
+          "first": "1/7",
+          "found": 17,
+          "grid": false,
+          "joint": false,
+          "power": false
+        },
+        "range": {
+          "false": [
+            0,
+            1
+          ],
+          "found": [
+            0,
+            18
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 1980,
+          "grid": 504,
+          "joint": 0,
+          "power": 0
+        }
+      }
+    }
+  },
+  "pump": {
+    "cusum": {
+      "common_only": {
+        "false": [
+          0,
+          0
+        ],
+        "found": [
+          0,
+          0
+        ],
+        "weak": [
+          0,
+          0
+        ]
+      },
+      "context": {
+        "first": {
+          "both": false,
+          "budget": false,
+          "false": 26,
+          "first": "1/48",
+          "found": 280,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "1/48",
+                "ok": false
+              },
+              "hits": {
+                "false": 26,
+                "found": 280,
+                "weak": 280
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": true,
+          "weak": 280
+        },
+        "range": {
+          "false": [
+            0,
+            29
+          ],
+          "found": [
+            280,
+            280
+          ],
+          "weak": [
+            280,
+            280
+          ]
+        },
+        "totals": {
+          "both": 61,
+          "budget": 61,
+          "grid": 14,
+          "joint": 14,
+          "power": 66
+        }
+      },
+      "full": {
+        "context": {
+          "both": true,
+          "budget": true,
+          "false": 12,
+          "first": "3/56",
+          "found": 280,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "3/56",
+                "ok": false
+              },
+              "hits": {
+                "false": 12,
+                "found": 280,
+                "weak": 280
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": true,
+          "weak": 280
+        },
+        "pooled": {
+          "both": false,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 0,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 0
+        },
+        "reserved": {
+          "both": true,
+          "budget": true,
+          "false": 0,
+          "first": "9/112",
+          "found": 280,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "9/112",
+                "ok": false
+              },
+              "hits": {
+                "false": 0,
+                "found": 280,
+                "weak": 280
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": true,
+          "weak": 280
+        },
+        "routes": {
+          "only_context": {
+            "false": 0,
+            "found": 280,
+            "weak": 280
+          },
+          "only_pooled": {
+            "false": 0,
+            "found": 0,
+            "weak": 0
+          },
+          "overlap": {
+            "false": 0,
+            "found": 0,
+            "weak": 0
+          }
+        },
+        "size": 125,
+        "start": 1,
+        "support": {
+          "drop": {
+            "floor": "1/42",
+            "n": 14,
+            "reachable": true
+          },
+          "other": {
+            "floor": "3/224",
+            "n": 111,
+            "reachable": true
+          }
+        }
+      },
+      "matched": {
+        "delta": {
+          "0": 60
+        },
+        "total": 60
+      },
+      "pooled": {
+        "first": {
+          "both": false,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 0,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 0
+        },
+        "range": {
+          "false": [
+            0,
+            0
+          ],
+          "found": [
+            0,
+            280
+          ],
+          "weak": [
+            0,
+            280
+          ]
+        },
+        "totals": {
+          "both": 10,
+          "budget": 66,
+          "grid": 56,
+          "joint": 0,
+          "power": 10
+        }
+      },
+      "reserved": {
+        "first": {
+          "both": true,
+          "budget": true,
+          "false": 12,
+          "first": "1/32",
+          "found": 280,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "1/32",
+                "ok": false
+              },
+              "hits": {
+                "false": 12,
+                "found": 280,
+                "weak": 280
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": true,
+          "weak": 280
+        },
+        "range": {
+          "false": [
+            0,
+            12
+          ],
+          "found": [
+            280,
+            280
+          ],
+          "weak": [
+            280,
+            280
+          ]
+        },
+        "totals": {
+          "both": 66,
+          "budget": 66,
+          "grid": 47,
+          "joint": 47,
+          "power": 66
+        }
+      }
+    },
+    "mean": {
+      "common_only": {
+        "false": [
+          0,
+          0
+        ],
+        "found": [
+          0,
+          0
+        ],
+        "weak": [
+          0,
+          0
+        ]
+      },
+      "context": {
+        "first": {
+          "both": true,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 280,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 280,
+                "weak": 261
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": true,
+          "power": true,
+          "weak": 261
+        },
+        "range": {
+          "false": [
+            0,
+            0
+          ],
+          "found": [
+            280,
+            280
+          ],
+          "weak": [
+            256,
+            277
+          ]
+        },
+        "totals": {
+          "both": 66,
+          "budget": 66,
+          "grid": 66,
+          "joint": 66,
+          "power": 66
+        }
+      },
+      "full": {
+        "context": {
+          "both": true,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 280,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 280,
+                "weak": 261
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": true,
+          "power": true,
+          "weak": 261
+        },
+        "pooled": {
+          "both": false,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 0,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 0
+        },
+        "reserved": {
+          "both": true,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 280,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 280,
+                "weak": 257
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": true,
+          "power": true,
+          "weak": 257
+        },
+        "routes": {
+          "only_context": {
+            "false": 0,
+            "found": 280,
+            "weak": 257
+          },
+          "only_pooled": {
+            "false": 0,
+            "found": 0,
+            "weak": 0
+          },
+          "overlap": {
+            "false": 0,
+            "found": 0,
+            "weak": 0
+          }
+        },
+        "size": 125,
+        "start": 1,
+        "support": {
+          "drop": {
+            "floor": "1/42",
+            "n": 14,
+            "reachable": true
+          },
+          "other": {
+            "floor": "3/224",
+            "n": 111,
+            "reachable": true
+          }
+        }
+      },
+      "matched": {
+        "delta": {
+          "0": 66
+        },
+        "total": 66
+      },
+      "pooled": {
+        "first": {
+          "both": false,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 0,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 0
+        },
+        "range": {
+          "false": [
+            0,
+            0
+          ],
+          "found": [
+            0,
+            280
+          ],
+          "weak": [
+            0,
+            277
+          ]
+        },
+        "totals": {
+          "both": 10,
+          "budget": 66,
+          "grid": 66,
+          "joint": 10,
+          "power": 10
+        }
+      },
+      "reserved": {
+        "first": {
+          "both": true,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 280,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 280,
+                "weak": 257
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "inspection": {
+            "188001": {
+              "found": 0,
+              "interval": [
+                0,
+                5
+              ]
+            },
+            "188002": {
+              "found": 0,
+              "interval": [
+                0,
+                5
+              ]
+            }
+          },
+          "joint": true,
+          "power": true,
+          "weak": 257
+        },
+        "range": {
+          "false": [
+            0,
+            0
+          ],
+          "found": [
+            280,
+            280
+          ],
+          "weak": [
+            248,
+            277
+          ]
+        },
+        "totals": {
+          "both": 66,
+          "budget": 66,
+          "grid": 66,
+          "joint": 66,
+          "power": 66
+        }
+      }
+    },
+    "passed": true,
+    "ph": {
+      "common_only": {
+        "false": [
+          0,
+          0
+        ],
+        "found": [
+          0,
+          0
+        ],
+        "weak": [
+          0,
+          0
+        ]
+      },
+      "context": {
+        "first": {
+          "both": false,
+          "budget": false,
+          "false": 28,
+          "first": "1/48",
+          "found": 29,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "1/48",
+                "ok": false
+              },
+              "hits": {
+                "false": 28,
+                "found": 29,
+                "weak": 21
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 21
+        },
+        "range": {
+          "false": [
+            0,
+            28
+          ],
+          "found": [
+            4,
+            29
+          ],
+          "weak": [
+            0,
+            21
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 60,
+          "grid": 14,
+          "joint": 0,
+          "power": 0
+        }
+      },
+      "full": {
+        "context": {
+          "both": false,
+          "budget": false,
+          "false": 18,
+          "first": "5/112",
+          "found": 24,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "5/112",
+                "ok": false
+              },
+              "hits": {
+                "false": 18,
+                "found": 24,
+                "weak": 18
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 18
+        },
+        "pooled": {
+          "both": false,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 0,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 0
+        },
+        "reserved": {
+          "both": false,
+          "budget": true,
+          "false": 0,
+          "first": "9/112",
+          "found": 9,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "9/112",
+                "ok": false
+              },
+              "hits": {
+                "false": 0,
+                "found": 9,
+                "weak": 4
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 4
+        },
+        "routes": {
+          "only_context": {
+            "false": 0,
+            "found": 9,
+            "weak": 4
+          },
+          "only_pooled": {
+            "false": 0,
+            "found": 0,
+            "weak": 0
+          },
+          "overlap": {
+            "false": 0,
+            "found": 0,
+            "weak": 0
+          }
+        },
+        "size": 125,
+        "start": 1,
+        "support": {
+          "drop": {
+            "floor": "1/42",
+            "n": 14,
+            "reachable": true
+          },
+          "other": {
+            "floor": "3/224",
+            "n": 111,
+            "reachable": true
+          }
+        }
+      },
+      "matched": {
+        "delta": {
+          "-7": 1,
+          "-5": 4,
+          "-2": 50
+        },
+        "total": 55
+      },
+      "pooled": {
+        "first": {
+          "both": false,
+          "budget": true,
+          "false": 0,
+          "first": null,
+          "found": 0,
+          "grid": true,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": null,
+                "ok": true
+              },
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 0
+        },
+        "range": {
+          "false": [
+            0,
+            0
+          ],
+          "found": [
+            0,
+            9
+          ],
+          "weak": [
+            0,
+            4
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 66,
+          "grid": 56,
+          "joint": 0,
+          "power": 0
+        }
+      },
+      "reserved": {
+        "first": {
+          "both": false,
+          "budget": false,
+          "false": 18,
+          "first": "1/32",
+          "found": 24,
+          "grid": false,
+          "groups": {
+            "drop": {
+              "grid": null,
+              "hits": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              },
+              "total": {
+                "false": 0,
+                "found": 0,
+                "weak": 0
+              }
+            },
+            "other": {
+              "grid": {
+                "first": "1/32",
+                "ok": false
+              },
+              "hits": {
+                "false": 18,
+                "found": 24,
+                "weak": 18
+              },
+              "total": {
+                "false": 304,
+                "found": 280,
+                "weak": 280
+              }
+            }
+          },
+          "joint": false,
+          "power": false,
+          "weak": 18
+        },
+        "range": {
+          "false": [
+            0,
+            18
+          ],
+          "found": [
+            2,
+            24
+          ],
+          "weak": [
+            0,
+            18
+          ]
+        },
+        "totals": {
+          "both": 0,
+          "budget": 65,
+          "grid": 47,
+          "joint": 0,
+          "power": 0
+        }
+      }
+    },
+    "support": {
+      "drop": {
+        "range": [
+          1,
+          14
+        ],
+        "reachable": 66
+      },
+      "other": {
+        "range": [
+          46,
+          59
+        ],
+        "reachable": 66
+      }
+    }
+  }
+}

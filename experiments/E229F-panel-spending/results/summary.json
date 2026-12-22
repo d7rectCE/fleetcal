@@ -1,0 +1,107 @@
+{
+  "witnesses": {
+    "naive_expected": "3/40",
+    "corrected_expected": "2/40",
+    "choices": {
+      "moderate_first": {
+        "adaptive": [
+          "a"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "b"
+        ]
+      },
+      "both_strong": {
+        "adaptive": [
+          "a",
+          "b"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "a",
+          "b"
+        ]
+      },
+      "refreshed_peak": {
+        "adaptive": [
+          "a",
+          "b"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "b",
+          "a"
+        ]
+      },
+      "early_contamination": {
+        "adaptive": [
+          "a"
+        ],
+        "cap1": [
+          "a"
+        ],
+        "cap2": [
+          "a"
+        ]
+      },
+      "same_prior_peaks_one_row": {
+        "adaptive": [
+          "a"
+        ],
+        "cap1": [],
+        "cap2": [
+          "b"
+        ]
+      }
+    }
+  },
+  "audit": [
+    {
+      "panels": 19,
+      "units": 0,
+      "multisets": 495,
+      "nonempty_role_replays": 5280,
+      "contaminated_replays": 10560,
+      "max_envelope_sum": 0,
+      "at_limit": 495,
+      "maximum_mean_bound": "0/19"
+    },
+    {
+      "panels": 20,
+      "units": 1,
+      "multisets": 495,
+      "nonempty_role_replays": 5280,
+      "contaminated_replays": 10560,
+      "max_envelope_sum": 1,
+      "at_limit": 103,
+      "maximum_mean_bound": "1/20"
+    },
+    {
+      "panels": 40,
+      "units": 2,
+      "multisets": 495,
+      "nonempty_role_replays": 5280,
+      "contaminated_replays": 10560,
+      "max_envelope_sum": 2,
+      "at_limit": 132,
+      "maximum_mean_bound": "2/40"
+    },
+    {
+      "panels": 60,
+      "units": 3,
+      "multisets": 495,
+      "nonempty_role_replays": 5280,
+      "contaminated_replays": 10560,
+      "max_envelope_sum": 3,
+      "at_limit": 154,
+      "maximum_mean_bound": "3/60"
+    }
+  ]
+}

@@ -1,0 +1,6566 @@
+{
+  "family": "tcpd",
+  "inputs": {
+    "experiments/E224-refresh/results/tcpd.json": "d053e57041851ad21fb2c45c1ff5208284712dd17cfc33f6da5f8a0f50329407",
+    "experiments/E224-refresh/results/summary.json": "d0ae32038856e530e696deaeeba38e70ebd11726864c9a2e3f0f965fda7fb7ae",
+    "experiments/E225-local/run.py": "1c30850ed9617b9887eab48699ab230354b760ad46ea068a7695aa054c8b5405",
+    "experiments/E225-local/protocol.json": "0105fe99feede2ff661296fbe272859ff7ea138f773106381471114bc06cb889",
+    "fleetcal/local.py": "8b10770700c6adc03f26fc886eb9abe4deef785d1aeccf14a80bf08aae0d8cfb"
+  },
+  "slots": 27,
+  "missing": 0,
+  "stats": {
+    "joint": {
+      "streams": 27,
+      "observations": 6660,
+      "scored": 5970,
+      "flags": 0,
+      "marks": 55,
+      "no_opportunity": 0,
+      "hits": 2,
+      "releases": 31,
+      "unmatched": 29,
+      "repeated_inside": 0,
+      "rotation_hits": 1.3481393307906238,
+      "fraction_of_marks": 0.03636363636363636,
+      "matched_per_release": 0.06451612903225806,
+      "median_hit_lag_samples": 2.0,
+      "by_kind": {
+        "consensus": {
+          "hits": 2,
+          "marks": 55
+        }
+      },
+      "screen_pass": false
+    },
+    "rank": {
+      "streams": 27,
+      "observations": 6660,
+      "scored": 5970,
+      "flags": 0,
+      "marks": 55,
+      "no_opportunity": 0,
+      "hits": 6,
+      "releases": 107,
+      "unmatched": 101,
+      "repeated_inside": 0,
+      "rotation_hits": 4.500478554852445,
+      "fraction_of_marks": 0.10909090909090909,
+      "matched_per_release": 0.056074766355140186,
+      "median_hit_lag_samples": 2.0,
+      "by_kind": {
+        "consensus": {
+          "hits": 6,
+          "marks": 55
+        }
+      },
+      "screen_pass": false
+    },
+    "ar": {
+      "streams": 27,
+      "observations": 6660,
+      "scored": 5970,
+      "flags": 0,
+      "marks": 55,
+      "no_opportunity": 0,
+      "hits": 4,
+      "releases": 38,
+      "unmatched": 34,
+      "repeated_inside": 0,
+      "rotation_hits": 1.8607276060710274,
+      "fraction_of_marks": 0.07272727272727272,
+      "matched_per_release": 0.10526315789473684,
+      "median_hit_lag_samples": 2.5,
+      "by_kind": {
+        "consensus": {
+          "hits": 4,
+          "marks": 55
+        }
+      },
+      "screen_pass": false
+    },
+    "PH24": {
+      "streams": 27,
+      "observations": 6660,
+      "scored": 5970,
+      "flags": 0,
+      "marks": 55,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 0,
+      "unmatched": 0,
+      "repeated_inside": 0,
+      "rotation_hits": 0.0,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": null,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "consensus": {
+          "hits": 0,
+          "marks": 55
+        }
+      },
+      "screen_pass": false
+    }
+  },
+  "streams": [
+    {
+      "name": "bank",
+      "n": 581,
+      "scored": 523,
+      "horizon": 523,
+      "columns": [
+        0
+      ],
+      "first_block_end": 58,
+      "block": 1,
+      "signal_sha256": "4df893dba62430fd95dda9ffee30f75fb956c7ebf0fc35cf1b77960e9b825b99",
+      "old_pair_sha256": "e3fcd91ff277902ed6fce86eeb6ac979990a712eaf4cdaeb51446bbd612d860c",
+      "joint": {
+        "flags": 0,
+        "releases": 10,
+        "events": [
+          {
+            "tick": 56,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 1,
+            "start": 25,
+            "split": 41,
+            "end": 56,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 8.55608748410009e-14,
+            "fact": 56,
+            "index": 113,
+            "split_index": 98
+          },
+          {
+            "tick": 104,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.092630604701645e-06,
+            "fleet_p_value": 0.00011050102632694443,
+            "alert": true,
+            "releases": 2,
+            "start": 73,
+            "split": 89,
+            "end": 104,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.6967477145758045e-11,
+            "fact": 104,
+            "index": 161,
+            "split_index": 146
+          },
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00047096303185651674,
+            "fleet_p_value": 0.012716001860125954,
+            "alert": true,
+            "releases": 3,
+            "start": 129,
+            "split": 145,
+            "end": 160,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 7.657935477341735e-07,
+            "fact": 160,
+            "index": 217,
+            "split_index": 202
+          },
+          {
+            "tick": 196,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 4,
+            "start": 165,
+            "split": 181,
+            "end": 196,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.5155690419927292e-13,
+            "fact": 196,
+            "index": 253,
+            "split_index": 238
+          },
+          {
+            "tick": 252,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00044484218031726116,
+            "fleet_p_value": 0.012010738868566052,
+            "alert": true,
+            "releases": 5,
+            "start": 221,
+            "split": 237,
+            "end": 252,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 7.233206184020506e-07,
+            "fact": 252,
+            "index": 309,
+            "split_index": 294
+          },
+          {
+            "tick": 308,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 6,
+            "start": 277,
+            "split": 293,
+            "end": 308,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.8361975988997073e-08,
+            "fact": 308,
+            "index": 365,
+            "split_index": 350
+          },
+          {
+            "tick": 344,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.092630604701645e-06,
+            "fleet_p_value": 0.00011050102632694443,
+            "alert": true,
+            "releases": 7,
+            "start": 313,
+            "split": 329,
+            "end": 344,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.714973877549176e-15,
+            "fact": 344,
+            "index": 401,
+            "split_index": 386
+          },
+          {
+            "tick": 384,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.092630604701645e-06,
+            "fleet_p_value": 0.00011050102632694443,
+            "alert": true,
+            "releases": 8,
+            "start": 353,
+            "split": 369,
+            "end": 384,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.4214147525892763e-09,
+            "fact": 384,
+            "index": 441,
+            "split_index": 426
+          },
+          {
+            "tick": 432,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 9,
+            "start": 401,
+            "split": 417,
+            "end": 432,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.3917535410989292e-68,
+            "fact": 432,
+            "index": 489,
+            "split_index": 474
+          },
+          {
+            "tick": 464,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0015122303972068584,
+            "fleet_p_value": 0.040830220724585184,
+            "alert": true,
+            "releases": 10,
+            "start": 433,
+            "split": 449,
+            "end": 464,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.4589112149705012e-06,
+            "fact": 464,
+            "index": 521,
+            "split_index": 506
+          }
+        ],
+        "windows": []
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 12,
+        "events": [
+          {
+            "tick": 36,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 1,
+            "start": 5,
+            "split": 21,
+            "end": 36,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 36,
+            "index": 93,
+            "split_index": 78
+          },
+          {
+            "tick": 84,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 2,
+            "start": 53,
+            "split": 69,
+            "end": 84,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 84,
+            "index": 141,
+            "split_index": 126
+          },
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 3,
+            "start": 97,
+            "split": 113,
+            "end": 128,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 6.572633037254962e-05,
+            "fact": 128,
+            "index": 185,
+            "split_index": 170
+          },
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 4,
+            "start": 129,
+            "split": 145,
+            "end": 160,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 7.657935477341735e-07,
+            "fact": 160,
+            "index": 217,
+            "split_index": 202
+          },
+          {
+            "tick": 192,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 5,
+            "start": 161,
+            "split": 177,
+            "end": 192,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 192,
+            "index": 249,
+            "split_index": 234
+          },
+          {
+            "tick": 252,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 6,
+            "start": 221,
+            "split": 237,
+            "end": 252,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 7.233206184020506e-07,
+            "fact": 252,
+            "index": 309,
+            "split_index": 294
+          },
+          {
+            "tick": 284,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 7,
+            "start": 253,
+            "split": 269,
+            "end": 284,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.006685767361661191,
+            "fact": 284,
+            "index": 341,
+            "split_index": 326
+          },
+          {
+            "tick": 328,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.092630604701645e-06,
+            "fleet_p_value": 0.00011050102632694443,
+            "alert": true,
+            "releases": 8,
+            "start": 297,
+            "split": 313,
+            "end": 328,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 8.093080394681574e-07,
+            "fact": 328,
+            "index": 385,
+            "split_index": 370
+          },
+          {
+            "tick": 360,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.092630604701645e-06,
+            "fleet_p_value": 0.00011050102632694443,
+            "alert": true,
+            "releases": 9,
+            "start": 329,
+            "split": 345,
+            "end": 360,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.5398832601503025e-15,
+            "fact": 360,
+            "index": 417,
+            "split_index": 402
+          },
+          {
+            "tick": 400,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 10,
+            "start": 369,
+            "split": 385,
+            "end": 400,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.4286968768961524e-08,
+            "fact": 400,
+            "index": 457,
+            "split_index": 442
+          },
+          {
+            "tick": 432,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013096417935045264,
+            "fleet_p_value": 0.0035360328424622217,
+            "alert": true,
+            "releases": 11,
+            "start": 401,
+            "split": 417,
+            "end": 432,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.3917535410989292e-68,
+            "fact": 432,
+            "index": 489,
+            "split_index": 474
+          },
+          {
+            "tick": 464,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.092630604701645e-06,
+            "fleet_p_value": 0.00011050102632694443,
+            "alert": true,
+            "releases": 12,
+            "start": 433,
+            "split": 449,
+            "end": 464,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.4589112149705012e-06,
+            "fact": 464,
+            "index": 521,
+            "split_index": 506
+          }
+        ],
+        "windows": []
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 11,
+        "events": [
+          {
+            "tick": 40,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.5585634969790985e-09,
+            "fleet_p_value": 4.2081214418435666e-08,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 25,
+            "end": 40,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 2.5342495885838996e-12,
+            "fact": 40,
+            "index": 97,
+            "split_index": 82
+          },
+          {
+            "tick": 104,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.27349984446412e-08,
+            "fleet_p_value": 6.138449580053126e-07,
+            "alert": true,
+            "releases": 2,
+            "start": 73,
+            "split": 89,
+            "end": 104,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.6967477145758045e-11,
+            "fact": 104,
+            "index": 161,
+            "split_index": 146
+          },
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00047096303185651674,
+            "fleet_p_value": 0.012716001860125954,
+            "alert": true,
+            "releases": 3,
+            "start": 129,
+            "split": 145,
+            "end": 160,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 7.657935477341735e-07,
+            "fact": 160,
+            "index": 217,
+            "split_index": 202
+          },
+          {
+            "tick": 196,
+            "flag": false,
+            "eligible": true,
+            "p_value": 9.320749608255285e-11,
+            "fleet_p_value": 2.5166023942289277e-09,
+            "alert": true,
+            "releases": 4,
+            "start": 165,
+            "split": 181,
+            "end": 196,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.5155690419927292e-13,
+            "fact": 196,
+            "index": 253,
+            "split_index": 238
+          },
+          {
+            "tick": 252,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00044484218031726116,
+            "fleet_p_value": 0.012010738868566052,
+            "alert": true,
+            "releases": 5,
+            "start": 221,
+            "split": 237,
+            "end": 252,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 7.233206184020506e-07,
+            "fact": 252,
+            "index": 309,
+            "split_index": 294
+          },
+          {
+            "tick": 296,
+            "flag": false,
+            "eligible": true,
+            "p_value": 6.225259844910162e-05,
+            "fleet_p_value": 0.001680820158125744,
+            "alert": true,
+            "releases": 6,
+            "start": 265,
+            "split": 281,
+            "end": 296,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.0122373731561237e-07,
+            "fact": 296,
+            "index": 353,
+            "split_index": 338
+          },
+          {
+            "tick": 328,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004977244442729169,
+            "fleet_p_value": 0.013438559995368759,
+            "alert": true,
+            "releases": 7,
+            "start": 297,
+            "split": 313,
+            "end": 328,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 8.093080394681574e-07,
+            "fact": 328,
+            "index": 385,
+            "split_index": 370
+          },
+          {
+            "tick": 360,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.1770282049924363e-12,
+            "fleet_p_value": 5.877976153479579e-11,
+            "alert": true,
+            "releases": 8,
+            "start": 329,
+            "split": 345,
+            "end": 360,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.5398832601503025e-15,
+            "fact": 360,
+            "index": 417,
+            "split_index": 402
+          },
+          {
+            "tick": 396,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.9894762115691554e-05,
+            "fleet_p_value": 0.0010771585771236721,
+            "alert": true,
+            "releases": 9,
+            "start": 365,
+            "split": 381,
+            "end": 396,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.0013400936270770705,
+            "ar_p": 6.48695318954334e-08,
+            "fact": 396,
+            "index": 453,
+            "split_index": 438
+          },
+          {
+            "tick": 428,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.889610779298221e-33,
+            "fleet_p_value": 7.801949104105198e-32,
+            "alert": true,
+            "releases": 10,
+            "start": 397,
+            "split": 413,
+            "end": 428,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.0013400936270770705,
+            "ar_p": 4.6985541126800336e-36,
+            "fact": 428,
+            "index": 485,
+            "split_index": 470
+          },
+          {
+            "tick": 464,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0015122303972068584,
+            "fleet_p_value": 0.040830220724585184,
+            "alert": true,
+            "releases": 11,
+            "start": 433,
+            "split": 449,
+            "end": 464,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.4589112149705012e-06,
+            "fact": 464,
+            "index": 521,
+            "split_index": 506
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "brent_spot",
+      "n": 500,
+      "scored": 450,
+      "horizon": 450,
+      "columns": [
+        0
+      ],
+      "first_block_end": 50,
+      "block": 1,
+      "signal_sha256": "3dddf718ae4025645e4d68b9152d554b463e9d8b5df49dd9f616a187fbd27c79",
+      "old_pair_sha256": "3fcbb219202556ae22e8ab671b20e24cff297711e1557ee950e0749096458aa1",
+      "joint": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0003386277176153774,
+            "fleet_p_value": 0.009142948375615191,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 65,
+            "end": 128,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 1.7816266463951168e-30,
+            "ar_p": 4.0312823525640166e-06,
+            "fact": 128,
+            "index": 177,
+            "split_index": 114
+          }
+        ],
+        "windows": [
+          {
+            "index": 217,
+            "end_exclusive": 222,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          },
+          {
+            "index": 229,
+            "end_exclusive": 234,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          },
+          {
+            "index": 287,
+            "end_exclusive": 292,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          },
+          {
+            "index": 379,
+            "end_exclusive": 384,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 7,
+        "events": [
+          {
+            "tick": 72,
+            "flag": false,
+            "eligible": true,
+            "p_value": 8.943895175152863e-05,
+            "fleet_p_value": 0.0024148516972912733,
+            "alert": true,
+            "releases": 1,
+            "start": 41,
+            "split": 57,
+            "end": 72,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.7792391755088953,
+            "fact": 72,
+            "index": 121,
+            "split_index": 106
+          },
+          {
+            "tick": 108,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.001386303752148694,
+            "fleet_p_value": 0.03743020130801474,
+            "alert": true,
+            "releases": 2,
+            "start": 77,
+            "split": 93,
+            "end": 108,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.0,
+            "fact": 108,
+            "index": 157,
+            "split_index": 142
+          },
+          {
+            "tick": 152,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.001386303752148694,
+            "fleet_p_value": 0.03743020130801474,
+            "alert": true,
+            "releases": 3,
+            "start": 121,
+            "split": 137,
+            "end": 152,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 0.1516397090491867,
+            "fact": 152,
+            "index": 201,
+            "split_index": 186
+          },
+          {
+            "tick": 188,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.001386303752148694,
+            "fleet_p_value": 0.03743020130801474,
+            "alert": true,
+            "releases": 4,
+            "start": 157,
+            "split": 173,
+            "end": 188,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 0.12491093559244754,
+            "fact": 188,
+            "index": 237,
+            "split_index": 222
+          },
+          {
+            "tick": 240,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.001386303752148694,
+            "fleet_p_value": 0.03743020130801474,
+            "alert": true,
+            "releases": 5,
+            "start": 209,
+            "split": 225,
+            "end": 240,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 0.9459438330488872,
+            "fact": 240,
+            "index": 289,
+            "split_index": 274
+          },
+          {
+            "tick": 336,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.7949672422352696e-06,
+            "fleet_p_value": 7.546411554035229e-05,
+            "alert": true,
+            "releases": 6,
+            "start": 305,
+            "split": 321,
+            "end": 336,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.01549217134655926,
+            "fact": 336,
+            "index": 385,
+            "split_index": 370
+          },
+          {
+            "tick": 408,
+            "flag": false,
+            "eligible": true,
+            "p_value": 6.480052170144594e-05,
+            "fleet_p_value": 0.0017496140859390404,
+            "alert": true,
+            "releases": 7,
+            "start": 345,
+            "split": 377,
+            "end": 408,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 3.306149066400302e-07,
+            "ar_p": 0.34859518265873607,
+            "fact": 408,
+            "index": 457,
+            "split_index": 426
+          }
+        ],
+        "windows": [
+          {
+            "index": 217,
+            "end_exclusive": 222,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.07777777777777778
+          },
+          {
+            "index": 229,
+            "end_exclusive": 234,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.07777777777777778
+          },
+          {
+            "index": 287,
+            "end_exclusive": 292,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 2,
+            "rotation": 0.07777777777777778
+          },
+          {
+            "index": 379,
+            "end_exclusive": 384,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.07777777777777778
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0003386277176153774,
+            "fleet_p_value": 0.009142948375615191,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 65,
+            "end": 128,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 1.7816266463951168e-30,
+            "ar_p": 4.0312823525640166e-06,
+            "fact": 128,
+            "index": 177,
+            "split_index": 114
+          }
+        ],
+        "windows": [
+          {
+            "index": 217,
+            "end_exclusive": 222,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          },
+          {
+            "index": 229,
+            "end_exclusive": 234,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          },
+          {
+            "index": 287,
+            "end_exclusive": 292,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          },
+          {
+            "index": 379,
+            "end_exclusive": 384,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011111111111111112
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 217,
+            "end_exclusive": 222,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 229,
+            "end_exclusive": 234,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 287,
+            "end_exclusive": 292,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 379,
+            "end_exclusive": 384,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "businv",
+      "n": 330,
+      "scored": 297,
+      "horizon": 297,
+      "columns": [
+        0
+      ],
+      "first_block_end": 33,
+      "block": 1,
+      "signal_sha256": "712674dd9b53d40957d3c0031d10fa519c02b62b144d7a9739c0ad1be6684e01",
+      "old_pair_sha256": "186c27223d438e01271b5e9a78cf08b290b2051a3226897a275dc57af5a036a7",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 119,
+            "end_exclusive": 124,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 203,
+            "end_exclusive": 208,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 215,
+            "end_exclusive": 220,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 7,
+        "events": [
+          {
+            "tick": 52,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.707056921288017e-05,
+            "fleet_p_value": 0.001540905368747765,
+            "alert": true,
+            "releases": 1,
+            "start": 21,
+            "split": 37,
+            "end": 52,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.5228910606957756,
+            "fact": 52,
+            "index": 84,
+            "split_index": 69
+          },
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0008845938227996428,
+            "fleet_p_value": 0.02388403321559036,
+            "alert": true,
+            "releases": 2,
+            "start": 97,
+            "split": 113,
+            "end": 128,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 0.75114809569726,
+            "fact": 128,
+            "index": 160,
+            "split_index": 145
+          },
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.707056921288017e-05,
+            "fleet_p_value": 0.001540905368747765,
+            "alert": true,
+            "releases": 3,
+            "start": 129,
+            "split": 145,
+            "end": 160,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.8019144468691227,
+            "fact": 160,
+            "index": 192,
+            "split_index": 177
+          },
+          {
+            "tick": 192,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0008845938227996428,
+            "fleet_p_value": 0.02388403321559036,
+            "alert": true,
+            "releases": 4,
+            "start": 161,
+            "split": 177,
+            "end": 192,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.0,
+            "fact": 192,
+            "index": 224,
+            "split_index": 209
+          },
+          {
+            "tick": 224,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.707056921288017e-05,
+            "fleet_p_value": 0.001540905368747765,
+            "alert": true,
+            "releases": 5,
+            "start": 193,
+            "split": 209,
+            "end": 224,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 224,
+            "index": 256,
+            "split_index": 241
+          },
+          {
+            "tick": 256,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.707056921288017e-05,
+            "fleet_p_value": 0.001540905368747765,
+            "alert": true,
+            "releases": 6,
+            "start": 225,
+            "split": 241,
+            "end": 256,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.5393834459928277,
+            "fact": 256,
+            "index": 288,
+            "split_index": 273
+          },
+          {
+            "tick": 292,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.707056921288017e-05,
+            "fleet_p_value": 0.001540905368747765,
+            "alert": true,
+            "releases": 7,
+            "start": 261,
+            "split": 277,
+            "end": 292,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.49267825619160216,
+            "fact": 292,
+            "index": 324,
+            "split_index": 309
+          }
+        ],
+        "windows": [
+          {
+            "index": 119,
+            "end_exclusive": 124,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.11784511784511785
+          },
+          {
+            "index": 203,
+            "end_exclusive": 208,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.11784511784511785
+          },
+          {
+            "index": 215,
+            "end_exclusive": 220,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.11784511784511785
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 119,
+            "end_exclusive": 124,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 203,
+            "end_exclusive": 208,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 215,
+            "end_exclusive": 220,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 119,
+            "end_exclusive": 124,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 203,
+            "end_exclusive": 208,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 215,
+            "end_exclusive": 220,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "centralia",
+      "n": 15,
+      "scored": 7,
+      "horizon": 7,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "143ff0eae4e475f5e8ca160d1e205e75893bfd1b0d55ad16c788845e9b4c99c8",
+      "old_pair_sha256": "6b679862eced4d766f6729e9658457c24718dfb01ba2c3e42030ad589017b805",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 12,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 3,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 12,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 3,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 12,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 3,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 12,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 3,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "children_per_woman",
+      "n": 301,
+      "scored": 271,
+      "horizon": 271,
+      "columns": [
+        0
+      ],
+      "first_block_end": 30,
+      "block": 1,
+      "signal_sha256": "d0e3bf543217b8a70e8619efe5f10b22c9a8ad4ab198d13fa84e713ff5c6758f",
+      "old_pair_sha256": "4d6d37ca101be4e5a35fa29c2ac285d6621e5ffa1f5c171b1d368c89ba0362ec",
+      "joint": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 88,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.776879381750485e-07,
+            "fleet_p_value": 1.019757433072631e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 25,
+            "split": 57,
+            "end": 88,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 3.6316147901446967e-09,
+            "fact": 88,
+            "index": 117,
+            "split_index": 86
+          },
+          {
+            "tick": 192,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004912567542100469,
+            "fleet_p_value": 0.013263932363671268,
+            "alert": true,
+            "releases": 2,
+            "start": 129,
+            "split": 161,
+            "end": 192,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 4.723622636635065e-06,
+            "fact": 192,
+            "index": 221,
+            "split_index": 190
+          }
+        ],
+        "windows": [
+          {
+            "index": 146,
+            "end_exclusive": 151,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03690036900369004
+          },
+          {
+            "index": 170,
+            "end_exclusive": 175,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03690036900369004
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 6,
+        "events": [
+          {
+            "tick": 64,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.0047258201787931e-06,
+            "fleet_p_value": 2.7127597144827417e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 33,
+            "end": 64,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 9.660825194026856e-09,
+            "ar_p": 0.0006990661778816399,
+            "fact": 64,
+            "index": 93,
+            "split_index": 62
+          },
+          {
+            "tick": 96,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.597124138420154e-06,
+            "fleet_p_value": 4.3122351737344164e-05,
+            "alert": true,
+            "releases": 2,
+            "start": 65,
+            "split": 81,
+            "end": 96,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.045579765524800725,
+            "fact": 96,
+            "index": 125,
+            "split_index": 110
+          },
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.597124138420154e-06,
+            "fleet_p_value": 4.3122351737344164e-05,
+            "alert": true,
+            "releases": 3,
+            "start": 129,
+            "split": 145,
+            "end": 160,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 160,
+            "index": 189,
+            "split_index": 174
+          },
+          {
+            "tick": 192,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.597124138420154e-06,
+            "fleet_p_value": 4.3122351737344164e-05,
+            "alert": true,
+            "releases": 4,
+            "start": 161,
+            "split": 177,
+            "end": 192,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 192,
+            "index": 221,
+            "split_index": 206
+          },
+          {
+            "tick": 224,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.597124138420154e-06,
+            "fleet_p_value": 4.3122351737344164e-05,
+            "alert": true,
+            "releases": 5,
+            "start": 193,
+            "split": 209,
+            "end": 224,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 224,
+            "index": 253,
+            "split_index": 238
+          },
+          {
+            "tick": 256,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.110797242944493e-05,
+            "fleet_p_value": 0.0013799152555950133,
+            "alert": true,
+            "releases": 6,
+            "start": 225,
+            "split": 241,
+            "end": 256,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 256,
+            "index": 285,
+            "split_index": 270
+          }
+        ],
+        "windows": [
+          {
+            "index": 146,
+            "end_exclusive": 151,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.11070110701107011
+          },
+          {
+            "index": 170,
+            "end_exclusive": 175,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.11070110701107011
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 88,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.776879381750485e-07,
+            "fleet_p_value": 1.019757433072631e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 25,
+            "split": 57,
+            "end": 88,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 3.6316147901446967e-09,
+            "fact": 88,
+            "index": 117,
+            "split_index": 86
+          },
+          {
+            "tick": 192,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004912567542100469,
+            "fleet_p_value": 0.013263932363671268,
+            "alert": true,
+            "releases": 2,
+            "start": 129,
+            "split": 161,
+            "end": 192,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 4.723622636635065e-06,
+            "fact": 192,
+            "index": 221,
+            "split_index": 190
+          }
+        ],
+        "windows": [
+          {
+            "index": 146,
+            "end_exclusive": 151,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03690036900369004
+          },
+          {
+            "index": 170,
+            "end_exclusive": 175,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03690036900369004
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 146,
+            "end_exclusive": 151,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 170,
+            "end_exclusive": 175,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "co2_canada",
+      "n": 215,
+      "scored": 194,
+      "horizon": 194,
+      "columns": [
+        0
+      ],
+      "first_block_end": 21,
+      "block": 1,
+      "signal_sha256": "bb9b80dea30c8fce4ea0dac38baedb34351e07cb0b13da9c9288c9a73bd410bf",
+      "old_pair_sha256": "25d731b4428336d8753102218bc1efcf98b08d000484aebc8b2057a79a2e5283",
+      "joint": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004059889559864032,
+            "fleet_p_value": 0.010961701811632888,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 3.3953539931352873e-15,
+            "fact": 32,
+            "index": 52,
+            "split_index": 37
+          },
+          {
+            "tick": 96,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.190010730335886e-10,
+            "fleet_p_value": 1.4013028971906894e-08,
+            "alert": true,
+            "releases": 2,
+            "start": 33,
+            "split": 65,
+            "end": 96,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 1.3969040038309722e-16,
+            "ar_p": 1.0176491628109578e-11,
+            "fact": 96,
+            "index": 116,
+            "split_index": 85
+          }
+        ],
+        "windows": [
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          },
+          {
+            "index": 107,
+            "end_exclusive": 112,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          },
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          },
+          {
+            "index": 164,
+            "end_exclusive": 169,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 4,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004059889559864032,
+            "fleet_p_value": 0.010961701811632888,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 3.3953539931352873e-15,
+            "fact": 32,
+            "index": 52,
+            "split_index": 37
+          },
+          {
+            "tick": 72,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.6192835870090526e-05,
+            "fleet_p_value": 0.0007072065684924444,
+            "alert": true,
+            "releases": 2,
+            "start": 41,
+            "split": 57,
+            "end": 72,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.00011934249687708788,
+            "fact": 72,
+            "index": 92,
+            "split_index": 77
+          },
+          {
+            "tick": 104,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.6192835870090526e-05,
+            "fleet_p_value": 0.0007072065684924444,
+            "alert": true,
+            "releases": 3,
+            "start": 73,
+            "split": 89,
+            "end": 104,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 104,
+            "index": 124,
+            "split_index": 109
+          },
+          {
+            "tick": 136,
+            "flag": false,
+            "eligible": true,
+            "p_value": 8.185261209403289e-07,
+            "fleet_p_value": 2.2100205265388886e-05,
+            "alert": true,
+            "releases": 4,
+            "start": 105,
+            "split": 121,
+            "end": 136,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.8067941885912445,
+            "fact": 136,
+            "index": 156,
+            "split_index": 141
+          }
+        ],
+        "windows": [
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10309278350515463
+          },
+          {
+            "index": 107,
+            "end_exclusive": 112,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10309278350515463
+          },
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10309278350515463
+          },
+          {
+            "index": 164,
+            "end_exclusive": 169,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10309278350515463
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.176285411556404e-13,
+            "fleet_p_value": 1.1275970611202291e-11,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 3.3953539931352873e-15,
+            "fact": 32,
+            "index": 52,
+            "split_index": 37
+          },
+          {
+            "tick": 96,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.190010730335886e-10,
+            "fleet_p_value": 1.4013028971906894e-08,
+            "alert": true,
+            "releases": 2,
+            "start": 33,
+            "split": 65,
+            "end": 96,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 1.3969040038309722e-16,
+            "ar_p": 1.0176491628109578e-11,
+            "fact": 96,
+            "index": 116,
+            "split_index": 85
+          }
+        ],
+        "windows": [
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          },
+          {
+            "index": 107,
+            "end_exclusive": 112,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          },
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          },
+          {
+            "index": 164,
+            "end_exclusive": 169,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05154639175257732
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 107,
+            "end_exclusive": 112,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 164,
+            "end_exclusive": 169,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "construction",
+      "n": 319,
+      "scored": 288,
+      "horizon": 288,
+      "columns": [
+        0
+      ],
+      "first_block_end": 31,
+      "block": 1,
+      "signal_sha256": "66b71827d8c7d6f18bc07b316e95e902cfa96df7186d52f8bb41c7ee03046371",
+      "old_pair_sha256": "67281888f2fa172d2c32074375e0ab6d3080bb586914b29c7226013a279e2370",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 193,
+            "end_exclusive": 198,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 4,
+        "events": [
+          {
+            "tick": 64,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.1206557225071155e-06,
+            "fleet_p_value": 3.0257704507692122e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 33,
+            "end": 64,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 9.660825194026856e-09,
+            "ar_p": 1.0,
+            "fact": 64,
+            "index": 94,
+            "split_index": 63
+          },
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.572850136852092e-07,
+            "fleet_p_value": 4.246695369500649e-06,
+            "alert": true,
+            "releases": 2,
+            "start": 65,
+            "split": 97,
+            "end": 128,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 1.3559052903897342e-09,
+            "ar_p": 0.29603750178976934,
+            "fact": 128,
+            "index": 158,
+            "split_index": 127
+          },
+          {
+            "tick": 176,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.7302178166218336e-06,
+            "fleet_p_value": 4.671588104878951e-05,
+            "alert": true,
+            "releases": 3,
+            "start": 145,
+            "split": 161,
+            "end": 176,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.9391693722514046,
+            "fact": 176,
+            "index": 206,
+            "split_index": 191
+          },
+          {
+            "tick": 240,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.1206557225071155e-06,
+            "fleet_p_value": 3.0257704507692122e-05,
+            "alert": true,
+            "releases": 4,
+            "start": 177,
+            "split": 209,
+            "end": 240,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 9.660825194026856e-09,
+            "ar_p": 0.5774858255215476,
+            "fact": 240,
+            "index": 270,
+            "split_index": 239
+          }
+        ],
+        "windows": [
+          {
+            "index": 193,
+            "end_exclusive": 198,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.06944444444444445
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 193,
+            "end_exclusive": 198,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 193,
+            "end_exclusive": 198,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "debt_ireland",
+      "n": 21,
+      "scored": 13,
+      "horizon": 13,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "0e359e89fe6c86d54e57ecf7fbd9f0152223dceca0f6953d83de4940f152d949",
+      "old_pair_sha256": "468d6ad23ae9c8135f0ddf2aaab6e5c3c0ad54777aace344f7ddefad06789f20",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 8,
+            "end_exclusive": 13,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 8,
+            "end_exclusive": 13,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 8,
+            "end_exclusive": 13,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 8,
+            "end_exclusive": 13,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gdp_argentina",
+      "n": 59,
+      "scored": 51,
+      "horizon": 51,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "a16b56d589829326206a7c1d91b945bb7142a6bc2fc8e91227aa9398c902a9ec",
+      "old_pair_sha256": "6a97c83ac66614113b8d24f06f513074f87a750ee283a4bd6cc33c7d5e97ba4b",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0011965121670330988,
+            "fleet_p_value": 0.03230582850989367,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.00023930243340661972,
+            "ar_p": 0.27207251305246594,
+            "fact": 32,
+            "index": 39,
+            "split_index": 24
+          }
+        ],
+        "windows": []
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "gdp_croatia",
+      "n": 24,
+      "scored": 16,
+      "horizon": 16,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "ca99c45b2f35ae329d6b10e228693e8e95a67ba21abba79b1a0b2e56d18efe62",
+      "old_pair_sha256": "fb8f841715270d44b1484abd4a6ba75eaf0cd8b521f4a177ffeadfefd0d0801d",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 14,
+            "end_exclusive": 19,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 14,
+            "end_exclusive": 19,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 14,
+            "end_exclusive": 19,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 14,
+            "end_exclusive": 19,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gdp_iran",
+      "n": 58,
+      "scored": 50,
+      "horizon": 50,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "d80743a81909dc241543793f274b5d06124bbc25ec731ae27367e295ea1afa56",
+      "old_pair_sha256": "940f22283b0776c1901065b45add7c21582295da516238c7408ddbe80529e020",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 16,
+            "end_exclusive": 21,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 40,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00016503616097008264,
+            "fleet_p_value": 0.004455976346192232,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 25,
+            "end": 40,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.300723219401652e-05,
+            "ar_p": 0.2483982283336019,
+            "fact": 40,
+            "index": 47,
+            "split_index": 32
+          }
+        ],
+        "windows": [
+          {
+            "index": 16,
+            "end_exclusive": 21,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.1
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 16,
+            "end_exclusive": 21,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 16,
+            "end_exclusive": 21,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gdp_japan",
+      "n": 58,
+      "scored": 50,
+      "horizon": 50,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "fba95dbda21e3ece363799d28617aa40f4d252598622986a9c1f1f6a83711dcf",
+      "old_pair_sha256": "940f22283b0776c1901065b45add7c21582295da516238c7408ddbe80529e020",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.327341955041988e-08,
+            "fleet_p_value": 8.983823278613368e-07,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 32,
+            "index": 39,
+            "split_index": 24
+          }
+        ],
+        "windows": []
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "global_co2",
+      "n": 104,
+      "scored": 94,
+      "horizon": 94,
+      "columns": [
+        0
+      ],
+      "first_block_end": 10,
+      "block": 1,
+      "signal_sha256": "05536b5305f67da71317b8c3414ede9764254332df0dba3f79b72002e4fc006b",
+      "old_pair_sha256": "8d372134e94fbe7eae5f55a50660fbda822390d6bf6d0973d5a5e14da7219ebe",
+      "joint": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 44,
+            "flag": false,
+            "eligible": true,
+            "p_value": 7.252354732275623e-05,
+            "fleet_p_value": 0.0019581357777144186,
+            "alert": true,
+            "releases": 1,
+            "start": 13,
+            "split": 29,
+            "end": 44,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.266360853836132e-06,
+            "fact": 44,
+            "index": 53,
+            "split_index": 38
+          },
+          {
+            "tick": 76,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.2735427690875638e-05,
+            "fleet_p_value": 0.0003438565476536423,
+            "alert": true,
+            "releases": 2,
+            "start": 45,
+            "split": 61,
+            "end": 76,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.979821153398636e-07,
+            "fact": 76,
+            "index": 85,
+            "split_index": 70
+          }
+        ],
+        "windows": []
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 40,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.129498851226872e-07,
+            "fleet_p_value": 5.749646898312556e-06,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 25,
+            "end": 40,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.00020994648907129103,
+            "fact": 40,
+            "index": 49,
+            "split_index": 34
+          },
+          {
+            "tick": 72,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.129498851226872e-07,
+            "fleet_p_value": 5.749646898312556e-06,
+            "alert": true,
+            "releases": 2,
+            "start": 41,
+            "split": 57,
+            "end": 72,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 5.570863556885516e-07,
+            "fact": 72,
+            "index": 81,
+            "split_index": 66
+          }
+        ],
+        "windows": []
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 44,
+            "flag": false,
+            "eligible": true,
+            "p_value": 7.252354732275623e-05,
+            "fleet_p_value": 0.0019581357777144186,
+            "alert": true,
+            "releases": 1,
+            "start": 13,
+            "split": 29,
+            "end": 44,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.266360853836132e-06,
+            "fact": 44,
+            "index": 53,
+            "split_index": 38
+          },
+          {
+            "tick": 76,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.2735427690875638e-05,
+            "fleet_p_value": 0.0003438565476536423,
+            "alert": true,
+            "releases": 2,
+            "start": 45,
+            "split": 61,
+            "end": 76,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.979821153398636e-07,
+            "fact": 76,
+            "index": 85,
+            "split_index": 70
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "homeruns",
+      "n": 118,
+      "scored": 107,
+      "horizon": 107,
+      "columns": [
+        0
+      ],
+      "first_block_end": 11,
+      "block": 1,
+      "signal_sha256": "6a42c2f03595f3f216cef18de272156d41c329f54c15862d0defd965a7e3454e",
+      "old_pair_sha256": "9a0ba4965a160bca03aa168ba8614c0d80144a22bc388d08df471517c7482137",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 3,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.001254274823372628,
+            "fleet_p_value": 0.03386542023106096,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.300723219401652e-05,
+            "ar_p": 1.0,
+            "fact": 32,
+            "index": 42,
+            "split_index": 27
+          },
+          {
+            "tick": 64,
+            "flag": false,
+            "eligible": true,
+            "p_value": 8.092095634662114e-06,
+            "fleet_p_value": 0.0002184865821358771,
+            "alert": true,
+            "releases": 2,
+            "start": 33,
+            "split": 49,
+            "end": 64,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 64,
+            "index": 74,
+            "split_index": 59
+          },
+          {
+            "tick": 100,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0001254274823372628,
+            "fleet_p_value": 0.003386542023106096,
+            "alert": true,
+            "releases": 3,
+            "start": 69,
+            "split": 85,
+            "end": 100,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 0.015417777063255428,
+            "fact": 100,
+            "index": 110,
+            "split_index": 95
+          }
+        ],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.14018691588785046
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "jfk_passengers",
+      "n": 468,
+      "scored": 422,
+      "horizon": 422,
+      "columns": [
+        0
+      ],
+      "first_block_end": 46,
+      "block": 1,
+      "signal_sha256": "30134689253751804da9b11259e5e2275e947dfb79793c835e14c3e65b4a5f6d",
+      "old_pair_sha256": "862012a84fbf90b2cb126a0f6c8524f1f61f947c9fce2cdb576a463f8beaeba9",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 299,
+            "end_exclusive": 304,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 288,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.0078852222961927e-06,
+            "fleet_p_value": 2.7212901001997206e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 33,
+            "split": 161,
+            "end": 288,
+            "channel": 0,
+            "width": 128,
+            "rank_p": 4.199521759567469e-08,
+            "ar_p": 0.4891727214459987,
+            "fact": 288,
+            "index": 333,
+            "split_index": 206
+          }
+        ],
+        "windows": [
+          {
+            "index": 299,
+            "end_exclusive": 304,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.011848341232227487
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 299,
+            "end_exclusive": 304,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 299,
+            "end_exclusive": 304,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "lga_passengers",
+      "n": 468,
+      "scored": 422,
+      "horizon": 422,
+      "columns": [
+        0
+      ],
+      "first_block_end": 46,
+      "block": 1,
+      "signal_sha256": "35331e785f2c821780d566520cfddfe726ff2f4ddb021f3af3f2b878681f9c12",
+      "old_pair_sha256": "25046d46c7543dc1c3311918f8aa3043094cafa013e21ada7bd87acd25a954f2",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 296,
+            "end_exclusive": 301,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 384,
+            "end_exclusive": 389,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 4,
+        "events": [
+          {
+            "tick": 72,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.7389485349248343e-06,
+            "fleet_p_value": 4.695161044297053e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 41,
+            "end": 72,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 9.660825194026856e-09,
+            "ar_p": 0.3124343981272624,
+            "fact": 72,
+            "index": 117,
+            "split_index": 86
+          },
+          {
+            "tick": 136,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0012938835020054476,
+            "fleet_p_value": 0.03493485455414709,
+            "alert": true,
+            "releases": 2,
+            "start": 105,
+            "split": 121,
+            "end": 136,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.0,
+            "fact": 136,
+            "index": 181,
+            "split_index": 166
+          },
+          {
+            "tick": 240,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.945587354984595e-08,
+            "fleet_p_value": 7.953085858458408e-07,
+            "alert": true,
+            "releases": 3,
+            "start": 177,
+            "split": 209,
+            "end": 240,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 1.636437419435886e-10,
+            "ar_p": 0.33797998793170125,
+            "fact": 240,
+            "index": 285,
+            "split_index": 254
+          },
+          {
+            "tick": 312,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0012902998129142272,
+            "fleet_p_value": 0.03483809494868414,
+            "alert": true,
+            "releases": 4,
+            "start": 249,
+            "split": 281,
+            "end": 312,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 7.168332293967927e-06,
+            "ar_p": 0.022519009857521564,
+            "fact": 312,
+            "index": 357,
+            "split_index": 326
+          }
+        ],
+        "windows": [
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04739336492890995
+          },
+          {
+            "index": 296,
+            "end_exclusive": 301,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04739336492890995
+          },
+          {
+            "index": 384,
+            "end_exclusive": 389,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04739336492890995
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 296,
+            "end_exclusive": 301,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 384,
+            "end_exclusive": 389,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 296,
+            "end_exclusive": 301,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 384,
+            "end_exclusive": 389,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "nile",
+      "n": 100,
+      "scored": 90,
+      "horizon": 90,
+      "columns": [
+        0
+      ],
+      "first_block_end": 10,
+      "block": 1,
+      "signal_sha256": "c1cdd34d4c46b028ab4bc5693086e9a8ce8539bdf1cf2fa24e38fbc22f3d365b",
+      "old_pair_sha256": "e8125cfd78c940a4811739a27f759c6787841776b9cc9719c5e12261daa23cd5",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "ozone",
+      "n": 54,
+      "scored": 46,
+      "horizon": 46,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "083dcaea7803a0080f1033cf66980441e95dc7fc349dd9dbe9638f34c93d61c3",
+      "old_pair_sha256": "859868a62161abc27bac3b70d41c420fd33b1eb2b35b23b8cd0ef65f9a019d5e",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 40,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.66187356403359e-08,
+            "fleet_p_value": 7.187058622890695e-07,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 25,
+            "end": 40,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.1225809373094005,
+            "fact": 40,
+            "index": 47,
+            "split_index": 32
+          }
+        ],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10869565217391304
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "rail_lines",
+      "n": 37,
+      "scored": 29,
+      "horizon": 29,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "signal_sha256": "c60b940ac45396aba300c5ec94f3412944f4a3b213262a57ad0091b4ea96181a",
+      "old_pair_sha256": "8def7fc6a07ebdaa1572169652f9239e54f1d17932bf4d632442d524ae0ecb0f",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 10,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 25,
+            "end_exclusive": 30,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 10,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 25,
+            "end_exclusive": 30,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 10,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 25,
+            "end_exclusive": 30,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 10,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 25,
+            "end_exclusive": 30,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "run_log",
+      "n": 376,
+      "scored": 339,
+      "horizon": 339,
+      "columns": [
+        0,
+        1
+      ],
+      "first_block_end": 37,
+      "block": 1,
+      "signal_sha256": "c6d159b108e597b337d702ff1131f317b1e61dd9cc0ebe3c4be3a0eb5bbae293",
+      "old_pair_sha256": "b30c740bbef7a625d97e45f3f5e7d78c3459db4043ac357f8f1db7e565a3bb0d",
+      "joint": {
+        "flags": 0,
+        "releases": 4,
+        "events": [
+          {
+            "tick": 104,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00013117712923557532,
+            "fleet_p_value": 0.003541782489360534,
+            "alert": true,
+            "releases": 1,
+            "start": 73,
+            "split": 89,
+            "end": 104,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.1407398807784784e-08,
+            "fact": 104,
+            "index": 140,
+            "split_index": 125
+          },
+          {
+            "tick": 168,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.325480408919117e-05,
+            "fleet_p_value": 0.0006278797104081617,
+            "alert": true,
+            "releases": 2,
+            "start": 105,
+            "split": 137,
+            "end": 168,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 1.3969040038309722e-16,
+            "ar_p": 8.305287174711131e-08,
+            "fact": 168,
+            "index": 204,
+            "split_index": 173
+          },
+          {
+            "tick": 208,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 3,
+            "start": 177,
+            "split": 193,
+            "end": 208,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.554575680371025e-09,
+            "fact": 208,
+            "index": 244,
+            "split_index": 229
+          },
+          {
+            "tick": 272,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0002854768757028984,
+            "fleet_p_value": 0.007707875643978257,
+            "alert": true,
+            "releases": 4,
+            "start": 209,
+            "split": 241,
+            "end": 272,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 1.636437419435886e-10,
+            "ar_p": 1.019560270367494e-06,
+            "fact": 272,
+            "index": 308,
+            "split_index": 277
+          }
+        ],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.058997050147492625
+          },
+          {
+            "index": 96,
+            "end_exclusive": 101,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.058997050147492625
+          },
+          {
+            "index": 114,
+            "end_exclusive": 119,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.058997050147492625
+          },
+          {
+            "index": 174,
+            "end_exclusive": 179,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.058997050147492625
+          },
+          {
+            "index": 204,
+            "end_exclusive": 209,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 0,
+            "rotation": 0.058997050147492625
+          },
+          {
+            "index": 240,
+            "end_exclusive": 245,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 4,
+            "rotation": 0.058997050147492625
+          },
+          {
+            "index": 258,
+            "end_exclusive": 263,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.058997050147492625
+          },
+          {
+            "index": 317,
+            "end_exclusive": 322,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.058997050147492625
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 10,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.052380463718399065,
+            "fact": 32,
+            "index": 68,
+            "split_index": 53
+          },
+          {
+            "tick": 64,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 2,
+            "start": 33,
+            "split": 49,
+            "end": 64,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.41299941633584575,
+            "fact": 64,
+            "index": 100,
+            "split_index": 85
+          },
+          {
+            "tick": 96,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 3,
+            "start": 65,
+            "split": 81,
+            "end": 96,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 4.59522146510688e-05,
+            "fact": 96,
+            "index": 132,
+            "split_index": 117
+          },
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 4,
+            "start": 97,
+            "split": 113,
+            "end": 128,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 128,
+            "index": 164,
+            "split_index": 149
+          },
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 5,
+            "start": 129,
+            "split": 145,
+            "end": 160,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.34869080527697743,
+            "fact": 160,
+            "index": 196,
+            "split_index": 181
+          },
+          {
+            "tick": 192,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 6,
+            "start": 161,
+            "split": 177,
+            "end": 192,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.06172981512696627,
+            "fact": 192,
+            "index": 228,
+            "split_index": 213
+          },
+          {
+            "tick": 224,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 7,
+            "start": 193,
+            "split": 209,
+            "end": 224,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 224,
+            "index": 260,
+            "split_index": 245
+          },
+          {
+            "tick": 256,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 8,
+            "start": 225,
+            "split": 241,
+            "end": 256,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 256,
+            "index": 292,
+            "split_index": 277
+          },
+          {
+            "tick": 288,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 9,
+            "start": 257,
+            "split": 273,
+            "end": 288,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 7.865249235159073e-08,
+            "fact": 288,
+            "index": 324,
+            "split_index": 309
+          },
+          {
+            "tick": 320,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.099285288611729e-06,
+            "fleet_p_value": 0.00011068070279251669,
+            "alert": true,
+            "releases": 10,
+            "start": 289,
+            "split": 305,
+            "end": 320,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.7844228623143062,
+            "fact": 320,
+            "index": 356,
+            "split_index": 341
+          }
+        ],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.14749262536873156
+          },
+          {
+            "index": 96,
+            "end_exclusive": 101,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 4,
+            "rotation": 0.14749262536873156
+          },
+          {
+            "index": 114,
+            "end_exclusive": 119,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.14749262536873156
+          },
+          {
+            "index": 174,
+            "end_exclusive": 179,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.14749262536873156
+          },
+          {
+            "index": 204,
+            "end_exclusive": 209,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.14749262536873156
+          },
+          {
+            "index": 240,
+            "end_exclusive": 245,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.14749262536873156
+          },
+          {
+            "index": 258,
+            "end_exclusive": 263,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 2,
+            "rotation": 0.14749262536873156
+          },
+          {
+            "index": 317,
+            "end_exclusive": 322,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.14749262536873156
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 7,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.001379116327585084,
+            "fleet_p_value": 0.037236140844797275,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.00023930243340661972,
+            "ar_p": 2.2388252071186423e-06,
+            "fact": 32,
+            "index": 68,
+            "split_index": 53
+          },
+          {
+            "tick": 100,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00023444054577755145,
+            "fleet_p_value": 0.00632989473599389,
+            "alert": true,
+            "releases": 2,
+            "start": 69,
+            "split": 85,
+            "end": 100,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 3.805853015869341e-07,
+            "fact": 100,
+            "index": 136,
+            "split_index": 121
+          },
+          {
+            "tick": 140,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0013789627673267042,
+            "fleet_p_value": 0.03723199471782102,
+            "alert": true,
+            "releases": 3,
+            "start": 109,
+            "split": 125,
+            "end": 140,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.006030421321846818,
+            "ar_p": 2.238575920984909e-06,
+            "fact": 140,
+            "index": 176,
+            "split_index": 161
+          },
+          {
+            "tick": 176,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0013031011976874355,
+            "fleet_p_value": 0.035183732337560766,
+            "alert": true,
+            "releases": 4,
+            "start": 145,
+            "split": 161,
+            "end": 176,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.1154240222198624e-06,
+            "fact": 176,
+            "index": 212,
+            "split_index": 197
+          },
+          {
+            "tick": 208,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.5736186191085517e-06,
+            "fleet_p_value": 4.2487702715930904e-05,
+            "alert": true,
+            "releases": 5,
+            "start": 177,
+            "split": 193,
+            "end": 208,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.554575680371025e-09,
+            "fact": 208,
+            "index": 244,
+            "split_index": 229
+          },
+          {
+            "tick": 240,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0002835701879270677,
+            "fleet_p_value": 0.007656395074030829,
+            "alert": true,
+            "releases": 6,
+            "start": 209,
+            "split": 225,
+            "end": 240,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.300723219401652e-05,
+            "ar_p": 4.603412141673176e-07,
+            "fact": 240,
+            "index": 276,
+            "split_index": 261
+          },
+          {
+            "tick": 284,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.9772020166691372e-05,
+            "fleet_p_value": 0.0005338445445006671,
+            "alert": true,
+            "releases": 7,
+            "start": 253,
+            "split": 269,
+            "end": 284,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.300723219401652e-05,
+            "ar_p": 3.2097435335537937e-08,
+            "fact": 284,
+            "index": 320,
+            "split_index": 305
+          }
+        ],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10324483775811209
+          },
+          {
+            "index": 96,
+            "end_exclusive": 101,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10324483775811209
+          },
+          {
+            "index": 114,
+            "end_exclusive": 119,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10324483775811209
+          },
+          {
+            "index": 174,
+            "end_exclusive": 179,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 2,
+            "rotation": 0.10324483775811209
+          },
+          {
+            "index": 204,
+            "end_exclusive": 209,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10324483775811209
+          },
+          {
+            "index": 240,
+            "end_exclusive": 245,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 4,
+            "rotation": 0.10324483775811209
+          },
+          {
+            "index": 258,
+            "end_exclusive": 263,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10324483775811209
+          },
+          {
+            "index": 317,
+            "end_exclusive": 322,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 3,
+            "rotation": 0.10324483775811209
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 96,
+            "end_exclusive": 101,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 114,
+            "end_exclusive": 119,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 174,
+            "end_exclusive": 179,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 204,
+            "end_exclusive": 209,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 240,
+            "end_exclusive": 245,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 258,
+            "end_exclusive": 263,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 317,
+            "end_exclusive": 322,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "seatbelts",
+      "n": 192,
+      "scored": 173,
+      "horizon": 173,
+      "columns": [
+        0
+      ],
+      "first_block_end": 19,
+      "block": 1,
+      "signal_sha256": "b7d06e6f1bb7d7e6e7672a9e1d62fb3d6dca1c4f8f69656a5a1711c6477e2023",
+      "old_pair_sha256": "b2018e929dcec1e310477977e463bcee6b21a63837b30436dc815b10a065de22",
+      "joint": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.849039131442206e-05,
+            "fleet_p_value": 0.001309240565489396,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 65,
+            "end": 128,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 5.387821257158006e-06,
+            "ar_p": 0.8969928305711893,
+            "fact": 128,
+            "index": 146,
+            "split_index": 83
+          }
+        ],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.028901734104046242
+          },
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.028901734104046242
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "shanghai_license",
+      "n": 205,
+      "scored": 185,
+      "horizon": 185,
+      "columns": [
+        0
+      ],
+      "first_block_end": 20,
+      "block": 1,
+      "signal_sha256": "0cd59ae01fb5113b925bc80c2edcf23f0f2b8126245857a47f55db7652feeebf",
+      "old_pair_sha256": "b20ffbc7666d17cff3111eccb146e2c97f43d10bd63bebd593ccdb9dc2b41223",
+      "joint": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 88,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.6371960931328915e-07,
+            "fleet_p_value": 1.2520429451458809e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 25,
+            "split": 57,
+            "end": 88,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 9.660825194026856e-09,
+            "ar_p": 3.1187835888014974e-14,
+            "fact": 88,
+            "index": 107,
+            "split_index": 76
+          },
+          {
+            "tick": 136,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.7902831679791908e-05,
+            "fleet_p_value": 0.0004833764553543816,
+            "alert": true,
+            "releases": 2,
+            "start": 105,
+            "split": 121,
+            "end": 136,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.5301565538283678e-07,
+            "fact": 136,
+            "index": 155,
+            "split_index": 140
+          }
+        ],
+        "windows": [
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05405405405405406
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 4,
+        "events": [
+          {
+            "tick": 72,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0003440799501104606,
+            "fleet_p_value": 0.009290158652982437,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 41,
+            "end": 72,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 7.168332293967927e-06,
+            "ar_p": 0.13532097996118564,
+            "fact": 72,
+            "index": 91,
+            "split_index": 60
+          },
+          {
+            "tick": 104,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0003861846166699933,
+            "fleet_p_value": 0.01042698465008982,
+            "alert": true,
+            "releases": 2,
+            "start": 73,
+            "split": 89,
+            "end": 104,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.1730858281571099e-06,
+            "fact": 104,
+            "index": 123,
+            "split_index": 108
+          },
+          {
+            "tick": 136,
+            "flag": false,
+            "eligible": true,
+            "p_value": 7.785980174798252e-07,
+            "fleet_p_value": 2.102214647195528e-05,
+            "alert": true,
+            "releases": 3,
+            "start": 105,
+            "split": 121,
+            "end": 136,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.5301565538283678e-07,
+            "fact": 136,
+            "index": 155,
+            "split_index": 140
+          },
+          {
+            "tick": 168,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0003861846166699933,
+            "fleet_p_value": 0.01042698465008982,
+            "alert": true,
+            "releases": 4,
+            "start": 137,
+            "split": 153,
+            "end": 168,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 0.6642564966324164,
+            "fact": 168,
+            "index": 187,
+            "split_index": 172
+          }
+        ],
+        "windows": [
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10810810810810811
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 3,
+        "events": [
+          {
+            "tick": 40,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.383421112307713e-06,
+            "fleet_p_value": 0.00011835237003230827,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 25,
+            "end": 40,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 1.0,
+            "ar_p": 3.746513771203173e-08,
+            "fact": 40,
+            "index": 59,
+            "split_index": 44
+          },
+          {
+            "tick": 76,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0007621551094157827,
+            "fleet_p_value": 0.020578187954226137,
+            "alert": true,
+            "releases": 2,
+            "start": 45,
+            "split": 61,
+            "end": 76,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.006030421321846818,
+            "ar_p": 6.514146234322928e-06,
+            "fact": 76,
+            "index": 95,
+            "split_index": 80
+          },
+          {
+            "tick": 132,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.27744471912192e-05,
+            "fleet_p_value": 0.0014249100741629186,
+            "alert": true,
+            "releases": 3,
+            "start": 101,
+            "split": 117,
+            "end": 132,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.00023930243340661972,
+            "ar_p": 4.5106365120700164e-07,
+            "fact": 132,
+            "index": 151,
+            "split_index": 136
+          }
+        ],
+        "windows": [
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.08108108108108109
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "uk_coal_employ",
+      "n": 105,
+      "scored": 94,
+      "horizon": 95,
+      "columns": [
+        0
+      ],
+      "first_block_end": 10,
+      "block": 1,
+      "signal_sha256": "a60407512286c7998ec5120c88c0cfde9ea25f60d549a5b7dbfc1f3c27115005",
+      "old_pair_sha256": "2da458d8282f4493d9a79ec0ca916a8da684314f644decc853cf93582ac0facc",
+      "joint": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 88,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00010562314302085287,
+            "fleet_p_value": 0.0028518248615630277,
+            "alert": true,
+            "releases": 1,
+            "start": 57,
+            "split": 73,
+            "end": 88,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.33680284877628e-10,
+            "fact": 87,
+            "index": 97,
+            "split_index": 82
+          }
+        ],
+        "windows": [
+          {
+            "index": 15,
+            "end_exclusive": 20,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 45,
+            "end_exclusive": 50,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 68,
+            "end_exclusive": 73,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 36,
+            "flag": false,
+            "eligible": true,
+            "p_value": 6.814396323925991e-06,
+            "fleet_p_value": 0.00018398870074600178,
+            "alert": true,
+            "releases": 1,
+            "start": 5,
+            "split": 21,
+            "end": 36,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.0021030825987958445,
+            "fact": 35,
+            "index": 45,
+            "split_index": 30
+          },
+          {
+            "tick": 68,
+            "flag": false,
+            "eligible": true,
+            "p_value": 6.814396323925991e-06,
+            "fleet_p_value": 0.00018398870074600178,
+            "alert": true,
+            "releases": 2,
+            "start": 37,
+            "split": 53,
+            "end": 68,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 1.0,
+            "fact": 67,
+            "index": 77,
+            "split_index": 62
+          }
+        ],
+        "windows": [
+          {
+            "index": 15,
+            "end_exclusive": 20,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10638297872340426
+          },
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10638297872340426
+          },
+          {
+            "index": 45,
+            "end_exclusive": 50,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 0,
+            "rotation": 0.10638297872340426
+          },
+          {
+            "index": 68,
+            "end_exclusive": 73,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10638297872340426
+          },
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10638297872340426
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 88,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.277769116084097e-09,
+            "fleet_p_value": 1.1549976613427064e-07,
+            "alert": true,
+            "releases": 1,
+            "start": 57,
+            "split": 73,
+            "end": 88,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.33680284877628e-10,
+            "fact": 87,
+            "index": 97,
+            "split_index": 82
+          }
+        ],
+        "windows": [
+          {
+            "index": 15,
+            "end_exclusive": 20,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 45,
+            "end_exclusive": 50,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 68,
+            "end_exclusive": 73,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          },
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05319148936170213
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 15,
+            "end_exclusive": 20,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 45,
+            "end_exclusive": 50,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 68,
+            "end_exclusive": 73,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "unemployment_nl",
+      "n": 214,
+      "scored": 193,
+      "horizon": 193,
+      "columns": [
+        0
+      ],
+      "first_block_end": 21,
+      "block": 1,
+      "signal_sha256": "65438f543738aa6b1b3c6c18b4eea24636bb5dd6524ab9c5c0b702d0bd1c546d",
+      "old_pair_sha256": "2b720be58467e0e0411d11ea561da35fc5fd992eae42dc09616149fce1497e1c",
+      "joint": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 120,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0014623397879694573,
+            "fleet_p_value": 0.03948317427517535,
+            "alert": true,
+            "releases": 1,
+            "start": 57,
+            "split": 89,
+            "end": 120,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.867332917587171e-05,
+            "ar_p": 1.4189949258156926e-21,
+            "fact": 120,
+            "index": 140,
+            "split_index": 109
+          }
+        ],
+        "windows": [
+          {
+            "index": 131,
+            "end_exclusive": 136,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.025906735751295335
+          },
+          {
+            "index": 143,
+            "end_exclusive": 148,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.025906735751295335
+          },
+          {
+            "index": 180,
+            "end_exclusive": 185,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.025906735751295335
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 4,
+        "events": [
+          {
+            "tick": 64,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004059889559864032,
+            "fleet_p_value": 0.010961701811632888,
+            "alert": true,
+            "releases": 1,
+            "start": 33,
+            "split": 49,
+            "end": 64,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.0,
+            "fact": 64,
+            "index": 84,
+            "split_index": 69
+          },
+          {
+            "tick": 96,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.6192835870090526e-05,
+            "fleet_p_value": 0.0007072065684924444,
+            "alert": true,
+            "releases": 2,
+            "start": 65,
+            "split": 81,
+            "end": 96,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.20038470850842113,
+            "fact": 96,
+            "index": 116,
+            "split_index": 101
+          },
+          {
+            "tick": 136,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004059889559864032,
+            "fleet_p_value": 0.010961701811632888,
+            "alert": true,
+            "releases": 3,
+            "start": 105,
+            "split": 121,
+            "end": 136,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 0.031697644582587295,
+            "fact": 136,
+            "index": 156,
+            "split_index": 141
+          },
+          {
+            "tick": 168,
+            "flag": false,
+            "eligible": true,
+            "p_value": 8.185261209403289e-07,
+            "fleet_p_value": 2.2100205265388886e-05,
+            "alert": true,
+            "releases": 4,
+            "start": 137,
+            "split": 153,
+            "end": 168,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.0610885479188937,
+            "fact": 168,
+            "index": 188,
+            "split_index": 173
+          }
+        ],
+        "windows": [
+          {
+            "index": 131,
+            "end_exclusive": 136,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10362694300518134
+          },
+          {
+            "index": 143,
+            "end_exclusive": 148,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10362694300518134
+          },
+          {
+            "index": 180,
+            "end_exclusive": 185,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.10362694300518134
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 112,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.0334286151729977e-10,
+            "fleet_p_value": 5.490257260967095e-09,
+            "alert": true,
+            "releases": 1,
+            "start": 49,
+            "split": 81,
+            "end": 112,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 0.0030106995634621293,
+            "ar_p": 3.98711493171176e-12,
+            "fact": 112,
+            "index": 132,
+            "split_index": 101
+          }
+        ],
+        "windows": [
+          {
+            "index": 131,
+            "end_exclusive": 136,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 1,
+            "rotation": 0.025906735751295335
+          },
+          {
+            "index": 143,
+            "end_exclusive": 148,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.025906735751295335
+          },
+          {
+            "index": 180,
+            "end_exclusive": 185,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.025906735751295335
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 131,
+            "end_exclusive": 136,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 143,
+            "end_exclusive": 148,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 180,
+            "end_exclusive": 185,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "us_population",
+      "n": 816,
+      "scored": 735,
+      "horizon": 735,
+      "columns": [
+        0
+      ],
+      "first_block_end": 81,
+      "block": 1,
+      "signal_sha256": "9842614b537f927b0154350692f691e6f0dd01081749cdc67aa5658281de88d3",
+      "old_pair_sha256": "79fc8d4c0ba10f2b93aa288472d2c8cb464ad6afc1d55bba185d63148cda2867",
+      "joint": {
+        "flags": 0,
+        "releases": 3,
+        "events": [
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 7.502967287266021e-05,
+            "fleet_p_value": 0.002025801167561826,
+            "alert": true,
+            "releases": 1,
+            "start": 97,
+            "split": 129,
+            "end": 160,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 1.7864207826823856e-07,
+            "fact": 160,
+            "index": 240,
+            "split_index": 209
+          },
+          {
+            "tick": 288,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.568371985056232e-05,
+            "fleet_p_value": 0.0009634604359651828,
+            "alert": true,
+            "releases": 2,
+            "start": 161,
+            "split": 225,
+            "end": 288,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 1.6700662227175823e-37,
+            "ar_p": 1.878090518450648e-07,
+            "fact": 288,
+            "index": 368,
+            "split_index": 305
+          },
+          {
+            "tick": 400,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.652124805765007e-09,
+            "fleet_p_value": 9.86073697556552e-08,
+            "alert": true,
+            "releases": 3,
+            "start": 337,
+            "split": 369,
+            "end": 400,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 8.695535251821444e-12,
+            "fact": 400,
+            "index": 480,
+            "split_index": 449
+          }
+        ],
+        "windows": []
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 22,
+        "events": [
+          {
+            "tick": 32,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 1,
+            "start": 1,
+            "split": 17,
+            "end": 32,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.9324613063309924,
+            "fact": 32,
+            "index": 112,
+            "split_index": 97
+          },
+          {
+            "tick": 64,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 2,
+            "start": 33,
+            "split": 49,
+            "end": 64,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.9741898619000711,
+            "fact": 64,
+            "index": 144,
+            "split_index": 129
+          },
+          {
+            "tick": 96,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 3,
+            "start": 65,
+            "split": 81,
+            "end": 96,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 96,
+            "index": 176,
+            "split_index": 161
+          },
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 4,
+            "start": 97,
+            "split": 113,
+            "end": 128,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.11194000258230971,
+            "fact": 128,
+            "index": 208,
+            "split_index": 193
+          },
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 5,
+            "start": 129,
+            "split": 145,
+            "end": 160,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.45688888378874787,
+            "fact": 160,
+            "index": 240,
+            "split_index": 225
+          },
+          {
+            "tick": 192,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 6,
+            "start": 161,
+            "split": 177,
+            "end": 192,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 192,
+            "index": 272,
+            "split_index": 257
+          },
+          {
+            "tick": 224,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 7,
+            "start": 193,
+            "split": 209,
+            "end": 224,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 224,
+            "index": 304,
+            "split_index": 289
+          },
+          {
+            "tick": 256,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 8,
+            "start": 225,
+            "split": 241,
+            "end": 256,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.7634778187192873,
+            "fact": 256,
+            "index": 336,
+            "split_index": 321
+          },
+          {
+            "tick": 288,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 9,
+            "start": 257,
+            "split": 273,
+            "end": 288,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 288,
+            "index": 368,
+            "split_index": 353
+          },
+          {
+            "tick": 320,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 10,
+            "start": 289,
+            "split": 305,
+            "end": 320,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 320,
+            "index": 400,
+            "split_index": 385
+          },
+          {
+            "tick": 352,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 11,
+            "start": 321,
+            "split": 337,
+            "end": 352,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 352,
+            "index": 432,
+            "split_index": 417
+          },
+          {
+            "tick": 384,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 12,
+            "start": 353,
+            "split": 369,
+            "end": 384,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.0028677256887845726,
+            "fact": 384,
+            "index": 464,
+            "split_index": 449
+          },
+          {
+            "tick": 416,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 13,
+            "start": 385,
+            "split": 401,
+            "end": 416,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.5185443581112477,
+            "fact": 416,
+            "index": 496,
+            "split_index": 481
+          },
+          {
+            "tick": 448,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 14,
+            "start": 417,
+            "split": 433,
+            "end": 448,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 448,
+            "index": 528,
+            "split_index": 513
+          },
+          {
+            "tick": 480,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 15,
+            "start": 449,
+            "split": 465,
+            "end": 480,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 480,
+            "index": 560,
+            "split_index": 545
+          },
+          {
+            "tick": 512,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 16,
+            "start": 481,
+            "split": 497,
+            "end": 512,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.8389933096393116,
+            "fact": 512,
+            "index": 592,
+            "split_index": 577
+          },
+          {
+            "tick": 544,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 17,
+            "start": 513,
+            "split": 529,
+            "end": 544,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 544,
+            "index": 624,
+            "split_index": 609
+          },
+          {
+            "tick": 576,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 18,
+            "start": 545,
+            "split": 561,
+            "end": 576,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.26891778703068303,
+            "fact": 576,
+            "index": 656,
+            "split_index": 641
+          },
+          {
+            "tick": 608,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 19,
+            "start": 577,
+            "split": 593,
+            "end": 608,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 608,
+            "index": 688,
+            "split_index": 673
+          },
+          {
+            "tick": 640,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 20,
+            "start": 609,
+            "split": 625,
+            "end": 640,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 640,
+            "index": 720,
+            "split_index": 705
+          },
+          {
+            "tick": 672,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 21,
+            "start": 641,
+            "split": 657,
+            "end": 672,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.21016433533744436,
+            "fact": 672,
+            "index": 752,
+            "split_index": 737
+          },
+          {
+            "tick": 704,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.8561218408738985e-06,
+            "fleet_p_value": 0.00015811528970359527,
+            "alert": true,
+            "releases": 22,
+            "start": 673,
+            "split": 689,
+            "end": 704,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 1.0,
+            "fact": 704,
+            "index": 784,
+            "split_index": 769
+          }
+        ],
+        "windows": []
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 3,
+        "events": [
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 7.502967287266021e-05,
+            "fleet_p_value": 0.002025801167561826,
+            "alert": true,
+            "releases": 1,
+            "start": 97,
+            "split": 129,
+            "end": 160,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 1.7864207826823856e-07,
+            "fact": 160,
+            "index": 240,
+            "split_index": 209
+          },
+          {
+            "tick": 288,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.568371985056232e-05,
+            "fleet_p_value": 0.0009634604359651828,
+            "alert": true,
+            "releases": 2,
+            "start": 161,
+            "split": 225,
+            "end": 288,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 1.6700662227175823e-37,
+            "ar_p": 1.878090518450648e-07,
+            "fact": 288,
+            "index": 368,
+            "split_index": 305
+          },
+          {
+            "tick": 400,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.652124805765007e-09,
+            "fleet_p_value": 9.86073697556552e-08,
+            "alert": true,
+            "releases": 3,
+            "start": 337,
+            "split": 369,
+            "end": 400,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 8.695535251821444e-12,
+            "fact": 400,
+            "index": 480,
+            "split_index": 449
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "usd_isk",
+      "n": 247,
+      "scored": 223,
+      "horizon": 223,
+      "columns": [
+        0
+      ],
+      "first_block_end": 24,
+      "block": 1,
+      "signal_sha256": "b177223a19391fc69d88563da1f815b3473935d6c97c0732293ecfc1a7759cfa",
+      "old_pair_sha256": "27a8accd838837b5f12d910c918e2db4d1c8fbd73b72c54f5c5d71140cf1568e",
+      "joint": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 112,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.0647000540243846e-05,
+            "fleet_p_value": 0.001367469014586584,
+            "alert": true,
+            "releases": 1,
+            "start": 81,
+            "split": 97,
+            "end": 112,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 3.517152815294711e-07,
+            "fact": 112,
+            "index": 135,
+            "split_index": 120
+          }
+        ],
+        "windows": [
+          {
+            "index": 120,
+            "end_exclusive": 125,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.02242152466367713
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 5,
+        "events": [
+          {
+            "tick": 36,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004753041435938379,
+            "fleet_p_value": 0.012833211877033625,
+            "alert": true,
+            "releases": 1,
+            "start": 5,
+            "split": 21,
+            "end": 36,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.0,
+            "fact": 36,
+            "index": 59,
+            "split_index": 44
+          },
+          {
+            "tick": 100,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004753041435938379,
+            "fleet_p_value": 0.012833211877033625,
+            "alert": true,
+            "releases": 2,
+            "start": 69,
+            "split": 85,
+            "end": 100,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.288218416483314e-05,
+            "fact": 100,
+            "index": 123,
+            "split_index": 108
+          },
+          {
+            "tick": 132,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.0664783457666963e-05,
+            "fleet_p_value": 0.0008279491533570081,
+            "alert": true,
+            "releases": 3,
+            "start": 101,
+            "split": 117,
+            "end": 132,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.9322457491366211,
+            "fact": 132,
+            "index": 155,
+            "split_index": 140
+          },
+          {
+            "tick": 164,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0004753041435938379,
+            "fleet_p_value": 0.012833211877033625,
+            "alert": true,
+            "releases": 4,
+            "start": 133,
+            "split": 149,
+            "end": 164,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 3.3007232194016517e-06,
+            "ar_p": 1.0,
+            "fact": 164,
+            "index": 187,
+            "split_index": 172
+          },
+          {
+            "tick": 200,
+            "flag": false,
+            "eligible": true,
+            "p_value": 9.582744830520926e-07,
+            "fleet_p_value": 2.5873411042406503e-05,
+            "alert": true,
+            "releases": 5,
+            "start": 169,
+            "split": 185,
+            "end": 200,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.4017345551650916,
+            "fact": 200,
+            "index": 223,
+            "split_index": 208
+          }
+        ],
+        "windows": [
+          {
+            "index": 120,
+            "end_exclusive": 125,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 3,
+            "rotation": 0.11210762331838565
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 96,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00155105443782281,
+            "fleet_p_value": 0.041878469821215875,
+            "alert": true,
+            "releases": 1,
+            "start": 33,
+            "split": 65,
+            "end": 96,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 0.8674721994029314,
+            "ar_p": 2.585090729704683e-05,
+            "fact": 96,
+            "index": 119,
+            "split_index": 88
+          }
+        ],
+        "windows": [
+          {
+            "index": 120,
+            "end_exclusive": 125,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.02242152466367713
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 120,
+            "end_exclusive": 125,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "well_log",
+      "n": 675,
+      "scored": 608,
+      "horizon": 608,
+      "columns": [
+        0
+      ],
+      "first_block_end": 67,
+      "block": 1,
+      "signal_sha256": "80573ff40af971c3a35eec2808e00ad7f9c6dd39b8c4b7f04808e2eb15e566f9",
+      "old_pair_sha256": "bea3c5f895f783d7c6689342a29078e3b80376242f4348feac3ef6664010b0b7",
+      "joint": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 144,
+            "flag": false,
+            "eligible": true,
+            "p_value": 9.725628239325954e-08,
+            "fleet_p_value": 2.625919624618008e-06,
+            "alert": true,
+            "releases": 1,
+            "start": 17,
+            "split": 81,
+            "end": 144,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 6.27459886408126e-10,
+            "ar_p": 1.0665248787808606e-11,
+            "fact": 144,
+            "index": 210,
+            "split_index": 147
+          },
+          {
+            "tick": 544,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.705803300189988e-05,
+            "fleet_p_value": 0.001000566891051297,
+            "alert": true,
+            "releases": 2,
+            "start": 289,
+            "split": 417,
+            "end": 544,
+            "channel": 0,
+            "width": 128,
+            "rank_p": 7.001248411844882e-32,
+            "ar_p": 6.176338833649979e-07,
+            "fact": 544,
+            "index": 610,
+            "split_index": 483
+          }
+        ],
+        "windows": [
+          {
+            "index": 179,
+            "end_exclusive": 184,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          },
+          {
+            "index": 255,
+            "end_exclusive": 260,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          },
+          {
+            "index": 281,
+            "end_exclusive": 286,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          },
+          {
+            "index": 311,
+            "end_exclusive": 316,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          },
+          {
+            "index": 343,
+            "end_exclusive": 348,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          },
+          {
+            "index": 402,
+            "end_exclusive": 407,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          },
+          {
+            "index": 422,
+            "end_exclusive": 427,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          },
+          {
+            "index": 464,
+            "end_exclusive": 469,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01644736842105263
+          }
+        ]
+      },
+      "rank": {
+        "flags": 0,
+        "releases": 5,
+        "events": [
+          {
+            "tick": 128,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.677873251844584e-07,
+            "fleet_p_value": 1.2630257779980378e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 65,
+            "split": 97,
+            "end": 128,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 1.3559052903897342e-09,
+            "ar_p": 0.30674783009271916,
+            "fact": 128,
+            "index": 194,
+            "split_index": 163
+          },
+          {
+            "tick": 204,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00015438866671394822,
+            "fleet_p_value": 0.004168494001276603,
+            "alert": true,
+            "releases": 2,
+            "start": 173,
+            "split": 189,
+            "end": 204,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.08008532280884821,
+            "fact": 204,
+            "index": 270,
+            "split_index": 255
+          },
+          {
+            "tick": 260,
+            "flag": false,
+            "eligible": true,
+            "p_value": 4.824645834810882e-06,
+            "fleet_p_value": 0.00013026543753989384,
+            "alert": true,
+            "releases": 3,
+            "start": 229,
+            "split": 245,
+            "end": 260,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 0.15462105287688532,
+            "fact": 260,
+            "index": 326,
+            "split_index": 311
+          },
+          {
+            "tick": 292,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00015438866671394822,
+            "fleet_p_value": 0.004168494001276603,
+            "alert": true,
+            "releases": 4,
+            "start": 261,
+            "split": 277,
+            "end": 292,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 2.1294988512268718e-07,
+            "ar_p": 0.12711829697035515,
+            "fact": 292,
+            "index": 358,
+            "split_index": 343
+          },
+          {
+            "tick": 400,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.3329846919392657e-06,
+            "fleet_p_value": 8.999058668236019e-05,
+            "alert": true,
+            "releases": 5,
+            "start": 337,
+            "split": 369,
+            "end": 400,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 9.660825194026856e-09,
+            "ar_p": 1.0,
+            "fact": 400,
+            "index": 466,
+            "split_index": 435
+          }
+        ],
+        "windows": [
+          {
+            "index": 179,
+            "end_exclusive": 184,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04111842105263158
+          },
+          {
+            "index": 255,
+            "end_exclusive": 260,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04111842105263158
+          },
+          {
+            "index": 281,
+            "end_exclusive": 286,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04111842105263158
+          },
+          {
+            "index": 311,
+            "end_exclusive": 316,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04111842105263158
+          },
+          {
+            "index": 343,
+            "end_exclusive": 348,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04111842105263158
+          },
+          {
+            "index": 402,
+            "end_exclusive": 407,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04111842105263158
+          },
+          {
+            "index": 422,
+            "end_exclusive": 427,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04111842105263158
+          },
+          {
+            "index": 464,
+            "end_exclusive": 469,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 2,
+            "rotation": 0.04111842105263158
+          }
+        ]
+      },
+      "ar": {
+        "flags": 0,
+        "releases": 4,
+        "events": [
+          {
+            "tick": 144,
+            "flag": false,
+            "eligible": true,
+            "p_value": 1.6531135621103342e-09,
+            "fleet_p_value": 4.463406617697903e-08,
+            "alert": true,
+            "releases": 1,
+            "start": 17,
+            "split": 81,
+            "end": 144,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 6.27459886408126e-10,
+            "ar_p": 1.0665248787808606e-11,
+            "fact": 144,
+            "index": 210,
+            "split_index": 147
+          },
+          {
+            "tick": 176,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.00021315302229928234,
+            "fleet_p_value": 0.005755131602080624,
+            "alert": true,
+            "releases": 2,
+            "start": 145,
+            "split": 161,
+            "end": 176,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 0.006030421321846818,
+            "ar_p": 2.9400416868866525e-07,
+            "fact": 176,
+            "index": 242,
+            "split_index": 227
+          },
+          {
+            "tick": 432,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0006289706628271955,
+            "fleet_p_value": 0.016982207896334284,
+            "alert": true,
+            "releases": 3,
+            "start": 369,
+            "split": 401,
+            "end": 432,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 7.168332293967927e-06,
+            "ar_p": 1.82310337051361e-06,
+            "fact": 432,
+            "index": 498,
+            "split_index": 467
+          },
+          {
+            "tick": 608,
+            "flag": false,
+            "eligible": true,
+            "p_value": 5.524543066543161e-08,
+            "fleet_p_value": 1.4916266279666537e-06,
+            "alert": true,
+            "releases": 4,
+            "start": 481,
+            "split": 545,
+            "end": 608,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 0.0018919698947070871,
+            "ar_p": 3.564221333253652e-10,
+            "fact": 608,
+            "index": 674,
+            "split_index": 611
+          }
+        ],
+        "windows": [
+          {
+            "index": 179,
+            "end_exclusive": 184,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          },
+          {
+            "index": 255,
+            "end_exclusive": 260,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          },
+          {
+            "index": 281,
+            "end_exclusive": 286,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          },
+          {
+            "index": 311,
+            "end_exclusive": 316,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          },
+          {
+            "index": 343,
+            "end_exclusive": 348,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          },
+          {
+            "index": 402,
+            "end_exclusive": 407,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          },
+          {
+            "index": 422,
+            "end_exclusive": 427,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          },
+          {
+            "index": 464,
+            "end_exclusive": 469,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03289473684210526
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 179,
+            "end_exclusive": 184,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 255,
+            "end_exclusive": 260,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 281,
+            "end_exclusive": 286,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 311,
+            "end_exclusive": 316,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 343,
+            "end_exclusive": 348,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 402,
+            "end_exclusive": 407,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 422,
+            "end_exclusive": 427,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 464,
+            "end_exclusive": 469,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

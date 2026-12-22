@@ -1,0 +1,19 @@
+{
+  "addresses": [
+    "KCLT",
+    "KCLE",
+    "KBNA",
+    "KCVG",
+    "KDEN",
+    "KRDU"
+  ],
+  "scale": 4,
+  "horizon": 240,
+  "delta": 0.025,
+  "recovery": 18,
+  "stride": 6,
+  "rule": "fixed90",
+  "first_mass": 0.5,
+  "mode": "standalone",
+  "alpha": 0.05
+}

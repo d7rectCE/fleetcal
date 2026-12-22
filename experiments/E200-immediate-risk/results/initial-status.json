@@ -1,0 +1,47 @@
+{
+  "artifacts": {
+    "200016-dependent.npy": "df7543777ee103f616f41a097e4c6f9028590571d41c81d643b2cb9e6599ac1e",
+    "200016-iid.npy": "ec74d8ae698389b616135f861a37652439f43208e711e45b33c373ebbeb4397e",
+    "200016-moderate.npy": "2758f268d9a8ab8f5ec54b7e2af36bf938bc0e21e50a61f3f24d9f6f491fc829",
+    "200016-pulse.npy": "6d399a7280a794604507f27feca11e22563966aa0e277a8d5a2c58dbba6d2215",
+    "200016-stationary.npy": "60310ebcca4bebd2dc740bf1451cde5945eb2ce15ca4f8c4298cea0e3f81cefc",
+    "200016-strong.npy": "144d39a33fad369efe32452e01cd9fd6d9036cdb28cfe3fe01b4443441ffcb39",
+    "200116-dependent.npy": "6f08442dbde781e85fecb8fd8e48797f0e09766395a56338ff6a26e383ba0542",
+    "200116-iid.npy": "c0066240231448aa07f8dd3dddd58d7e6c1a098db9d14c6aa25c05eb67471743",
+    "200116-moderate.npy": "059b95fbb2d3b0e8418bd0f28b7b7aa27d85b714988941d8e46f85c90c86ee10",
+    "200116-pulse.npy": "62058a715d6deb1c724c2d896a05ef21cc47404929a977fce17ec13aed5d0fe7",
+    "200116-stationary.npy": "d58c82fb1838770ae40bcae7948da50b44f9cace92855197b7d5aadba08389a2",
+    "200116-strong.npy": "4476ca3a9244800d77ed859ecf16038271d727cfc82773acde77afe7a7032036",
+    "summary.json": "7e26bbd367dd303d740180e073ebb47500e8c0b565a4c464ad0976f618b0aea4"
+  },
+  "columns": [
+    "PH+0",
+    "PH+96",
+    "scan",
+    "scan K=1",
+    "PH",
+    "mean",
+    "fixed",
+    "split",
+    "white"
+  ],
+  "inputs": {
+    "experiments/E200-immediate-risk/README.md": "0828ba351db302b852f50285c2ab6e84a382f5983f67d0db0c814e6638fc318f",
+    "experiments/E200-immediate-risk/reproduce.py": "6d3af66c60d5a1d4f672fc4aa660309cc86cf02ce73e7e4632011657472efeb2",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3"
+  },
+  "no_release": 0,
+  "seeds": [
+    200016,
+    200116
+  ],
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

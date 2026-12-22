@@ -1,0 +1,33 @@
+{
+  "id": "E229",
+  "topic": "Distribution of maxima over real detector flags. Short calibration history without generating raw time series.",
+  "previous": "E16 tested a fitted tail with an order statistic threshold. E212 scored genuine detector flags and used 20,000 null periods. E229 asks whether explicit shape assumptions give useful resolution at B=60. E212 results are already known. This is diagnostic reuse, not an unseen production holdout.",
+  "contract": "One detector per policy, one application per address in 720 facts on the first flag with p<=1/2000. For homogeneous K=100, E[V]=100*Pr(null application), target .05. No simultaneous use of policies. Fixed complete bank incl -inf flagless. Missing paths forbidden. No conditional-on-flag guarantee.",
+  "methods": [
+    "rank",
+    "point",
+    "bins"
+  ],
+  "rule": "Use docs/research/record-tail.json. Raw plus-one rank on all finite raw scores incl ties. Only strictly above max(bank,u) and k>0, take min(rank,(k+1)/(B+1)*(1+L_new/sum(U_old))^-k). Point uses actual excesses. Bins uses the lower and upper edges of excess intervals ((j-1)/4,j/4], requires a strictly higher bin than every historical exceedance. The original raw rank is kept everywhere else.",
+  "guarantees": "Joint exchangeability suffices for rank. Point requires iid maxima and continuous IFRA conditional excess. Bins requires iid and, for each reachable positive i<j, -log P(J>=j) / (j-1) >= -log P(J>i) / i conditional on exceedance. With a uniform distributional transform inside each atom, latent negative logs are iid Exp(1) and on strict bin records the ratio of the new negative log to the sum of historical ones dominates L_new/sum(U_old). Apply the same pre-selection bound as in record-tail.json. Raw rank and binned record modifications coincide in rejection sets at q>=1/(B+1). The assumed shape is NOT established for E212. Extrapolations are research only.",
+  "data": "E212-native-rate/results NPZ per seed 21201,21202 and method adwin,ddm,ph. Check live complete status and SHA256. Use only record fields offsets, ticks, scores, maxima and counts. All queries independent of the bank within each seed. Null 40,000 per seed, step25, step45 and ramp45 each 4,000. First altered fact 241. Flag scores are external E212 severity at River flags, not River internals. No claims of identical achieved level.",
+  "grid": {
+    "B": [
+      12,
+      60,
+      120
+    ],
+    "u": [
+      0,
+      1.5,
+      2
+    ],
+    "bin_width": 0.25,
+    "bank_count": 100,
+    "local_q": "1/2000",
+    "K": 100
+  },
+  "primary": "B=60,u=1.5,bins,first bank of each seed. For each detector in both seeds require upper 95% one-sided exact Clopper-Pearson E[V]<=.05 conditional on this bank AND lower one-sided 95% probability of first on-time detection at ticks 241..432 on step45 >=.80. Refute when opposite bounds exclude target, else unresolved. Cellwise intervals only. Advance a passing detector to new validation, never promote without shape justification and transfer. An inactive bank counts as a miss.",
+  "sensitivity": "For every B use first 100 consecutive disjoint banks of size B from the bank pool. Calculate distributions across banks of achieved E[V], on-time detections, chance k=0, early first alarms, late and missed paths, penalized delay 480 for misses or early alarms. Reuse identical queries across banks and settings, never multiply their sample sizes. Store raw counts by bank, cellwise exact intervals for first bank, min/median/p90/max descriptive summaries. Rank has no attainable rejection for this grid. No picking a best threshold on the holdout.",
+  "execution": "From code: .venv/Scripts/python.exe -B -X utf8 experiments/E229-record-tail/run.py --pilot, then without --pilot, then --verify. Python 3.12.10, NumPy 2.3.5, SciPy 1.18.1. Expected seconds to minutes. Pilot three detectors at first seed with full p oracle and small query subset, no tuning. Independent boundary checks plus unit tests. JSON only."
+}

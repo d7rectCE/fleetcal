@@ -1,0 +1,241 @@
+{
+  "cases": {
+    "cooler": {
+      "thresholds": {
+        "TS1": [
+          0.1,
+          7.428314548779735,
+          0.6553833333333327
+        ],
+        "TS2": [
+          0.1,
+          8.50995607311962,
+          0.6902333333333324
+        ]
+      },
+      "groups": {
+        "normal": {
+          "PH": {
+            "n": 304,
+            "at30": 9,
+            "at60": 57,
+            "median": 50.0
+          },
+          "S": {
+            "n": 304,
+            "at30": 0,
+            "at60": 21,
+            "median": 51.0
+          },
+          "M": {
+            "n": 304,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "F": {
+            "n": 304,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "J": {
+            "n": 304,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "mae_without_F": 0
+        },
+        "weak": {
+          "PH": {
+            "n": 480,
+            "at30": 80,
+            "at60": 480,
+            "median": 33.0
+          },
+          "S": {
+            "n": 480,
+            "at30": 80,
+            "at60": 480,
+            "median": 33.0
+          },
+          "M": {
+            "n": 480,
+            "at30": 480,
+            "at60": 480,
+            "median": 12.0
+          },
+          "F": {
+            "n": 480,
+            "at30": 80,
+            "at60": 480,
+            "median": 33.0
+          },
+          "J": {
+            "n": 480,
+            "at30": 80,
+            "at60": 480,
+            "median": 33.0
+          },
+          "mae_without_F": 0
+        },
+        "strong": {
+          "PH": {
+            "n": 480,
+            "at30": 420,
+            "at60": 475,
+            "median": 26.0
+          },
+          "S": {
+            "n": 480,
+            "at30": 415,
+            "at60": 474,
+            "median": 26.0
+          },
+          "M": {
+            "n": 480,
+            "at30": 480,
+            "at60": 480,
+            "median": 5.0
+          },
+          "F": {
+            "n": 480,
+            "at30": 420,
+            "at60": 475,
+            "median": 26.0
+          },
+          "J": {
+            "n": 480,
+            "at30": 415,
+            "at60": 474,
+            "median": 26.0
+          },
+          "mae_without_F": 5
+        }
+      }
+    },
+    "pump": {
+      "thresholds": {
+        "FS1": [
+          0.1,
+          64.3927255315963,
+          3.3820850000000005
+        ]
+      },
+      "groups": {
+        "normal": {
+          "PH": {
+            "n": 304,
+            "at30": 304,
+            "at60": 304,
+            "median": 10.0
+          },
+          "S": {
+            "n": 304,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "M": {
+            "n": 304,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "F": {
+            "n": 304,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "J": {
+            "n": 304,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "mae_without_F": 0
+        },
+        "weak": {
+          "PH": {
+            "n": 280,
+            "at30": 280,
+            "at60": 280,
+            "median": 11.0
+          },
+          "S": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "M": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "F": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "J": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "mae_without_F": 0
+        },
+        "strong": {
+          "PH": {
+            "n": 280,
+            "at30": 280,
+            "at60": 280,
+            "median": 10.0
+          },
+          "S": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "M": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "F": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "J": {
+            "n": 280,
+            "at30": 0,
+            "at60": 0,
+            "median": null
+          },
+          "mae_without_F": 0
+        }
+      }
+    }
+  },
+  "archive_sha": "24128aad2ee45eea7e6b63ebbd9992cdf25d0483a2cebefbfc13bc69079af1f2",
+  "decision": {
+    "cooler": true,
+    "pump": false
+  },
+  "missing": 61,
+  "hashes": {
+    "experiments/E284-score-loss/run.py": "7326f719f6f930643276cd05982eb0589f4ea82eeee9854f4bc256e987d17722",
+    "fleetcal/score_loss.py": "47f94871f1540567e837ccd99d3bb4b1ca512197a3221da7d0c130baf47aa011",
+    "fleetcal/river_score.py": "7405633279202a7691672669ec34cf3c049ed88e78f53136777eb9226cc83efa",
+    "cases.jsonl": "a3210134d7896815c4b5be68868c33b0de35f3b2aedb29a5e9f3cbe780b93fdc"
+  }
+}

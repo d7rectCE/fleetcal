@@ -1,0 +1,23 @@
+{
+  "id": "E229G",
+  "question": "E229E showed 4/10 attainable targets by 192 and all four associated with lower mistake rates. Ranks of a one-sided deterioration score are not an answer to a two-sided change question. Freeze a direct change annotation on genuine ADWIN flags with a direction, and a distinct one-sided deterioration policy. Check transfer to authors' other data orderings before choosing any new settings.",
+  "registration": "Prior to authorizing download for this experiment, only case names, sizes, label indices, and HEAD status were inspected for the two imbalanced CSV files. The five balanced streams were used in E223 and E229E. No individual row is treated as independent across shared-source variants. This is a local protocol record, no external timestamping.",
+  "new_streams": {
+    "abrupt_imbalanced": [
+      83859,
+      128651,
+      182320,
+      242883,
+      268380
+    ],
+    "gradual_imbalanced": [
+      58159
+    ]
+  },
+  "input": "The two imbalance variants shipped by River 0.26.1, Google Drive dataset links listed in Insects.variant_configs. File sizes 94893622 and 38339554 bytes. Capture SHA-256 on fetch, verify shape, classes, hash and finiteness. Change points from Table 2 of https://arxiv.org/pdf/2005.00113 . Author-controlled reordering of real insect observations. Label dates are scenario anchors, not worsening guarantees. Count exact complete-row duplicates with E229E and training prefixes, both globally and in target windows, to assess transfer limitations. Do not select or exclude rows after seeing overlap.",
+  "execution": "From code, .venv/Scripts/python.exe -B -X utf8 experiments/E229G-direction/fetch.py then run.py --pilot on three toy patterns, run.py then run.py --verify (same directory and python). Local only, results JSON. Python 3.12.10, River 0.26.1, numpy 2.3.5, scipy 1.18.1. A few minutes. Verify gross counts and all first alarms. If an input is unavailable mark that test unavailable; do not substitute a different dataset.",
+  "freeze": "Same frozen first 2048 5NN model, zero-based indices, 720-example cold periods from 2048, first 19 periods as fixed bank, label at end of example, exact E212 score at every flag. Same no-reset continuous-clock diagnostic as E229E for raw ADWIN only. E229E had zero calendar PH/DDM on-time hits, so ADWIN alone is a development choice. Evaluate all five old streams for explanation and both new streams separately for the sole transfer screen. Do not treat any combination as an ensemble.",
+  "methods": "For each native ADWIN flag define up=E212 score on mistakes and down=the same score on their complements, both computed only through the flag within its period. Direction is the larger, ties neutral. Primary change score max(up,down), and its historical ranks include this same maximization. Separate diagnostic worsening score up alone, neutral or down need not imply deterioration. Diagnostic binary score 1 at every ADWIN flag. For each policy rank=(1+# historical period maxima at least that high)/(1+B), B number of available complete periods capped at first 19, including empty. Admit the first rank<=0.05 per period only, annotate every flag. Use empirical ranks only, p_value null without exchangeability. A signed description is not its own p-value. Never combine policies.",
+  "metrics": "Use the E229E primary 192-example window clipped by next anchor or file end, secondary width 1000; cross period boundaries and keep partial last period. Include pre-ready anchors. Report first lag, count, unmatched workload, missed, pre/post 192 mistake totals, matched sign concordance, all exact inputs. Circular reference is the exact expected number of windows having at least one issue under a uniform integer circular shift of all issue positions together across monitored examples per stream. It is descriptive, not a significance test.",
+  "gate": "Across the six new targets only at width 192 require at least three matched primary issues, at least half the issues matched and strictly more hits than the circular reference. Show both streams separately even if one has no hit. A pass permits testing on an unrelated source, not a field guarantee. If raw alarm opportunity <3, no change to the same-flag p transform can achieve this aim. Withhold field E[V] and FDR claims. No 40k calibration claim, no IID inference on labels."
+}

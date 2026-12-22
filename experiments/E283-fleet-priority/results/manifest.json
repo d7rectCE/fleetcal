@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "docs/research/architecture-720/priority.md": "90efecd4a8a47f05aa9806d0381804e4039c637a855879dec02788c1f81ea959",
+    "experiments/E107-scada-status-audit/results/status.npz": "7ff5a6cafdfe4956d27a387a61dcdcf6d8ec14fa5b05400879d6e57db335d667",
+    "experiments/E275-open-flag/results/summary.json": "672ebcc14bf65755e7ab39fc20b1bea4486d90fb447a789af7827d57c9c92e5d",
+    "experiments/E281-field-triage/results/Colchester-28101-fault-days.jsonl": "14f35d0074a4e4c9a1ba5e41f64e7e47e02e60d3e062b136381ebea3fd7dab70",
+    "experiments/E281-field-triage/results/Colchester-28101-fault-flags.jsonl": "b844261dfb0db60072a27e5f0bc8ed28d3b08b337bd6301098e7e75fc69856bd",
+    "experiments/E281-field-triage/results/Colchester-28101-normal-days.jsonl": "a5a49d695df04110336358364a0acd5cb80c800d64b239c781744a49efc682d6",
+    "experiments/E281-field-triage/results/Colchester-28101-normal-flags.jsonl": "2acbe6a5489d21de86727bdb5321b6e3f26c40d4bb43a02cca2526813f0bd31a",
+    "experiments/E281-field-triage/results/Colchester-28102-fault-days.jsonl": "9342edc97867b6be7a5faf42317d912648c18318d1e9f3b76cad7ee63051a417",
+    "experiments/E281-field-triage/results/Colchester-28102-fault-flags.jsonl": "88075806264f0dc4764f22fe570faa8e22cb39f88522258c03829847debfdf96",
+    "experiments/E281-field-triage/results/Colchester-28102-normal-days.jsonl": "871669357d39e97e110f4149ca5ac46553fa32bdff64c2d30e2143171a495479",
+    "experiments/E281-field-triage/results/Colchester-28102-normal-flags.jsonl": "8f437eb0aa5ee7218cb1a32b7c008c600973f8ed3cbbcd4dfa0403aee6bfd486",
+    "experiments/E281-field-triage/results/Colchester-cooling_split.jsonl": "74bb48a6442a89d2820ea9d70b5c350b71448771bc34b720c506e2968cf6256d",
+    "experiments/E281-field-triage/results/Colchester-suction_2.jsonl": "d1c5a1abae819b5b69f9d2578190794dda1f1ad10a0ee7f8ea37dfbf8bd354ff",
+    "experiments/E281-field-triage/results/Milford-28101-fault-days.jsonl": "434547388ae13ae91847749a8649ff2b53c648e3112b4f8c0749f589dda13f16",
+    "experiments/E281-field-triage/results/Milford-28101-fault-flags.jsonl": "efae34c4af142379dcf27cad4ea95901518b891214c722f3096315ea5f77d9ca",
+    "experiments/E281-field-triage/results/Milford-28101-normal-days.jsonl": "eb6517225266ea9a429202dc530c7f478194033a351ac436ff2aaec4af5e930c",
+    "experiments/E281-field-triage/results/Milford-28101-normal-flags.jsonl": "35a40fd43d114b62d98a3a6ad50a5f8a5e8cc6c35caf62e32d45c8489a9d0d71",
+    "experiments/E281-field-triage/results/Milford-28102-fault-days.jsonl": "a93b2f1d1914b958a567eda78d99d39ecaabeb2c9b1729cbdb309bcc74b94e80",
+    "experiments/E281-field-triage/results/Milford-28102-fault-flags.jsonl": "b446ecff730e2e98817eead938001175bd9476c666fb04530c71a303e289f5df",
+    "experiments/E281-field-triage/results/Milford-28102-normal-days.jsonl": "70b842a81d1a8404497b487033ae5dc651b4b11a76f29ee2203e716eee016eab",
+    "experiments/E281-field-triage/results/Milford-28102-normal-flags.jsonl": "e250875da58426a86ce1948dc9ee96b0e0f29b88b48038af5e1004beeedec9f1",
+    "experiments/E281-field-triage/results/Milford-cooling_split.jsonl": "52aa3d667fe8acbc46efb6d4b2a5b06b734ccca0851f5631f6fd8484296174e8",
+    "experiments/E281-field-triage/results/Milford-suction_2.jsonl": "cea4df6d21ee5d0e26ecefae2dae9dc0bf30d0731edece0120da3765a3cb0019",
+    "experiments/E281-field-triage/results/summary.json": "d7405431dfb978b6b542fad89e1598dd99aa0a320aa84c3f04476b3561317ed2",
+    "experiments/E283-fleet-priority/README.md": "1bf2bffed3c2902e76a85a924e3254b90d693cb3c39a9d8e7f0511d91e6dd706",
+    "experiments/E283-fleet-priority/run.py": "ede46ef43be8cf2f25d1990953285df4b685cfd61d2bedd98b148b749dbb0a6c",
+    "experiments/E88-scada-loss-daily/results/events.csv": "86270d66c0f34777a1f8b51a29baa3d5f51703d27e0aa503a7209b14e95de79d",
+    "experiments/E88-scada-loss-daily/results/paths.npz": "ad76248e5ad703e81c13a1cd1f8d4b1b017e2912372513667b38fee6210f66e9",
+    "experiments/E88-scada-loss-daily/results/summary.json": "e5aa77bd420e4fd476df3771e253fefa2362a03f0497cfedb67c192444c985d4"
+  },
+  "outputs": {
+    "28101.jsonl": "2975783772ae77072b88792e45a34598097848c1491291bd9a5095b4f835e343",
+    "28102.jsonl": "135a920e5b7737072e1fd8a5e723208b6549c8a40eb8c0764653873cb2dc33e5",
+    "banks.json": "dadc0522a7017d7987a99c1b4ee1ace3355d7e541ad52a67a5e3c4909c14b322",
+    "summary.json": "37049c142c13c550ff35fa0b85cec609f61b351ff84b3af29ce5ad83c92bc9b8",
+    "wind.jsonl": "e7d156c9c7d2fe0e21e755b8f7a46e846e9fd4ca9b5bccb35fc65ac02f8954b8"
+  }
+}

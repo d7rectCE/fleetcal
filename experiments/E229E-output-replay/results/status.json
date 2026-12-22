@@ -1,0 +1,23 @@
+{
+  "state": "complete",
+  "pilot": false,
+  "source": {
+    "run.py": "865928bd2c95b86a4103367b37bf8e5dc5b433e493ae2315988a73a5c6f0d7ed",
+    "replay.py": "f7451b707e2162a53fc6b5b835486ef5c4446bc6be7eed4cf48e1f8173fdbdbc",
+    "protocol.json": "2bd883945a95808c0d6710af6702edddb8c32c9cf6fcd216187f7378756570cb",
+    "../../fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472"
+  },
+  "input": {
+    "E223_protocol": "daf3a2c5297027f533427afcd9e595f9916740b7d6ca2b50112b4ba8b536a394",
+    "E223_summary": "3e70d74079ed87f4c7690f429c9ff4de4a4b7e693b96294e68aceb67881b12e5",
+    "abrupt_balanced.csv": "f368a6f4b7f28ce2e9aa0a9e542e1f6924999cae3e8607f0637549798cb7b94a",
+    "gradual_balanced.csv": "69128fe3743645e6ac04727603d22a71e6a5d4611b2b4c6b342959d642f48c0b",
+    "incremental_abrupt_balanced.csv": "c1cd19d429844349009311fa372ee700d5bf0e21545fb61d0d3fba724123188b",
+    "incremental_reoccurring_balanced.csv": "f267c0fb1f4e1d68967e2a694305146425181c19a7d3c282b67b252b98407c7a",
+    "incremental_balanced.csv": "0f2a87e7f1bf9a2ede162deff83dec21fa39a3bdd1d3311c93301fea5c088a34"
+  },
+  "outputs": {
+    "summary.json": "333be085e3e68ff1c1623670a2cf94906333e099f76ff4d1a5a6c82eaedb325b",
+    "events.json": "f9ab23f59a96c3c4015a819b6cccc3532468745856e673c0214362b3763345aa"
+  }
+}

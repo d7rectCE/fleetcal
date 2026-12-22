@@ -1,0 +1,5 @@
+{"detector":"adwin","addresses":["turbine-01","turbine-02"],"horizon":4,"cap":1,"basis":"exchangeable_dominating_panels","history":[{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]},{"complete_ticks":4,"flags":[]}]}
+{"tick":1,"flags":[]}
+{"tick":2,"flags":["turbine-02"]}
+{"tick":3,"flags":["turbine-02","turbine-01"]}
+{"tick":4,"flags":[]}

@@ -1,0 +1,69 @@
+{
+  "protocol": "69c52fdc1dc1ad6de70125eb3934e385c558a6807e42a2967f86f3668a38f4fe",
+  "checked": 2380,
+  "tests": [
+    {
+      "case": "A",
+      "n": 1000,
+      "hits": 0,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.006154767445644306,
+      "digest": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+    },
+    {
+      "case": "U",
+      "n": 1000,
+      "hits": 754,
+      "rate": 0.754,
+      "lo": 0.713057664954542,
+      "hi": 0.7919486396616771,
+      "digest": "2a8f1812cd2896ea0bf686513689f1a33b1a1014e861d5f52a388f5566bdd6b0",
+      "early": 0,
+      "late": 217,
+      "silent": 29
+    },
+    {
+      "case": "wave",
+      "n": 1000,
+      "hits": 1,
+      "rate": 0.001,
+      "lo": 2.0855043163542277e-06,
+      "hi": 0.008385081486063544,
+      "digest": "cbe6651c6b879be48375348cfbcc7b236acc8dde4c2b0bdee4f8bf13db557283"
+    },
+    {
+      "case": "A_bad",
+      "n": 1000,
+      "hits": 0,
+      "rate": 0.0,
+      "lo": 0.0,
+      "hi": 0.006154767445644306,
+      "digest": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+    },
+    {
+      "case": "U_bad",
+      "n": 1000,
+      "hits": 315,
+      "rate": 0.315,
+      "lo": 0.27359234702209295,
+      "hi": 0.3585854548587891,
+      "digest": "6d2776b43606ed95adca2e13726c45d2f02445bf7d16a70489eeb4f701f1231c",
+      "early": 0,
+      "late": 524,
+      "silent": 161
+    },
+    {
+      "case": "U_history",
+      "n": 1000,
+      "hits": 758,
+      "rate": 0.758,
+      "lo": 0.7172489100780214,
+      "hi": 0.7957099686070246,
+      "digest": "f75cb7e194c96771c2307993e44fe4bca00e71063ee5b8b6960651f4a8b7ea5a",
+      "early": 1,
+      "late": 210,
+      "silent": 31
+    }
+  ]
+}

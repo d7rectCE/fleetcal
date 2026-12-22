@@ -1,0 +1,154 @@
+{
+  "pilot": true,
+  "design_full_only": {
+    "n_per_seed": 400000,
+    "rows": 720,
+    "tail": 1.736111111111111e-05,
+    "expected_at_nominal": 200.0,
+    "max_hits_for_pass": 143,
+    "min_hits_for_violation": 262,
+    "pass_probability_half_q_per_seed": 0.9999790910193428,
+    "violation_probability_double_q_per_seed": 0.9999999999999271,
+    "family": "95% simultaneous CP for marginal crossing and P_bank(R>q) in all scenario/seed/rule rows"
+  },
+  "observed_rows": 360,
+  "analytic_witnesses": {
+    "pi": 1,
+    "B_except_quantized": 60,
+    "target": 0.0005,
+    "sufficient_for_both": "On a strict record s>=T/6, point <=(6/7)^60. G_60>46 by gamma survival at 46, exp(46/6)>2000. Thus guard also passes. Requires k=B=60.",
+    "gamma_survival_at_46_lower": 0.972706652009983,
+    "exp_46_over_6_lower": 2135.945807828766,
+    "fixed_exp": {
+      "event": "All 60 observations <=0.5. Then T<=30. Any query >5 passes both.",
+      "bank_probability": 4.95055430351746e-25,
+      "conditional_risk_at_least": 0.006737946999085467,
+      "interpretation": "Positive-measure set, not a typical bank. Even guard is not a guarantee for every bank."
+    },
+    "iid_mix": {
+      "event": "All historical scales 1, T<=120 and max<=20. Markov and union bound give >=1/2-60 exp(-20) given scales. New scale 30 and score>20 with probability 0.02 exp(-2/3). Use e>2 and exp(-2/3)>1/3.",
+      "both_marginal_lower": 0.0009917303014577552
+    },
+    "bank_switch": {
+      "event": "Same event, historical light scale drawn only once. Scale of query independent.",
+      "both_marginal_lower": 0.0032662928263346353
+    },
+    "clusters6": {
+      "event": "Independent test Exp(1) larger than sum of ten unique independent Exp(1) reference scores. Integral E exp(-sum)=2^-10. Each reference repeated six times. Both pass.",
+      "both_marginal_lower": 0.0009765625
+    },
+    "quantized": {
+      "B": 12,
+      "event": "All 12 latent X<1, new X>=1. Probability (1-exp(-1))^12 exp(-1). Observed marks 1/64 and new >=65/64.",
+      "point_marginal_lower": 0.001407307798252378,
+      "first_new_score": 1.015625,
+      "point_at_first": "8916100448256/43439888521963583647921",
+      "bins_at_first": "1/13",
+      "scope": "This refutes unguarded point on rounded data. No claim that every point quantizer fails."
+    }
+  },
+  "panel": {
+    "rule": "E229D K=100, B=19, L=1. All healthy. One release iff all past panels flagless and query panel flags. If any-flag probability is r, iid risk r(1-r)^19 is maximal at 1/20. Given an empty bank risk is r. Repeating one panel 19 times gives r(1-r). Synchronized addresses can all flag together. No local q or mixed-fleet claim.",
+    "max_EV_iid": 0.01886768012676538,
+    "rows": [
+      {
+        "pi": "0.0001",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "8.269512773451E-1",
+        "EV_given_empty": "9.950661308629E-3",
+        "EV_19_iid": "8.228712079600E-3",
+        "EV_19_copies_independent_query": "9.851645648150E-3"
+      },
+      {
+        "pi": "0.0001",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "9.981017090314E-1",
+        "EV_given_empty": "1.000000000000E-4",
+        "EV_19_iid": "9.981017090314E-5",
+        "EV_19_copies_independent_query": "9.999000000000E-5"
+      },
+      {
+        "pi": "0.01",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "5.091781224876E-9",
+        "EV_given_empty": "6.339676587268E-1",
+        "EV_19_iid": "3.228024621883E-9",
+        "EV_19_copies_independent_query": "2.320526664153E-1"
+      },
+      {
+        "pi": "0.01",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "8.261686238356E-1",
+        "EV_given_empty": "1.000000000000E-2",
+        "EV_19_iid": "8.261686238356E-3",
+        "EV_19_copies_independent_query": "9.900000000000E-3"
+      },
+      {
+        "pi": "0.10",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "1.150185622952E-87",
+        "EV_given_empty": "9.999734386011E-1",
+        "EV_19_iid": "1.150155072412E-87",
+        "EV_19_copies_independent_query": "2.656069337968E-5"
+      },
+      {
+        "pi": "0.10",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "1.350851717673E-1",
+        "EV_given_empty": "1.000000000000E-1",
+        "EV_19_iid": "1.350851717673E-2",
+        "EV_19_copies_independent_query": "9.000000000000E-2"
+      },
+      {
+        "pi": "0.30",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "4.855970358555E-295",
+        "EV_given_empty": "1.000000000000E+0",
+        "EV_19_iid": "4.855970358555E-295",
+        "EV_19_copies_independent_query": "3.234476509625E-16"
+      },
+      {
+        "pi": "0.30",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "1.139889518537E-3",
+        "EV_given_empty": "3.000000000000E-1",
+        "EV_19_iid": "3.419668555612E-4",
+        "EV_19_copies_independent_query": "2.100000000000E-1"
+      },
+      {
+        "pi": "0.55",
+        "within_panel": "iid_addresses",
+        "P_bank_empty_19_iid": "1.269919444981E-659",
+        "EV_given_empty": "1.000000000000E+0",
+        "EV_19_iid": "1.269919444981E-659",
+        "EV_19_copies_independent_query": "2.095324917040E-35"
+      },
+      {
+        "pi": "0.55",
+        "within_panel": "synchronous",
+        "P_bank_empty_19_iid": "2.576545176836E-7",
+        "EV_given_empty": "5.500000000000E-1",
+        "EV_19_iid": "1.417099847260E-7",
+        "EV_19_copies_independent_query": "2.475000000000E-1"
+      }
+    ]
+  },
+  "gamma_audit": {
+    "k_checked": 120,
+    "max_abs_error": 1.4210854715202004e-13
+  },
+  "pilot_checks": {
+    "queries": 17234,
+    "no_flag": 28846,
+    "p_pairs": 6837,
+    "monotone_banks": 516,
+    "lattice_neighbors": 20656,
+    "continuous_neighbors": 1192
+  },
+  "baselines": {
+    "rank_hits": 0,
+    "native_probability": "pi",
+    "remark": "No flag means no application"
+  },
+  "independent_bank_query_pairs": 20480
+}

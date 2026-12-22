@@ -6,6 +6,7 @@ from dataclasses import dataclass, field
 from functools import lru_cache
 from itertools import accumulate
 from math import expm1, inf, isfinite, log, log1p, nextafter
+from numbers import Real
 from operator import index
 from typing import Literal
 
@@ -23,7 +24,7 @@ CalibrationScope = Literal["empirical", "marginal", "calibration_conditional"]
 
 
 def empirical_tail(ordered_maxima: Sequence[float], maximum: float) -> float:
-    """Conservative upper-tail rank against already sorted calibration maxima."""
+    """Upper rank of a sorted bank; +inf may be used to probe the rank floor."""
     return (1 + len(ordered_maxima) - bisect_left(ordered_maxima, maximum)) / (len(ordered_maxima) + 1)
 
 
@@ -219,7 +220,9 @@ class PeriodCalibration:
         return "marginal"
 
     def tails(self, maximum: float) -> tuple[float, float]:
-        """Return the configured tail and the ordinary empirical rank tail."""
+        """Return both tails for a finite maximum or -inf for a complete empty period."""
+        if not isinstance(maximum, Real) or not maximum < inf:
+            raise ValueError("maximum must be finite or -inf for an empty period")
         if self.score_upper_bound is not None and maximum > self.score_upper_bound:
             raise ValueError("maximum exceeds calibration.score_upper_bound")
         rank_index = len(self.maxima) - bisect_left(self.maxima, maximum)

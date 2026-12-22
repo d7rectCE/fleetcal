@@ -1,0 +1,554 @@
+{
+  "Kelmarsh": {
+    "addresses": [
+      {
+        "address": "Kelmarsh_01",
+        "fit_rate": 0.14998841788278897,
+        "moderate_pu": 0.054589317984000046,
+        "q40_pu": 0.035443683860000005,
+        "q70_pu": 0.08926071556599996,
+        "q85_pu": 0.14385003355,
+        "reference_ones": 160,
+        "strong_pu": 0.10840634969
+      },
+      {
+        "address": "Kelmarsh_02",
+        "fit_rate": 0.14998841788278897,
+        "moderate_pu": 0.055120537333500016,
+        "q40_pu": 0.03593197920000003,
+        "q70_pu": 0.09142828919999997,
+        "q85_pu": 0.1465488265335,
+        "reference_ones": 152,
+        "strong_pu": 0.11061684733349995
+      },
+      {
+        "address": "Kelmarsh_03",
+        "fit_rate": 0.14998841788278897,
+        "moderate_pu": 0.0659538523600001,
+        "q40_pu": 0.03862163799999999,
+        "q70_pu": 0.0984327380899999,
+        "q85_pu": 0.16438659045,
+        "reference_ones": 127,
+        "strong_pu": 0.12576495245000002
+      },
+      {
+        "address": "Kelmarsh_04",
+        "fit_rate": 0.14998841788278897,
+        "moderate_pu": 0.0570113629500001,
+        "q40_pu": 0.035163623689999986,
+        "q70_pu": 0.09031564359999998,
+        "q85_pu": 0.14732700655000008,
+        "reference_ones": 163,
+        "strong_pu": 0.1121633828600001
+      },
+      {
+        "address": "Kelmarsh_05",
+        "fit_rate": 0.14998841788278897,
+        "moderate_pu": 0.05548815467500004,
+        "q40_pu": 0.0362464712,
+        "q70_pu": 0.090555375,
+        "q85_pu": 0.14604352967500003,
+        "reference_ones": 155,
+        "strong_pu": 0.10979705847500004
+      }
+    ],
+    "e210_last_fact": "2022-03-02T09:00:00Z",
+    "e213_available_2022_facts": 8598,
+    "fit": {
+      "facts": 8634,
+      "first_fact": "2020-01-01T03:00:00Z",
+      "last_fact": "2021-01-01T00:00:00Z"
+    },
+    "periods": [
+      {
+        "block_2022": 3,
+        "close": "2022-04-02T13:00:00Z",
+        "first_affected_fact": "2022-03-08T10:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-03-02T10:00:00Z",
+        "joint_facts_2022": [
+          1441,
+          2160
+        ],
+        "missing_hours": 28,
+        "onset": "2022-03-08T09:00:00Z",
+        "open": "2022-03-02T09:00:00Z",
+        "period": 1,
+        "post_rate": {
+          "moderate": 0.27118055555555554,
+          "original": 0.14756944444444445,
+          "strong": 0.5763888888888888
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 4,
+        "close": "2022-05-02T13:00:00Z",
+        "first_affected_fact": "2022-04-08T14:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-04-02T14:00:00Z",
+        "joint_facts_2022": [
+          2161,
+          2880
+        ],
+        "missing_hours": 0,
+        "onset": "2022-04-08T13:00:00Z",
+        "open": "2022-04-02T13:00:00Z",
+        "period": 2,
+        "post_rate": {
+          "moderate": 0.19652777777777777,
+          "original": 0.08472222222222223,
+          "strong": 0.5298611111111111
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 5,
+        "close": "2022-06-01T18:00:00Z",
+        "first_affected_fact": "2022-05-08T14:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-05-02T14:00:00Z",
+        "joint_facts_2022": [
+          2881,
+          3600
+        ],
+        "missing_hours": 5,
+        "onset": "2022-05-08T13:00:00Z",
+        "open": "2022-05-02T13:00:00Z",
+        "period": 3,
+        "post_rate": {
+          "moderate": 0.28923611111111114,
+          "original": 0.12222222222222222,
+          "strong": 0.6322916666666667
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 6,
+        "close": "2022-07-03T16:00:00Z",
+        "first_affected_fact": "2022-06-07T19:00:00Z",
+        "first_affected_tick": 125,
+        "first_fact": "2022-06-01T19:00:00Z",
+        "joint_facts_2022": [
+          3601,
+          4320
+        ],
+        "missing_hours": 46,
+        "onset": "2022-06-07T18:00:00Z",
+        "open": "2022-06-01T18:00:00Z",
+        "period": 4,
+        "post_rate": {
+          "moderate": 0.2634228187919463,
+          "original": 0.11208053691275167,
+          "strong": 0.5543624161073826
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 7,
+        "close": "2022-08-02T16:00:00Z",
+        "first_affected_fact": "2022-07-09T17:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-07-03T17:00:00Z",
+        "joint_facts_2022": [
+          4321,
+          5040
+        ],
+        "missing_hours": 0,
+        "onset": "2022-07-09T16:00:00Z",
+        "open": "2022-07-03T16:00:00Z",
+        "period": 5,
+        "post_rate": {
+          "moderate": 0.21041666666666667,
+          "original": 0.09340277777777778,
+          "strong": 0.5097222222222222
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 8,
+        "close": "2022-09-01T23:00:00Z",
+        "first_affected_fact": "2022-08-08T17:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-08-02T17:00:00Z",
+        "joint_facts_2022": [
+          5041,
+          5760
+        ],
+        "missing_hours": 7,
+        "onset": "2022-08-08T16:00:00Z",
+        "open": "2022-08-02T16:00:00Z",
+        "period": 6,
+        "post_rate": {
+          "moderate": 0.17881944444444445,
+          "original": 0.058680555555555555,
+          "strong": 0.48680555555555555
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 9,
+        "close": "2022-10-04T06:00:00Z",
+        "first_affected_fact": "2022-09-08T00:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-09-02T00:00:00Z",
+        "joint_facts_2022": [
+          5761,
+          6480
+        ],
+        "missing_hours": 55,
+        "onset": "2022-09-07T23:00:00Z",
+        "open": "2022-09-01T23:00:00Z",
+        "period": 7,
+        "post_rate": {
+          "moderate": 0.22777777777777777,
+          "original": 0.09340277777777778,
+          "strong": 0.5340277777777778
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 10,
+        "close": "2022-11-03T15:00:00Z",
+        "first_affected_fact": "2022-10-10T07:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-10-04T07:00:00Z",
+        "joint_facts_2022": [
+          6481,
+          7200
+        ],
+        "missing_hours": 9,
+        "onset": "2022-10-10T06:00:00Z",
+        "open": "2022-10-04T06:00:00Z",
+        "period": 8,
+        "post_rate": {
+          "moderate": 0.371875,
+          "original": 0.19340277777777778,
+          "strong": 0.659375
+        },
+        "preceding_gap_hours": 0
+      }
+    ],
+    "reference": {
+      "bits_sha256": "b970ebbbe6f8f480465d68afd987baeebd966ae885c81b9774a982d16322cca5",
+      "facts": 720,
+      "first_fact": "2021-01-01T03:00:00Z",
+      "last_fact": "2021-01-31T06:00:00Z",
+      "missing_hours": 4
+    },
+    "source": {
+      "calendar_hours": 26304,
+      "common_hours": 25678,
+      "excluded_hours": 626,
+      "files": {
+        "Kelmarsh_01.csv.gz": {
+          "available_hours": 25963,
+          "sha256": "13c952d7b401f83acd472d46fb943bb6ae7ff47f8a3311a167c63ac3a4863e38"
+        },
+        "Kelmarsh_02.csv.gz": {
+          "available_hours": 26053,
+          "sha256": "3ba7de337440cc77f0f65365b04a4414a7449a5c5fe0140ce0bfe51f6bbf180e"
+        },
+        "Kelmarsh_03.csv.gz": {
+          "available_hours": 25950,
+          "sha256": "14dfd3d1fdd106d33819f4616834f6d0923786515aba7c94996136057f760745"
+        },
+        "Kelmarsh_04.csv.gz": {
+          "available_hours": 26017,
+          "sha256": "ac5d196eb0bbcca4dec9dd25577505cb9b27cd150a0e2c18ffd1a628c2e6d97c"
+        },
+        "Kelmarsh_05.csv.gz": {
+          "available_hours": 25937,
+          "sha256": "21efd336e42216ea1bf3b267ac043513b503b619a57d583216d915f264804e3b"
+        }
+      },
+      "first_fact_utc": "2020-01-01T03:00:00",
+      "gap_count": 51,
+      "internal_missing_hours": 624,
+      "last_fact_utc": "2023-01-01T00:00:00",
+      "leading_missing_hours": 2,
+      "manifest_sha256": "7ee91b6ed730c91c580e1666235b9c30db788f165f713eebdf6f3d16cd3536c8",
+      "max_gap_missing_hours": 174,
+      "prediction": "prediction_healthy_soft_ridge_spline",
+      "site": "Kelmarsh",
+      "trailing_missing_hours": 0,
+      "train_year": 2019
+    }
+  },
+  "Penmanshiel": {
+    "addresses": [
+      {
+        "address": "Penmanshiel_11",
+        "fit_rate": 0.15001829491401392,
+        "moderate_pu": 0.06967213406000007,
+        "q40_pu": 0.0348701066952,
+        "q70_pu": 0.09153729373999998,
+        "q85_pu": 0.16120942780000005,
+        "reference_ones": 100,
+        "strong_pu": 0.12633932110480006
+      },
+      {
+        "address": "Penmanshiel_12",
+        "fit_rate": 0.15001829491401392,
+        "moderate_pu": 0.06723131937000004,
+        "q40_pu": 0.036006378439999986,
+        "q70_pu": 0.09476213279999998,
+        "q85_pu": 0.16199345217000002,
+        "reference_ones": 92,
+        "strong_pu": 0.12598707373000004
+      },
+      {
+        "address": "Penmanshiel_13",
+        "fit_rate": 0.15001829491401392,
+        "moderate_pu": 0.07061756288000005,
+        "q40_pu": 0.03692842999999998,
+        "q70_pu": 0.09492391499999996,
+        "q85_pu": 0.16554147788,
+        "reference_ones": 97,
+        "strong_pu": 0.12861304788000003
+      },
+      {
+        "address": "Penmanshiel_14",
+        "fit_rate": 0.15001829491401392,
+        "moderate_pu": 0.07282243399000003,
+        "q40_pu": 0.03797130887200002,
+        "q70_pu": 0.09560364871999998,
+        "q85_pu": 0.16842608271,
+        "reference_ones": 92,
+        "strong_pu": 0.13045477383799997
+      },
+      {
+        "address": "Penmanshiel_15",
+        "fit_rate": 0.15001829491401392,
+        "moderate_pu": 0.07241609659999992,
+        "q40_pu": 0.03801815059999996,
+        "q70_pu": 0.09530228440000002,
+        "q85_pu": 0.16771838099999994,
+        "reference_ones": 83,
+        "strong_pu": 0.12970023039999998
+      }
+    ],
+    "e210_last_fact": "2022-03-02T02:00:00Z",
+    "e213_available_2022_facts": 7946,
+    "fit": {
+      "facts": 8199,
+      "first_fact": "2020-01-01T03:00:00Z",
+      "last_fact": "2021-01-01T00:00:00Z"
+    },
+    "periods": [
+      {
+        "block_2022": 3,
+        "close": "2022-04-01T02:00:00Z",
+        "first_affected_fact": "2022-03-08T03:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-03-02T03:00:00Z",
+        "joint_facts_2022": [
+          1441,
+          2160
+        ],
+        "missing_hours": 0,
+        "onset": "2022-03-08T02:00:00Z",
+        "open": "2022-03-02T02:00:00Z",
+        "period": 1,
+        "post_rate": {
+          "moderate": 0.30416666666666664,
+          "original": 0.16215277777777778,
+          "strong": 0.5711805555555556
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 4,
+        "close": "2022-05-01T05:00:00Z",
+        "first_affected_fact": "2022-04-07T03:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-04-01T03:00:00Z",
+        "joint_facts_2022": [
+          2161,
+          2880
+        ],
+        "missing_hours": 3,
+        "onset": "2022-04-07T02:00:00Z",
+        "open": "2022-04-01T02:00:00Z",
+        "period": 2,
+        "post_rate": {
+          "moderate": 0.21145833333333333,
+          "original": 0.07777777777777778,
+          "strong": 0.5392361111111111
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 5,
+        "close": "2022-05-31T05:00:00Z",
+        "first_affected_fact": "2022-05-07T06:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-05-01T06:00:00Z",
+        "joint_facts_2022": [
+          2881,
+          3600
+        ],
+        "missing_hours": 0,
+        "onset": "2022-05-07T05:00:00Z",
+        "open": "2022-05-01T05:00:00Z",
+        "period": 3,
+        "post_rate": {
+          "moderate": 0.36041666666666666,
+          "original": 0.16111111111111112,
+          "strong": 0.6631944444444444
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 6,
+        "close": "2022-07-01T09:00:00Z",
+        "first_affected_fact": "2022-06-06T06:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-05-31T06:00:00Z",
+        "joint_facts_2022": [
+          3601,
+          4320
+        ],
+        "missing_hours": 28,
+        "onset": "2022-06-06T05:00:00Z",
+        "open": "2022-05-31T05:00:00Z",
+        "period": 4,
+        "post_rate": {
+          "moderate": 0.26458333333333334,
+          "original": 0.10138888888888889,
+          "strong": 0.6052083333333333
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 7,
+        "close": "2022-07-31T17:00:00Z",
+        "first_affected_fact": "2022-07-07T10:00:00Z",
+        "first_affected_tick": 137,
+        "first_fact": "2022-07-01T10:00:00Z",
+        "joint_facts_2022": [
+          4321,
+          5040
+        ],
+        "missing_hours": 8,
+        "onset": "2022-07-07T09:00:00Z",
+        "open": "2022-07-01T09:00:00Z",
+        "period": 5,
+        "post_rate": {
+          "moderate": 0.24006849315068493,
+          "original": 0.08938356164383561,
+          "strong": 0.6123287671232877
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 8,
+        "close": "2022-08-30T20:00:00Z",
+        "first_affected_fact": "2022-08-06T18:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-07-31T18:00:00Z",
+        "joint_facts_2022": [
+          5041,
+          5760
+        ],
+        "missing_hours": 3,
+        "onset": "2022-08-06T17:00:00Z",
+        "open": "2022-07-31T17:00:00Z",
+        "period": 6,
+        "post_rate": {
+          "moderate": 0.20590277777777777,
+          "original": 0.09305555555555556,
+          "strong": 0.5100694444444445
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 9,
+        "close": "2022-10-01T15:00:00Z",
+        "first_affected_fact": "2022-09-05T21:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-08-30T21:00:00Z",
+        "joint_facts_2022": [
+          5761,
+          6480
+        ],
+        "missing_hours": 43,
+        "onset": "2022-09-05T20:00:00Z",
+        "open": "2022-08-30T20:00:00Z",
+        "period": 7,
+        "post_rate": {
+          "moderate": 0.3440972222222222,
+          "original": 0.14479166666666668,
+          "strong": 0.6506944444444445
+        },
+        "preceding_gap_hours": 0
+      },
+      {
+        "block_2022": 10,
+        "close": "2022-11-29T14:00:00Z",
+        "first_affected_fact": "2022-10-07T16:00:00Z",
+        "first_affected_tick": 145,
+        "first_fact": "2022-10-01T16:00:00Z",
+        "joint_facts_2022": [
+          6481,
+          7200
+        ],
+        "missing_hours": 695,
+        "onset": "2022-10-07T15:00:00Z",
+        "open": "2022-10-01T15:00:00Z",
+        "period": 8,
+        "post_rate": {
+          "moderate": 0.44166666666666665,
+          "original": 0.24270833333333333,
+          "strong": 0.7149305555555555
+        },
+        "preceding_gap_hours": 0
+      }
+    ],
+    "reference": {
+      "bits_sha256": "956b97d8baa8f3c4e1e2dfd223fe2fdeab79eb74444795e10936da9811a443b7",
+      "facts": 720,
+      "first_fact": "2021-01-01T03:00:00Z",
+      "last_fact": "2021-02-07T12:00:00Z",
+      "missing_hours": 178
+    },
+    "source": {
+      "calendar_hours": 26304,
+      "common_hours": 24596,
+      "excluded_hours": 1708,
+      "files": {
+        "Penmanshiel_11.csv.gz": {
+          "available_hours": 24911,
+          "sha256": "de296533a9e8730bc2d97310d43d314bb6326960ecf1e944f6a7c13b17a82e1b"
+        },
+        "Penmanshiel_12.csv.gz": {
+          "available_hours": 25707,
+          "sha256": "4d82e0528caaec208c050391aaf99badb4a657806e1313d5e8772f1725acc59b"
+        },
+        "Penmanshiel_13.csv.gz": {
+          "available_hours": 25518,
+          "sha256": "4bc0587bcc73e9b9e6942da13c403eac95a5468dbb52649b8b7bbab5cc11fc66"
+        },
+        "Penmanshiel_14.csv.gz": {
+          "available_hours": 25716,
+          "sha256": "8969b94e87aa3e41c7dc8eb530fa26939d9bf514eb0744c7fca78cd6518480cd"
+        },
+        "Penmanshiel_15.csv.gz": {
+          "available_hours": 25670,
+          "sha256": "d40473adc31cfae9d0be7e3083243b612c767c48e95ba61ea57fc08519dfca2c"
+        }
+      },
+      "first_fact_utc": "2020-01-01T03:00:00",
+      "gap_count": 46,
+      "internal_missing_hours": 1706,
+      "last_fact_utc": "2023-01-01T00:00:00",
+      "leading_missing_hours": 2,
+      "manifest_sha256": "7ee91b6ed730c91c580e1666235b9c30db788f165f713eebdf6f3d16cd3536c8",
+      "max_gap_missing_hours": 649,
+      "prediction": "prediction_healthy_soft_ridge_spline",
+      "site": "Penmanshiel",
+      "trailing_missing_hours": 0,
+      "train_year": 2019
+    }
+  }
+}

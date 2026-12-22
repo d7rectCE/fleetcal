@@ -1,0 +1,48 @@
+{
+  "id": "E229B",
+  "question": "E229 rejected the short-bank binned rule. Does the E212 score even permit 80% timely sensitivity at true null application probability <=0.0005? Distinguish caliper failure from information missing at native flags. E212 outcomes and E229 are already known. Diagnostic re-analysis, not a new holdout or a threshold chosen for deployment.",
+  "scope": "E212 stationary null and the fixed alternatives only. One detector, frozen scoring and policy per address, one 720-fact period. Deterministic threshold includes arbitrary nonincreasing score-to-p functions, ties, flags only, no clock dependence, first crossing. Marginal version permits a random threshold independent of the current path under either regime and with the same mixing law. No adaptive within-path thresholds, varying scores or per-flag coins. No multiple-detector claim.",
+  "data": "Read the archived null and alternatives only from E212-native-rate/results NPZ after checking complete manifest and SHA. Each seed has 40000 iid null, 4000 per alternative. Inputs paired across detectors, independent between null and alternatives. Existing results reused post hoc. Only recorded strict improvements in score can trigger a first crossing.",
+  "seeds": [
+    21201,
+    21202
+  ],
+  "detectors": [
+    "adwin",
+    "ddm",
+    "ph"
+  ],
+  "alternatives": [
+    "step25",
+    "step45",
+    "ramp45"
+  ],
+  "q": 0.0005,
+  "goal": 0.8,
+  "grid": [
+    0.00005,
+    0.000125,
+    0.00025,
+    0.000375,
+    0.0005,
+    0.00075,
+    0.001,
+    0.0015,
+    0.002,
+    0.004,
+    0.008,
+    0.016,
+    0.032,
+    0.064,
+    0.125,
+    0.25,
+    0.5,
+    1
+  ],
+  "error": "Allocate total .05 over seeds x detectors x (grid size+1) x (one null bound+3 alternative bounds), one-sided. Also allocate to x=1 where no null bound is needed. No independent claims across cells. This is coverage under repeated sampling for these fixed E212 estimands, not conditional on past project decisions.",
+  "upper": "For x<1 set m to least integer with Pr(Bin(n,x)>=m)<=epsilon. If m>n take all possible events, else c is m-th largest of all n null maxima incl flagless -inf. Except with probability epsilon, Pr(M>=c)>x, by random tie-breaking or iid uniforms and inverse CDF. Every admissible monotone cutoff of cost<=x must exclude c and lower. Timely detection then requires some RECORD strictly >c at 241..432 inclusive. Use one-sided exact Clopper-Pearson upper bound for this necessary event on disjoint alternatives. At x=1 simply use any record in window. Take suffix minima for nested budgets.",
+  "marginal": "Threshold randomization is a mixture. Assign policies costing in [0,x_1],(x_1,x_2],... to optimistic vertices (preceding grid budget, upper at current budget). Include all. Upper bound the mean power at mean cost<=q using the best singleton and pairwise convex interpolation. Confirm with linear program. This even relaxes any limit on bank size.",
+  "lower": "Let r be largest positive integer with Pr(Bin(n,q)<r)<=epsilon. Null r-th largest c, strict score >c has population cost<=q except with probability epsilon. If no such rank exists, never release. Use exact lower bounds for ACTUAL timely first crossing incl early veto. This bound uses a very large external null cohort. It is not a procedure based on 60 periods.",
+  "decision": "Per detector and alternative, if conditional or marginal upper <.8 in both seeds reject that target in the stated class. If both lower bounds >=.8 feasibility demonstrated for this null with a large independent calibration set. Otherwise unresolved. No tuning to a single bank. Save each seed, grid, counts and verdict.",
+  "run": "From code, .venv/Scripts/python.exe -B -X utf8 experiments/E229B-flag-ceiling/run.py --pilot then without flag and --verify. Pilot checks three detectors on 21201 subsamples and discrete tie cases. Python 3.12.10, NumPy 2.3.5, SciPy 1.18.1, expected <1 minute. JSON only."
+}

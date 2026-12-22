@@ -1,0 +1,32 @@
+{
+  "KSEA": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KSEA&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "88d88537718cc97a56ba547152f08fb2b52deab3d407cb3ccb4c300956a9bcdc",
+    "records": 400
+  },
+  "KORD": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KORD&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "297d9d0ed1978c6c3f80df7b7befedfb5e09edb76a12ce5de1e4be8065efedf4",
+    "records": 400
+  },
+  "KJFK": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KJFK&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "afb347a926c57764ecb599acad74d6b7ddad47202b157be2b9f0240cf5efb49c",
+    "records": 384
+  },
+  "KATL": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KATL&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "b51f104b0fa764532c9d4db3e5f47733a6803d4b97509fd69e409a2f7aede5fc",
+    "records": 400
+  },
+  "KDFW": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KDFW&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "3fd2abf1357b0d2ca3ab312c5cc4b5a6cb66a2cc77902bbd1106db43db179ed2",
+    "records": 400
+  },
+  "KLAX": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KLAX&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "40fa8ddaff27979761a43e159b4fdddac7e5c81329be8176877b1bc7687af02c",
+    "records": 400
+  }
+}

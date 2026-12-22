@@ -1,0 +1,1914 @@
+{
+  "family": "tcpd",
+  "inputs": {
+    "experiments/E225-local/results/tcpd.json": "a4d0e5f492a8306fe05b028b37cf8d1254011715c0344e76cb8e8c9f01ebf46d",
+    "experiments/E226-innovations/protocol.json": "a986e6aad43aa8a4404b371bdea211557dc75a3ba89aabceff8845a1202af92b",
+    "experiments/E226-innovations/run.py": "02cdd83c369c2e03485b7e0b6d19058250df7007e897b62633911f60ec31137c",
+    "fleetcal/innovations.py": "0e528f43fc9541b4d40c6d7ea4e21d92b21ab6fd7b13ce24d77d2d1b1d8fd4bc"
+  },
+  "slots": 27,
+  "missing": 0,
+  "stats": {
+    "robust": {
+      "streams": 27,
+      "observations": 6660,
+      "scored": 5970,
+      "flags": 0,
+      "marks": 55,
+      "no_opportunity": 0,
+      "hits": 2,
+      "releases": 9,
+      "unmatched": 7,
+      "repeated_inside": 0,
+      "rotation_hits": 0.35812898472139304,
+      "fraction_of_marks": 0.03636363636363636,
+      "matched_per_release": 0.2222222222222222,
+      "median_hit_lag_samples": 1.5,
+      "by_kind": {
+        "consensus": {
+          "hits": 2,
+          "marks": 55
+        }
+      },
+      "screen_pass": false,
+      "test_before_mark": 0,
+      "split_before_mark": 2,
+      "split_inside": 0
+    },
+    "PH24": {
+      "streams": 27,
+      "observations": 6660,
+      "scored": 5970,
+      "flags": 0,
+      "marks": 55,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 0,
+      "unmatched": 0,
+      "repeated_inside": 0,
+      "rotation_hits": 0.0,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": null,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "consensus": {
+          "hits": 0,
+          "marks": 55
+        }
+      },
+      "screen_pass": false,
+      "test_before_mark": 0,
+      "split_before_mark": 0,
+      "split_inside": 0
+    }
+  },
+  "streams": [
+    {
+      "name": "bank",
+      "n": 581,
+      "scored": 523,
+      "horizon": 523,
+      "columns": [
+        0
+      ],
+      "first_block_end": 58,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "brent_spot",
+      "n": 500,
+      "scored": 450,
+      "horizon": 450,
+      "columns": [
+        0
+      ],
+      "first_block_end": 50,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 217,
+            "end_exclusive": 222,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 229,
+            "end_exclusive": 234,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 287,
+            "end_exclusive": 292,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 379,
+            "end_exclusive": 384,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 217,
+            "end_exclusive": 222,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 229,
+            "end_exclusive": 234,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 287,
+            "end_exclusive": 292,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 379,
+            "end_exclusive": 384,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "businv",
+      "n": 330,
+      "scored": 297,
+      "horizon": 297,
+      "columns": [
+        0
+      ],
+      "first_block_end": 33,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 119,
+            "end_exclusive": 124,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 203,
+            "end_exclusive": 208,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 215,
+            "end_exclusive": 220,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 119,
+            "end_exclusive": 124,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 203,
+            "end_exclusive": 208,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 215,
+            "end_exclusive": 220,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "centralia",
+      "n": 15,
+      "scored": 7,
+      "horizon": 7,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 12,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 3,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 12,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 3,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "children_per_woman",
+      "n": 301,
+      "scored": 271,
+      "horizon": 271,
+      "columns": [
+        0
+      ],
+      "first_block_end": 30,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 144,
+            "flag": false,
+            "eligible": true,
+            "p_value": 6.655108406254643e-07,
+            "fleet_p_value": 1.796879269688754e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 17,
+            "split": 81,
+            "end": 144,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 2.1376847650785053e-35,
+            "ar_p": 1.848641223959623e-08,
+            "fact": 144,
+            "index": 173,
+            "split_index": 110,
+            "end_index": 173
+          }
+        ],
+        "windows": [
+          {
+            "index": 146,
+            "end_exclusive": 151,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01845018450184502
+          },
+          {
+            "index": 170,
+            "end_exclusive": 175,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 3,
+            "rotation": 0.01845018450184502,
+            "split_before": true,
+            "test_before": false
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 146,
+            "end_exclusive": 151,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 170,
+            "end_exclusive": 175,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "co2_canada",
+      "n": 215,
+      "scored": 194,
+      "horizon": 194,
+      "columns": [
+        0
+      ],
+      "first_block_end": 21,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 40,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.171788718643775e-06,
+            "fleet_p_value": 8.563829540338194e-05,
+            "alert": true,
+            "releases": 1,
+            "start": 9,
+            "split": 25,
+            "end": 40,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.5786900151575404e-08,
+            "fact": 40,
+            "index": 60,
+            "split_index": 45,
+            "end_index": 60
+          }
+        ],
+        "windows": [
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.02577319587628866
+          },
+          {
+            "index": 107,
+            "end_exclusive": 112,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.02577319587628866
+          },
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.02577319587628866
+          },
+          {
+            "index": 164,
+            "end_exclusive": 169,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.02577319587628866
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 107,
+            "end_exclusive": 112,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 164,
+            "end_exclusive": 169,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "construction",
+      "n": 319,
+      "scored": 288,
+      "horizon": 288,
+      "columns": [
+        0
+      ],
+      "first_block_end": 31,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 193,
+            "end_exclusive": 198,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 193,
+            "end_exclusive": 198,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "debt_ireland",
+      "n": 21,
+      "scored": 13,
+      "horizon": 13,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 8,
+            "end_exclusive": 13,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 8,
+            "end_exclusive": 13,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gdp_argentina",
+      "n": 59,
+      "scored": 51,
+      "horizon": 51,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "gdp_croatia",
+      "n": 24,
+      "scored": 16,
+      "horizon": 16,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 14,
+            "end_exclusive": 19,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 14,
+            "end_exclusive": 19,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gdp_iran",
+      "n": 58,
+      "scored": 50,
+      "horizon": 50,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 16,
+            "end_exclusive": 21,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 16,
+            "end_exclusive": 21,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "gdp_japan",
+      "n": 58,
+      "scored": 50,
+      "horizon": 50,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "global_co2",
+      "n": 104,
+      "scored": 94,
+      "horizon": 94,
+      "columns": [
+        0
+      ],
+      "first_block_end": 10,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 44,
+            "flag": false,
+            "eligible": true,
+            "p_value": 7.252354732275623e-05,
+            "fleet_p_value": 0.0019581357777144186,
+            "alert": true,
+            "releases": 1,
+            "start": 13,
+            "split": 29,
+            "end": 44,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.266360853836132e-06,
+            "fact": 44,
+            "index": 53,
+            "split_index": 38,
+            "end_index": 53
+          },
+          {
+            "tick": 76,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.475542414551239e-05,
+            "fleet_p_value": 0.0006683964519288347,
+            "alert": true,
+            "releases": 2,
+            "start": 45,
+            "split": 61,
+            "end": 76,
+            "channel": 0,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 7.73607004547262e-07,
+            "fact": 76,
+            "index": 85,
+            "split_index": 70,
+            "end_index": 85
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "homeruns",
+      "n": 118,
+      "scored": 107,
+      "horizon": 107,
+      "columns": [
+        0
+      ],
+      "first_block_end": 11,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "jfk_passengers",
+      "n": 468,
+      "scored": 422,
+      "horizon": 422,
+      "columns": [
+        0
+      ],
+      "first_block_end": 46,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 299,
+            "end_exclusive": 304,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 299,
+            "end_exclusive": 304,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "lga_passengers",
+      "n": 468,
+      "scored": 422,
+      "horizon": 422,
+      "columns": [
+        0
+      ],
+      "first_block_end": 46,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 296,
+            "end_exclusive": 301,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 384,
+            "end_exclusive": 389,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 296,
+            "end_exclusive": 301,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 384,
+            "end_exclusive": 389,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "nile",
+      "n": 100,
+      "scored": 90,
+      "horizon": 90,
+      "columns": [
+        0
+      ],
+      "first_block_end": 10,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "ozone",
+      "n": 54,
+      "scored": 46,
+      "horizon": 46,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "rail_lines",
+      "n": 37,
+      "scored": 29,
+      "horizon": 29,
+      "columns": [
+        0
+      ],
+      "first_block_end": 8,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 10,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 25,
+            "end_exclusive": 30,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 10,
+            "end_exclusive": 15,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 25,
+            "end_exclusive": 30,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "run_log",
+      "n": 376,
+      "scored": 339,
+      "horizon": 339,
+      "columns": [
+        0,
+        1
+      ],
+      "first_block_end": 37,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 184,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0013040391845864094,
+            "fleet_p_value": 0.03520905798383306,
+            "alert": true,
+            "releases": 1,
+            "start": 153,
+            "split": 169,
+            "end": 184,
+            "channel": 1,
+            "width": 16,
+            "rank_p": 6.654683910083974e-09,
+            "ar_p": 2.1169467282246904e-06,
+            "fact": 184,
+            "index": 220,
+            "split_index": 205,
+            "end_index": 220
+          }
+        ],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          },
+          {
+            "index": 96,
+            "end_exclusive": 101,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          },
+          {
+            "index": 114,
+            "end_exclusive": 119,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          },
+          {
+            "index": 174,
+            "end_exclusive": 179,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          },
+          {
+            "index": 204,
+            "end_exclusive": 209,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          },
+          {
+            "index": 240,
+            "end_exclusive": 245,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          },
+          {
+            "index": 258,
+            "end_exclusive": 263,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          },
+          {
+            "index": 317,
+            "end_exclusive": 322,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.014749262536873156
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 96,
+            "end_exclusive": 101,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 114,
+            "end_exclusive": 119,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 174,
+            "end_exclusive": 179,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 204,
+            "end_exclusive": 209,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 240,
+            "end_exclusive": 245,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 258,
+            "end_exclusive": 263,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 317,
+            "end_exclusive": 322,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "seatbelts",
+      "n": 192,
+      "scored": 173,
+      "horizon": 173,
+      "columns": [
+        0
+      ],
+      "first_block_end": 19,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 60,
+            "end_exclusive": 65,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 169,
+            "end_exclusive": 174,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "shanghai_license",
+      "n": 205,
+      "scored": 185,
+      "horizon": 185,
+      "columns": [
+        0
+      ],
+      "first_block_end": 20,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 145,
+            "end_exclusive": 150,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "uk_coal_employ",
+      "n": 105,
+      "scored": 94,
+      "horizon": 95,
+      "columns": [
+        0
+      ],
+      "first_block_end": 10,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 15,
+            "end_exclusive": 20,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 45,
+            "end_exclusive": 50,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 68,
+            "end_exclusive": 73,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 15,
+            "end_exclusive": 20,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 28,
+            "end_exclusive": 33,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 45,
+            "end_exclusive": 50,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 68,
+            "end_exclusive": 73,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 80,
+            "end_exclusive": 85,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "unemployment_nl",
+      "n": 214,
+      "scored": 193,
+      "horizon": 193,
+      "columns": [
+        0
+      ],
+      "first_block_end": 21,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 8.242852683284483e-06,
+            "fleet_p_value": 0.00022255702244868106,
+            "alert": true,
+            "releases": 1,
+            "start": 33,
+            "split": 97,
+            "end": 160,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 1.0078417650044857e-11,
+            "ar_p": 5.495235122189654e-07,
+            "fact": 160,
+            "index": 180,
+            "split_index": 117,
+            "end_index": 180
+          }
+        ],
+        "windows": [
+          {
+            "index": 131,
+            "end_exclusive": 136,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.025906735751295335
+          },
+          {
+            "index": 143,
+            "end_exclusive": 148,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.025906735751295335
+          },
+          {
+            "index": 180,
+            "end_exclusive": 185,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 1,
+            "delay": 0,
+            "rotation": 0.025906735751295335,
+            "split_before": true,
+            "test_before": false
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 131,
+            "end_exclusive": 136,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 143,
+            "end_exclusive": 148,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 180,
+            "end_exclusive": 185,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "us_population",
+      "n": 816,
+      "scored": 735,
+      "horizon": 735,
+      "columns": [
+        0
+      ],
+      "first_block_end": 81,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "tick": 288,
+            "flag": false,
+            "eligible": true,
+            "p_value": 0.0002974087857039613,
+            "fleet_p_value": 0.008030037214006957,
+            "alert": true,
+            "releases": 1,
+            "start": 161,
+            "split": 225,
+            "end": 288,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 1.6700662227175823e-37,
+            "ar_p": 1.5653093984419012e-06,
+            "fact": 288,
+            "index": 368,
+            "split_index": 305,
+            "end_index": 368
+          },
+          {
+            "tick": 400,
+            "flag": false,
+            "eligible": true,
+            "p_value": 2.2189707867530439e-07,
+            "fleet_p_value": 5.991221124233219e-06,
+            "alert": true,
+            "releases": 2,
+            "start": 337,
+            "split": 369,
+            "end": 400,
+            "channel": 0,
+            "width": 32,
+            "rank_p": 2.182662505985894e-18,
+            "ar_p": 5.283263777983437e-10,
+            "fact": 400,
+            "index": 480,
+            "split_index": 449,
+            "end_index": 480
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "usd_isk",
+      "n": 247,
+      "scored": 223,
+      "horizon": 223,
+      "columns": [
+        0
+      ],
+      "first_block_end": 24,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "tick": 160,
+            "flag": false,
+            "eligible": true,
+            "p_value": 3.3275542031273217e-07,
+            "fleet_p_value": 8.98439634844377e-06,
+            "alert": true,
+            "releases": 1,
+            "start": 33,
+            "split": 97,
+            "end": 160,
+            "channel": 0,
+            "width": 64,
+            "rank_p": 1.6700662227175823e-37,
+            "ar_p": 1.848641223959623e-08,
+            "fact": 160,
+            "index": 183,
+            "split_index": 120,
+            "end_index": 183
+          }
+        ],
+        "windows": [
+          {
+            "index": 120,
+            "end_exclusive": 125,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.02242152466367713
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 120,
+            "end_exclusive": 125,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "well_log",
+      "n": 675,
+      "scored": 608,
+      "horizon": 608,
+      "columns": [
+        0
+      ],
+      "first_block_end": 67,
+      "block": 1,
+      "robust": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 179,
+            "end_exclusive": 184,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 255,
+            "end_exclusive": 260,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 281,
+            "end_exclusive": 286,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 311,
+            "end_exclusive": 316,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 343,
+            "end_exclusive": 348,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 402,
+            "end_exclusive": 407,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 422,
+            "end_exclusive": 427,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 464,
+            "end_exclusive": 469,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 179,
+            "end_exclusive": 184,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 255,
+            "end_exclusive": 260,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 281,
+            "end_exclusive": 286,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 311,
+            "end_exclusive": 316,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 343,
+            "end_exclusive": 348,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 402,
+            "end_exclusive": 407,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 422,
+            "end_exclusive": 427,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 464,
+            "end_exclusive": 469,
+            "kind": "consensus",
+            "opportunities": 5,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    }
+  ]
+}

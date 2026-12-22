@@ -1,0 +1,31 @@
+{
+  "artifacts": {
+    "report/banks.png": "487ce4bb002a6be34dca8a5e15e5de43e63eaed1d9a8b1dbe8dd056c511a8ac3",
+    "results/daily.json": "c2eeb2aa59bdc4e36ba575868ab86cdf4cc781a697fa2a72ff0483a7bce41dda",
+    "results/summary.json": "5d37284bff71555db372614724e3997b3bcf32e851203500acae78f5df137473"
+  },
+  "hash_scope": "SHA-256, LF-normalized text. README covers pre-run protocol up to the result section.",
+  "inputs": {
+    "experiments/E176-native-panel-replay/results/bike.json": "02b69a19032cba045c97e146231289eaffb8ce805f4f8d39164bb9579aafc929",
+    "experiments/E78-bike-sharing-chronological/results/paths.npz": "83fec204518aaf48c350bd891341a147fc84fc67eb720813aaaf7e3459dfcdab",
+    "experiments/E78-bike-sharing-chronological/results/summary.json": "45b55d2254138f8ccdf9519384f5a79d7cf01ed498ffd9b229c4529d0ecd5e15",
+    "experiments/E80-bike-context-transfer/results/paths.npz": "9ddb387c4d687833ca5a9353a0ede73cc6e194a1f8824d9f32384f96d5a466ab",
+    "experiments/E80-bike-context-transfer/results/summary.json": "776096cd092fd1d563eea5d300204a2ce481ac750f7ffb1cd7cbac5cc8612891"
+  },
+  "sources": {
+    "experiments/E177-rolling-panel/README.md": "32711ecc9293fd32aba3244a25482fcd7aec7ba92b4217d8098ab73c58f0b99f",
+    "experiments/E177-rolling-panel/reproduce.py": "a383e31d45ab393e9805d905478882d7021e225b9103fb54985f9b5e61f12c3d",
+    "fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670",
+    "fleetcal/quality.py": "0794ac26807236aa8089901cd3a5461e12df4605dbe6f2fafaeb053b9a2d8321"
+  },
+  "state": "complete",
+  "versions": {
+    "Pillow": "13.0.0",
+    "fleetcal": "0.2.0",
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "python": "3.12.10"
+  }
+}

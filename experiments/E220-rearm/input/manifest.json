@@ -1,0 +1,62 @@
+{
+  "KSJC": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KSJC&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "34d296809055429bb78cd7a2cd39c45b66d1844948787a2396a98a07a5a770c7",
+    "records": 400
+  },
+  "KOAK": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KOAK&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "5edbc9528dca27db474571acb95dad7c1f1bb3694cf11e3cdadb49b3fb403111",
+    "records": 390
+  },
+  "KSMF": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KSMF&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "f9fc8d5e2def478c0bdededef68cf3a5c2688e0876235f0dccd60fda9977ab2e",
+    "records": 400
+  },
+  "KABQ": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KABQ&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "bc3fd286f6d6b2c634b3fe1c083acc57b0d8f398cb79bc98da58cdec29c3ed52",
+    "records": 397
+  },
+  "KSAT": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KSAT&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "92181a3385bb359857dab7b6e1ce22b79a2e467b54b9225db796a42e21e0cec6",
+    "records": 400
+  },
+  "KMSY": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KMSY&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "4447087a9e84bd42e61713dfc19f9c96a1661b983121515631435dbdd973ba28",
+    "records": 400
+  },
+  "KPIT": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KPIT&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "2ac6a2c23befa6f1937011b085bdab2accb1d702eb7061b0366c8dd0119bd2d7",
+    "records": 400
+  },
+  "KBUF": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KBUF&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "52e4828fdd3db66657fd611d9d230f33b92568b63469ad585a6f9acb86421946",
+    "records": 400
+  },
+  "KIND": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KIND&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "1c494cf1a9f77ee34f2095382472e95b9465bd1533265524bdfbb548e3dabcde",
+    "records": 400
+  },
+  "KMKE": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KMKE&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "d48523a108be147c79012cfc6e102dcdce653fd4dadc02e69314a3197684593c",
+    "records": 400
+  },
+  "KORF": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KORF&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "488534ecd761c77be9f339adbb8489272a38b71a2598374286280a3c53ccadad",
+    "records": 400
+  },
+  "KJAX": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KJAX&format=json&hours=360&date=2026-12-16T00:00:00Z",
+    "sha256": "33ba43e561adf7d993eedd8d533d5b31509aed17ea3f6f026361602e395346e8",
+    "records": 400
+  }
+}

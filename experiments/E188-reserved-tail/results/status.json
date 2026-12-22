@@ -1,0 +1,23 @@
+{
+  "artifacts": {
+    "report/mixture.png": "02b61b95581b286c23fb9d6cc81207be7b9999ca8860587c75a4a72a1b33ae7a",
+    "results/analytical.json": "a1e787fbfbe51e928686b4d96312fbf8ad48727837c4e1eaa41871beff3db5c3",
+    "results/records.json": "0000613792c5c27af1d6c96a8d109c7469a5fed74b4b2928c9da62dd4d218396",
+    "results/summary.json": "5d20859f7511029214205aa085ea60a7ac20bd1a2686c0e84e1b8d2d4f015925"
+  },
+  "inputs": {
+    "E185-flow-context": "bf686d2bf193442939f07ba8171c9e26ca6bf85b8ef261e915016910ede9a0e1",
+    "E186-mimii-context": "0a385a9d254001581e021d5df1fa81ff3d99121c32c727fa7b1b37a7bd83f21b"
+  },
+  "sources": {
+    "README.md before result": "63a78afbebe2398cbab3f53fa245b2eb2d890a7caedbfd9f2cb47e38247608c9",
+    "reproduce.py": "ea1bd668feff64b0e5af3db8dd5cec2ef3913f3926f830cb14e94ca3e7d6a295"
+  },
+  "state": "complete",
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

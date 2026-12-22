@@ -1,0 +1,10 @@
+site,case,n_bits,suppressed,targets,stepup_r,stepup_outside,stepup_duplicates,stepup_by192,stepup_fresh192,stepup_by576,stepup_fresh576,gated_r,gated_outside,gated_duplicates,gated_by192,gated_fresh192,added192,lost192,gated_by576,gated_fresh576,added576,lost576
+Kelmarsh,A,25422,6,0,27,27,0,0,0,0,0,24,24,0,0,0,0,0,0,0,0,0
+Kelmarsh,B,25422,38,16,74,29,29,13,12,16,16,49,25,8,13,10,0,0,16,15,0,0
+Kelmarsh,C,25422,167,80,238,14,144,59,56,80,80,120,12,30,59,49,2,2,78,74,0,2
+Penmanshiel,A,24340,1,0,20,20,0,0,0,0,0,20,20,0,0,0,0,0,0,0,0,0
+Penmanshiel,B,24340,16,15,53,23,15,8,8,15,15,40,20,5,9,8,1,0,15,14,0,0
+Penmanshiel,C,24340,86,75,164,15,74,54,51,75,73,112,13,24,55,47,1,0,75,65,0,0
+Bike,A,8443,0,0,2,2,0,0,0,0,0,2,2,0,0,0,0,0,0,0,0,0
+Bike,B,8443,2,5,6,1,2,0,0,2,2,4,1,0,0,0,0,0,2,2,0,0
+Bike,C,8443,8,10,20,1,11,4,3,7,7,14,1,5,4,3,0,0,7,6,0,0

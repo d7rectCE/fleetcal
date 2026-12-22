@@ -1,0 +1,1109 @@
+{
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "episodes": [
+    {
+      "day": "2026-02-15",
+      "coverage": {
+        "anchor": "2026-02-15T00:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 3,
+        "max_extra_s": 2.0,
+        "publication_T": "2026-02-19T00:00:00Z",
+        "reveal_T": "2026-02-19T00:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 155,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": true,
+      "losses": {
+        "sum_mw": {
+          "F": "147647",
+          "N": "119073",
+          "B": "118651"
+        },
+        "mae_mw": {
+          "F": "147647/192",
+          "N": "39691/64",
+          "B": "118651/192"
+        },
+        "F_above_N": true,
+        "F_above_B": true
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 26,
+          "first_window_crossing": null,
+          "flag_ticks": 119,
+          "sources": {
+            "adwin": 2,
+            "cusum": 84,
+            "ddm": 3,
+            "ph": 5,
+            "zmax": 36
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-2984",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": 707,
+              "status": "late",
+              "offset_ticks": 562,
+              "published": "2026-02-26T17:30:00Z",
+              "reveal": "2026-02-26T17:30:00Z",
+              "latest_publication": "2026-02-26T17:30:00Z",
+              "publication_s": 1013400,
+              "reveal_s": 1013400,
+              "latest_publication_s": 1013400,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [
+                "cusum"
+              ],
+              "p_upper": "0.000301544168718333053987207908085907512975649559193",
+              "W": [
+                "3316.26376411238741814444608185897668803958473784",
+                "3316.26376411238741814444608185897668803958476982"
+              ]
+            },
+            "standalone": {
+              "tick": 705,
+              "status": "late",
+              "offset_ticks": 560,
+              "published": "2026-02-26T16:30:00Z",
+              "reveal": "2026-02-26T16:30:00Z",
+              "latest_publication": "2026-02-26T16:30:00Z",
+              "publication_s": 1009800,
+              "reveal_s": 1009800,
+              "latest_publication_s": 1009800,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [],
+              "p_upper": "0.000447977667620402220330115287130226435980181616662",
+              "W": [
+                "2232.25413291664064047514193976903900817471306368",
+                "2232.25413291664064047514193976903900817471308510"
+              ]
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 24,
+          "first_window_crossing": null,
+          "flag_ticks": 120,
+          "sources": {
+            "adwin": 2,
+            "cusum": 89,
+            "ddm": 2,
+            "ph": 5,
+            "zmax": 38
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "25590",
+          "last_p": "0.000358350455660137919534806306631690945972063423337"
+        }
+      },
+      "primary": {
+        "reason": "no_crossing",
+        "success": false,
+        "current_by_T": false,
+        "early": false,
+        "late": true,
+        "timely": false,
+        "penalty_ticks": 192,
+        "timely_publication": false,
+        "timely_buffered": false,
+        "timely_all_published": false
+      }
+    },
+    {
+      "day": "2026-03-15",
+      "coverage": {
+        "anchor": "2026-03-15T00:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 1,
+        "max_extra_s": 181.0,
+        "publication_T": "2026-03-19T00:00:00Z",
+        "reveal_T": "2026-03-19T00:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 0,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": true,
+      "losses": {
+        "sum_mw": {
+          "F": "204933",
+          "N": "147857",
+          "B": "155374"
+        },
+        "mae_mw": {
+          "F": "68311/64",
+          "N": "147857/192",
+          "B": "77687/96"
+        },
+        "F_above_N": true,
+        "F_above_B": true
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 41,
+          "first_window_crossing": null,
+          "flag_ticks": 114,
+          "sources": {
+            "adwin": 2,
+            "cusum": 87,
+            "ddm": 2,
+            "ph": 5,
+            "zmax": 33
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-10622",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": 223,
+              "status": "timely",
+              "offset_ticks": 78,
+              "published": "2026-03-16T15:30:00Z",
+              "reveal": "2026-03-16T15:30:00Z",
+              "latest_publication": "2026-03-16T15:30:00Z",
+              "publication_s": 142200,
+              "reveal_s": 142200,
+              "latest_publication_s": 142200,
+              "publication_by_96h": true,
+              "reveal_by_96h": true,
+              "all_published_by_96h": true,
+              "flags": [
+                "cusum"
+              ],
+              "p_upper": "0.000279193046699954226272819871912981974264827453276",
+              "W": [
+                "3581.75109237118386335990839819604929684533359780",
+                "3581.75109237118386335990839819604929684533360385"
+              ]
+            },
+            "standalone": {
+              "tick": 221,
+              "status": "timely",
+              "offset_ticks": 76,
+              "published": "2026-03-16T14:30:00Z",
+              "reveal": "2026-03-16T14:30:00Z",
+              "latest_publication": "2026-03-16T14:30:00Z",
+              "publication_s": 138600,
+              "reveal_s": 138600,
+              "latest_publication_s": 138600,
+              "publication_by_96h": true,
+              "reveal_by_96h": true,
+              "all_published_by_96h": true,
+              "flags": [],
+              "p_upper": "0.000496967203835752737306950533371131918345458988907",
+              "W": [
+                "2012.20521652470893993008510636189685302059879312",
+                "2012.20521652470893993008510636189685302059879640"
+              ]
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 91,
+          "window_flagged": 14,
+          "window_flags": 48,
+          "first_window_crossing": 221,
+          "flag_ticks": 163,
+          "sources": {
+            "adwin": 2,
+            "cusum": 117,
+            "ddm": 6,
+            "ph": 10,
+            "zmax": 53
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "46454",
+          "last_p": "2.38735469552126649758166651899403237687250871944E-8"
+        }
+      },
+      "primary": {
+        "reason": "success",
+        "success": true,
+        "current_by_T": false,
+        "early": false,
+        "late": false,
+        "timely": true,
+        "penalty_ticks": 78,
+        "timely_publication": true,
+        "timely_buffered": true,
+        "timely_all_published": true
+      }
+    },
+    {
+      "day": "2026-04-15",
+      "coverage": {
+        "anchor": "2026-04-14T23:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 1,
+        "max_extra_s": 841.0,
+        "publication_T": "2026-04-18T23:00:00Z",
+        "reveal_T": "2026-04-18T23:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 0,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": true,
+      "losses": {
+        "sum_mw": {
+          "F": "142233",
+          "N": "110056",
+          "B": "114353"
+        },
+        "mae_mw": {
+          "F": "47411/64",
+          "N": "13757/24",
+          "B": "114353/192"
+        },
+        "F_above_N": true,
+        "F_above_B": true
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 31,
+          "first_window_crossing": null,
+          "flag_ticks": 120,
+          "sources": {
+            "cusum": 88,
+            "ddm": 2,
+            "ph": 8,
+            "zmax": 40
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-3919",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": 318,
+              "status": "timely",
+              "offset_ticks": 173,
+              "published": "2026-04-18T14:00:00Z",
+              "reveal": "2026-04-18T14:00:00Z",
+              "latest_publication": "2026-04-18T14:00:00Z",
+              "publication_s": 313200,
+              "reveal_s": 313200,
+              "latest_publication_s": 313200,
+              "publication_by_96h": true,
+              "reveal_by_96h": true,
+              "all_published_by_96h": true,
+              "flags": [
+                "ddm"
+              ],
+              "p_upper": "0.000487052620762971422032615565545973193144403162609",
+              "W": [
+                "2053.16624399534660371913462280468083938796632141",
+                "2053.16624399534660371913462280468083938796632834"
+              ]
+            },
+            "standalone": {
+              "tick": 318,
+              "status": "timely",
+              "offset_ticks": 173,
+              "published": "2026-04-18T14:00:00Z",
+              "reveal": "2026-04-18T14:00:00Z",
+              "latest_publication": "2026-04-18T14:00:00Z",
+              "publication_s": 313200,
+              "reveal_s": 313200,
+              "latest_publication_s": 313200,
+              "publication_by_96h": true,
+              "reveal_by_96h": true,
+              "all_published_by_96h": true,
+              "flags": [
+                "ddm"
+              ],
+              "p_upper": "0.000487052620762971422032615565545973193144403162609",
+              "W": [
+                "2053.16624399534660371913462280468083938796632141",
+                "2053.16624399534660371913462280468083938796632834"
+              ]
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 19,
+          "window_flagged": 6,
+          "window_flags": 44,
+          "first_window_crossing": 318,
+          "flag_ticks": 136,
+          "sources": {
+            "cusum": 98,
+            "ddm": 2,
+            "ph": 6,
+            "zmax": 46
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "28258",
+          "last_p": "0.000267100499732627527220696701244385167510057660729"
+        }
+      },
+      "primary": {
+        "reason": "success",
+        "success": true,
+        "current_by_T": false,
+        "early": false,
+        "late": false,
+        "timely": true,
+        "penalty_ticks": 173,
+        "timely_publication": true,
+        "timely_buffered": true,
+        "timely_all_published": true
+      }
+    },
+    {
+      "day": "2026-05-15",
+      "coverage": {
+        "anchor": "2026-05-14T23:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 0,
+        "max_extra_s": 0,
+        "publication_T": "2026-05-18T23:00:00Z",
+        "reveal_T": "2026-05-18T23:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 0,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": true,
+      "losses": {
+        "sum_mw": {
+          "F": "112991",
+          "N": "96761",
+          "B": "100118"
+        },
+        "mae_mw": {
+          "F": "112991/192",
+          "N": "96761/192",
+          "B": "50059/96"
+        },
+        "F_above_N": true,
+        "F_above_B": true
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 27,
+          "first_window_crossing": null,
+          "flag_ticks": 134,
+          "sources": {
+            "cusum": 107,
+            "ph": 4,
+            "zmax": 45
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-6620",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": 416,
+              "status": "late",
+              "offset_ticks": 271,
+              "published": "2026-05-20T15:00:00Z",
+              "reveal": "2026-05-20T15:00:00Z",
+              "latest_publication": "2026-05-20T15:00:00Z",
+              "publication_s": 489600,
+              "reveal_s": 489600,
+              "latest_publication_s": 489600,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [
+                "cusum",
+                "zmax"
+              ],
+              "p_upper": "0.000242859509630673374418408537807448183799317347738",
+              "W": [
+                "4117.60693052844367973667000398686428407800362844",
+                "4117.60693052844367973667000398686428407800364766"
+              ]
+            },
+            "standalone": {
+              "tick": 415,
+              "status": "late",
+              "offset_ticks": 270,
+              "published": "2026-05-20T14:30:00Z",
+              "reveal": "2026-05-20T14:30:00Z",
+              "latest_publication": "2026-05-20T14:30:00Z",
+              "publication_s": 487800,
+              "reveal_s": 487800,
+              "latest_publication_s": 487800,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [],
+              "p_upper": "0.000354192674562828817767830879226220593972083497625",
+              "W": [
+                "2823.32208376210787865805500910683102829358301835",
+                "2823.32208376210787865805500910683102829358303148"
+              ]
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 37,
+          "first_window_crossing": null,
+          "flag_ticks": 166,
+          "sources": {
+            "cusum": 121,
+            "ddm": 2,
+            "ph": 6,
+            "zmax": 58
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "9610",
+          "last_p": "1.69944278625305848351650738519055272551002897765E-10"
+        }
+      },
+      "primary": {
+        "reason": "no_crossing",
+        "success": false,
+        "current_by_T": false,
+        "early": false,
+        "late": true,
+        "timely": false,
+        "penalty_ticks": 192,
+        "timely_publication": false,
+        "timely_buffered": false,
+        "timely_all_published": false
+      }
+    },
+    {
+      "day": "2026-06-15",
+      "coverage": {
+        "anchor": "2026-06-14T23:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 0,
+        "max_extra_s": 0,
+        "publication_T": "2026-06-18T23:00:00Z",
+        "reveal_T": "2026-06-18T23:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 0,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": true,
+      "losses": {
+        "sum_mw": {
+          "F": "158213",
+          "N": "126564",
+          "B": "127040"
+        },
+        "mae_mw": {
+          "F": "158213/192",
+          "N": "10547/16",
+          "B": "1985/3"
+        },
+        "F_above_N": true,
+        "F_above_B": true
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 40,
+          "first_window_crossing": null,
+          "flag_ticks": 147,
+          "sources": {
+            "cusum": 112,
+            "ddm": 1,
+            "ph": 4,
+            "zmax": 47
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-2621",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": 607,
+              "status": "late",
+              "offset_ticks": 462,
+              "published": "2026-06-24T14:30:00Z",
+              "reveal": "2026-06-24T14:30:00Z",
+              "latest_publication": "2026-06-24T14:30:00Z",
+              "publication_s": 833400,
+              "reveal_s": 833400,
+              "latest_publication_s": 833400,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [
+                "cusum",
+                "zmax"
+              ],
+              "p_upper": "0.000254244106372116286670418819873509650275969958082",
+              "W": [
+                "3933.22785046738451295859553613393716196354452422",
+                "3933.22785046738451295859553613393716196354455368"
+              ]
+            },
+            "standalone": {
+              "tick": 605,
+              "status": "late",
+              "offset_ticks": 460,
+              "published": "2026-06-24T13:30:00Z",
+              "reveal": "2026-06-24T13:30:00Z",
+              "latest_publication": "2026-06-24T13:30:00Z",
+              "publication_s": 829800,
+              "reveal_s": 829800,
+              "latest_publication_s": 829800,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [],
+              "p_upper": "0.000477501631902700084551982560375283353803884640039",
+              "W": [
+                "2094.23368044900998377337283057896024090504672316",
+                "2094.23368044900998377337283057896024090504673876"
+              ]
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 47,
+          "first_window_crossing": null,
+          "flag_ticks": 166,
+          "sources": {
+            "cusum": 121,
+            "ddm": 2,
+            "ph": 3,
+            "zmax": 55
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "29028",
+          "last_p": "0.00000225838590724054745833088027679781535565377414115"
+        }
+      },
+      "primary": {
+        "reason": "no_crossing",
+        "success": false,
+        "current_by_T": false,
+        "early": false,
+        "late": true,
+        "timely": false,
+        "penalty_ticks": 192,
+        "timely_publication": false,
+        "timely_buffered": false,
+        "timely_all_published": false
+      }
+    },
+    {
+      "day": "2026-07-15",
+      "coverage": {
+        "anchor": "2026-07-14T23:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 0,
+        "max_extra_s": 0,
+        "publication_T": "2026-07-18T23:00:00Z",
+        "reveal_T": "2026-07-18T23:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 0,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": false,
+      "losses": {
+        "sum_mw": {
+          "F": "97340",
+          "N": "93274",
+          "B": "99781"
+        },
+        "mae_mw": {
+          "F": "24335/48",
+          "N": "46637/96",
+          "B": "99781/192"
+        },
+        "F_above_N": true,
+        "F_above_B": false
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 25,
+          "first_window_crossing": null,
+          "flag_ticks": 124,
+          "sources": {
+            "cusum": 95,
+            "ddm": 2,
+            "ph": 4,
+            "zmax": 42
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-9517",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": 521,
+              "status": "late",
+              "offset_ticks": 376,
+              "published": "2026-07-22T19:30:00Z",
+              "reveal": "2026-07-22T19:30:00Z",
+              "latest_publication": "2026-07-22T19:30:00Z",
+              "publication_s": 678600,
+              "reveal_s": 678600,
+              "latest_publication_s": 678600,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [
+                "cusum"
+              ],
+              "p_upper": "0.000354162193739816130827233498836059173284057611315",
+              "W": [
+                "2823.56507181183230767167324487168700143296888187",
+                "2823.56507181183230767167324487168700143296890002"
+              ]
+            },
+            "standalone": {
+              "tick": 520,
+              "status": "late",
+              "offset_ticks": 375,
+              "published": "2026-07-22T19:00:00Z",
+              "reveal": "2026-07-22T19:00:00Z",
+              "latest_publication": "2026-07-22T19:00:00Z",
+              "publication_s": 676800,
+              "reveal_s": 676800,
+              "latest_publication_s": 676800,
+              "publication_by_96h": false,
+              "reveal_by_96h": false,
+              "all_published_by_96h": false,
+              "flags": [],
+              "p_upper": "0.000480530123851775070954793786321170090266276981913",
+              "W": [
+                "2081.03498691054228948902852238751150179965693939",
+                "2081.03498691054228948902852238751150179965695273"
+              ]
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 29,
+          "first_window_crossing": null,
+          "flag_ticks": 164,
+          "sources": {
+            "adwin": 2,
+            "cusum": 123,
+            "ddm": 2,
+            "ph": 4,
+            "zmax": 58
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-5451",
+          "last_p": "2.39956854908495432712953831356721895215241554295E-12"
+        }
+      },
+      "primary": {
+        "reason": "no_growth",
+        "success": false,
+        "current_by_T": false,
+        "early": false,
+        "late": true,
+        "timely": false,
+        "penalty_ticks": 192,
+        "timely_publication": false,
+        "timely_buffered": false,
+        "timely_all_published": false
+      }
+    },
+    {
+      "day": "2026-08-15",
+      "coverage": {
+        "anchor": "2026-08-14T23:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 0,
+        "max_extra_s": 0,
+        "publication_T": "2026-08-18T23:00:00Z",
+        "reveal_T": "2026-08-18T23:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 0,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": false,
+      "losses": {
+        "sum_mw": {
+          "F": "80297",
+          "N": "94381",
+          "B": "93844"
+        },
+        "mae_mw": {
+          "F": "80297/192",
+          "N": "94381/192",
+          "B": "23461/48"
+        },
+        "F_above_N": false,
+        "F_above_B": false
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 32,
+          "first_window_crossing": null,
+          "flag_ticks": 102,
+          "sources": {
+            "cusum": 82,
+            "ddm": 2,
+            "ph": 7,
+            "zmax": 31
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "51",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 22,
+          "first_window_crossing": null,
+          "flag_ticks": 104,
+          "sources": {
+            "cusum": 81,
+            "ddm": 2,
+            "ph": 5,
+            "zmax": 31
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-14033",
+          "last_p": "1"
+        }
+      },
+      "primary": {
+        "reason": "no_growth",
+        "success": false,
+        "current_by_T": false,
+        "early": false,
+        "late": false,
+        "timely": false,
+        "penalty_ticks": 192,
+        "timely_publication": false,
+        "timely_buffered": false,
+        "timely_all_published": false
+      }
+    },
+    {
+      "day": "2026-09-15",
+      "coverage": {
+        "anchor": "2026-09-14T23:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 0,
+        "delayed": 0,
+        "max_extra_s": 0,
+        "publication_T": "2026-09-18T23:00:00Z",
+        "reveal_T": "2026-09-18T23:00:00Z",
+        "raw": {
+          "NDF_rows": 42240,
+          "NDF_duplicates": 0,
+          "INDO_rows": 735,
+          "INDO_duplicates": 15,
+          "ambiguous": 0
+        }
+      },
+      "available": true,
+      "growth": true,
+      "losses": {
+        "sum_mw": {
+          "F": "168164",
+          "N": "116427",
+          "B": "117318"
+        },
+        "mae_mw": {
+          "F": "42041/48",
+          "N": "38809/64",
+          "B": "19553/32"
+        },
+        "F_above_N": true,
+        "F_above_B": true
+      },
+      "arms": {
+        "current": {
+          "first": {
+            "flags": {
+              "tick": null,
+              "status": "none"
+            },
+            "standalone": {
+              "tick": null,
+              "status": "none"
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 0,
+          "window_flagged": 0,
+          "window_flags": 39,
+          "first_window_crossing": null,
+          "flag_ticks": 130,
+          "sources": {
+            "cusum": 99,
+            "ph": 5,
+            "zmax": 41
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "-779",
+          "last_p": "1"
+        },
+        "switched": {
+          "first": {
+            "flags": {
+              "tick": 178,
+              "status": "timely",
+              "offset_ticks": 33,
+              "published": "2026-09-15T16:00:00Z",
+              "reveal": "2026-09-15T16:00:00Z",
+              "latest_publication": "2026-09-15T16:00:00Z",
+              "publication_s": 61200,
+              "reveal_s": 61200,
+              "latest_publication_s": 61200,
+              "publication_by_96h": true,
+              "reveal_by_96h": true,
+              "all_published_by_96h": true,
+              "flags": [
+                "ph",
+                "cusum"
+              ],
+              "p_upper": "0.000456949336137865519714972822071356972123598457756",
+              "W": [
+                "2188.42642042550523410774823044141022059878174527",
+                "2188.42642042550523410774823044141022059878174769"
+              ]
+            },
+            "standalone": {
+              "tick": 178,
+              "status": "timely",
+              "offset_ticks": 33,
+              "published": "2026-09-15T16:00:00Z",
+              "reveal": "2026-09-15T16:00:00Z",
+              "latest_publication": "2026-09-15T16:00:00Z",
+              "publication_s": 61200,
+              "reveal_s": 61200,
+              "latest_publication_s": 61200,
+              "publication_by_96h": true,
+              "reveal_by_96h": true,
+              "all_published_by_96h": true,
+              "flags": [
+                "ph",
+                "cusum"
+              ],
+              "p_upper": "0.000456949336137865519714972822071356972123598457756",
+              "W": [
+                "2188.42642042550523410774823044141022059878174527",
+                "2188.42642042550523410774823044141022059878174769"
+              ]
+            }
+          },
+          "prefix": 720,
+          "window_crossings": 159,
+          "window_flagged": 38,
+          "window_flags": 46,
+          "first_window_crossing": 178,
+          "flag_ticks": 149,
+          "sources": {
+            "cusum": 117,
+            "ph": 3,
+            "zmax": 53
+          },
+          "unresolved": [],
+          "sum_Z_to_T": "50958",
+          "last_p": "4.40149456012968157815047133577211266820458579863E-8"
+        }
+      },
+      "primary": {
+        "reason": "success",
+        "success": true,
+        "current_by_T": false,
+        "early": false,
+        "late": false,
+        "timely": true,
+        "penalty_ticks": 33,
+        "timely_publication": true,
+        "timely_buffered": true,
+        "timely_all_published": true
+      }
+    }
+  ]
+}

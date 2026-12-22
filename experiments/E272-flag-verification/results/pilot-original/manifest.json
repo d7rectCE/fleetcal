@@ -1,0 +1,18 @@
+{
+  "outputs": {
+    "27200-bank.npy": "754320179e134b3ab12ef1b79fb5b771ac7b04cbd8410962f70ca8ae7dd5d35d",
+    "27200-maxima.npy": "4005fd012b347669a590bbe54170afbef6b1dfcc18438cc4fd50e7a8cec9795f",
+    "27200-null.npy": "daa3926a5cd31686d809bfee93e99a15e473f343374b706c327b0655193bc944",
+    "27200-ramp45.npy": "b471ee137061ceff1e13369c96663b48628ab5e46fe91aa0d4a1d3a2cd958ffe",
+    "27200-step25.npy": "b4097a2acee07375246bb363280670a90be4bde2e25b5f5da665b3f4d6326293",
+    "27200-step45.npy": "dc5fbfae82575e64526cbb7bac264b622fce697bf9074858f0a56e1e77490a84",
+    "summary.json": "3d2b00056a81bfa745a72c8c2bfc3faf98a9b2a4106611abc1bd5bb5215a545a"
+  },
+  "protocol": "96d6795a38a48b0cddbdf596a2bf459e524e5cfef707733ab6ad6fa856dd5028",
+  "sources": {
+    "experiments/E212-native-rate/run.py": "c5c645ba1682b1cc75dc1dbcebd269a3dc77ce5d26b17ebcaca068f1f99af4ee",
+    "experiments/E272-flag-verification/run.py": "ae09e1586af3cae9d75af5010aa96efb6bead70a7eb35d087fa2f54e741644ff",
+    "fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472",
+    "fleetcal/verify_flags.py": "eb0b18034f0417d84f7945a56550b95a0c86adff8d914ca04fe330e879095c0d"
+  }
+}

@@ -1,0 +1,760 @@
+{
+  "27201": {
+    "bank": {
+      "input_sha256": [
+        "32a6395188c44fbdbc630b60e29970053e97b9435dcd90b86588632315168f97",
+        "a77f2a1adc9db28f19af42669624de248a4d662f20106e899861b21cded68ebc",
+        "3415031f809bff7a98ff127f0bae72b004c5019a7d044e00d86d9391a016ffab",
+        "a280336e298d92562f37da45adba7591ae7aa87926e8228ef78b33d719b44d32",
+        "0145b67ef8b1f59fbd1dbe5927a15df0a1b9601678135f8db37b4f220daf0eee",
+        "4190f09e912aab443ba220b59692cd60fc7a9a1ad20a6bcf8755940c2be33f56",
+        "a82a843a07ab815edbc912737beb0bafb6fd90ec18622472e1665d32f1df605d",
+        "df3dcd7c3367345a32af4314c00ce231e95512620413f596d4c5465575feea2c",
+        "0bd695e3f801ef1bd38e45f4d2fc86505642ec22f9dd08883984948ff8e55e0d",
+        "77739f1bf5b664f09319e45db153f6d93da982040f72bb4fbb8bf454a8d79688",
+        "f1692cb0a85dc8972d458c83e0c2164226a4025f59868c88400e1c942ed995df",
+        "56aa6877b28398f3f51771b3ad0a6aadc0821db543378b93b5aeaf2d484b2fe0",
+        "5b5f7123bb55c5e905307d19524501dcd7e52e12d8b0e9c032acb30f3a8116fb",
+        "51045ed2a4d3ee433a9b9717ca73e0bf3eb3ece5b3336fea0401354ae156117d",
+        "4bccf2a9e041808340fe4eb03986bc14fc0edf1f4c84c684120b24737cc53b3a",
+        "464f95009c7b0c77d4f033f24ebd56cb9cabba9d571440ea9b575bb8a654f200",
+        "81c65608772cd772ddaec772e9233251351f06f52af7a8551046d8b5f372d582",
+        "b5fd8568a95b14cdfe07b0ceacbacbb22a169b7cb56892cd59f1d62fe1115c76",
+        "866ea528b682d6d6094e8a2025e7c65ea64a0852eeac1c8a2cc98b045eec4bf6",
+        "2ad92d89d11916d8c7259a88a2e65d07f03e6aed3d670ad6a665c02269891eb3"
+      ],
+      "paths": 20000,
+      "silent": 7774
+    },
+    "criterion": true,
+    "null": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 0
+          },
+          "ddm": {
+            "issued": 10,
+            "passed": 10,
+            "ticks": 16793
+          },
+          "ph": {
+            "issued": 21,
+            "passed": 21,
+            "ticks": 27635
+          }
+        },
+        "duplicates": 0,
+        "ev": 0.075,
+        "ev_ci95": [
+          0.05060772692558397,
+          0.1070499955686778
+        ],
+        "issued": 30,
+        "passed": 30,
+        "reduction": 0.9993149433686518,
+        "target_passed": 30,
+        "tick_retention": 0.0006850566313481915
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 0
+          },
+          "ddm": {
+            "issued": 4,
+            "passed": 4,
+            "ticks": 16793
+          },
+          "ph": {
+            "issued": 3,
+            "passed": 3,
+            "ticks": 27635
+          }
+        },
+        "duplicates": 0,
+        "ev": 0.0175,
+        "ev_ci95": [
+          0.007036187822035815,
+          0.03605334301430971
+        ],
+        "issued": 7,
+        "passed": 7,
+        "reduction": 0.9998401534526854,
+        "target_passed": 7,
+        "tick_retention": 0.00015984654731457802
+      },
+      "input_sha256": [
+        "47f75f367f9f3baf51deb7e92ce9b1fc31ad66b31b9707ccab9286c67ec449cb",
+        "0f35a94991cf1e5c261edb15178909595788060a5a078b6a0656a3ee5e6595ba",
+        "a862985308ec6f23dcc059787453ec30aed053fec6b18cde9e4bbdfcb1977645",
+        "e78204eae662c3f2d66f0452ca767767a39925fb27111048ceb3d6b84e29ec89",
+        "17ab41babbc901604ea63d14cb0cc8cde22d2b3394dd19bcb2735dfce86fdca1",
+        "d6e0f91adaadef46189724a1bb0615d3209f863bfbec1698d702fcfc502dbfa4",
+        "2ab458be6cc36248fbedee66caca64833cf7af2c1d7edb5a773fbf42d0b90b2c",
+        "eb43d7fdc24e8c89dd25c820e3862916ac099616640df478e1b44f256bc4c50e",
+        "18bd20d86c9fb83a07b04ee61e1ad9daeefa4f5e6dcecf4ab0d841e19abf1100",
+        "cb239edd01a518f0ab22f4e414a330f13c69f82d9460cda61c3e47ae236b6e99",
+        "15d4082038be897b2028b50c72e8cca77a021c347b871500d3133e65acb123de",
+        "e766bef0ffaff512a4c4e0f67ecf4bc0ef42f94bf6c8990a5538ae63a65cb796",
+        "cd687937425ebe2c646636e5f627c355f74e3e0442efa93988829564c9028912",
+        "c8a2ea3258b7e643744b3a8fc1b130747af93267261c4d842a1c2b82c5ea3f82",
+        "3140fc4a81fc4d3f770c37fdaea697dffec342a5ef506ea973e51d07bbdf3ce2",
+        "5cb23fbba3c9a8cfcf6f7831d06b722822228ae35cd525a7e4c2bf950226b423",
+        "40a9f0a31a399cf5921d1b67e0e230fcdaf69daca4c4451e9ff8a96f3d2bb8ce",
+        "62582335c5292fddaf48020ecbc78ebdf48c5f79891c8cd14d422b53a7aa233f",
+        "925b6613767e16345e1f1b983363f2b2aca34fbe43751f3444c46ba7697cc5fa",
+        "f489bec478c8c0c08aee9307ff17be3cb6f104b577e46bcc9a14448a2e351a5a",
+        "72b7af85dced05dc065a45736e427484a9cbcefb415730509157382009936169",
+        "f4a0cf1051b20b1bc48622bf634d9625197d11beb38b854d8d5885d2e6759eee",
+        "8c2876a908b68794f2cfa2ac07d37bf320a892df8a221156c1923f71e7d459d8",
+        "0bd8fa1150934c79dffe922b75a4db0ce2f78359c275a2efbe1ed800e920f213",
+        "84b003fec39a796b6a5d2db18f83540e674a53e76665a713c22d10317239381e",
+        "d46b4100a3376869d1fcbff529d6b96695bf2299779758bc91ea24b4cb4e4e42",
+        "451193c1a3458da430de09edbcffa403b9efbc1d35891cd9a3ff5ac3000de5fe",
+        "4337e75c1bb6f06cc6f539e88faa8104d2a8721e2c6f67a7bd81d9ab71c83181",
+        "18d12590ed68a2af5f1887248cb00233a54e861ca2a7bab75ff9a7f4e4b2fdf3",
+        "80d5454dcc722663aabc31c9d20451e10435c04084117ae7c05a8087fcc6a27c",
+        "2ac91db0c087630685c3ae2a572dac3e935711c2a0f76c96516fa9b4ff8aaffd",
+        "f972dccb98dcfd843a149b46b28b10b6ef93a23e134aed096b76e76497f030d9",
+        "c396148f83463abefa76ac52ed3efc7b81759c7d26b79fde41b7e3d40009159f",
+        "88e81465b0f93f880b4f1a93345f084aa6062a0c9a77d33d9f5e5a914d74281b",
+        "524a4edf11620a7191f69c2b6dd401f61f453d7e892728bc7dae91cd9859874f",
+        "4eb7128a86e991b982ddbba7a382e53c4deb45f39a08b971456574d64fa2e64a",
+        "97cbb9d3bd3dfa8d47d05985433ca49740e5d3cc302016b4807879a2ae78c568",
+        "fbd9e5c29207915d9f5918f48f0ff209ce485b8341efa688f1eb8919e7dacef7",
+        "b2dcf2c10c3edc8d3a169d4334b2366b9ad1496d800fa435afe19db25e656d12",
+        "f61cf0fc40a4e8ee2de0e7a8d32cb5f33f73e0d8b64533a9de38ba645422badb"
+      ],
+      "opportunities": 24656,
+      "or_ticks": 43792,
+      "paths": 40000,
+      "target_ticks": 43792
+    },
+    "ramp45": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 1933,
+            "passed": 3143,
+            "ticks": 3971
+          },
+          "ddm": {
+            "issued": 520,
+            "passed": 1130,
+            "ticks": 5427
+          },
+          "ph": {
+            "issued": 1214,
+            "passed": 2973,
+            "ticks": 10006
+          }
+        },
+        "duplicates": 3550,
+        "early": 1,
+        "early_lost": 1,
+        "immediate": 5,
+        "issued": 3616,
+        "lost": 385,
+        "median_extra": 168.0,
+        "no_post_flag": 0,
+        "passed": 7166,
+        "retained": 3615,
+        "retention": 0.90375,
+        "retention_lower": 0.8927953288708431,
+        "target_passed": 7165,
+        "tick_retention": 0.37344939018033985
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 1916,
+            "passed": 2831,
+            "ticks": 3971
+          },
+          "ddm": {
+            "issued": 484,
+            "passed": 989,
+            "ticks": 5427
+          },
+          "ph": {
+            "issued": 1069,
+            "passed": 2536,
+            "ticks": 10006
+          }
+        },
+        "duplicates": 2862,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 2,
+        "issued": 3426,
+        "lost": 574,
+        "median_extra": 172.0,
+        "no_post_flag": 0,
+        "passed": 6288,
+        "retained": 3426,
+        "retention": 0.8565,
+        "retention_lower": 0.8436202424798442,
+        "target_passed": 6288,
+        "tick_retention": 0.32773897633691235
+      },
+      "input_sha256": [
+        "4abfb69296373d2d61d1c1fdc2c128bbda89eb77459caa75c115ab93c9298ea0",
+        "ec61602c68d9766b9f5082e0c8f4366f8c2e6ef99590fb1a95ddcffb16ed30f6",
+        "c4fc83fef18455201e58cabef0a16467d7d5124581b66fcbb71f827014148ccf",
+        "3c1bf50f5fd49c61d0fec9d9647980ebf60d5fe20cea9166878aa6922acec1cf"
+      ],
+      "opportunities": 4000,
+      "or_ticks": 20902,
+      "paths": 4000,
+      "target_ticks": 19186
+    },
+    "step25": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 8,
+            "passed": 9,
+            "ticks": 42
+          },
+          "ddm": {
+            "issued": 17,
+            "passed": 18,
+            "ticks": 3702
+          },
+          "ph": {
+            "issued": 19,
+            "passed": 20,
+            "ticks": 6255
+          }
+        },
+        "duplicates": 3,
+        "early": 1,
+        "early_lost": 1,
+        "immediate": 9,
+        "issued": 43,
+        "lost": 3923,
+        "median_extra": 88.0,
+        "no_post_flag": 35,
+        "passed": 46,
+        "retained": 42,
+        "retention": 0.010592686002522068,
+        "retention_lower": 0.00728264769736247,
+        "target_passed": 45,
+        "tick_retention": 0.004563431700638881
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 7,
+            "passed": 8,
+            "ticks": 42
+          },
+          "ddm": {
+            "issued": 8,
+            "passed": 8,
+            "ticks": 3702
+          },
+          "ph": {
+            "issued": 9,
+            "passed": 9,
+            "ticks": 6255
+          }
+        },
+        "duplicates": 1,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 2,
+        "issued": 23,
+        "lost": 3942,
+        "median_extra": 102.0,
+        "no_post_flag": 35,
+        "passed": 24,
+        "retained": 23,
+        "retention": 0.005800756620428752,
+        "retention_lower": 0.0034366339772743215,
+        "target_passed": 24,
+        "tick_retention": 0.002433830240340736
+      },
+      "input_sha256": [
+        "f6aefd49cc102516691d00b4a9e6cb9e882fb7768ee441244ffec33dd93882dd",
+        "0d9a756d01db8a203985f83e84bafb1b79e37f25740c2d568ab01069b5b5fd0a",
+        "91af38375d248c9d85dacacb7ae58d2a3646782d989060f806fdd44dc73207dd",
+        "4714e14ceac3e256d93e8f6d046fae2772a561eae6240d21ad151efca5b33032"
+      ],
+      "opportunities": 3965,
+      "or_ticks": 11486,
+      "paths": 4000,
+      "target_ticks": 9861
+    },
+    "step45": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 2398,
+            "passed": 3430,
+            "ticks": 3990
+          },
+          "ddm": {
+            "issued": 645,
+            "passed": 920,
+            "ticks": 4298
+          },
+          "ph": {
+            "issued": 689,
+            "passed": 2450,
+            "ticks": 8141
+          }
+        },
+        "duplicates": 3060,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 115,
+        "issued": 3710,
+        "lost": 290,
+        "median_extra": 80.0,
+        "no_post_flag": 0,
+        "passed": 6770,
+        "retained": 3710,
+        "retention": 0.9275,
+        "retention_lower": 0.9177830907577114,
+        "target_passed": 6770,
+        "tick_retention": 0.4157199877187596
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 2489,
+            "passed": 3236,
+            "ticks": 3990
+          },
+          "ddm": {
+            "issued": 489,
+            "passed": 708,
+            "ticks": 4298
+          },
+          "ph": {
+            "issued": 612,
+            "passed": 2057,
+            "ticks": 8141
+          }
+        },
+        "duplicates": 2403,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 48,
+        "issued": 3571,
+        "lost": 429,
+        "median_extra": 84.0,
+        "no_post_flag": 0,
+        "passed": 5974,
+        "retained": 3571,
+        "retention": 0.89275,
+        "retention_lower": 0.8812926816511955,
+        "target_passed": 5974,
+        "tick_retention": 0.36684065090574147
+      },
+      "input_sha256": [
+        "76fa71d392d30d1ef4c6eaf7713e7d0dfc231e503c64a0189966eb8ec63ae2ad",
+        "938a325f1019320bb983a562c74aa0d28fd27bf555ed6e7003c78fc2b5e74893",
+        "8d0d40fd89a4cb0b93becd9412915c24a326730bf59521e6cbfdd5af0d4e9916",
+        "5f07d8a3227609a6435fdf6d14c595bca2db7214fd5814aa4fa7c5a84e1c922b"
+      ],
+      "opportunities": 4000,
+      "or_ticks": 17964,
+      "paths": 4000,
+      "target_ticks": 16285
+    }
+  },
+  "27202": {
+    "bank": {
+      "input_sha256": [
+        "208d03e1f28b5acd9d6c91c16aa0762a1dd5c5162190a7494e1d8bbb19fe06f0",
+        "d3f7a43df2460e732969467c964b44162e15c0dcd5b423d858fa156ca595a8f9",
+        "9dccb40b0344eb7326f0767acd74b6330b830fbec0af6a46e28db4916d6bd65b",
+        "3e4d082af8b63ae19278ffb0692c40e8e1884fbe223a48b10e3918b41c5aa50b",
+        "3c863f7052cb9d68073472f2d50c8f2ceb67903a939b8ea942382c074eb59ecc",
+        "82635f20d986a63514fd40fd701734fc0be35da67c9f3cb799573afafe4f0d65",
+        "b763e970b3b4d8df6d171fdadd60994f65c6f478628b3ed7f5e5850fd56f1acd",
+        "2e3dcb5f5db6d5118cfa995fde70cc18e93f90c9008a457e3df4112fbfd21a88",
+        "8ea72bc768122a531a9563006d91359590505f8a014b1f262181a460897d4894",
+        "a23ded6ddacb7cf237aadb276718800979db7b3d32b72b7a34331de5844c254e",
+        "62bde0a2d8fcdb67969201c50a4ad576cb6c3b8a84d566c841bc1611a9430c75",
+        "917b313f356407f1b9473916119fffad47fad34a2733ba54611389015f9e5c85",
+        "37289613e5261dee568dd28b0e502c406ecb708e5f84d860a8603a6a1e06364b",
+        "c67536651a8151813014d6e420e58e1191fb6619ab3ebb82e3eea907c22f583b",
+        "498204cce9c41a233bf51ce044e63b9df74be5c742b657eafdc52a6d788a4c43",
+        "59dee40cbb3240b4727f2752c6db56a5a417b8c826634ae2795ffb8dac80ce6a",
+        "40b1c39499e804bec8e23f2c3caea5fb0c70d151091778e22dd24e098bc57e32",
+        "d8d37898060c387f3b0e67bd388f3027a5055cf887f2d3266794ad83a2278319",
+        "22001405b5a243b0d50192728b61a865534a458c992e880e8068be43476fc72c",
+        "a080d962fcc791a2c089a77590ce688481297026dbc5b379405fcb7d1b87ff0e"
+      ],
+      "paths": 20000,
+      "silent": 7838
+    },
+    "criterion": true,
+    "null": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 1
+          },
+          "ddm": {
+            "issued": 1,
+            "passed": 1,
+            "ticks": 16497
+          },
+          "ph": {
+            "issued": 19,
+            "passed": 19,
+            "ticks": 27256
+          }
+        },
+        "duplicates": 0,
+        "ev": 0.05,
+        "ev_ci95": [
+          0.03054388915157202,
+          0.0772104343414976
+        ],
+        "issued": 20,
+        "passed": 20,
+        "reduction": 0.999536253391147,
+        "target_passed": 20,
+        "tick_retention": 0.00046374660885292274
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 0,
+            "passed": 0,
+            "ticks": 1
+          },
+          "ddm": {
+            "issued": 1,
+            "passed": 1,
+            "ticks": 16497
+          },
+          "ph": {
+            "issued": 4,
+            "passed": 4,
+            "ticks": 27256
+          }
+        },
+        "duplicates": 0,
+        "ev": 0.0125,
+        "ev_ci95": [
+          0.004058836551465991,
+          0.029168398755248563
+        ],
+        "issued": 5,
+        "passed": 5,
+        "reduction": 0.9998840633477868,
+        "target_passed": 5,
+        "tick_retention": 0.00011593665221323068
+      },
+      "input_sha256": [
+        "a93931948c9c543a14ffdf959c3638e3291682c17d7de6b5987e1412bf5d4de5",
+        "7f371caf5be0873d5c6b70c4f024fe05df2a79b72d0e7d7d56347d873ac731d3",
+        "84eb768f915414daec4d663c237d66f20668fa27940373e4ebfa508f8fa470a1",
+        "62adc4511e0feda1c69b5a5f6188c6b9d986bdc3c3de1051acfbc6ebb1b23811",
+        "eda71ad1cad73b65dc95b15b618251a88838722015cea3d1321ec144f6ae6ac8",
+        "29c841d61ed73cd3fcda06e3e3d1b3f59841f0365c90b8b1237b82c0b58708b1",
+        "93d1cba0eb5b15ffba66e10edf6036b76d7e6bafa435b99f70026dbb7e0f1217",
+        "8a95aa8eb4ae9170a18e08e47317d436e2e385732f82708b61d65ed89f42756d",
+        "1724b4e38b96e45522dd54402ad364c53d7c738858233871da9553612193ec78",
+        "5dbd71d086143e21e617376c5c1a22a475d26176f99824a897982fea9510b076",
+        "ebd22e630655020459e59abf59a834baa2888aee0f3382c2e8891926e0d4d31e",
+        "d2d57eb242cfd61c9f00d96dae5ffe700a99c4267664e9ba4c4f8e031dfee01c",
+        "ae6ada54d12e9bfb03e6756c9bd5aff1c7b7bf14d8fa2b7052e5d46a2b83e25e",
+        "b155cb6d65dc9a038c38344135c47966a3c8c1c1cf402ade8674c0828feac8e3",
+        "553022e877abed359cd0dbcacf7cea4ae02fafe6a0a3907c01fd3766f0d79919",
+        "462f26533d11a3d00352ae0cb98d53617356c07e2967c58256324c20b22d3c86",
+        "f40b58d6a7018c59e0ba2c142c784f6dc5bf47ce9aad1bc56ce57f117abb9df1",
+        "29768ac5950c176f74946d4f76ca310af82f075b41e617109fee7186f55628e8",
+        "634fa8272634acb2a3222f35309dd1d24f69cdaee7c16309532fddfdfb2d434c",
+        "e99a8155254dc435aedbe17c75662298a0b3af2c00fceb9de6f81a874c6ba84d",
+        "bf0d52ecd5b0dcd3db9deb0443ecedc143b1857d9b6126bb384f3014dd91dd33",
+        "4c861a0f5f2e24e17c880bc8243e1c7b93d46ec6e87a936487c91f36701aae1e",
+        "8d077933f50e76579ce54356b45a734607e9b2a1f1ba3e47a26d14e36402689a",
+        "0aee4232d005674632454291376b5e129faebb4dfed8b5c3f0196d07d57ed1be",
+        "ff5a4ef3f7ba0a0de58dd93cec21329e6aaca6976735769b46bee1bf405658a1",
+        "112f67239b5a8cd1892dbe99631b22a9f34dd335d6d8b5c432a0d2617b509759",
+        "bee44618c8ded0df63a3df84c1fa72f631d9df1d85f44fa60622171907dc5205",
+        "12850541660d4bc640b922b4cde2307d3cda9140dacd4627e887ac948652e872",
+        "195ec69863b5b4c1a86d4802fa449f102dcadd54826dd22005b1283dab5849ea",
+        "933a75fb5f3a2212a38c2b4ea66ebe8429aa9a95e149d09a2814c308dda62dc8",
+        "72047e7197b5d7b07674dbc74ac9423af0977da2dfe95449bdff2fc8183ad71d",
+        "b7fe909e3b96461bfa1661dabc343603a38069d7156df1c0a260d1e6c12806a7",
+        "0e916498a6d3540d67dbe7006b950dece90310f88d1a7fd8056f8ef2169cff5b",
+        "2e164a9f476ccdbcf108cd74414ea71db76b05169247416cf554bfa60e660f91",
+        "a49c0a56564e9692b5e1acc1baf9dbe732a24f40451e6080523ea2bbc0a081cc",
+        "ddf9ebae1751fad4cda12556b1143cd02b1079f1c4905870fd0e47c0f6fadde8",
+        "41f5ddbf362e3038cb2b9681f277ae348af934a15440b58cbd2b6446701ad36c",
+        "40f4e6b9237b3627fa68eb21fe5ddaf2ba8b8144e4de5ac61606bacdfb0b8d8f",
+        "a88c7b6a1e4c1e985dfc2ee94284744278161182bccc857d0a427f04243aabb5",
+        "0b542035bffcd1deb79089e3be964b10b95e06f88dccad93f4c7581dde68ab52"
+      ],
+      "opportunities": 24394,
+      "or_ticks": 43127,
+      "paths": 40000,
+      "target_ticks": 43127
+    },
+    "ramp45": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 1892,
+            "passed": 3166,
+            "ticks": 3982
+          },
+          "ddm": {
+            "issued": 555,
+            "passed": 1145,
+            "ticks": 5461
+          },
+          "ph": {
+            "issued": 1248,
+            "passed": 3039,
+            "ticks": 10014
+          }
+        },
+        "duplicates": 3638,
+        "early": 2,
+        "early_lost": 2,
+        "immediate": 6,
+        "issued": 3640,
+        "lost": 362,
+        "median_extra": 167.0,
+        "no_post_flag": 0,
+        "passed": 7278,
+        "retained": 3638,
+        "retention": 0.9095,
+        "retention_lower": 0.8988242871286862,
+        "target_passed": 7276,
+        "tick_retention": 0.3781115210725978
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 1931,
+            "passed": 2790,
+            "ticks": 3982
+          },
+          "ddm": {
+            "issued": 493,
+            "passed": 948,
+            "ticks": 5461
+          },
+          "ph": {
+            "issued": 1017,
+            "passed": 2443,
+            "ticks": 10014
+          }
+        },
+        "duplicates": 2730,
+        "early": 1,
+        "early_lost": 1,
+        "immediate": 1,
+        "issued": 3390,
+        "lost": 611,
+        "median_extra": 171.0,
+        "no_post_flag": 0,
+        "passed": 6120,
+        "retained": 3389,
+        "retention": 0.84725,
+        "retention_lower": 0.8340545098155574,
+        "target_passed": 6119,
+        "tick_retention": 0.31798576105596843
+      },
+      "input_sha256": [
+        "3d0d844d8f9c5e42be13afa35436f1014e8f12d667cb54ad777d84b4c310d137",
+        "5ffe7ee01bf34779767eb3057f5e5285b00fc07a625ee2b2790abad74a55754a",
+        "3890cefff5370b5f604aa893a478cf36093c8d5400d08f216df8afbdf5b4f70c",
+        "382cbbf1af2e696643c903c5859e306badde1eaee2a281083f65e252c97c5f26"
+      ],
+      "opportunities": 4000,
+      "or_ticks": 20882,
+      "paths": 4000,
+      "target_ticks": 19243
+    },
+    "step25": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 4,
+            "passed": 5,
+            "ticks": 39
+          },
+          "ddm": {
+            "issued": 18,
+            "passed": 19,
+            "ticks": 3650
+          },
+          "ph": {
+            "issued": 16,
+            "passed": 17,
+            "ticks": 6362
+          }
+        },
+        "duplicates": 3,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 4,
+        "issued": 37,
+        "lost": 3923,
+        "median_extra": 87.0,
+        "no_post_flag": 40,
+        "passed": 40,
+        "retained": 37,
+        "retention": 0.009343434343434343,
+        "retention_lower": 0.006252385877598171,
+        "target_passed": 40,
+        "tick_retention": 0.004037956793862305
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 1,
+            "passed": 2,
+            "ticks": 39
+          },
+          "ddm": {
+            "issued": 7,
+            "passed": 7,
+            "ticks": 3650
+          },
+          "ph": {
+            "issued": 8,
+            "passed": 8,
+            "ticks": 6362
+          }
+        },
+        "duplicates": 1,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 0,
+        "issued": 15,
+        "lost": 3945,
+        "median_extra": 128.0,
+        "no_post_flag": 40,
+        "passed": 16,
+        "retained": 15,
+        "retention": 0.003787878787878788,
+        "retention_lower": 0.0019417208587019358,
+        "target_passed": 16,
+        "tick_retention": 0.0016151827175449223
+      },
+      "input_sha256": [
+        "19a6938353cb29397c9ea5426939f925df758d78b3c457d7d43c77b1af5c824c",
+        "864e645a6217f2e114ab49162eda36623d437e94eb01fc8b941ddeca79622639",
+        "02650cd0e989f29bea11b82c0943072dc4f4c9c95ab8cbece1647a140f567fe1",
+        "9a438fb304e20e95427b82a1692c167b3f2edca9f8606d901f5324ee5b6fc542"
+      ],
+      "opportunities": 3960,
+      "or_ticks": 11519,
+      "paths": 4000,
+      "target_ticks": 9906
+    },
+    "step45": {
+      "exchangeable": {
+        "cutoff": 10,
+        "detectors": {
+          "adwin": {
+            "issued": 2365,
+            "passed": 3463,
+            "ticks": 3992
+          },
+          "ddm": {
+            "issued": 674,
+            "passed": 953,
+            "ticks": 4307
+          },
+          "ph": {
+            "issued": 709,
+            "passed": 2454,
+            "ticks": 8156
+          }
+        },
+        "duplicates": 3107,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 130,
+        "issued": 3728,
+        "lost": 272,
+        "median_extra": 80.0,
+        "no_post_flag": 0,
+        "passed": 6835,
+        "retained": 3728,
+        "retention": 0.932,
+        "retention_lower": 0.9225465159231495,
+        "target_passed": 6835,
+        "tick_retention": 0.41927370874739295
+      },
+      "iid_fixed": {
+        "cutoff": 4,
+        "detectors": {
+          "adwin": {
+            "issued": 2473,
+            "passed": 3212,
+            "ticks": 3992
+          },
+          "ddm": {
+            "issued": 460,
+            "passed": 665,
+            "ticks": 4307
+          },
+          "ph": {
+            "issued": 607,
+            "passed": 1921,
+            "ticks": 8156
+          }
+        },
+        "duplicates": 2244,
+        "early": 0,
+        "early_lost": 0,
+        "immediate": 45,
+        "issued": 3525,
+        "lost": 475,
+        "median_extra": 85.0,
+        "no_post_flag": 0,
+        "passed": 5769,
+        "retained": 3525,
+        "retention": 0.88125,
+        "retention_lower": 0.8693057881936224,
+        "target_passed": 5769,
+        "tick_retention": 0.35388295914611706
+      },
+      "input_sha256": [
+        "231457e565556c290da9d1de12d3d17e44dc30c6e07b789fa4379f1305c074a4",
+        "8db785c29137a8fc2d182a5c164ab7cb70a515d5cbc66c9db9744e080a88be4c",
+        "dd3b0d09a86145e5fe0aed3b62d14d8b2af8ed45e247a46c66c4dc2689be31f4",
+        "ac3f0121c9fd643bf4ce93684411737b72ef69d3c44d5250708bc24b6dbd6291"
+      ],
+      "opportunities": 4000,
+      "or_ticks": 17963,
+      "paths": 4000,
+      "target_ticks": 16302
+    }
+  }
+}

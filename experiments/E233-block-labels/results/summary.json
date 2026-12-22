@@ -1,0 +1,790 @@
+{
+  "INSECTS": {
+    "abrupt_balanced": {
+      "loss_sha256": "566ce36119741d091a6655e312095e3075fa19362bf22c38648a03bf5c3ea3d7",
+      "observations": 50800,
+      "periods": 69,
+      "tail_observations": 400,
+      "markers": 5,
+      "unavailable_markers": 0,
+      "policies": {
+        "raw.adwin": {
+          "signals": 5,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 4
+        },
+        "raw.ddm": {
+          "signals": 10,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 10
+        },
+        "raw.ph": {
+          "signals": 99,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 99
+        },
+        "raw.or": {
+          "signals": 114,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 113
+        },
+        "raw_first.adwin": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "raw_first.ddm": {
+          "signals": 10,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 10
+        },
+        "raw_first.ph": {
+          "signals": 53,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 53
+        },
+        "raw_first.or": {
+          "signals": 53,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 53
+        },
+        "strict.adwin": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "strict.ddm": {
+          "signals": 3,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 3
+        },
+        "strict.ph": {
+          "signals": 17,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 17
+        },
+        "strict.or": {
+          "signals": 20,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 20
+        },
+        "confirm.adwin": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "confirm.ddm": {
+          "signals": 7,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 7
+        },
+        "confirm.ph": {
+          "signals": 29,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 29
+        },
+        "confirm.or": {
+          "signals": 29,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 29
+        },
+        "mean": {
+          "signals": 49,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 48
+        }
+      }
+    },
+    "gradual_balanced": {
+      "loss_sha256": "1c8b85da04c2f6176f7d39075d8ba1a552314aaf7696fe4c8df58e7352eda6d2",
+      "observations": 22102,
+      "periods": 29,
+      "tail_observations": 502,
+      "markers": 1,
+      "unavailable_markers": 0,
+      "policies": {
+        "raw.adwin": {
+          "signals": 5,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 5
+        },
+        "raw.ddm": {
+          "signals": 6,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 6
+        },
+        "raw.ph": {
+          "signals": 31,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 31
+        },
+        "raw.or": {
+          "signals": 42,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 42
+        },
+        "raw_first.adwin": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "raw_first.ddm": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "raw_first.ph": {
+          "signals": 18,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 18
+        },
+        "raw_first.or": {
+          "signals": 18,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 18
+        },
+        "strict.adwin": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "strict.ddm": {
+          "signals": 3,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 3
+        },
+        "strict.ph": {
+          "signals": 18,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 18
+        },
+        "strict.or": {
+          "signals": 18,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 18
+        },
+        "confirm.adwin": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "confirm.ddm": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "confirm.ph": {
+          "signals": 18,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 18
+        },
+        "confirm.or": {
+          "signals": 18,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 18
+        },
+        "mean": {
+          "signals": 29,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 29
+        }
+      }
+    },
+    "incremental_abrupt_balanced": {
+      "loss_sha256": "33fada882615880962b355aaa7117524079a1091391e1d43e7aa7835ba89a344",
+      "observations": 77938,
+      "periods": 107,
+      "tail_observations": 178,
+      "markers": 2,
+      "unavailable_markers": 0,
+      "policies": {
+        "raw.adwin": {
+          "signals": 7,
+          "hits": 2,
+          "matched_signals": 2,
+          "outside_windows": 5
+        },
+        "raw.ddm": {
+          "signals": 7,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 7
+        },
+        "raw.ph": {
+          "signals": 143,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 143
+        },
+        "raw.or": {
+          "signals": 156,
+          "hits": 2,
+          "matched_signals": 2,
+          "outside_windows": 154
+        },
+        "raw_first.adwin": {
+          "signals": 7,
+          "hits": 2,
+          "matched_signals": 2,
+          "outside_windows": 5
+        },
+        "raw_first.ddm": {
+          "signals": 7,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 7
+        },
+        "raw_first.ph": {
+          "signals": 70,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 70
+        },
+        "raw_first.or": {
+          "signals": 71,
+          "hits": 2,
+          "matched_signals": 2,
+          "outside_windows": 69
+        },
+        "strict.adwin": {
+          "signals": 6,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 5
+        },
+        "strict.ddm": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "strict.ph": {
+          "signals": 34,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 34
+        },
+        "strict.or": {
+          "signals": 37,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 36
+        },
+        "confirm.adwin": {
+          "signals": 6,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 5
+        },
+        "confirm.ddm": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "confirm.ph": {
+          "signals": 42,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 42
+        },
+        "confirm.or": {
+          "signals": 43,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 42
+        },
+        "mean": {
+          "signals": 80,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 80
+        }
+      }
+    },
+    "incremental_reoccurring_balanced": {
+      "loss_sha256": "e936183f57161f4ab465c045e03f900fe22d85343b5e6f3250e093580126c96d",
+      "observations": 77938,
+      "periods": 107,
+      "tail_observations": 178,
+      "markers": 2,
+      "unavailable_markers": 0,
+      "policies": {
+        "raw.adwin": {
+          "signals": 3,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 2
+        },
+        "raw.ddm": {
+          "signals": 6,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 6
+        },
+        "raw.ph": {
+          "signals": 117,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 117
+        },
+        "raw.or": {
+          "signals": 126,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 125
+        },
+        "raw_first.adwin": {
+          "signals": 3,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 2
+        },
+        "raw_first.ddm": {
+          "signals": 6,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 6
+        },
+        "raw_first.ph": {
+          "signals": 62,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 62
+        },
+        "raw_first.or": {
+          "signals": 63,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 62
+        },
+        "strict.adwin": {
+          "signals": 3,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 2
+        },
+        "strict.ddm": {
+          "signals": 4,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 4
+        },
+        "strict.ph": {
+          "signals": 42,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 42
+        },
+        "strict.or": {
+          "signals": 44,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 43
+        },
+        "confirm.adwin": {
+          "signals": 3,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 2
+        },
+        "confirm.ddm": {
+          "signals": 5,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 5
+        },
+        "confirm.ph": {
+          "signals": 46,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 46
+        },
+        "confirm.or": {
+          "signals": 47,
+          "hits": 1,
+          "matched_signals": 1,
+          "outside_windows": 46
+        },
+        "mean": {
+          "signals": 90,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 90
+        }
+      }
+    },
+    "incremental_balanced": {
+      "loss_sha256": "c38b7b33a490e2e06684f7e416de96c1962984fab920283f9f1a918bf17c0d34",
+      "observations": 54970,
+      "periods": 75,
+      "tail_observations": 250,
+      "markers": 0,
+      "unavailable_markers": 0,
+      "policies": {
+        "raw.adwin": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "raw.ddm": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "raw.ph": {
+          "signals": 70,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 70
+        },
+        "raw.or": {
+          "signals": 70,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 70
+        },
+        "raw_first.adwin": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "raw_first.ddm": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "raw_first.ph": {
+          "signals": 44,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 44
+        },
+        "raw_first.or": {
+          "signals": 44,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 44
+        },
+        "strict.adwin": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "strict.ddm": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "strict.ph": {
+          "signals": 31,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 31
+        },
+        "strict.or": {
+          "signals": 31,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 31
+        },
+        "confirm.adwin": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "confirm.ddm": {
+          "signals": 0,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 0
+        },
+        "confirm.ph": {
+          "signals": 36,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 36
+        },
+        "confirm.or": {
+          "signals": 36,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 36
+        },
+        "mean": {
+          "signals": 70,
+          "hits": 0,
+          "matched_signals": 0,
+          "outside_windows": 70
+        }
+      }
+    }
+  },
+  "UCI gas": {
+    "ethylene_CO.txt": {
+      "loss_sha256": "b90539ebd16ff346b9aa161d71b0984ef7ea2cf5f8ae76cd8f482169923a97b7",
+      "observations": 384826,
+      "periods": 533,
+      "tail_observations": 346,
+      "markers": 128,
+      "unavailable_markers": 0,
+      "policies": {
+        "raw.adwin": {
+          "signals": 457,
+          "hits": 119,
+          "matched_signals": 127,
+          "outside_windows": 330
+        },
+        "raw.ddm": {
+          "signals": 263,
+          "hits": 82,
+          "matched_signals": 86,
+          "outside_windows": 177
+        },
+        "raw.ph": {
+          "signals": 288,
+          "hits": 87,
+          "matched_signals": 91,
+          "outside_windows": 197
+        },
+        "raw.or": {
+          "signals": 1001,
+          "hits": 123,
+          "matched_signals": 304,
+          "outside_windows": 697
+        },
+        "raw_first.adwin": {
+          "signals": 284,
+          "hits": 102,
+          "matched_signals": 102,
+          "outside_windows": 182
+        },
+        "raw_first.ddm": {
+          "signals": 205,
+          "hits": 78,
+          "matched_signals": 79,
+          "outside_windows": 126
+        },
+        "raw_first.ph": {
+          "signals": 220,
+          "hits": 80,
+          "matched_signals": 81,
+          "outside_windows": 139
+        },
+        "raw_first.or": {
+          "signals": 293,
+          "hits": 108,
+          "matched_signals": 108,
+          "outside_windows": 185
+        },
+        "strict.adwin": {
+          "signals": 283,
+          "hits": 102,
+          "matched_signals": 102,
+          "outside_windows": 181
+        },
+        "strict.ddm": {
+          "signals": 81,
+          "hits": 9,
+          "matched_signals": 10,
+          "outside_windows": 71
+        },
+        "strict.ph": {
+          "signals": 220,
+          "hits": 80,
+          "matched_signals": 81,
+          "outside_windows": 139
+        },
+        "strict.or": {
+          "signals": 287,
+          "hits": 107,
+          "matched_signals": 107,
+          "outside_windows": 180
+        },
+        "confirm.adwin": {
+          "signals": 283,
+          "hits": 102,
+          "matched_signals": 102,
+          "outside_windows": 181
+        },
+        "confirm.ddm": {
+          "signals": 202,
+          "hits": 78,
+          "matched_signals": 79,
+          "outside_windows": 123
+        },
+        "confirm.ph": {
+          "signals": 220,
+          "hits": 80,
+          "matched_signals": 81,
+          "outside_windows": 139
+        },
+        "confirm.or": {
+          "signals": 289,
+          "hits": 108,
+          "matched_signals": 108,
+          "outside_windows": 181
+        },
+        "mean": {
+          "signals": 419,
+          "hits": 30,
+          "matched_signals": 30,
+          "outside_windows": 389
+        }
+      }
+    },
+    "ethylene_methane.txt": {
+      "loss_sha256": "b7ab242a1117c0c2ee8a0621f19817f3962fd9711fa68faf329838d56feac78a",
+      "observations": 381850,
+      "periods": 529,
+      "tail_observations": 250,
+      "markers": 116,
+      "unavailable_markers": 0,
+      "policies": {
+        "raw.adwin": {
+          "signals": 219,
+          "hits": 110,
+          "matched_signals": 110,
+          "outside_windows": 109
+        },
+        "raw.ddm": {
+          "signals": 167,
+          "hits": 56,
+          "matched_signals": 56,
+          "outside_windows": 111
+        },
+        "raw.ph": {
+          "signals": 153,
+          "hits": 57,
+          "matched_signals": 57,
+          "outside_windows": 96
+        },
+        "raw.or": {
+          "signals": 536,
+          "hits": 115,
+          "matched_signals": 223,
+          "outside_windows": 313
+        },
+        "raw_first.adwin": {
+          "signals": 172,
+          "hits": 106,
+          "matched_signals": 106,
+          "outside_windows": 66
+        },
+        "raw_first.ddm": {
+          "signals": 135,
+          "hits": 54,
+          "matched_signals": 54,
+          "outside_windows": 81
+        },
+        "raw_first.ph": {
+          "signals": 125,
+          "hits": 55,
+          "matched_signals": 55,
+          "outside_windows": 70
+        },
+        "raw_first.or": {
+          "signals": 195,
+          "hits": 108,
+          "matched_signals": 108,
+          "outside_windows": 87
+        },
+        "strict.adwin": {
+          "signals": 171,
+          "hits": 106,
+          "matched_signals": 106,
+          "outside_windows": 65
+        },
+        "strict.ddm": {
+          "signals": 44,
+          "hits": 6,
+          "matched_signals": 6,
+          "outside_windows": 38
+        },
+        "strict.ph": {
+          "signals": 125,
+          "hits": 55,
+          "matched_signals": 55,
+          "outside_windows": 70
+        },
+        "strict.or": {
+          "signals": 183,
+          "hits": 109,
+          "matched_signals": 109,
+          "outside_windows": 74
+        },
+        "confirm.adwin": {
+          "signals": 171,
+          "hits": 106,
+          "matched_signals": 106,
+          "outside_windows": 65
+        },
+        "confirm.ddm": {
+          "signals": 125,
+          "hits": 55,
+          "matched_signals": 55,
+          "outside_windows": 70
+        },
+        "confirm.ph": {
+          "signals": 125,
+          "hits": 55,
+          "matched_signals": 55,
+          "outside_windows": 70
+        },
+        "confirm.or": {
+          "signals": 184,
+          "hits": 109,
+          "matched_signals": 109,
+          "outside_windows": 75
+        },
+        "mean": {
+          "signals": 342,
+          "hits": 27,
+          "matched_signals": 27,
+          "outside_windows": 315
+        }
+      }
+    }
+  }
+}

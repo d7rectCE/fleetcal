@@ -1,0 +1,1531 @@
+{
+  "coverage": {
+    "0": {
+      "train": {
+        "groups": 5600,
+        "rows": 14114
+      },
+      "reference": {
+        "groups": 720,
+        "rows": 1826
+      },
+      "test": {
+        "groups": 720,
+        "rows": 1811
+      },
+      "distinct_model_predictions": 1811
+    },
+    "1": {
+      "train": {
+        "groups": 4440,
+        "rows": 13966
+      },
+      "reference": {
+        "groups": 720,
+        "rows": 2099
+      },
+      "test": {
+        "groups": 720,
+        "rows": 1284
+      },
+      "distinct_model_predictions": 1284
+    },
+    "2": {
+      "train": {
+        "groups": 4189,
+        "rows": 16689
+      },
+      "reference": {
+        "groups": 720,
+        "rows": 2347
+      },
+      "test": {
+        "groups": 720,
+        "rows": 4410
+      },
+      "distinct_model_predictions": 4410
+    },
+    "3": {
+      "train": {
+        "groups": 4502,
+        "rows": 23276
+      },
+      "reference": {
+        "groups": 720,
+        "rows": 2865
+      },
+      "test": {
+        "groups": 720,
+        "rows": 1570
+      },
+      "distinct_model_predictions": 1570
+    },
+    "4": {
+      "train": {
+        "groups": 629,
+        "rows": 718
+      },
+      "reference": {
+        "groups": 720,
+        "rows": 1160
+      },
+      "test": {
+        "groups": 720,
+        "rows": 1171
+      },
+      "distinct_model_predictions": 1171
+    }
+  },
+  "test_calendar_groups": 2389,
+  "scenarios": {
+    "identity": {
+      "by_address": {
+        "0": {
+          "brier": {
+            "reference": 0.002769502082371413,
+            "current": 0.012691354897982196,
+            "control": 0.012691354897982196,
+            "difference": 0.0,
+            "mean_absolute_difference": 0.0,
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "before_145": 0.0,
+            "after_145": 0.0,
+            "from_145_through_deadline": {
+              "96": 0.0,
+              "192": 0.0,
+              "576": 0.0
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": {
+                "tick": 436,
+                "start": 409,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "1": {
+          "brier": {
+            "reference": 0.04195004589862054,
+            "current": 0.1613587287416881,
+            "control": 0.1613587287416881,
+            "difference": 0.0,
+            "mean_absolute_difference": 0.0,
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "before_145": 0.0,
+            "after_145": 0.0,
+            "from_145_through_deadline": {
+              "96": 0.0,
+              "192": 0.0,
+              "576": 0.0
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 351
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": 407,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": {
+                "tick": 351,
+                "start": 193,
+                "last_flag": 351
+              }
+            },
+            "followup": {
+              "paired": null,
+              "risk": {
+                "tick": 351,
+                "start": 193,
+                "last_flag": 351
+              }
+            },
+            "standalone": {
+              "paired": null,
+              "risk": {
+                "tick": 219,
+                "start": 193,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "2": {
+          "brier": {
+            "reference": 0.00963444148802944,
+            "current": 0.02099175839989021,
+            "control": 0.02099175839989021,
+            "difference": 0.0,
+            "mean_absolute_difference": 0.0,
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "before_145": 0.0,
+            "after_145": 0.0,
+            "from_145_through_deadline": {
+              "96": 0.0,
+              "192": 0.0,
+              "576": 0.0
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": {
+                "tick": 374,
+                "start": 361,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "3": {
+          "brier": {
+            "reference": 0.010366703397740819,
+            "current": 0.01106297367862053,
+            "control": 0.01106297367862053,
+            "difference": 0.0,
+            "mean_absolute_difference": 0.0,
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "before_145": 0.0,
+            "after_145": 0.0,
+            "from_145_through_deadline": {
+              "96": 0.0,
+              "192": 0.0,
+              "576": 0.0
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": {
+                "tick": 273,
+                "start": 241,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "4": {
+          "brier": {
+            "reference": 0.0003956248371965901,
+            "current": 0.005875563869248209,
+            "control": 0.005875563869248209,
+            "difference": 0.0,
+            "mean_absolute_difference": 0.0,
+            "positive_groups": 0,
+            "negative_groups": 0,
+            "before_145": 0.0,
+            "after_145": 0.0,
+            "from_145_through_deadline": {
+              "96": 0.0,
+              "192": 0.0,
+              "576": 0.0
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": null
+            }
+          }
+        }
+      },
+      "policies": {
+        "flag": {
+          "releases": {
+            "paired": 0,
+            "risk": 1
+          },
+          "early": null,
+          "deadlines": null
+        },
+        "followup": {
+          "releases": {
+            "paired": 0,
+            "risk": 1
+          },
+          "early": null,
+          "deadlines": null
+        },
+        "standalone": {
+          "releases": {
+            "paired": 0,
+            "risk": 4
+          },
+          "early": null,
+          "deadlines": null
+        }
+      },
+      "mean_difference": 0.0,
+      "mean_absolute_difference": 0.0
+    },
+    "flip_025": {
+      "by_address": {
+        "0": {
+          "brier": {
+            "reference": 0.002769502082371413,
+            "current": 0.057398956236856355,
+            "control": 0.012691354897982196,
+            "difference": 0.04470760133887417,
+            "mean_absolute_difference": 0.052735326655683104,
+            "positive_groups": 559,
+            "negative_groups": 17,
+            "before_145": 0.0,
+            "after_145": 0.05588450167359271,
+            "from_145_through_deadline": {
+              "96": 0.057543401998022305,
+              "192": 0.04846014891357978,
+              "576": 0.05588450167359271
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 424
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 424,
+                "start": 1,
+                "last_flag": 424
+              },
+              "risk": {
+                "tick": 424,
+                "start": 289,
+                "last_flag": 424
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 424,
+                "start": 1,
+                "last_flag": 424
+              },
+              "risk": {
+                "tick": 424,
+                "start": 289,
+                "last_flag": 424
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 279,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 160,
+                "start": 121,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "1": {
+          "brier": {
+            "reference": 0.04195004589862054,
+            "current": 0.1491958977558585,
+            "control": 0.1613587287416881,
+            "difference": -0.012162830985829556,
+            "mean_absolute_difference": 0.10138687458477143,
+            "positive_groups": 466,
+            "negative_groups": 110,
+            "before_145": 0.0,
+            "after_145": -0.015203538732286961,
+            "from_145_through_deadline": {
+              "96": 0.05100499678828758,
+              "192": 0.06291194246348451,
+              "576": -0.015203538732286961
+            }
+          },
+          "native_ph": {
+            "flags": 2,
+            "first": 241
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": 441,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": {
+                "tick": 241,
+                "start": 145,
+                "last_flag": 241
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 269,
+                "start": 1,
+                "last_flag": 241
+              },
+              "risk": {
+                "tick": 241,
+                "start": 145,
+                "last_flag": 241
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 269,
+                "start": 1,
+                "last_flag": 241
+              },
+              "risk": {
+                "tick": 182,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "2": {
+          "brier": {
+            "reference": 0.00963444148802944,
+            "current": 0.06873846198828162,
+            "control": 0.02099175839989021,
+            "difference": 0.04774670358839143,
+            "mean_absolute_difference": 0.05134277295641338,
+            "positive_groups": 567,
+            "negative_groups": 9,
+            "before_145": 0.0,
+            "after_145": 0.05968337948548928,
+            "from_145_through_deadline": {
+              "96": 0.05409968490816197,
+              "192": 0.05943167614715709,
+              "576": 0.05968337948548928
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 372
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 372,
+                "start": 1,
+                "last_flag": 372
+              },
+              "risk": {
+                "tick": 372,
+                "start": 289,
+                "last_flag": 372
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 372,
+                "start": 1,
+                "last_flag": 372
+              },
+              "risk": {
+                "tick": 372,
+                "start": 289,
+                "last_flag": 372
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 261,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 164,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "3": {
+          "brier": {
+            "reference": 0.010366703397740819,
+            "current": 0.06347641869312137,
+            "control": 0.01106297367862053,
+            "difference": 0.05241344501450084,
+            "mean_absolute_difference": 0.05304655023912145,
+            "positive_groups": 572,
+            "negative_groups": 4,
+            "before_145": 0.0,
+            "after_145": 0.06551680626812605,
+            "from_145_through_deadline": {
+              "96": 0.06514756155419148,
+              "192": 0.06813843907581384,
+              "576": 0.06551680626812605
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 620
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 620,
+                "start": 1,
+                "last_flag": 620
+              },
+              "risk": {
+                "tick": 620,
+                "start": 241,
+                "last_flag": 620
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 620,
+                "start": 1,
+                "last_flag": 620
+              },
+              "risk": {
+                "tick": 620,
+                "start": 241,
+                "last_flag": 620
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 240,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 164,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "4": {
+          "brier": {
+            "reference": 0.0003956248371965901,
+            "current": 0.056103234348905316,
+            "control": 0.005875563869248209,
+            "difference": 0.05022767047965711,
+            "mean_absolute_difference": 0.05487272134426277,
+            "positive_groups": 572,
+            "negative_groups": 4,
+            "before_145": 0.0,
+            "after_145": 0.06278458809957138,
+            "from_145_through_deadline": {
+              "96": 0.06148490722364754,
+              "192": 0.06322712841462892,
+              "576": 0.06278458809957138
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 404
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 404,
+                "start": 1,
+                "last_flag": 404
+              },
+              "risk": {
+                "tick": 404,
+                "start": 337,
+                "last_flag": 404
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 404,
+                "start": 1,
+                "last_flag": 404
+              },
+              "risk": {
+                "tick": 404,
+                "start": 337,
+                "last_flag": 404
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 248,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 158,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        }
+      },
+      "policies": {
+        "flag": {
+          "releases": {
+            "paired": 4,
+            "risk": 5
+          },
+          "early": {
+            "paired": 0,
+            "risk": 0
+          },
+          "deadlines": {
+            "96": {
+              "both": 0,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 5,
+              "paired": {
+                "conditional_delay": null,
+                "penalized_delay": 96.0
+              },
+              "risk": {
+                "conditional_delay": null,
+                "penalized_delay": 96.0
+              }
+            },
+            "192": {
+              "both": 0,
+              "paired_only": 0,
+              "risk_only": 1,
+              "neither": 4,
+              "paired": {
+                "conditional_delay": null,
+                "penalized_delay": 192.0
+              },
+              "risk": {
+                "conditional_delay": 97.0,
+                "penalized_delay": 173.0
+              }
+            },
+            "576": {
+              "both": 4,
+              "paired_only": 0,
+              "risk_only": 1,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 311.0,
+                "penalized_delay": 364.0
+              },
+              "risk": {
+                "conditional_delay": 268.2,
+                "penalized_delay": 268.2
+              }
+            }
+          }
+        },
+        "followup": {
+          "releases": {
+            "paired": 5,
+            "risk": 5
+          },
+          "early": {
+            "paired": 0,
+            "risk": 0
+          },
+          "deadlines": {
+            "96": {
+              "both": 0,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 5,
+              "paired": {
+                "conditional_delay": null,
+                "penalized_delay": 96.0
+              },
+              "risk": {
+                "conditional_delay": null,
+                "penalized_delay": 96.0
+              }
+            },
+            "192": {
+              "both": 1,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 4,
+              "paired": {
+                "conditional_delay": 125.0,
+                "penalized_delay": 178.6
+              },
+              "risk": {
+                "conditional_delay": 97.0,
+                "penalized_delay": 173.0
+              }
+            },
+            "576": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 273.8,
+                "penalized_delay": 273.8
+              },
+              "risk": {
+                "conditional_delay": 268.2,
+                "penalized_delay": 268.2
+              }
+            }
+          }
+        },
+        "standalone": {
+          "releases": {
+            "paired": 5,
+            "risk": 5
+          },
+          "early": {
+            "paired": 0,
+            "risk": 0
+          },
+          "deadlines": {
+            "96": {
+              "both": 1,
+              "paired_only": 0,
+              "risk_only": 4,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 96.0,
+                "penalized_delay": 96.0
+              },
+              "risk": {
+                "conditional_delay": 21.6,
+                "penalized_delay": 21.6
+              }
+            },
+            "192": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 115.4,
+                "penalized_delay": 115.4
+              },
+              "risk": {
+                "conditional_delay": 21.6,
+                "penalized_delay": 21.6
+              }
+            },
+            "576": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 115.4,
+                "penalized_delay": 115.4
+              },
+              "risk": {
+                "conditional_delay": 21.6,
+                "penalized_delay": 21.6
+              }
+            }
+          }
+        }
+      },
+      "mean_difference": 0.036586517887118794,
+      "mean_absolute_difference": 0.06267684915605043
+    },
+    "flip_060": {
+      "by_address": {
+        "0": {
+          "brier": {
+            "reference": 0.002769502082371413,
+            "current": 0.28730344698604576,
+            "control": 0.012691354897982196,
+            "difference": 0.2746120920880636,
+            "mean_absolute_difference": 0.2869047075973804,
+            "positive_groups": 570,
+            "negative_groups": 6,
+            "before_145": 0.0,
+            "after_145": 0.3432651151100795,
+            "from_145_through_deadline": {
+              "96": 0.3473055543135242,
+              "192": 0.32547134480142714,
+              "576": 0.3432651151100795
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 168
+          },
+          "mean_prefix_paired": 448,
+          "mean_prefix_risk": 272,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 168,
+                "start": 1,
+                "last_flag": 168
+              },
+              "risk": {
+                "tick": 168,
+                "start": 145,
+                "last_flag": 168
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 168,
+                "start": 1,
+                "last_flag": 168
+              },
+              "risk": {
+                "tick": 168,
+                "start": 145,
+                "last_flag": 168
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 164,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 149,
+                "start": 121,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "1": {
+          "brier": {
+            "reference": 0.04195004589862054,
+            "current": 0.2502265006185403,
+            "control": 0.1613587287416881,
+            "difference": 0.08886777187685217,
+            "mean_absolute_difference": 0.30759616815461616,
+            "positive_groups": 467,
+            "negative_groups": 109,
+            "before_145": 0.0,
+            "after_145": 0.11108471484606522,
+            "from_145_through_deadline": {
+              "96": 0.22391581339429031,
+              "192": 0.23913454520844865,
+              "576": 0.11108471484606522
+            }
+          },
+          "native_ph": {
+            "flags": 2,
+            "first": 171
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": 345,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 586,
+                "start": 457,
+                "last_flag": 586
+              },
+              "risk": {
+                "tick": 171,
+                "start": 145,
+                "last_flag": 171
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 173,
+                "start": 1,
+                "last_flag": 171
+              },
+              "risk": {
+                "tick": 171,
+                "start": 145,
+                "last_flag": 171
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 173,
+                "start": 1,
+                "last_flag": 171
+              },
+              "risk": {
+                "tick": 153,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "2": {
+          "brier": {
+            "reference": 0.00963444148802944,
+            "current": 0.2759073765899303,
+            "control": 0.02099175839989021,
+            "difference": 0.25491561819004005,
+            "mean_absolute_difference": 0.26164494038215036,
+            "positive_groups": 567,
+            "negative_groups": 9,
+            "before_145": 0.0,
+            "after_145": 0.31864452273755006,
+            "from_145_through_deadline": {
+              "96": 0.3333248732603574,
+              "192": 0.34544367594493885,
+              "576": 0.31864452273755006
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 170
+          },
+          "mean_prefix_paired": 488,
+          "mean_prefix_risk": 285,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 170,
+                "start": 1,
+                "last_flag": 170
+              },
+              "risk": {
+                "tick": 170,
+                "start": 145,
+                "last_flag": 170
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 170,
+                "start": 1,
+                "last_flag": 170
+              },
+              "risk": {
+                "tick": 170,
+                "start": 145,
+                "last_flag": 170
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 164,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 150,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "3": {
+          "brier": {
+            "reference": 0.010366703397740819,
+            "current": 0.2813205683673523,
+            "control": 0.01106297367862053,
+            "difference": 0.2702575946887318,
+            "mean_absolute_difference": 0.27105890768051166,
+            "positive_groups": 573,
+            "negative_groups": 3,
+            "before_145": 0.0,
+            "after_145": 0.33782199336091473,
+            "from_145_through_deadline": {
+              "96": 0.3572400929203808,
+              "192": 0.32811763934802013,
+              "576": 0.33782199336091473
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 170
+          },
+          "mean_prefix_paired": 437,
+          "mean_prefix_risk": 287,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 170,
+                "start": 1,
+                "last_flag": 170
+              },
+              "risk": {
+                "tick": 170,
+                "start": 145,
+                "last_flag": 170
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 170,
+                "start": 1,
+                "last_flag": 170
+              },
+              "risk": {
+                "tick": 170,
+                "start": 145,
+                "last_flag": 170
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 164,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 151,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "4": {
+          "brier": {
+            "reference": 0.0003956248371965901,
+            "current": 0.2840114511210855,
+            "control": 0.005875563869248209,
+            "difference": 0.27813588725183735,
+            "mean_absolute_difference": 0.28709488387747084,
+            "positive_groups": 572,
+            "negative_groups": 4,
+            "before_145": 0.0,
+            "after_145": 0.34766985906479664,
+            "from_145_through_deadline": {
+              "96": 0.3424720595648106,
+              "192": 0.34996353958135334,
+              "576": 0.34766985906479664
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 170
+          },
+          "mean_prefix_paired": 434,
+          "mean_prefix_risk": 274,
+          "policies": {
+            "flag": {
+              "paired": {
+                "tick": 170,
+                "start": 1,
+                "last_flag": 170
+              },
+              "risk": {
+                "tick": 170,
+                "start": 145,
+                "last_flag": 170
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 170,
+                "start": 1,
+                "last_flag": 170
+              },
+              "risk": {
+                "tick": 170,
+                "start": 145,
+                "last_flag": 170
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 164,
+                "start": 1,
+                "last_flag": null
+              },
+              "risk": {
+                "tick": 149,
+                "start": 145,
+                "last_flag": null
+              }
+            }
+          }
+        }
+      },
+      "policies": {
+        "flag": {
+          "releases": {
+            "paired": 5,
+            "risk": 5
+          },
+          "early": {
+            "paired": 0,
+            "risk": 0
+          },
+          "deadlines": {
+            "96": {
+              "both": 4,
+              "paired_only": 0,
+              "risk_only": 1,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 25.5,
+                "penalized_delay": 39.6
+              },
+              "risk": {
+                "conditional_delay": 25.8,
+                "penalized_delay": 25.8
+              }
+            },
+            "192": {
+              "both": 4,
+              "paired_only": 0,
+              "risk_only": 1,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 25.5,
+                "penalized_delay": 58.8
+              },
+              "risk": {
+                "conditional_delay": 25.8,
+                "penalized_delay": 25.8
+              }
+            },
+            "576": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 108.8,
+                "penalized_delay": 108.8
+              },
+              "risk": {
+                "conditional_delay": 25.8,
+                "penalized_delay": 25.8
+              }
+            }
+          }
+        },
+        "followup": {
+          "releases": {
+            "paired": 5,
+            "risk": 5
+          },
+          "early": {
+            "paired": 0,
+            "risk": 0
+          },
+          "deadlines": {
+            "96": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 26.2,
+                "penalized_delay": 26.2
+              },
+              "risk": {
+                "conditional_delay": 25.8,
+                "penalized_delay": 25.8
+              }
+            },
+            "192": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 26.2,
+                "penalized_delay": 26.2
+              },
+              "risk": {
+                "conditional_delay": 25.8,
+                "penalized_delay": 25.8
+              }
+            },
+            "576": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 26.2,
+                "penalized_delay": 26.2
+              },
+              "risk": {
+                "conditional_delay": 25.8,
+                "penalized_delay": 25.8
+              }
+            }
+          }
+        },
+        "standalone": {
+          "releases": {
+            "paired": 5,
+            "risk": 5
+          },
+          "early": {
+            "paired": 0,
+            "risk": 0
+          },
+          "deadlines": {
+            "96": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 21.8,
+                "penalized_delay": 21.8
+              },
+              "risk": {
+                "conditional_delay": 6.4,
+                "penalized_delay": 6.4
+              }
+            },
+            "192": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 21.8,
+                "penalized_delay": 21.8
+              },
+              "risk": {
+                "conditional_delay": 6.4,
+                "penalized_delay": 6.4
+              }
+            },
+            "576": {
+              "both": 5,
+              "paired_only": 0,
+              "risk_only": 0,
+              "neither": 0,
+              "paired": {
+                "conditional_delay": 21.8,
+                "penalized_delay": 21.8
+              },
+              "risk": {
+                "conditional_delay": 6.4,
+                "penalized_delay": 6.4
+              }
+            }
+          }
+        }
+      },
+      "mean_difference": 0.233357792819105,
+      "mean_absolute_difference": 0.2828599215384259
+    },
+    "reduced": {
+      "by_address": {
+        "0": {
+          "brier": {
+            "reference": 0.0027735868148718746,
+            "current": 0.01270479281746732,
+            "control": 0.012691354897982196,
+            "difference": 1.3437919485125392e-05,
+            "mean_absolute_difference": 1.4959898793575394e-05,
+            "positive_groups": 226,
+            "negative_groups": 494,
+            "before_145": 4.196095253139671e-06,
+            "after_145": 1.5748375543121817e-05,
+            "from_145_through_deadline": {
+              "96": 1.4038532301978667e-05,
+              "192": 3.5165312929777156e-05,
+              "576": 1.5748375543121817e-05
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": {
+                "tick": 436,
+                "start": 409,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "1": {
+          "brier": {
+            "reference": 0.025678191618708792,
+            "current": 0.02534028636153165,
+            "control": 0.1613587287416881,
+            "difference": -0.13601844238015645,
+            "mean_absolute_difference": 0.13899025853127078,
+            "positive_groups": 310,
+            "negative_groups": 410,
+            "before_145": 0.0008301960004831735,
+            "after_145": -0.1702306019753163,
+            "from_145_through_deadline": {
+              "96": -0.04779663827836144,
+              "192": -0.04279642737833141,
+              "576": -0.1702306019753163
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": null
+            }
+          }
+        },
+        "2": {
+          "brier": {
+            "reference": 0.01001323653233191,
+            "current": 0.03916131673338221,
+            "control": 0.02099175839989021,
+            "difference": 0.018169558333491993,
+            "mean_absolute_difference": 0.020395819285887243,
+            "positive_groups": 526,
+            "negative_groups": 194,
+            "before_145": 2.6768990800589572e-05,
+            "after_145": 0.022705255669164853,
+            "from_145_through_deadline": {
+              "96": -0.00014339795104882958,
+              "192": -0.00011690438501880483,
+              "576": 0.022705255669164853
+            }
+          },
+          "native_ph": {
+            "flags": 1,
+            "first": 399
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": {
+                "tick": 399,
+                "start": 361,
+                "last_flag": 399
+              }
+            },
+            "followup": {
+              "paired": {
+                "tick": 410,
+                "start": 1,
+                "last_flag": 399
+              },
+              "risk": {
+                "tick": 399,
+                "start": 361,
+                "last_flag": 399
+              }
+            },
+            "standalone": {
+              "paired": {
+                "tick": 410,
+                "start": 1,
+                "last_flag": 399
+              },
+              "risk": {
+                "tick": 370,
+                "start": 361,
+                "last_flag": null
+              }
+            }
+          }
+        },
+        "3": {
+          "brier": {
+            "reference": 0.01116544864841784,
+            "current": 0.006851346686080044,
+            "control": 0.01106297367862053,
+            "difference": -0.004211626992540487,
+            "mean_absolute_difference": 0.00677667354060776,
+            "positive_groups": 414,
+            "negative_groups": 306,
+            "before_145": -8.77033958381347e-06,
+            "after_145": -0.005262341155779657,
+            "from_145_through_deadline": {
+              "96": -8.50501805735191e-05,
+              "192": -0.012658162408759608,
+              "576": -0.005262341155779657
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": null
+            }
+          }
+        },
+        "4": {
+          "brier": {
+            "reference": 0.00017782020345366754,
+            "current": 0.005600425584009898,
+            "control": 0.005875563869248209,
+            "difference": -0.0002751382852383115,
+            "mean_absolute_difference": 0.0003303647609573657,
+            "positive_groups": 4,
+            "negative_groups": 716,
+            "before_145": -0.00025180323396644836,
+            "after_145": -0.0002809720480562773,
+            "from_145_through_deadline": {
+              "96": -0.0007783239769022709,
+              "192": -0.00042555859240788477,
+              "576": -0.0002809720480562773
+            }
+          },
+          "native_ph": {
+            "flags": 0,
+            "first": null
+          },
+          "mean_prefix_paired": null,
+          "mean_prefix_risk": null,
+          "policies": {
+            "flag": {
+              "paired": null,
+              "risk": null
+            },
+            "followup": {
+              "paired": null,
+              "risk": null
+            },
+            "standalone": {
+              "paired": null,
+              "risk": null
+            }
+          }
+        }
+      },
+      "policies": {
+        "flag": {
+          "releases": {
+            "paired": 0,
+            "risk": 1
+          },
+          "early": null,
+          "deadlines": null
+        },
+        "followup": {
+          "releases": {
+            "paired": 1,
+            "risk": 1
+          },
+          "early": null,
+          "deadlines": null
+        },
+        "standalone": {
+          "releases": {
+            "paired": 1,
+            "risk": 2
+          },
+          "early": null,
+          "deadlines": null
+        }
+      },
+      "mean_difference": -0.02446444228099163,
+      "mean_absolute_difference": 0.033301615203503346
+    }
+  },
+  "primary_passed": false
+}

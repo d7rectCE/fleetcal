@@ -1,0 +1,2230 @@
+{
+  "assets": [
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8606,
+      "mae": 0.06556616557484103,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.06803411599189241,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8572,
+      "mae": 0.06827886494572834,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8250,
+      "mae": 0.05761165040540879,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8542,
+      "mae": 0.06450079779925681,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8565,
+      "mae": 0.06021759166460807,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.06823740430817159,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8562,
+      "mae": 0.07263710757235775,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8592,
+      "mae": 0.07361252001666135,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.07179303643564637,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.0696506876062529,
+      "policy": "persistence",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8606,
+      "mae": 0.06729727580853778,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.06979176106488284,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8572,
+      "mae": 0.06975050700944875,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8250,
+      "mae": 0.061045193483628156,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8542,
+      "mae": 0.06797814688137413,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8565,
+      "mae": 0.06132651274501529,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.07116658560676495,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8562,
+      "mae": 0.07538799835701789,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8592,
+      "mae": 0.0756963728510805,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.07313523428619836,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.07324674243481444,
+      "policy": "frozen",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 11,
+      "hours": 8606,
+      "mae": 0.06752382289272228,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 11,
+      "hours": 8604,
+      "mae": 0.07010220179826222,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 11,
+      "hours": 8572,
+      "mae": 0.0702321784264801,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 11,
+      "hours": 8250,
+      "mae": 0.06080610844994299,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 11,
+      "hours": 8542,
+      "mae": 0.06985818049219239,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 11,
+      "hours": 8565,
+      "mae": 0.061630842590931226,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 11,
+      "hours": 8596,
+      "mae": 0.07098460098180599,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 11,
+      "hours": 8562,
+      "mae": 0.07626302043948086,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 11,
+      "hours": 8592,
+      "mae": 0.07603492940423158,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 11,
+      "hours": 8559,
+      "mae": 0.07394387182077702,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 11,
+      "hours": 8596,
+      "mae": 0.07275211764100219,
+      "policy": "each",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 3,
+      "hours": 8606,
+      "mae": 0.06778124080891862,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 3,
+      "hours": 8604,
+      "mae": 0.07032715135002664,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 3,
+      "hours": 8572,
+      "mae": 0.07034107703659802,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 3,
+      "hours": 8250,
+      "mae": 0.06198547136130405,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 3,
+      "hours": 8542,
+      "mae": 0.07004351402601881,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 3,
+      "hours": 8565,
+      "mae": 0.061802580609234985,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 3,
+      "hours": 8596,
+      "mae": 0.07124717981047379,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 3,
+      "hours": 8562,
+      "mae": 0.07691077571091415,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 3,
+      "hours": 8592,
+      "mae": 0.07661164449519225,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 3,
+      "hours": 8559,
+      "mae": 0.07412692846155185,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 3,
+      "hours": 8596,
+      "mae": 0.07305020323148036,
+      "policy": "cal3",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8606,
+      "mae": 0.06729727580853778,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.06979176106488284,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8572,
+      "mae": 0.06975050700944875,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8250,
+      "mae": 0.061045193483628156,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8542,
+      "mae": 0.06797814688137413,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8565,
+      "mae": 0.06132651274501529,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.07116658560676495,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8562,
+      "mae": 0.07538799835701789,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8592,
+      "mae": 0.0756963728510805,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.07313523428619836,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.07324674243481444,
+      "policy": "record",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 3,
+      "hours": 8606,
+      "mae": 0.06746705244238418,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 3,
+      "hours": 8604,
+      "mae": 0.07005392973487248,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 2,
+      "hours": 8572,
+      "mae": 0.07060520211452166,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 2,
+      "hours": 8250,
+      "mae": 0.060269861405305235,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 3,
+      "hours": 8542,
+      "mae": 0.07004746127593986,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 1,
+      "hours": 8565,
+      "mae": 0.061907743576680434,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 2,
+      "hours": 8596,
+      "mae": 0.07324087599850672,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 1,
+      "hours": 8562,
+      "mae": 0.07911524899377269,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8592,
+      "mae": 0.0756963728510805,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.07313523428619836,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.07324674243481444,
+      "policy": "q90",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8606,
+      "mae": 0.06729727580853778,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8604,
+      "mae": 0.06979176106488284,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8572,
+      "mae": 0.06975050700944875,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8250,
+      "mae": 0.061045193483628156,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8542,
+      "mae": 0.06797814688137413,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8565,
+      "mae": 0.06132651274501529,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.07116658560676495,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8562,
+      "mae": 0.07538799835701789,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8592,
+      "mae": 0.0756963728510805,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.07313523428619836,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8596,
+      "mae": 0.07324674243481444,
+      "policy": "dual",
+      "year": 2023
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.0671375956108487,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.06856934406524978,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06626880661182001,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8552,
+      "mae": 0.06312790216162657,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8570,
+      "mae": 0.06696806852451571,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8481,
+      "mae": 0.05532604643411087,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8546,
+      "mae": 0.06897134534893096,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8479,
+      "mae": 0.07379276645999254,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.07344085213180221,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.07393208132725029,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8490,
+      "mae": 0.07116271156690852,
+      "policy": "persistence",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.06829515214308331,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.0699310490167422,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06833854916182196,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8552,
+      "mae": 0.06792594225457638,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8570,
+      "mae": 0.06875924794239585,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8481,
+      "mae": 0.05900584232422499,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8546,
+      "mae": 0.07332355930495552,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8479,
+      "mae": 0.07725297700103491,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.07622213116195026,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.0758722778986449,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8490,
+      "mae": 0.07534041697888698,
+      "policy": "frozen",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 11,
+      "hours": 8601,
+      "mae": 0.06874241588329383,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 11,
+      "hours": 8609,
+      "mae": 0.07024720069116297,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 11,
+      "hours": 8602,
+      "mae": 0.06934142327414732,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 11,
+      "hours": 8552,
+      "mae": 0.07018243289813965,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 11,
+      "hours": 8570,
+      "mae": 0.0695329483679295,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 11,
+      "hours": 8481,
+      "mae": 0.060833417659905,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 11,
+      "hours": 8546,
+      "mae": 0.07378750858810611,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 11,
+      "hours": 8479,
+      "mae": 0.07752667455573116,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 11,
+      "hours": 8609,
+      "mae": 0.07682321685837964,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 11,
+      "hours": 8559,
+      "mae": 0.07704058028356323,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 11,
+      "hours": 8490,
+      "mae": 0.07553115226497922,
+      "policy": "each",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 3,
+      "hours": 8601,
+      "mae": 0.06877332409052574,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 3,
+      "hours": 8609,
+      "mae": 0.07045012257273828,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 3,
+      "hours": 8602,
+      "mae": 0.06935431528557999,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 3,
+      "hours": 8552,
+      "mae": 0.06855918208200412,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 3,
+      "hours": 8570,
+      "mae": 0.0695330253237037,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 3,
+      "hours": 8481,
+      "mae": 0.059791164044299246,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 3,
+      "hours": 8546,
+      "mae": 0.0735232298534043,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 3,
+      "hours": 8479,
+      "mae": 0.07807790463128045,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 3,
+      "hours": 8609,
+      "mae": 0.07659399340449052,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 3,
+      "hours": 8559,
+      "mae": 0.07690066541372766,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 3,
+      "hours": 8490,
+      "mae": 0.07552583213914421,
+      "policy": "cal3",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.06829515214308331,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.0699310490167422,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06833854916182196,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8552,
+      "mae": 0.06792594225457638,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8570,
+      "mae": 0.06875924794239585,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8481,
+      "mae": 0.05900584232422499,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8546,
+      "mae": 0.07332355930495552,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8479,
+      "mae": 0.07725297700103491,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.07622213116195026,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.0758722778986449,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8490,
+      "mae": 0.07534041697888698,
+      "policy": "record",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 4,
+      "hours": 8601,
+      "mae": 0.06995646721898889,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 4,
+      "hours": 8609,
+      "mae": 0.07164695479874583,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 2,
+      "hours": 8602,
+      "mae": 0.07114194589509824,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 4,
+      "hours": 8552,
+      "mae": 0.07025341889122326,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 3,
+      "hours": 8570,
+      "mae": 0.07077171019386651,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 1,
+      "hours": 8481,
+      "mae": 0.06223683039204276,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 1,
+      "hours": 8546,
+      "mae": 0.07351784387281016,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8479,
+      "mae": 0.07725297700103491,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.07622213116195026,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 1,
+      "hours": 8559,
+      "mae": 0.07911368791449762,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8490,
+      "mae": 0.07534041697888698,
+      "policy": "q90",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_01",
+      "fits": 0,
+      "hours": 8601,
+      "mae": 0.06829515214308331,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_02",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.0699310490167422,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_03",
+      "fits": 0,
+      "hours": 8602,
+      "mae": 0.06833854916182196,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_04",
+      "fits": 0,
+      "hours": 8552,
+      "mae": 0.06792594225457638,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_05",
+      "fits": 0,
+      "hours": 8570,
+      "mae": 0.06875924794239585,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Kelmarsh_06",
+      "fits": 0,
+      "hours": 8481,
+      "mae": 0.05900584232422499,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_11",
+      "fits": 0,
+      "hours": 8546,
+      "mae": 0.07332355930495552,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_12",
+      "fits": 0,
+      "hours": 8479,
+      "mae": 0.07725297700103491,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_13",
+      "fits": 0,
+      "hours": 8609,
+      "mae": 0.07622213116195026,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_14",
+      "fits": 0,
+      "hours": 8559,
+      "mae": 0.0758722778986449,
+      "policy": "dual",
+      "year": 2024
+    },
+    {
+      "address": "Penmanshiel_15",
+      "fits": 0,
+      "hours": 8490,
+      "mae": 0.07534041697888698,
+      "policy": "dual",
+      "year": 2024
+    }
+  ],
+  "coverage": [
+    {
+      "common": 3,
+      "coverage": 50,
+      "mask": "strict",
+      "max": 23,
+      "min": 12,
+      "role": "bank",
+      "total": 208,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 50,
+      "mask": "strict",
+      "max": 12,
+      "min": 0,
+      "role": "test",
+      "total": 84,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 80,
+      "mask": "strict",
+      "max": 12,
+      "min": 1,
+      "role": "bank",
+      "total": 72,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 80,
+      "mask": "strict",
+      "max": 5,
+      "min": 0,
+      "role": "test",
+      "total": 21,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 90,
+      "mask": "strict",
+      "max": 1,
+      "min": 0,
+      "role": "bank",
+      "total": 2,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 90,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "test",
+      "total": 0,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 95,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "bank",
+      "total": 0,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 95,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "test",
+      "total": 0,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 100,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "bank",
+      "total": 0,
+      "year": 2023
+    },
+    {
+      "common": 0,
+      "coverage": 100,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "test",
+      "total": 0,
+      "year": 2023
+    },
+    {
+      "common": 24,
+      "coverage": 50,
+      "mask": "telemetry",
+      "max": 24,
+      "min": 24,
+      "role": "bank",
+      "total": 264,
+      "year": 2023
+    },
+    {
+      "common": 12,
+      "coverage": 50,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 12,
+      "role": "test",
+      "total": 132,
+      "year": 2023
+    },
+    {
+      "common": 23,
+      "coverage": 80,
+      "mask": "telemetry",
+      "max": 24,
+      "min": 23,
+      "role": "bank",
+      "total": 259,
+      "year": 2023
+    },
+    {
+      "common": 11,
+      "coverage": 80,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 11,
+      "role": "test",
+      "total": 131,
+      "year": 2023
+    },
+    {
+      "common": 18,
+      "coverage": 90,
+      "mask": "telemetry",
+      "max": 23,
+      "min": 21,
+      "role": "bank",
+      "total": 243,
+      "year": 2023
+    },
+    {
+      "common": 11,
+      "coverage": 90,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 11,
+      "role": "test",
+      "total": 131,
+      "year": 2023
+    },
+    {
+      "common": 17,
+      "coverage": 95,
+      "mask": "telemetry",
+      "max": 23,
+      "min": 19,
+      "role": "bank",
+      "total": 238,
+      "year": 2023
+    },
+    {
+      "common": 10,
+      "coverage": 95,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 10,
+      "role": "test",
+      "total": 129,
+      "year": 2023
+    },
+    {
+      "common": 3,
+      "coverage": 100,
+      "mask": "telemetry",
+      "max": 13,
+      "min": 9,
+      "role": "bank",
+      "total": 115,
+      "year": 2023
+    },
+    {
+      "common": 1,
+      "coverage": 100,
+      "mask": "telemetry",
+      "max": 8,
+      "min": 3,
+      "role": "test",
+      "total": 65,
+      "year": 2023
+    },
+    {
+      "common": 3,
+      "coverage": 50,
+      "mask": "strict",
+      "max": 23,
+      "min": 12,
+      "role": "bank",
+      "total": 208,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 50,
+      "mask": "strict",
+      "max": 12,
+      "min": 0,
+      "role": "test",
+      "total": 70,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 80,
+      "mask": "strict",
+      "max": 12,
+      "min": 1,
+      "role": "bank",
+      "total": 72,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 80,
+      "mask": "strict",
+      "max": 4,
+      "min": 0,
+      "role": "test",
+      "total": 15,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 90,
+      "mask": "strict",
+      "max": 1,
+      "min": 0,
+      "role": "bank",
+      "total": 2,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 90,
+      "mask": "strict",
+      "max": 1,
+      "min": 0,
+      "role": "test",
+      "total": 1,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 95,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "bank",
+      "total": 0,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 95,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "test",
+      "total": 0,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 100,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "bank",
+      "total": 0,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 100,
+      "mask": "strict",
+      "max": 0,
+      "min": 0,
+      "role": "test",
+      "total": 0,
+      "year": 2024
+    },
+    {
+      "common": 24,
+      "coverage": 50,
+      "mask": "telemetry",
+      "max": 24,
+      "min": 24,
+      "role": "bank",
+      "total": 264,
+      "year": 2024
+    },
+    {
+      "common": 12,
+      "coverage": 50,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 12,
+      "role": "test",
+      "total": 132,
+      "year": 2024
+    },
+    {
+      "common": 23,
+      "coverage": 80,
+      "mask": "telemetry",
+      "max": 24,
+      "min": 23,
+      "role": "bank",
+      "total": 259,
+      "year": 2024
+    },
+    {
+      "common": 12,
+      "coverage": 80,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 12,
+      "role": "test",
+      "total": 132,
+      "year": 2024
+    },
+    {
+      "common": 18,
+      "coverage": 90,
+      "mask": "telemetry",
+      "max": 23,
+      "min": 21,
+      "role": "bank",
+      "total": 243,
+      "year": 2024
+    },
+    {
+      "common": 11,
+      "coverage": 90,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 11,
+      "role": "test",
+      "total": 131,
+      "year": 2024
+    },
+    {
+      "common": 17,
+      "coverage": 95,
+      "mask": "telemetry",
+      "max": 23,
+      "min": 19,
+      "role": "bank",
+      "total": 238,
+      "year": 2024
+    },
+    {
+      "common": 9,
+      "coverage": 95,
+      "mask": "telemetry",
+      "max": 12,
+      "min": 11,
+      "role": "test",
+      "total": 129,
+      "year": 2024
+    },
+    {
+      "common": 3,
+      "coverage": 100,
+      "mask": "telemetry",
+      "max": 13,
+      "min": 9,
+      "role": "bank",
+      "total": 115,
+      "year": 2024
+    },
+    {
+      "common": 0,
+      "coverage": 100,
+      "mask": "telemetry",
+      "max": 8,
+      "min": 4,
+      "role": "test",
+      "total": 67,
+      "year": 2024
+    }
+  ],
+  "pandas": "3.1.1",
+  "records": [
+    {
+      "fits": 0,
+      "gain": 0.032680153874761975,
+      "hi": 0.035345642783151554,
+      "hours": 51139,
+      "lo": 0.028400512141120826,
+      "mae": 0.0640348643969559,
+      "policy": "persistence",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": 0.0,
+      "win": 6,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51139,
+      "lo": 0.0,
+      "mae": 0.0661982328321478,
+      "policy": "frozen",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": -0.03378422763232636,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 66,
+      "gain": -0.007462277895845748,
+      "hi": -0.0032924271162024787,
+      "hours": 51139,
+      "lo": -0.009528716122101155,
+      "mae": 0.0666922224417552,
+      "policy": "each",
+      "request": 72,
+      "site": "Kelmarsh",
+      "vs_last": -0.04149861282326106,
+      "win": 1,
+      "year": 2023
+    },
+    {
+      "fits": 18,
+      "gain": -0.01281916948882067,
+      "hi": -0.009192489787467784,
+      "hours": 51139,
+      "lo": -0.013967212015526309,
+      "mae": 0.06704683919868352,
+      "policy": "cal3",
+      "request": 24,
+      "site": "Kelmarsh",
+      "vs_last": -0.04703648286121487,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51139,
+      "lo": 0.0,
+      "mae": 0.0661982328321478,
+      "policy": "record",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": -0.03378422763232636,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 14,
+      "gain": -0.007960568889188169,
+      "hi": -0.0033186568256131643,
+      "hours": 51139,
+      "lo": -0.011712787529984725,
+      "mae": 0.06672520842495064,
+      "policy": "q90",
+      "request": 14,
+      "site": "Kelmarsh",
+      "vs_last": -0.042013738192949734,
+      "win": 1,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51139,
+      "lo": 0.0,
+      "mae": 0.0661982328321478,
+      "policy": "dual",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": -0.03378422763232636,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.03445752248706768,
+      "hi": 0.038443547192005934,
+      "hours": 42905,
+      "lo": 0.03082785533840049,
+      "mae": 0.07118615118781799,
+      "policy": "persistence",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": 0.0,
+      "win": 5,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 42905,
+      "lo": 0.0,
+      "mae": 0.07372658670717522,
+      "policy": "frozen",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": -0.035687215518289905,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 55,
+      "gain": -0.003650261897423679,
+      "hi": -0.0016047495199582595,
+      "hours": 42905,
+      "lo": -0.006229917310535793,
+      "mae": 0.07399570805745952,
+      "policy": "each",
+      "request": 60,
+      "site": "Penmanshiel",
+      "vs_last": -0.039467745098745066,
+      "win": 2,
+      "year": 2023
+    },
+    {
+      "fits": 15,
+      "gain": -0.008989425176830546,
+      "hi": -0.00610759336302813,
+      "hours": 42905,
+      "lo": -0.011883891267853386,
+      "mae": 0.07438934634192249,
+      "policy": "cal3",
+      "request": 20,
+      "site": "Penmanshiel",
+      "vs_last": -0.044997448248791594,
+      "win": 1,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 42905,
+      "lo": 0.0,
+      "mae": 0.07372658670717522,
+      "policy": "record",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": -0.035687215518289905,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 3,
+      "gain": -0.015737988933460345,
+      "hi": -0.007073576191440889,
+      "hours": 42905,
+      "lo": -0.01980476938397313,
+      "mae": 0.07488689491287455,
+      "policy": "q90",
+      "request": 3,
+      "site": "Penmanshiel",
+      "vs_last": -0.05198684945464316,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 42905,
+      "lo": 0.0,
+      "mae": 0.07372658670717522,
+      "policy": "dual",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": -0.035687215518289905,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.03353570036303988,
+      "hi": 0.035138795697822744,
+      "hours": 94044,
+      "lo": 0.031568624974129156,
+      "mae": 0.06728544930189323,
+      "policy": "persistence",
+      "request": 0,
+      "site": "both",
+      "vs_last": 0.0,
+      "win": 11,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 94044,
+      "lo": 0.0,
+      "mae": 0.06962021186625118,
+      "policy": "frozen",
+      "request": 0,
+      "site": "both",
+      "vs_last": -0.034699367970071116,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 121,
+      "gain": -0.005627342318538009,
+      "hi": -0.0034814516695538256,
+      "hours": 94044,
+      "lo": -0.006936671296918995,
+      "mae": 0.07001198863071172,
+      "policy": "each",
+      "request": 132,
+      "site": "both",
+      "vs_last": -0.04052197551041359,
+      "win": 3,
+      "year": 2023
+    },
+    {
+      "fits": 33,
+      "gain": -0.010975700286967482,
+      "hi": -0.009085221854495673,
+      "hours": 94044,
+      "lo": -0.012420269677650975,
+      "mae": 0.07038434244561033,
+      "policy": "cal3",
+      "request": 44,
+      "site": "both",
+      "vs_last": -0.046055918120025074,
+      "win": 1,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 94044,
+      "lo": 0.0,
+      "mae": 0.06962021186625118,
+      "policy": "record",
+      "request": 0,
+      "site": "both",
+      "vs_last": -0.034699367970071116,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 17,
+      "gain": -0.011704274252651858,
+      "hi": -0.0075838406414245885,
+      "hours": 94044,
+      "lo": -0.01381816485203724,
+      "mae": 0.07043506591946151,
+      "policy": "q90",
+      "request": 17,
+      "site": "both",
+      "vs_last": -0.04680977314183821,
+      "win": 1,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 94044,
+      "lo": 0.0,
+      "mae": 0.06962021186625118,
+      "policy": "dual",
+      "request": 0,
+      "site": "both",
+      "vs_last": -0.034699367970071116,
+      "win": 0,
+      "year": 2023
+    },
+    {
+      "fits": 0,
+      "gain": 0.03693674539534919,
+      "hi": 0.0410241856165241,
+      "hours": 51415,
+      "lo": 0.030089983364997464,
+      "mae": 0.06456629390136194,
+      "policy": "persistence",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": 0.0,
+      "win": 6,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51415,
+      "lo": 0.0,
+      "mae": 0.06704263047380744,
+      "policy": "frozen",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": -0.03835339498080237,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 66,
+      "gain": -0.016467273347618994,
+      "hi": -0.01306364182295372,
+      "hours": 51415,
+      "lo": -0.018981145895127893,
+      "mae": 0.06814663979576305,
+      "policy": "each",
+      "request": 72,
+      "site": "Kelmarsh",
+      "vs_last": -0.05545224416737948,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 18,
+      "gain": -0.010454419141686877,
+      "hi": -0.009552021011575818,
+      "hours": 51415,
+      "lo": -0.011160532906990372,
+      "mae": 0.06774352223314185,
+      "policy": "cal3",
+      "request": 24,
+      "site": "Kelmarsh",
+      "vs_last": -0.04920877658912515,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51415,
+      "lo": 0.0,
+      "mae": 0.06704263047380744,
+      "policy": "record",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": -0.03835339498080237,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 18,
+      "gain": -0.034186070489615306,
+      "hi": -0.03064984210458266,
+      "hours": 51415,
+      "lo": -0.036216500127899565,
+      "mae": 0.06933455456499425,
+      "policy": "q90",
+      "request": 23,
+      "site": "Kelmarsh",
+      "vs_last": -0.07385061733474729,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 51415,
+      "lo": 0.0,
+      "mae": 0.06704263047380744,
+      "policy": "dual",
+      "request": 0,
+      "site": "Kelmarsh",
+      "vs_last": -0.03835339498080237,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.04420926769739508,
+      "hi": 0.04888943436840609,
+      "hours": 42683,
+      "lo": 0.04056411655218084,
+      "mae": 0.07225995136697691,
+      "policy": "persistence",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": 0.0,
+      "win": 5,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 42683,
+      "lo": 0.0,
+      "mae": 0.07560227246909451,
+      "policy": "frozen",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": -0.046254128862381894,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 55,
+      "gain": -0.007136743690844938,
+      "hi": -0.005062131644334222,
+      "hours": 42683,
+      "lo": -0.008283037924760706,
+      "mae": 0.07614182651015186,
+      "policy": "each",
+      "request": 60,
+      "site": "Penmanshiel",
+      "vs_last": -0.05372097641556106,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 15,
+      "gain": -0.0069052503617312855,
+      "hi": -0.005235587393097374,
+      "hours": 42683,
+      "lo": -0.008011498868450984,
+      "mae": 0.07612432508840943,
+      "policy": "cal3",
+      "request": 20,
+      "site": "Penmanshiel",
+      "vs_last": -0.05347877556417169,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 42683,
+      "lo": 0.0,
+      "mae": 0.07560227246909451,
+      "policy": "record",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": -0.046254128862381894,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 2,
+      "gain": -0.009088865907071364,
+      "hi": -0.0006430302395679099,
+      "hours": 42683,
+      "lo": -0.011423437387365842,
+      "mae": 0.07628941138583599,
+      "policy": "q90",
+      "request": 2,
+      "site": "Penmanshiel",
+      "vs_last": -0.05576339234433192,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 42683,
+      "lo": 0.0,
+      "mae": 0.07560227246909451,
+      "policy": "dual",
+      "request": 0,
+      "site": "Penmanshiel",
+      "vs_last": -0.046254128862381894,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.040460020827407295,
+      "hi": 0.04271525946259258,
+      "hours": 94098,
+      "lo": 0.03758253031279646,
+      "mae": 0.06806341093118692,
+      "policy": "persistence",
+      "request": 0,
+      "site": "both",
+      "vs_last": 0.0,
+      "win": 11,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 94098,
+      "lo": 0.0,
+      "mae": 0.07093337683530156,
+      "policy": "frozen",
+      "request": 0,
+      "site": "both",
+      "vs_last": -0.04216606051401395,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 121,
+      "gain": -0.011946967387394869,
+      "hi": -0.009918470901807863,
+      "hours": 94098,
+      "lo": -0.012953248168248388,
+      "mae": 0.07178081557503069,
+      "policy": "each",
+      "request": 132,
+      "site": "both",
+      "vs_last": -0.05461678445122464,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 33,
+      "gain": -0.008734974546360297,
+      "hi": -0.00814667027170124,
+      "hours": 94098,
+      "lo": -0.009405514398872494,
+      "mae": 0.0715529780764453,
+      "policy": "cal3",
+      "request": 44,
+      "site": "both",
+      "vs_last": -0.051269354525684596,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 94098,
+      "lo": 0.0,
+      "mae": 0.07093337683530156,
+      "policy": "record",
+      "request": 0,
+      "site": "both",
+      "vs_last": -0.04216606051401395,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 20,
+      "gain": -0.02202737772161356,
+      "hi": -0.019349784894310496,
+      "hours": 94098,
+      "lo": -0.024447927095331945,
+      "mae": 0.0724958531199223,
+      "policy": "q90",
+      "request": 25,
+      "site": "both",
+      "vs_last": -0.06512224597760219,
+      "win": 0,
+      "year": 2024
+    },
+    {
+      "fits": 0,
+      "gain": 0.0,
+      "hi": 0.0,
+      "hours": 94098,
+      "lo": 0.0,
+      "mae": 0.07093337683530156,
+      "policy": "dual",
+      "request": 0,
+      "site": "both",
+      "vs_last": -0.04216606051401395,
+      "win": 0,
+      "year": 2024
+    }
+  ],
+  "verdict": "pass"
+}

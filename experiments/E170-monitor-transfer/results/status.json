@@ -1,0 +1,35 @@
+{
+  "outputs": {
+    "report/REPORT.md": "3be1eca1b972ee6c42fb2dd91a4218bc5816fe61d6be20383b5d6ccae81e3a73",
+    "report/episodes.csv": "147c723631111a97c58bd61fd322cfee691089b101056366894af7af9a30e98f",
+    "report/paired.png": "ced002d2182d5c56c28511d9bbab462e7db10bf7dcf45c59715ee405602b8ac5",
+    "report/summary.csv": "e1dc91527aecbdb561db5ab813265b9d87352cfb937bf97754dbd426f87a15e5",
+    "report/workload.csv": "9acecaef3dfccf9e236731d1f44120ff70a0a95355dd75cf7d4c7bd9e74643c9",
+    "results/Bike_A.npz": "ef3bb2a6273f675563da0d2ddcb08ad74f64820bcb42e60b6b298d90f6b51196",
+    "results/Bike_B.npz": "125621b5a1347f53b02fde21d35a0d57da5d5d7749a05191d70e0571fc213b73",
+    "results/Bike_C.npz": "da115c00fb2c5dd3a0941bb89964349efb2c52daf73896191f4c5efe9e0aaf11",
+    "results/Bike_times.npz": "92389aa2d7a772783b1e908ef7cb6e241dcbad0686046d1f88e9953f49c9c969",
+    "results/Kelmarsh_A.npz": "80f75e94c9ca75d51083d91c3750ab31104596dbdb01fa36d5e48335dceabbf8",
+    "results/Kelmarsh_B.npz": "e3dbb02f0001dc1533c46fa00f4fb7d238c2347430d2b5c7904366d1c2505c24",
+    "results/Kelmarsh_C.npz": "699911b4b840ae65795edc83e2698de2259766255e186a0edb744b706d1735a4",
+    "results/Kelmarsh_times.npz": "4baad7a427d952fe6944fb60f5edc391059fc21f57ff4c7d46ae5d6173e38396",
+    "results/Penmanshiel_A.npz": "f70373838a7d0817cf178d1df3820c501a35f42302d72207e1b742d84555291c",
+    "results/Penmanshiel_B.npz": "9ffac901979832f7e902f060660db4883cb1c95d759264e18fe320e4737c454b",
+    "results/Penmanshiel_C.npz": "2f4a558b3aed9898644080c767ccea48dd241146b35af118fe15e1755917783e",
+    "results/Penmanshiel_times.npz": "8efc8e1483c8ab368c89457325c3f73b664a0a1fd3fcb22c4d59425a2648b686",
+    "results/metadata.json": "3ac2c25dbeedebc0ed953790d6d1995e2f9c0b7e6a05120be94ce3d818bd1087"
+  },
+  "source": {
+    "experiments/E170-monitor-transfer/reproduce.py": "03e8cd6fe0f12ebe42dcac54803f673f2ebc7f407339f3bb878d41bdb4ad1b81",
+    "experiments/E170-monitor-transfer/scada_inputs.py": "4930e819676407a0b8a13066967f14051dc4a6fb2cd232404dff6649719f6280",
+    "experiments/E78-bike-sharing-chronological/replay.py": "e024c72078aab3a8ba244f42b22ea130c03a3ea9fcc4c8f1b860b329e8bd5f6a",
+    "fleetcal/confirmation.py": "747438d53e74a1fb84358471fedd405082b1c3cbe42cf4d34ba9ffbcba19fb99"
+  },
+  "state": "complete",
+  "versions": {
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "python": "3.12.10",
+    "river": "0.26.1"
+  }
+}

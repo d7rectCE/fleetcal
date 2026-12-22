@@ -1,0 +1,81 @@
+{
+  "exhaustive": {
+    "b=0": 1540,
+    "b=1": 1539,
+    "bidirectional_roots": 9,
+    "both_slices": 2024,
+    "breakpoint_visits": 6156,
+    "constant_nonzero": 1681,
+    "identically_zero_off_slice": 615,
+    "repeated_atoms": 2098,
+    "word_cut_cases": 3076,
+    "words": 508
+  },
+  "n": [
+    2,
+    8
+  ],
+  "nonvalid_demo": {
+    "chance_at_half": "1",
+    "class": [
+      "0010",
+      "0100"
+    ],
+    "d": 1,
+    "each_minimum": "1/2"
+  },
+  "passed": true,
+  "technical": [
+    {
+      "d": 3,
+      "numerators": {
+        "atom": 1,
+        "convex": 1,
+        "up": 1
+      },
+      "observed": [
+        0,
+        0,
+        0
+      ],
+      "reference_upper": 1,
+      "size": 1,
+      "ties": 1,
+      "word": "0000000"
+    },
+    {
+      "d": 7,
+      "numerators": {
+        "atom": 54,
+        "convex": 92,
+        "up": 169
+      },
+      "observed": [
+        3,
+        2,
+        1
+      ],
+      "reference_upper": 261,
+      "size": 350,
+      "ties": 54,
+      "word": "00110011001100"
+    },
+    {
+      "d": 7,
+      "numerators": {
+        "atom": 54,
+        "convex": 92,
+        "up": 128
+      },
+      "observed": [
+        3,
+        2,
+        0
+      ],
+      "reference_upper": 163,
+      "size": 350,
+      "ties": 54,
+      "word": "11001100110011"
+    }
+  ]
+}

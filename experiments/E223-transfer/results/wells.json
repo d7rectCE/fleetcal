@@ -1,0 +1,4889 @@
+{
+  "family": "wells",
+  "budget": 0.05,
+  "width": 600,
+  "sources": {
+    "experiments/E223-transfer/run.py": "627998df111deba9b7538bff8eca26d20c5478b4deb26d70059cacd2c8d253ff",
+    "experiments/E223-transfer/protocol.json": "daf3a2c5297027f533427afcd9e595f9916740b7d6ca2b50112b4ba8b536a394",
+    "experiments/E223-transfer/signals.py": "f65e8ac305edf32e9be1d99c9b366415ceda26b3d40333d425f6177d03eb4611",
+    "experiments/E223-transfer/sources.py": "32a2596e54e92fa98a7497d5191cd2f74475977d27a1afc6c0182a724c80c29b",
+    "fleetcal/episodes.py": "b592277d95662c42c86c6927fd2921ac003c4e70bf846122af479eb8effce066",
+    "fleetcal/recurrent.py": "2b58c572583cbf6f9b0bd2e4e0f2a122557e97dfa82538695752bbd1c30fd262",
+    "fleetcal/live.py": "a61db1e4775f1c164e27c4fadbdc8edc6657d510b67f5f921c3b1b38a293e6b5",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3",
+    "fleetcal/paired.py": "c618c591adf1de9221fa8da53267e9ec63204207092fd40e4afe8474c66b5c02",
+    "experiments/E223-transfer/wells.py": "b7dfc96688f3c7569e6f46e1956e795457d1c1651d0371ca1947b91849c6b0b7",
+    "experiments/E223-transfer/wells_fetch.py": "d27fe1e12de1381c2fe1dee5d6aefa1e2dc7cbef71d20b346e41443ae60efa08"
+  },
+  "input_files": {},
+  "stats": {
+    "standalone": {
+      "streams": 30,
+      "observations": 1650681,
+      "scored": 159085,
+      "flags": 0,
+      "marks": 35,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 45,
+      "unmatched": 45,
+      "repeated_inside": 0,
+      "rotation_hits": 1.0953238000889634,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": 0.0,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "event_1": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_2": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_5": {
+          "hits": 0,
+          "marks": 2
+        },
+        "event_6": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_7": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_8": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_1": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_2": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_5": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_6": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_7": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_8": {
+          "hits": 0,
+          "marks": 3
+        }
+      },
+      "screen_pass": false
+    },
+    "PH24": {
+      "streams": 30,
+      "observations": 1650681,
+      "scored": 159085,
+      "flags": 14,
+      "marks": 35,
+      "no_opportunity": 0,
+      "hits": 0,
+      "releases": 10,
+      "unmatched": 10,
+      "repeated_inside": 0,
+      "rotation_hits": 0.4300229232117852,
+      "fraction_of_marks": 0.0,
+      "matched_per_release": 0.0,
+      "median_hit_lag_samples": null,
+      "by_kind": {
+        "event_1": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_2": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_5": {
+          "hits": 0,
+          "marks": 2
+        },
+        "event_6": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_7": {
+          "hits": 0,
+          "marks": 3
+        },
+        "event_8": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_1": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_2": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_5": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_6": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_7": {
+          "hits": 0,
+          "marks": 3
+        },
+        "transient_8": {
+          "hits": 0,
+          "marks": 3
+        }
+      },
+      "screen_pass": false
+    }
+  },
+  "streams": [
+    {
+      "name": "3w-0-WELL-00001_20170201010207",
+      "n": 21474,
+      "scored": 1933,
+      "horizon": 1933,
+      "forecast": {
+        "warmup": 214,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 4
+      },
+      "meta": {
+        "name": "3w-0-WELL-00001_20170201010207",
+        "file_class": 0,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/0/WELL-00001_20170201010207.parquet",
+        "source_sha256": "1df6fd74bc3b943570a70ffa075f53ca5b50d606eadea600acca977fc633146e",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            21474,
+            0
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "582059ec5b7a6fa0c2c161755e8a9659d46f9bc97078de57c10772c9e77e1e24",
+      "mean_losses": [
+        0.26513973013911,
+        0.08743143404573994
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "address": "3w-0-WELL-00001_20170201010207",
+            "tick": 92,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 91,
+            "p_value": 0.0014860260871184744,
+            "fleet_p_value": 0.044580782613554235,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3059,
+            "loss": 0.29914548577750605,
+            "control": 0.12015260524435084
+          },
+          {
+            "address": "3w-0-WELL-00001_20170201010207",
+            "tick": 506,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 7199,
+            "loss": 0.2155525470443804,
+            "control": 0.176505808725535
+          },
+          {
+            "address": "3w-0-WELL-00001_20170201010207",
+            "tick": 648,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 511,
+            "last_start": 643,
+            "p_value": 0.001617871366319636,
+            "fleet_p_value": 0.04853614098958908,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 8619,
+            "loss": 0.2721465241991052,
+            "control": 0.14584108582800448
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-0-WELL-00001_20170201060114",
+      "n": 21527,
+      "scored": 1937,
+      "horizon": 1937,
+      "forecast": {
+        "warmup": 215,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 7
+      },
+      "meta": {
+        "name": "3w-0-WELL-00001_20170201060114",
+        "file_class": 0,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/0/WELL-00001_20170201060114.parquet",
+        "source_sha256": "28a0e2b67505c5e38a4b0e9dd924e38d392fd1285fd286f5052d4c97812e55ab",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            21527,
+            0
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "ca5725189dfd90f8dd9c061abe0eb7b3bc40fdd10994ee50ba8810e140205d11",
+      "mean_losses": [
+        0.27092820393070455,
+        0.0942153352981505
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-0-WELL-00001_20170201060114",
+            "tick": 91,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 91,
+            "p_value": 0.0016565806021504943,
+            "fleet_p_value": 0.04969741806451484,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3059,
+            "loss": 0.2179965146325341,
+            "control": 0.11282705354207612
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-0-WELL-00001_20170201110124",
+      "n": 21517,
+      "scored": 1936,
+      "horizon": 1936,
+      "forecast": {
+        "warmup": 215,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 7
+      },
+      "meta": {
+        "name": "3w-0-WELL-00001_20170201110124",
+        "file_class": 0,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/0/WELL-00001_20170201110124.parquet",
+        "source_sha256": "70b50b84cf35de2d1132e57c635c452dc8d3cc2dec42b1c839a62e6a6682647f",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            21517,
+            0
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "bd443d5738a0ca0404bc24099d0e931b29da185f56cba4d89484e0fca7616baa",
+      "mean_losses": [
+        0.25467384151758327,
+        0.1091007748233714
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "address": "3w-0-WELL-00001_20170201110124",
+            "tick": 96,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 91,
+            "p_value": 0.0015057119258258431,
+            "fleet_p_value": 0.0451713577747753,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3109,
+            "loss": 0.2190998137131182,
+            "control": 0.06625767635112317
+          },
+          {
+            "address": "3w-0-WELL-00001_20170201110124",
+            "tick": 125,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 3399,
+            "loss": 0.2351204855477435,
+            "control": 0.17509925369478566
+          },
+          {
+            "address": "3w-0-WELL-00001_20170201110124",
+            "tick": 292,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 127,
+            "last_start": 289,
+            "p_value": 0.0015359753322873022,
+            "fleet_p_value": 0.04607925996861907,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 5069,
+            "loss": 0.2511411573823688,
+            "control": 0.08575312543051068
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-1-WELL-00001_20140124083303",
+      "n": 62068,
+      "scored": 5950,
+      "horizon": 5950,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 8
+      },
+      "meta": {
+        "name": "3w-1-WELL-00001_20140124083303",
+        "file_class": 1,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/1/WELL-00001_20140124083303.parquet",
+        "source_sha256": "2a8c7d4cb0557356d272b6d116f11d9896dc98953da3d1f3ab1d15a885155467",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            47616,
+            0
+          ],
+          [
+            47616,
+            57428,
+            101
+          ],
+          [
+            57428,
+            62068,
+            1
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "0e2bfe215199c13da46552d238b3e754084358e3129a7c92101eddebbac84ac8",
+      "mean_losses": [
+        0.2116175450486203,
+        0.034298101632554964
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 110,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 109,
+            "p_value": 0.0015688294894760466,
+            "fleet_p_value": 0.047064884684281404,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3659,
+            "loss": 0.16561381022135416,
+            "control": 0.004220608959872567
+          },
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 1459,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 17149,
+            "loss": 0.1651797824435764,
+            "control": 0.06252083497198004
+          },
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 1610,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1465,
+            "last_start": 1609,
+            "p_value": 0.0015904298697048218,
+            "fleet_p_value": 0.04771289609114466,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 18659,
+            "loss": 0.2628360324435764,
+            "control": 0.051782930778189136
+          }
+        ],
+        "windows": [
+          {
+            "index": 47616,
+            "end_exclusive": 48216,
+            "kind": "transient_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.020168067226890758
+          },
+          {
+            "index": 57428,
+            "end_exclusive": 58028,
+            "kind": "event_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.020168067226890758
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 4,
+        "releases": 2,
+        "events": [
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 361,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 361,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 361,
+            "p_value": 1.6685492521457692e-17,
+            "fleet_p_value": 5.005647756437319e-16,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 6169,
+            "loss": 0.2593638102213542,
+            "control": 0.008800061060001028
+          },
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 1387,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 16429,
+            "loss": 0.24981519911024305,
+            "control": 0.06845854955964982
+          },
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 1459,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 17149,
+            "loss": 0.1651797824435764,
+            "control": 0.06252083497198004
+          },
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 3451,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 3451,
+            "status": "released",
+            "first_start": 1465,
+            "last_start": 3451,
+            "p_value": 1.879137430709482e-83,
+            "fleet_p_value": 5.637412292128379e-82,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 37069,
+            "loss": 0.2593638102213542,
+            "control": 0.0037180734548814868
+          },
+          {
+            "address": "3w-1-WELL-00001_20140124083303",
+            "tick": 3839,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 40949,
+            "loss": 0.2584957546657986,
+            "control": 0.1022435857065432
+          }
+        ],
+        "windows": [
+          {
+            "index": 47616,
+            "end_exclusive": 48216,
+            "kind": "transient_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.020168067226890758
+          },
+          {
+            "index": 57428,
+            "end_exclusive": 58028,
+            "kind": "event_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.020168067226890758
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-1-WELL-00002_20140126180030",
+      "n": 17971,
+      "scored": 1618,
+      "horizon": 1618,
+      "forecast": {
+        "warmup": 179,
+        "columns": [
+          0,
+          7,
+          9,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 1
+      },
+      "meta": {
+        "name": "3w-1-WELL-00002_20140126180030",
+        "file_class": 1,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/1/WELL-00002_20140126180030.parquet",
+        "source_sha256": "fc5862ae8a6ee73b7cb4844ede90d481785c8941c846e93694887fc53c7db0b1",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            8354,
+            0
+          ],
+          [
+            8354,
+            14969,
+            101
+          ],
+          [
+            14969,
+            17971,
+            1
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "54bc8b2ba9521cf8d7f67231f4c31bbe8d211753cdb631a47a8973ab700bf161",
+      "mean_losses": [
+        0.3774002823715328,
+        0.01178075244153237
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-1-WELL-00002_20140126180030",
+            "tick": 38,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 37,
+            "p_value": 0.0015713182638609701,
+            "fleet_p_value": 0.04713954791582911,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2169,
+            "loss": 0.3832199369557754,
+            "control": 0.016431456966087436
+          }
+        ],
+        "windows": [
+          {
+            "index": 8354,
+            "end_exclusive": 8954,
+            "kind": "transient_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.037082818294190356
+          },
+          {
+            "index": 14969,
+            "end_exclusive": 15569,
+            "kind": "event_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.037082818294190356
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-1-WELL-00002_20140126180030",
+            "tick": 1045,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1045,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 1045,
+            "p_value": 1.0209911521691852e-104,
+            "fleet_p_value": 3.0629734565075194e-103,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 12239,
+            "loss": 0.4460690989669486,
+            "control": 0.00038767016133291096
+          }
+        ],
+        "windows": [
+          {
+            "index": 8354,
+            "end_exclusive": 8954,
+            "kind": "transient_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.037082818294190356
+          },
+          {
+            "index": 14969,
+            "end_exclusive": 15569,
+            "kind": "event_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.037082818294190356
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-1-WELL-00006_20170731170930",
+      "n": 99331,
+      "scored": 9677,
+      "horizon": 9677,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 1
+      },
+      "meta": {
+        "name": "3w-1-WELL-00006_20170731170930",
+        "file_class": 1,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/1/WELL-00006_20170731170930.parquet",
+        "source_sha256": "48faa507b3bfce52164be8ffd4742d5efaed9f1d9d5306ba0729ab10d2c08527",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            58972,
+            0
+          ],
+          [
+            58972,
+            98062,
+            101
+          ],
+          [
+            98062,
+            99331,
+            1
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "e848d4494541d8d3f90a19763d6d6466b69c05ea0f02243bdd0f0e450862e67a",
+      "mean_losses": [
+        0.28285758586466514,
+        0.004545247736912232
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-1-WELL-00006_20170731170930",
+            "tick": 87,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 85,
+            "p_value": 0.0016430518478779354,
+            "fleet_p_value": 0.049291555436338064,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3429,
+            "loss": 0.18408372667100695,
+            "control": 0.04598278126105261
+          }
+        ],
+        "windows": [
+          {
+            "index": 58972,
+            "end_exclusive": 59572,
+            "kind": "transient_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006200268678309393
+          },
+          {
+            "index": 98062,
+            "end_exclusive": 98662,
+            "kind": "event_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006200268678309393
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 3,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-1-WELL-00006_20170731170930",
+            "tick": 702,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 702,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 697,
+            "p_value": 8.431677341569302e-37,
+            "fleet_p_value": 2.5295032024707963e-35,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9579,
+            "loss": 0.2504899766710069,
+            "control": 6.576143208393913e-06
+          },
+          {
+            "address": "3w-1-WELL-00006_20170731170930",
+            "tick": 5520,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 57759,
+            "loss": 0.3338233100043403,
+            "control": 9.495375533248327e-05
+          },
+          {
+            "address": "3w-1-WELL-00006_20170731170930",
+            "tick": 6316,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": null,
+            "status": "recovering",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 65719,
+            "loss": 0.3616010877821181,
+            "control": 9.065789988362966e-14
+          }
+        ],
+        "windows": [
+          {
+            "index": 58972,
+            "end_exclusive": 59572,
+            "kind": "transient_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006200268678309393
+          },
+          {
+            "index": 98062,
+            "end_exclusive": 98662,
+            "kind": "event_1",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.006200268678309393
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-2-WELL-00002_20131104004101",
+      "n": 12721,
+      "scored": 1145,
+      "horizon": 1145,
+      "forecast": {
+        "warmup": 127,
+        "columns": [
+          0,
+          7,
+          9,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 1
+      },
+      "meta": {
+        "name": "3w-2-WELL-00002_20131104004101",
+        "file_class": 2,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/2/WELL-00002_20131104004101.parquet",
+        "source_sha256": "d0ad21a089741bb97c08823eee1e00df2db9915715c8f8c3561dd9ee1e8644e0",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            7355,
+            0
+          ],
+          [
+            7355,
+            12504,
+            102
+          ],
+          [
+            12504,
+            12721,
+            2
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "3b2484178410eb5a6bd70dce4b2016e47a5cfa4d72ab3894d79b7a1fb0309ad8",
+      "mean_losses": [
+        0.33909249958237664,
+        0.037391274949196036
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-2-WELL-00002_20131104004101",
+            "tick": 155,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 151,
+            "p_value": 0.0015753703962910317,
+            "fleet_p_value": 0.04726111188873095,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2819,
+            "loss": 0.1885268770537541,
+            "control": 0.06788482241692134
+          }
+        ],
+        "windows": [
+          {
+            "index": 7355,
+            "end_exclusive": 7955,
+            "kind": "transient_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05240174672489083
+          },
+          {
+            "index": 12504,
+            "end_exclusive": 12721,
+            "kind": "event_2",
+            "opportunities": 22,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01921397379912664
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-2-WELL-00002_20131104004101",
+            "tick": 478,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 478,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 475,
+            "p_value": 1.166645621405623e-20,
+            "fleet_p_value": 3.499936864216877e-19,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 6049,
+            "loss": 0.4365583731167462,
+            "control": 0.05313833845337203
+          }
+        ],
+        "windows": [
+          {
+            "index": 7355,
+            "end_exclusive": 7955,
+            "kind": "transient_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.05240174672489083
+          },
+          {
+            "index": 12504,
+            "end_exclusive": 12721,
+            "kind": "event_2",
+            "opportunities": 22,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.01921397379912664
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-2-WELL-00003_20141122190000",
+      "n": 19290,
+      "scored": 1737,
+      "horizon": 1737,
+      "forecast": {
+        "warmup": 192,
+        "columns": [
+          0,
+          5,
+          7,
+          9,
+          11,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 0
+      },
+      "meta": {
+        "name": "3w-2-WELL-00003_20141122190000",
+        "file_class": 2,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/2/WELL-00003_20141122190000.parquet",
+        "source_sha256": "58658e2330bb9f7fd642d90fcfa43083afde27acc723ccbb9b3c5a6c3cc0408c",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            12205,
+            0
+          ],
+          [
+            12205,
+            19134,
+            102
+          ],
+          [
+            19134,
+            19290,
+            2
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "23d1cbe5527249bf375c1963f72533c97435ec6823011dba34f8f5e777678397",
+      "mean_losses": [
+        0.31195505245065114,
+        0.062305418654790605
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-2-WELL-00003_20141122190000",
+            "tick": 93,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 91,
+            "p_value": 0.0014456210676459435,
+            "fleet_p_value": 0.04336863202937831,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2849,
+            "loss": 0.3077302155671297,
+            "control": 0.0842012317471268
+          }
+        ],
+        "windows": [
+          {
+            "index": 12205,
+            "end_exclusive": 12805,
+            "kind": "transient_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.03454231433506045
+          },
+          {
+            "index": 19134,
+            "end_exclusive": 19290,
+            "kind": "event_2",
+            "opportunities": 16,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.009211283822682787
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 12205,
+            "end_exclusive": 12805,
+            "kind": "transient_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 19134,
+            "end_exclusive": 19290,
+            "kind": "event_2",
+            "opportunities": 16,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-2-WELL-00003_20170728130240",
+      "n": 15780,
+      "scored": 1421,
+      "horizon": 1421,
+      "forecast": {
+        "warmup": 157,
+        "columns": [
+          0,
+          5,
+          7,
+          9,
+          11,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 0
+      },
+      "meta": {
+        "name": "3w-2-WELL-00003_20170728130240",
+        "file_class": 2,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/2/WELL-00003_20170728130240.parquet",
+        "source_sha256": "85cc427ebce6b13ac99162ebeb943fdc9439eb7fa490886c4cf28a9a78363037",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            9532,
+            0
+          ],
+          [
+            9532,
+            13941,
+            102
+          ],
+          [
+            13941,
+            15780,
+            2
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "25697ef7b5066038204aa77895a44d5c9fa40310fbd6ab29884e798e33ab58b0",
+      "mean_losses": [
+        0.3172030851508519,
+        0.05408349797491438
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-2-WELL-00003_20170728130240",
+            "tick": 74,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 73,
+            "p_value": 0.0016065236644613858,
+            "fleet_p_value": 0.04819570993384158,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2309,
+            "loss": 0.31384640350521326,
+            "control": 0.07925321006931203
+          }
+        ],
+        "windows": [
+          {
+            "index": 9532,
+            "end_exclusive": 10132,
+            "kind": "transient_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0422237860661506
+          },
+          {
+            "index": 13941,
+            "end_exclusive": 14541,
+            "kind": "event_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0422237860661506
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 9532,
+            "end_exclusive": 10132,
+            "kind": "transient_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 13941,
+            "end_exclusive": 14541,
+            "kind": "event_2",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-3-WELL-00001_20170320120025",
+      "n": 21576,
+      "scored": 1942,
+      "horizon": 1942,
+      "forecast": {
+        "warmup": 215,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 6
+      },
+      "meta": {
+        "name": "3w-3-WELL-00001_20170320120025",
+        "file_class": 3,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/3/WELL-00001_20170320120025.parquet",
+        "source_sha256": "1ba4c1385ff94b09d5bf9e424bebc77d05b61e99469b4f22a305e6722dc86672",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            21576,
+            3
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "04235c848b665281ec8002dc3d621159c1d5c74eec2843f00dc1de8b52102001",
+      "mean_losses": [
+        0.2625953529712798,
+        0.07423119655246348
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-3-WELL-00001_20170320120025",
+            "tick": 67,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 67,
+            "p_value": 0.0014794990490370914,
+            "fleet_p_value": 0.04438497147111275,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2819,
+            "loss": 0.2586887807223123,
+            "control": 0.05465687450209512
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-3-WELL-00014_20170917140000",
+      "n": 21376,
+      "scored": 1878,
+      "horizon": 1924,
+      "forecast": {
+        "warmup": 213,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 46,
+        "block_length": 10,
+        "trailing": 6
+      },
+      "meta": {
+        "name": "3w-3-WELL-00014_20170917140000",
+        "file_class": 3,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/3/WELL-00014_20170917140000.parquet",
+        "source_sha256": "7837b391ef83884a4c32637c943ad98d08c3af3c2c65e2f621bcb1dd2fe27677",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            21376,
+            3
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "9279d64ac515d8430b6f69be24540aba3e896b17d1283b4df17e187d9a76c204",
+      "mean_losses": [
+        0.3754438888974327,
+        0.12418267239127756
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-3-WELL-00014_20170917140000",
+            "tick": 43,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 43,
+            "p_value": 0.0014778375000354294,
+            "fleet_p_value": 0.04433512500106288,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2559,
+            "loss": 0.37552899556966207,
+            "control": 0.09959388857394322
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-3-WELL-00014_20170917190000",
+      "n": 21562,
+      "scored": 1941,
+      "horizon": 1941,
+      "forecast": {
+        "warmup": 215,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 2
+      },
+      "meta": {
+        "name": "3w-3-WELL-00014_20170917190000",
+        "file_class": 3,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/3/WELL-00014_20170917190000.parquet",
+        "source_sha256": "d226987c1d5a9d7f6c9c2ef472b060c975ae2e5487530d825c14cf430c11cd52",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            21562,
+            3
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "4217082955c989c696294b3234ae5476330f5b1f147d9334d51fc64977cf1ee3",
+      "mean_losses": [
+        0.37371590748620764,
+        0.13866481295544292
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-3-WELL-00014_20170917190000",
+            "tick": 60,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 55,
+            "p_value": 0.0014605472149458142,
+            "fleet_p_value": 0.04381641644837443,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2749,
+            "loss": 0.3750143776088868,
+            "control": 0.16639986910736046
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-4-WELL-00001_20170316110203",
+      "n": 10678,
+      "scored": 961,
+      "horizon": 961,
+      "forecast": {
+        "warmup": 106,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 8
+      },
+      "meta": {
+        "name": "3w-4-WELL-00001_20170316110203",
+        "file_class": 4,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/4/WELL-00001_20170316110203.parquet",
+        "source_sha256": "0ddb6fb89d75048b86ac237db29a19c65b17dba6d000bc75b45f2c8903252b0f",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            10678,
+            4
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "932fa75109d6d80aad9caf0099f7af095207f3b16fa7171104ec427f6df06ecc",
+      "mean_losses": [
+        0.2508182842745542,
+        0.03675853292616516
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-4-WELL-00001_20170316110203",
+            "tick": 55,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 55,
+            "p_value": 0.0015066545778250151,
+            "fleet_p_value": 0.04519963733475046,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1609,
+            "loss": 0.2510778845773506,
+            "control": 0.07235545523410035
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-4-WELL-00001_20170316130000",
+      "n": 10749,
+      "scored": 967,
+      "horizon": 967,
+      "forecast": {
+        "warmup": 107,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 9
+      },
+      "meta": {
+        "name": "3w-4-WELL-00001_20170316130000",
+        "file_class": 4,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/4/WELL-00001_20170316130000.parquet",
+        "source_sha256": "c28654cfec1ff5423a933906731e0e52fe3ca7f414cc1d3fa88bb1e720e3b4a6",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            10749,
+            4
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "58e0b7805cc7a30de54b371897b19d26cc05437733e3d22887fcc37343b00541",
+      "mean_losses": [
+        0.23521223221282098,
+        0.05699899928813057
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-4-WELL-00001_20170316130000",
+            "tick": 71,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 67,
+            "p_value": 0.0015691649614582588,
+            "fleet_p_value": 0.04707494884374777,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1779,
+            "loss": 0.20705350297454414,
+            "control": 0.023812535851371927
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-4-WELL-00001_20170316130000",
+            "tick": 705,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 705,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 703,
+            "p_value": 1.404030724537607e-38,
+            "fleet_p_value": 4.212092173612831e-37,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 8119,
+            "loss": 0.31920303568482455,
+            "control": 0.09906869376467979
+          }
+        ],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-4-WELL-00001_20170316150005",
+      "n": 10770,
+      "scored": 970,
+      "horizon": 970,
+      "forecast": {
+        "warmup": 107,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 0
+      },
+      "meta": {
+        "name": "3w-4-WELL-00001_20170316150005",
+        "file_class": 4,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/4/WELL-00001_20170316150005.parquet",
+        "source_sha256": "384553559b7f89ca2d4d8d56b28e4a832fbc0541b6bf8ec1723b77fb79eb74a9",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            10770,
+            4
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "05bc15e842e55fbd4097c6a07ea99c43e90bbc4f35cf5c634af27e7a96f9f5bc",
+      "mean_losses": [
+        0.25098107779537787,
+        0.05989956297438963
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "address": "3w-4-WELL-00001_20170316150005",
+            "tick": 56,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 55,
+            "p_value": 0.001629321774010949,
+            "fleet_p_value": 0.04887965322032847,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1629,
+            "loss": 0.2575188517192186,
+            "control": 0.025522109167950228
+          },
+          {
+            "address": "3w-4-WELL-00001_20170316150005",
+            "tick": 781,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 8879,
+            "loss": 0.22325093894663292,
+            "control": 0.2706271005634407
+          },
+          {
+            "address": "3w-4-WELL-00001_20170316150005",
+            "tick": 909,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 787,
+            "last_start": 907,
+            "p_value": 0.0016546549158988639,
+            "fleet_p_value": 0.04963964747696592,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 10159,
+            "loss": 0.2647878029134034,
+            "control": 0.16235750830353834
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-5-WELL-00015_20170620122925",
+      "n": 24868,
+      "scored": 2238,
+      "horizon": 2238,
+      "forecast": {
+        "warmup": 248,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 8
+      },
+      "meta": {
+        "name": "3w-5-WELL-00015_20170620122925",
+        "file_class": 5,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/5/WELL-00015_20170620122925.parquet",
+        "source_sha256": "7339f5640405b9664390cde256574bf6389fd6ff3f640124636c1e082b2ecafb",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            15027,
+            0
+          ],
+          [
+            15027,
+            24207,
+            105
+          ],
+          [
+            24207,
+            24868,
+            5
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "00bcb5a9ed7d6c91f520ee491b96f046ee73e5fe12dea7d5f095bb5d091d78e7",
+      "mean_losses": [
+        0.33359006122865575,
+        0.14888030674907338
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 3,
+        "events": [
+          {
+            "address": "3w-5-WELL-00015_20170620122925",
+            "tick": 161,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 157,
+            "p_value": 0.001621778001428345,
+            "fleet_p_value": 0.04865334004285036,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 4089,
+            "loss": 0.3347081309978032,
+            "control": 0.17207782634355054
+          },
+          {
+            "address": "3w-5-WELL-00015_20170620122925",
+            "tick": 220,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 4679,
+            "loss": 0.33426010232396813,
+            "control": 0.4130889354467618
+          },
+          {
+            "address": "3w-5-WELL-00015_20170620122925",
+            "tick": 446,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 223,
+            "last_start": 445,
+            "p_value": 0.0015372695965933068,
+            "fleet_p_value": 0.046118087897799205,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 6939,
+            "loss": 0.3329160163024627,
+            "control": 0.17646388050235712
+          },
+          {
+            "address": "3w-5-WELL-00015_20170620122925",
+            "tick": 1219,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 2,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 14669,
+            "loss": 0.33336404497629785,
+            "control": 0.3084385482412173
+          },
+          {
+            "address": "3w-5-WELL-00015_20170620122925",
+            "tick": 1349,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1225,
+            "last_start": 1345,
+            "p_value": 0.0015342191923232336,
+            "fleet_p_value": 0.04602657576969701,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 15969,
+            "loss": 0.33381207365013293,
+            "control": 0.06954162037881939
+          }
+        ],
+        "windows": [
+          {
+            "index": 15027,
+            "end_exclusive": 15627,
+            "kind": "transient_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.08042895442359249
+          },
+          {
+            "index": 24207,
+            "end_exclusive": 24807,
+            "kind": "event_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.08042895442359249
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 15027,
+            "end_exclusive": 15627,
+            "kind": "transient_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 24207,
+            "end_exclusive": 24807,
+            "kind": "event_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-5-WELL-00016_20180405005319",
+      "n": 7537,
+      "scored": 678,
+      "horizon": 678,
+      "forecast": {
+        "warmup": 75,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 7
+      },
+      "meta": {
+        "name": "3w-5-WELL-00016_20180405005319",
+        "file_class": 5,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/5/WELL-00016_20180405005319.parquet",
+        "source_sha256": "115eda1c2bce454fdbe0c6165f0446aa3cc319c36ebcd68c49cff2643981e01c",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            5376,
+            0
+          ],
+          [
+            5376,
+            7427,
+            105
+          ],
+          [
+            7427,
+            7537,
+            5
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "7c0965517fa681251fc046615689108a5a3692a0ab97346d59877d5399f794db",
+      "mean_losses": [
+        0.3642609854692451,
+        0.04654359726641225
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-5-WELL-00016_20180405005319",
+            "tick": 53,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 49,
+            "p_value": 0.0013900859504139436,
+            "fleet_p_value": 0.04170257851241831,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1279,
+            "loss": 0.37434074074074075,
+            "control": 0.08654707228339197
+          }
+        ],
+        "windows": [
+          {
+            "index": 5376,
+            "end_exclusive": 5976,
+            "kind": "transient_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.08849557522123894
+          },
+          {
+            "index": 7427,
+            "end_exclusive": 7537,
+            "kind": "event_5",
+            "opportunities": 11,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.016224188790560472
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 5376,
+            "end_exclusive": 5976,
+            "kind": "transient_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 7427,
+            "end_exclusive": 7537,
+            "kind": "event_5",
+            "opportunities": 11,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-5-WELL-00016_20180426131710",
+      "n": 5215,
+      "scored": 469,
+      "horizon": 469,
+      "forecast": {
+        "warmup": 52,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 5
+      },
+      "meta": {
+        "name": "3w-5-WELL-00016_20180426131710",
+        "file_class": 5,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/5/WELL-00016_20180426131710.parquet",
+        "source_sha256": "dc1366b1d1b7b9f9c403ad173a48b9a4685b8bed50a4f3e7cb3bd115ca654dc6",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            4101,
+            0
+          ],
+          [
+            4101,
+            5215,
+            105
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "4f80a6f396ce7ed4c5595c3422063badd8194579c9bd3e0bfb2a88da5abb97f3",
+      "mean_losses": [
+        0.37504109138724184,
+        0.11258686990062534
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-5-WELL-00016_20180426131710",
+            "tick": 53,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 49,
+            "p_value": 0.0013618245042235223,
+            "fleet_p_value": 0.04085473512670567,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 1049,
+            "loss": 0.37504109138724523,
+            "control": 0.040849173826099976
+          }
+        ],
+        "windows": [
+          {
+            "index": 4101,
+            "end_exclusive": 4701,
+            "kind": "transient_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.1279317697228145
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 4101,
+            "end_exclusive": 4701,
+            "kind": "transient_5",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-6-WELL-00002_20140212160333",
+      "n": 27970,
+      "scored": 2541,
+      "horizon": 2541,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          7,
+          9,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 0
+      },
+      "meta": {
+        "name": "3w-6-WELL-00002_20140212160333",
+        "file_class": 6,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/6/WELL-00002_20140212160333.parquet",
+        "source_sha256": "61e5b364a5f0e1b865c60143d21d4b2ae74029e704a83577e75d88d711f5ccbc",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            18617,
+            0
+          ],
+          [
+            18617,
+            21102,
+            106
+          ],
+          [
+            21102,
+            27970,
+            6
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "b0e30247a0f656466a90274ef79abfed63e1e3ce1e5003a8b481cdf53a2be4b9",
+      "mean_losses": [
+        0.41505410510787155,
+        0.022899276555491652
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "address": "3w-6-WELL-00002_20140212160333",
+            "tick": 83,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 79,
+            "p_value": 0.0015995207341919471,
+            "fleet_p_value": 0.047985622025758415,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3389,
+            "loss": 0.2482452392578125,
+            "control": 0.007276535114696373
+          },
+          {
+            "address": "3w-6-WELL-00002_20140212160333",
+            "tick": 628,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 8839,
+            "loss": 0.1115264892578125,
+            "control": 0.07614960352757402
+          },
+          {
+            "address": "3w-6-WELL-00002_20140212160333",
+            "tick": 722,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 631,
+            "last_start": 721,
+            "p_value": 0.0016634873174809818,
+            "fleet_p_value": 0.049904619524429455,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9779,
+            "loss": 0.2482452392578125,
+            "control": 0.00044762793343697786
+          }
+        ],
+        "windows": [
+          {
+            "index": 18617,
+            "end_exclusive": 19217,
+            "kind": "transient_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.047225501770956316
+          },
+          {
+            "index": 21102,
+            "end_exclusive": 21702,
+            "kind": "event_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.047225501770956316
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-6-WELL-00002_20140212160333",
+            "tick": 852,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 852,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 847,
+            "p_value": 1.672342558329045e-61,
+            "fleet_p_value": 5.017027674987074e-60,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 11079,
+            "loss": 0.4279327392578125,
+            "control": 0.03241204170827378
+          }
+        ],
+        "windows": [
+          {
+            "index": 18617,
+            "end_exclusive": 19217,
+            "kind": "transient_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.023612750885478158
+          },
+          {
+            "index": 21102,
+            "end_exclusive": 21702,
+            "kind": "event_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.023612750885478158
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-6-WELL-00002_20140301141700",
+      "n": 15078,
+      "scored": 1357,
+      "horizon": 1357,
+      "forecast": {
+        "warmup": 150,
+        "columns": [
+          0,
+          7,
+          9,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 8
+      },
+      "meta": {
+        "name": "3w-6-WELL-00002_20140301141700",
+        "file_class": 6,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/6/WELL-00002_20140301141700.parquet",
+        "source_sha256": "7e73f2233c048fb878d6758a9a2b33ea309eb7c5dc1f30065f7c3cdef583b11f",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            13462,
+            0
+          ],
+          [
+            13462,
+            14244,
+            106
+          ],
+          [
+            14244,
+            15078,
+            6
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "f62f90a8cf4b1330d18fa6a9da94fcd03b391f18726aa5a48604e4c6c012e3a5",
+      "mean_losses": [
+        0.41616314582821756,
+        0.05299238487964044
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-6-WELL-00002_20140301141700",
+            "tick": 63,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 61,
+            "p_value": 0.001594910239180236,
+            "fleet_p_value": 0.04784730717540708,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2129,
+            "loss": 0.26405555555555554,
+            "control": 0.09280097758755769
+          }
+        ],
+        "windows": [
+          {
+            "index": 13462,
+            "end_exclusive": 14062,
+            "kind": "transient_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04421518054532056
+          },
+          {
+            "index": 14244,
+            "end_exclusive": 14844,
+            "kind": "event_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04421518054532056
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-6-WELL-00002_20140301141700",
+            "tick": 541,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 541,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 541,
+            "p_value": 3.348935469981904e-39,
+            "fleet_p_value": 1.0046806409945735e-37,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 6909,
+            "loss": 0.552388888888889,
+            "control": 0.12546982917547028
+          }
+        ],
+        "windows": [
+          {
+            "index": 13462,
+            "end_exclusive": 14062,
+            "kind": "transient_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04421518054532056
+          },
+          {
+            "index": 14244,
+            "end_exclusive": 14844,
+            "kind": "event_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04421518054532056
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-6-WELL-00002_20140325160304",
+      "n": 15621,
+      "scored": 1406,
+      "horizon": 1406,
+      "forecast": {
+        "warmup": 156,
+        "columns": [
+          0,
+          7,
+          9,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 1
+      },
+      "meta": {
+        "name": "3w-6-WELL-00002_20140325160304",
+        "file_class": 6,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/6/WELL-00002_20140325160304.parquet",
+        "source_sha256": "a29d75d4384fef3c4faf42d9b813d4308156a64f18003af3a47871f8635f4310",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            9216,
+            0
+          ],
+          [
+            9216,
+            10616,
+            106
+          ],
+          [
+            10616,
+            15621,
+            6
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "1ee71468c846f8743bbd18431b5dd1e92265687005aa447f0e25649935ebd5a9",
+      "mean_losses": [
+        0.2626697956910495,
+        0.0163408280719117
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-6-WELL-00002_20140325160304",
+            "tick": 79,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 79,
+            "p_value": 0.0015213184092930396,
+            "fleet_p_value": 0.04563955227879119,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2349,
+            "loss": 0.24340483234714005,
+            "control": 0.0499250459593785
+          }
+        ],
+        "windows": [
+          {
+            "index": 9216,
+            "end_exclusive": 9816,
+            "kind": "transient_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04267425320056899
+          },
+          {
+            "index": 10616,
+            "end_exclusive": 11216,
+            "kind": "event_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04267425320056899
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-6-WELL-00002_20140325160304",
+            "tick": 1067,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 1067,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 1063,
+            "p_value": 7.884011891443506e-65,
+            "fleet_p_value": 2.3652035674330239e-63,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 12229,
+            "loss": 0.4052638067061144,
+            "control": 0.006432312097862896
+          }
+        ],
+        "windows": [
+          {
+            "index": 9216,
+            "end_exclusive": 9816,
+            "kind": "transient_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04267425320056899
+          },
+          {
+            "index": 10616,
+            "end_exclusive": 11216,
+            "kind": "event_6",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.04267425320056899
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-7-WELL-00001_20170226130146",
+      "n": 76633,
+      "scored": 7407,
+      "horizon": 7407,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 3
+      },
+      "meta": {
+        "name": "3w-7-WELL-00001_20170226130146",
+        "file_class": 7,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/7/WELL-00001_20170226130146.parquet",
+        "source_sha256": "0ad0b0696d627c4c21ff95414b5da3524b478a28312cd82280d792f62a5ace92",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            37350,
+            0
+          ],
+          [
+            37350,
+            75685,
+            107
+          ],
+          [
+            75685,
+            76633,
+            7
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "478b1daeff80e5fc6b7e260932188a3c45af1de3b75193d6a888a82056a351e3",
+      "mean_losses": [
+        0.3201774154371792,
+        0.03215770354633087
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-7-WELL-00001_20170226130146",
+            "tick": 57,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 55,
+            "p_value": 0.0015918700787426253,
+            "fleet_p_value": 0.04775610236227876,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3129,
+            "loss": 0.3247629801432292,
+            "control": 0.06923070041417698
+          }
+        ],
+        "windows": [
+          {
+            "index": 37350,
+            "end_exclusive": 37950,
+            "kind": "transient_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008100445524503848
+          },
+          {
+            "index": 75685,
+            "end_exclusive": 76285,
+            "kind": "event_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.008100445524503848
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 37350,
+            "end_exclusive": 37950,
+            "kind": "transient_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 75685,
+            "end_exclusive": 76285,
+            "kind": "event_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-7-WELL-00006_20180618103000",
+      "n": 131769,
+      "scored": 12885,
+      "horizon": 12920,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 35,
+        "block_length": 10,
+        "trailing": 9
+      },
+      "meta": {
+        "name": "3w-7-WELL-00006_20180618103000",
+        "file_class": 7,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/7/WELL-00006_20180618103000.parquet",
+        "source_sha256": "79a799357b75c0cee2b716e2771a6393be5054afc9771b6813b36314c4a5c1a3",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            9001,
+            0
+          ],
+          [
+            9001,
+            128503,
+            107
+          ],
+          [
+            128503,
+            131769,
+            7
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "db75eba323645ed4ee2e397f6afa99b8427a3386781d744e95eb74d05f93a891",
+      "mean_losses": [
+        0.2546779698523283,
+        0.019857981952286337
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-7-WELL-00006_20180618103000",
+            "tick": 52,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 49,
+            "p_value": 0.0014468831706007754,
+            "fleet_p_value": 0.04340649511802327,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3079,
+            "loss": 0.25640869140625,
+            "control": 0.003339068752833362
+          }
+        ],
+        "windows": [
+          {
+            "index": 9001,
+            "end_exclusive": 9601,
+            "kind": "transient_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.004656577415599534
+          },
+          {
+            "index": 128503,
+            "end_exclusive": 129103,
+            "kind": "event_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.004656577415599534
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 9001,
+            "end_exclusive": 9601,
+            "kind": "transient_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 128503,
+            "end_exclusive": 129103,
+            "kind": "event_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-7-WELL-00006_20180620152903",
+      "n": 116848,
+      "scored": 11428,
+      "horizon": 11428,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          0,
+          2,
+          5,
+          7,
+          9,
+          11,
+          12,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 8
+      },
+      "meta": {
+        "name": "3w-7-WELL-00006_20180620152903",
+        "file_class": 7,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/7/WELL-00006_20180620152903.parquet",
+        "source_sha256": "204f6a798ede12f76d8e935969530d9f3ee5d9d6f2a7aee8952a0a614f9928a7",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            16105,
+            0
+          ],
+          [
+            16105,
+            95686,
+            107
+          ],
+          [
+            95686,
+            116848,
+            7
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "7ffa7a7b1ab6b7ea6dc0c99c252c300bdbbfe2661d328b28d7b8252f8c85ba24",
+      "mean_losses": [
+        0.24285964511851696,
+        0.015563051625382707
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-7-WELL-00006_20180620152903",
+            "tick": 52,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 49,
+            "p_value": 0.0014686925383709437,
+            "fleet_p_value": 0.04406077615112832,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3079,
+            "loss": 0.2559034559461806,
+            "control": 0.0033324893505194664
+          }
+        ],
+        "windows": [
+          {
+            "index": 16105,
+            "end_exclusive": 16705,
+            "kind": "transient_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.005250262513125656
+          },
+          {
+            "index": 95686,
+            "end_exclusive": 96286,
+            "kind": "event_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.005250262513125656
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 1,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-7-WELL-00006_20180620152903",
+            "tick": 9662,
+            "flags": [
+              "ph"
+            ],
+            "last_flag": 9662,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 9661,
+            "p_value": 5e-324,
+            "fleet_p_value": 5e-324,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 99179,
+            "loss": 0.2559034559461806,
+            "control": 6.286383102101255e-19
+          }
+        ],
+        "windows": [
+          {
+            "index": 16105,
+            "end_exclusive": 16705,
+            "kind": "transient_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.005250262513125656
+          },
+          {
+            "index": 95686,
+            "end_exclusive": 96286,
+            "kind": "event_7",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.005250262513125656
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-8-WELL-00019_20120601165020",
+      "n": 243137,
+      "scored": 24057,
+      "horizon": 24057,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 7
+      },
+      "meta": {
+        "name": "3w-8-WELL-00019_20120601165020",
+        "file_class": 8,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/8/WELL-00019_20120601165020.parquet",
+        "source_sha256": "b3777daded47b80dd525b1650aa9dbe19adb9ef8842cc47fee9d529a1d426e91",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            106391,
+            0
+          ],
+          [
+            106391,
+            222579,
+            108
+          ],
+          [
+            222579,
+            243137,
+            8
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "dd66f8ee80b87370a561fdc5135b0f2d01e020c7dcd97ac8dcde76b71d76bede",
+      "mean_losses": [
+        0.3783595649954466,
+        0.08662736259529683
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-8-WELL-00019_20120601165020",
+            "tick": 57,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 55,
+            "p_value": 0.0015145343094291116,
+            "fleet_p_value": 0.04543602928287335,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3129,
+            "loss": 0.3749559190538194,
+            "control": 0.17005190845233276
+          }
+        ],
+        "windows": [
+          {
+            "index": 106391,
+            "end_exclusive": 106991,
+            "kind": "transient_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0024940765681506424
+          },
+          {
+            "index": 222579,
+            "end_exclusive": 223179,
+            "kind": "event_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0024940765681506424
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 106391,
+            "end_exclusive": 106991,
+            "kind": "transient_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 222579,
+            "end_exclusive": 223179,
+            "kind": "event_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-8-WELL-00019_20141117190526",
+      "n": 314604,
+      "scored": 31204,
+      "horizon": 31204,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 4
+      },
+      "meta": {
+        "name": "3w-8-WELL-00019_20141117190526",
+        "file_class": 8,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/8/WELL-00019_20141117190526.parquet",
+        "source_sha256": "6f2b8d2c4c5820c950ef77f7a8a9e0b177d643c53ef3721a079de601c97ef8b1",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            44534,
+            0
+          ],
+          [
+            44534,
+            306368,
+            108
+          ],
+          [
+            306368,
+            314604,
+            8
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "3fcc40a129ef7ca8ddbea63354966ff454394521ccf7dd1bf4555ba01409562d",
+      "mean_losses": [
+        0.3737040700386304,
+        0.05934849314427861
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 2,
+        "events": [
+          {
+            "address": "3w-8-WELL-00019_20141117190526",
+            "tick": 77,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 73,
+            "p_value": 0.001539656426728357,
+            "fleet_p_value": 0.046189692801850715,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3329,
+            "loss": 0.3760325113932292,
+            "control": 0.161434930664201
+          },
+          {
+            "address": "3w-8-WELL-00019_20141117190526",
+            "tick": 3132,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 33879,
+            "loss": 0.3734283447265625,
+            "control": 0.29819606813736643
+          },
+          {
+            "address": "3w-8-WELL-00019_20141117190526",
+            "tick": 3276,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 3133,
+            "last_start": 3271,
+            "p_value": 0.0016037685698667779,
+            "fleet_p_value": 0.04811305709600334,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 35319,
+            "loss": 0.3751644558376736,
+            "control": 0.1962549059662041
+          }
+        ],
+        "windows": [
+          {
+            "index": 44534,
+            "end_exclusive": 45134,
+            "kind": "transient_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0038456608127163186
+          },
+          {
+            "index": 306368,
+            "end_exclusive": 306968,
+            "kind": "event_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0038456608127163186
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 44534,
+            "end_exclusive": 45134,
+            "kind": "transient_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 306368,
+            "end_exclusive": 306968,
+            "kind": "event_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-8-WELL-00019_20150614025713",
+      "n": 167599,
+      "scored": 16503,
+      "horizon": 16503,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          11,
+          13,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 9
+      },
+      "meta": {
+        "name": "3w-8-WELL-00019_20150614025713",
+        "file_class": 8,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/8/WELL-00019_20150614025713.parquet",
+        "source_sha256": "907fa7186d34e8f0ec8e320636414453e1cb30d20ab208afb6de7d835e77e34a",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            56161,
+            0
+          ],
+          [
+            56161,
+            165636,
+            108
+          ],
+          [
+            165636,
+            167599,
+            8
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "9393b694aa472039cafe69afbd30bba608934bbd2893a988116666bfb98004a1",
+      "mean_losses": [
+        0.37314428933159405,
+        0.11953609361990249
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 8,
+        "events": [
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 282,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 277,
+            "p_value": 0.0016006686505546156,
+            "fleet_p_value": 0.04802005951663847,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 5379,
+            "loss": 0.3649461534288194,
+            "control": 0.2649943197625839
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 413,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 1,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 6689,
+            "loss": 0.3662482367621528,
+            "control": 0.39190090300250247
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 727,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 415,
+            "last_start": 727,
+            "p_value": 0.0016167010078184407,
+            "fleet_p_value": 0.048501030234553225,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 2,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 9829,
+            "loss": 0.3653801812065972,
+            "control": 0.24218052268736262
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 774,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 2,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 10299,
+            "loss": 0.3645121256510417,
+            "control": 0.3874695556981418
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 1133,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 775,
+            "last_start": 1129,
+            "p_value": 0.0015798113193883163,
+            "fleet_p_value": 0.0473943395816495,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 3,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 13889,
+            "loss": 0.3640780978732639,
+            "control": 0.27632933397363346
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 1611,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 3,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 18669,
+            "loss": 0.365814208984375,
+            "control": 0.3220962865961052
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 1866,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1615,
+            "last_start": 1861,
+            "p_value": 0.0016510680424823765,
+            "fleet_p_value": 0.0495320412744713,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 4,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 21219,
+            "loss": 0.3744947645399306,
+            "control": 0.23111824955396937
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 2151,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 4,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 24069,
+            "loss": 0.3744947645399306,
+            "control": 0.32085319590176475
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 2328,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 2155,
+            "last_start": 2323,
+            "p_value": 0.0016617764208967912,
+            "fleet_p_value": 0.04985329262690374,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 5,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 25839,
+            "loss": 0.3731926812065972,
+            "control": 0.20952969354113504
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 2493,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 5,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 27489,
+            "loss": 0.3723246256510417,
+            "control": 0.3497074442407014
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 2635,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 2497,
+            "last_start": 2635,
+            "p_value": 0.0015966117340492894,
+            "fleet_p_value": 0.047898352021478685,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 6,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 28909,
+            "loss": 0.373626708984375,
+            "control": 0.2367501883833532
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 2817,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 6,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 30729,
+            "loss": 0.3731926812065972,
+            "control": 0.39058625619736326
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 3028,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 2821,
+            "last_start": 3025,
+            "p_value": 0.001599801537946504,
+            "fleet_p_value": 0.04799404613839513,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 7,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 32839,
+            "loss": 0.3727586534288194,
+            "control": 0.2878457980508627
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 4134,
+            "flags": [],
+            "last_flag": null,
+            "status": "recovered",
+            "first_start": null,
+            "last_start": null,
+            "p_value": 1.0,
+            "fleet_p_value": 1.0,
+            "level": 0.0016666666666666668,
+            "eligible": false,
+            "alert": false,
+            "releases": 7,
+            "recovered": true,
+            "evidence": "suffix_family",
+            "index": 43899,
+            "loss": 0.3731926812065972,
+            "control": 0.3333299315865801
+          },
+          {
+            "address": "3w-8-WELL-00019_20150614025713",
+            "tick": 4315,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 4135,
+            "last_start": 4315,
+            "p_value": 0.0016609360512737416,
+            "fleet_p_value": 0.049828081538212256,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 8,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 45709,
+            "loss": 0.3731926812065972,
+            "control": 0.2020581228792651
+          }
+        ],
+        "windows": [
+          {
+            "index": 56161,
+            "end_exclusive": 56761,
+            "kind": "transient_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.029085620796218868
+          },
+          {
+            "index": 165636,
+            "end_exclusive": 166236,
+            "kind": "event_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.029085620796218868
+          }
+        ]
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": [
+          {
+            "index": 56161,
+            "end_exclusive": 56761,
+            "kind": "transient_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          },
+          {
+            "index": 165636,
+            "end_exclusive": 166236,
+            "kind": "event_8",
+            "opportunities": 60,
+            "hits": 0,
+            "delay": null,
+            "rotation": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "name": "3w-9-WELL-00010_20180517000402",
+      "n": 76722,
+      "scored": 7416,
+      "horizon": 7416,
+      "forecast": {
+        "warmup": 256,
+        "columns": [
+          2,
+          5,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 2
+      },
+      "meta": {
+        "name": "3w-9-WELL-00010_20180517000402",
+        "file_class": 9,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/9/WELL-00010_20180517000402.parquet",
+        "source_sha256": "626e71de388bff7b124059a39a259894afec15e69efee9503ad39f904969f53b",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            76722,
+            0
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "030365c947e919213d6d301f2a71badcdf7dd7b96e16b6cbb7dd8c37d5357144",
+      "mean_losses": [
+        0.3750522658791485,
+        0.13852847124198742
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-9-WELL-00010_20180517000402",
+            "tick": 138,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 133,
+            "p_value": 0.0015874962188215447,
+            "fleet_p_value": 0.04762488656464634,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3939,
+            "loss": 0.3740348815917969,
+            "control": 0.22402990232856723
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-9-WELL-00010_20180715083053",
+      "n": 19694,
+      "scored": 1773,
+      "horizon": 1773,
+      "forecast": {
+        "warmup": 196,
+        "columns": [
+          2,
+          5,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 4
+      },
+      "meta": {
+        "name": "3w-9-WELL-00010_20180715083053",
+        "file_class": 9,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/9/WELL-00010_20180715083053.parquet",
+        "source_sha256": "2fc27957c25f5844cf123a1e5c8d580a211d5eefbfd3e816c326d6466231f3c8",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            19694,
+            0
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "205544adea5985fab6af38654f505aa7f72146763cc631d02df652861f3b6bfa",
+      "mean_losses": [
+        0.3722356788203602,
+        0.14657246147039427
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-9-WELL-00010_20180715083053",
+            "tick": 120,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 115,
+            "p_value": 0.0016283650571810584,
+            "fleet_p_value": 0.04885095171543176,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 3159,
+            "loss": 0.36996954394002496,
+            "control": 0.203307082201851
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    },
+    {
+      "name": "3w-9-WELL-00010_20180717234051",
+      "n": 18996,
+      "scored": 1710,
+      "horizon": 1710,
+      "forecast": {
+        "warmup": 189,
+        "columns": [
+          2,
+          5,
+          14,
+          15
+        ],
+        "skipped": 0,
+        "block_length": 10,
+        "trailing": 6
+      },
+      "meta": {
+        "name": "3w-9-WELL-00010_20180717234051",
+        "file_class": 9,
+        "fields": [
+          "P-ANULAR",
+          "P-JUS-BS",
+          "P-JUS-CKGL",
+          "P-JUS-CKP",
+          "P-MON-CKGL",
+          "P-MON-CKP",
+          "P-MON-SDV-P",
+          "P-PDG",
+          "PT-P",
+          "P-TPT",
+          "QBS",
+          "QGL",
+          "T-JUS-CKP",
+          "T-MON-CKP",
+          "T-PDG",
+          "T-TPT"
+        ],
+        "source_url": "https://raw.githubusercontent.com/petrobras/3W/227fce3b88b5374db806ad965d4dabb56fa97d37/dataset/9/WELL-00010_20180717234051.parquet",
+        "source_sha256": "6bb77386fb11a9cb63766dc7f243a241b6337352bb2222b1583b80df3b73c267",
+        "label_runs": [
+          [
+            0,
+            3600,
+            null
+          ],
+          [
+            3600,
+            18996,
+            0
+          ]
+        ],
+        "first_labeled_index": 3600,
+        "initial_class": null,
+        "initial_label_policy": "Only changes between adjacent labeled classes are marks. Null is unlabeled."
+      },
+      "pair_sha256": "a229a334197db3eefdbd1b02cb943e19082268d5a4adab11c3bbca7709dc74b3",
+      "mean_losses": [
+        0.3768392173850155,
+        0.09681400822230792
+      ],
+      "standalone": {
+        "flags": 0,
+        "releases": 1,
+        "events": [
+          {
+            "address": "3w-9-WELL-00010_20180717234051",
+            "tick": 83,
+            "flags": [],
+            "last_flag": null,
+            "status": "released",
+            "first_start": 1,
+            "last_start": 79,
+            "p_value": 0.0016108854983149878,
+            "fleet_p_value": 0.04832656494944964,
+            "level": 0.0016666666666666668,
+            "eligible": true,
+            "alert": true,
+            "releases": 1,
+            "recovered": false,
+            "evidence": "suffix_family",
+            "index": 2719,
+            "loss": 0.37502449539486576,
+            "control": 0.1968879955323798
+          }
+        ],
+        "windows": []
+      },
+      "PH24": {
+        "flags": 0,
+        "releases": 0,
+        "events": [],
+        "windows": []
+      }
+    }
+  ]
+}

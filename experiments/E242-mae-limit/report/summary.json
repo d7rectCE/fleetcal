@@ -1,0 +1,1400 @@
+{
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "totals": {
+    "available": 8,
+    "denominator": 8,
+    "growth": 8,
+    "ticks": 5674,
+    "flags": {
+      "upper": 4,
+      "window_possible": 4,
+      "window_crossing": 3,
+      "switched_early": 0,
+      "timely": 3,
+      "current_by_T": 0,
+      "success": 3,
+      "E241_switched_early": 0,
+      "E241_timely": 3,
+      "E241_current_by_T": 0,
+      "E241_success": 3,
+      "lost_to_early": 0,
+      "calendar_success": 3,
+      "ceiling_gap": 1
+    },
+    "standalone": {
+      "upper": 4,
+      "window_possible": 4,
+      "window_crossing": 3,
+      "switched_early": 0,
+      "timely": 3,
+      "current_by_T": 0,
+      "success": 3,
+      "E241_switched_early": 0,
+      "E241_timely": 3,
+      "E241_current_by_T": 0,
+      "E241_success": 3,
+      "lost_to_early": 0,
+      "calendar_success": 3,
+      "ceiling_gap": 1
+    },
+    "loss_flag_upper": 0,
+    "loss_flag_crossing": 0,
+    "loss_flag_success": 0,
+    "verdict": "fixed_not_met"
+  },
+  "certificate_orders": {
+    "-1": 1465,
+    "0": 7657,
+    "1": 255,
+    "2": 318,
+    "3": 457,
+    "4": 479,
+    "5": 275,
+    "6": 156,
+    "7": 94,
+    "8": 40,
+    "9": 29,
+    "10": 57,
+    "11": 32,
+    "12": 20,
+    "13": 9,
+    "14": 2,
+    "15": 1,
+    "18": 1,
+    "20": 1
+  },
+  "episodes": [
+    {
+      "day": "2022-02-15",
+      "anchor": "2022-02-15T00:00:00+00:00",
+      "prefix": 634,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "16",
+          "sigma": 4,
+          "nonzero_all": 93,
+          "nonzero_to_T": 54,
+          "nonzero_window": 35,
+          "sum_Z_window": "-6701",
+          "sum_Z_prefix_T": "-8975",
+          "sum_g2_prefix_T": "7007755",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 41,
+              "largest_exponent": "0",
+              "at_max": 146,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "incomplete"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "incomplete"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "0",
+              "at_max": 145,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "incomplete"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "incomplete"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "16",
+          "sigma": 4,
+          "nonzero_all": 506,
+          "nonzero_to_T": 211,
+          "nonzero_window": 192,
+          "sum_Z_window": "21997",
+          "sum_Z_prefix_T": "19723",
+          "sum_g2_prefix_T": "116196973",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "0.029848644190127371382296",
+          "at_min": 270,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 51,
+              "largest_exponent": "939851649/132525562",
+              "at_max": 300,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "incomplete"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "incomplete"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "887861209/124724210",
+              "at_max": 270,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "incomplete"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "incomplete"
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "1333/2",
+        "F": "26111/32",
+        "B": "134669/192"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        },
+        "standalone": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    },
+    {
+      "day": "2022-06-15",
+      "anchor": "2022-06-14T23:00:00+00:00",
+      "prefix": 720,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "33",
+          "sigma": 5,
+          "nonzero_all": 124,
+          "nonzero_to_T": 55,
+          "nonzero_window": 34,
+          "sum_Z_window": "1483",
+          "sum_Z_prefix_T": "2926",
+          "sum_g2_prefix_T": "7125706",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 35,
+              "largest_exponent": "1568187/1007327",
+              "at_max": 312,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "1568187/1007327",
+              "at_max": 312,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "33",
+          "sigma": 5,
+          "nonzero_all": 591,
+          "nonzero_to_T": 212,
+          "nonzero_window": 191,
+          "sum_Z_window": "12390",
+          "sum_Z_prefix_T": "13833",
+          "sum_g2_prefix_T": "51347233",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "0.140952380944013109330382",
+          "at_min": 315,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 39,
+              "largest_exponent": "92698384/20075747",
+              "at_max": 314,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "13544167/2918845",
+              "at_max": 315,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "1414/3",
+        "F": "33801/64",
+        "B": "29671/64"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        },
+        "standalone": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    },
+    {
+      "day": "2023-02-15",
+      "anchor": "2023-02-15T00:00:00+00:00",
+      "prefix": 720,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "80",
+          "sigma": 37,
+          "nonzero_all": 143,
+          "nonzero_to_T": 61,
+          "nonzero_window": 50,
+          "sum_Z_window": "-3840",
+          "sum_Z_prefix_T": "-7117",
+          "sum_g2_prefix_T": "6471369",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 31,
+              "largest_exponent": "0",
+              "at_max": 166,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "0",
+              "at_max": 145,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "80",
+          "sigma": 37,
+          "nonzero_all": 586,
+          "nonzero_to_T": 203,
+          "nonzero_window": 192,
+          "sum_Z_window": "36841",
+          "sum_Z_prefix_T": "33564",
+          "sum_g2_prefix_T": "77815702",
+          "p_144": "1",
+          "p_336": "0.006077283056548686183984",
+          "window_min_p_diagnostic": "0.001543853610300088711257",
+          "at_min": 260,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 47,
+              "largest_exponent": "936421201/111206750",
+              "at_max": 261,
+              "possible_ticks": 3,
+              "first_possible": 258,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "76871532/9097549",
+              "at_max": 260,
+              "possible_ticks": 11,
+              "first_possible": 258,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "26165/48",
+        "F": "48447/64",
+        "B": "27125/48"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        },
+        "standalone": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    },
+    {
+      "day": "2023-06-15",
+      "anchor": "2023-06-14T23:00:00+00:00",
+      "prefix": 720,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "55",
+          "sigma": 24,
+          "nonzero_all": 113,
+          "nonzero_to_T": 55,
+          "nonzero_window": 41,
+          "sum_Z_window": "-2729",
+          "sum_Z_prefix_T": "-4832",
+          "sum_g2_prefix_T": "7289738",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 23,
+              "largest_exponent": "0",
+              "at_max": 159,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "5618/867363",
+              "at_max": 192,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "55",
+          "sigma": 24,
+          "nonzero_all": 582,
+          "nonzero_to_T": 206,
+          "nonzero_window": 192,
+          "sum_Z_window": "49675",
+          "sum_Z_prefix_T": "47572",
+          "sum_g2_prefix_T": "39463312",
+          "p_144": "1",
+          "p_336": "0.000000000003319623116445",
+          "window_min_p_diagnostic": "0.000000000000000125955656",
+          "at_min": 316,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 57,
+              "largest_exponent": "617920164/16087219",
+              "at_max": 315,
+              "possible_ticks": 46,
+              "first_possible": 217,
+              "crossings": 44,
+              "first_crossing_in_window": 220,
+              "first": {
+                "tick": 220,
+                "status": "timely",
+                "offset_from_tick_145": 75,
+                "intervals_to_end": 76,
+                "publication": "2023-06-16T13:00:00Z",
+                "reveal": "2023-06-16T13:00:00Z",
+                "publication_h": 38.0,
+                "reveal_h": 38.0,
+                "calendar_timely": true
+              },
+              "E241_first": {
+                "tick": 217,
+                "status": "timely",
+                "offset_from_tick_145": 72,
+                "intervals_to_end": 73,
+                "publication": "2023-06-16T11:30:00Z",
+                "reveal": "2023-06-16T11:30:00Z",
+                "publication_h": 36.5,
+                "reveal_h": 36.5,
+                "calendar_timely": true
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "280596001/7216366",
+              "at_max": 316,
+              "possible_ticks": 133,
+              "first_possible": 204,
+              "crossings": 117,
+              "first_crossing_in_window": 220,
+              "first": {
+                "tick": 220,
+                "status": "timely",
+                "offset_from_tick_145": 75,
+                "intervals_to_end": 76,
+                "publication": "2023-06-16T13:00:00Z",
+                "reveal": "2023-06-16T13:00:00Z",
+                "publication_h": 38.0,
+                "reveal_h": 38.0,
+                "calendar_timely": true
+              },
+              "E241_first": {
+                "tick": 207,
+                "status": "timely",
+                "offset_from_tick_145": 62,
+                "intervals_to_end": 63,
+                "publication": "2023-06-16T06:30:00Z",
+                "reveal": "2023-06-16T06:30:00Z",
+                "publication_h": 31.5,
+                "reveal_h": 31.5,
+                "calendar_timely": true
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "74527/192",
+        "F": "126931/192",
+        "B": "3219/8"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": true,
+          "switched_early": false,
+          "timely": true,
+          "current_by_T": false,
+          "success": true,
+          "E241_switched_early": false,
+          "E241_timely": true,
+          "E241_current_by_T": false,
+          "E241_success": true,
+          "lost_to_early": false,
+          "calendar_success": true
+        },
+        "standalone": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": true,
+          "switched_early": false,
+          "timely": true,
+          "current_by_T": false,
+          "success": true,
+          "E241_switched_early": false,
+          "E241_timely": true,
+          "E241_current_by_T": false,
+          "E241_success": true,
+          "lost_to_early": false,
+          "calendar_success": true
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    },
+    {
+      "day": "2024-02-15",
+      "anchor": "2024-02-15T00:00:00+00:00",
+      "prefix": 720,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "220",
+          "sigma": 1,
+          "nonzero_all": 115,
+          "nonzero_to_T": 53,
+          "nonzero_window": 21,
+          "sum_Z_window": "-1861",
+          "sum_Z_prefix_T": "-1993",
+          "sum_g2_prefix_T": "7628613",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 23,
+              "largest_exponent": "17407/102118",
+              "at_max": 243,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "17407/102118",
+              "at_max": 243,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "220",
+          "sigma": 1,
+          "nonzero_all": 604,
+          "nonzero_to_T": 223,
+          "nonzero_window": 191,
+          "sum_Z_window": "33497",
+          "sum_Z_prefix_T": "33365",
+          "sum_g2_prefix_T": "51786651",
+          "p_144": "1",
+          "p_336": "0.000082513894275778513720",
+          "window_min_p_diagnostic": "0.000006178335913918403389",
+          "at_min": 313,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 41,
+              "largest_exponent": "1279850625/98568562",
+              "at_max": 311,
+              "possible_ticks": 17,
+              "first_possible": 272,
+              "crossings": 12,
+              "first_crossing_in_window": 278,
+              "first": {
+                "tick": 278,
+                "status": "timely",
+                "offset_from_tick_145": 133,
+                "intervals_to_end": 134,
+                "publication": "2024-02-17T19:00:00Z",
+                "reveal": "2024-02-17T19:00:00Z",
+                "publication_h": 67.0,
+                "reveal_h": 67.0,
+                "calendar_timely": true
+              },
+              "E241_first": {
+                "tick": 311,
+                "status": "timely",
+                "offset_from_tick_145": 166,
+                "intervals_to_end": 167,
+                "publication": "2024-02-18T11:30:00Z",
+                "reveal": "2024-02-18T11:30:00Z",
+                "publication_h": 83.5,
+                "reveal_h": 83.5,
+                "calendar_timely": true
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "112032963/8329007",
+              "at_max": 313,
+              "possible_ticks": 65,
+              "first_possible": 272,
+              "crossings": 44,
+              "first_crossing_in_window": 277,
+              "first": {
+                "tick": 277,
+                "status": "timely",
+                "offset_from_tick_145": 132,
+                "intervals_to_end": 133,
+                "publication": "2024-02-17T18:30:00Z",
+                "reveal": "2024-02-17T18:30:00Z",
+                "publication_h": 66.5,
+                "reveal_h": 66.5,
+                "calendar_timely": true
+              },
+              "E241_first": {
+                "tick": 309,
+                "status": "timely",
+                "offset_from_tick_145": 164,
+                "intervals_to_end": 165,
+                "publication": "2024-02-18T10:30:00Z",
+                "reveal": "2024-02-18T10:30:00Z",
+                "publication_h": 82.5,
+                "reveal_h": 82.5,
+                "calendar_timely": true
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "48799/96",
+        "F": "33239/48",
+        "B": "33153/64"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": true,
+          "switched_early": false,
+          "timely": true,
+          "current_by_T": false,
+          "success": true,
+          "E241_switched_early": false,
+          "E241_timely": true,
+          "E241_current_by_T": false,
+          "E241_success": true,
+          "lost_to_early": false,
+          "calendar_success": true
+        },
+        "standalone": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": true,
+          "switched_early": false,
+          "timely": true,
+          "current_by_T": false,
+          "success": true,
+          "E241_switched_early": false,
+          "E241_timely": true,
+          "E241_current_by_T": false,
+          "E241_success": true,
+          "lost_to_early": false,
+          "calendar_success": true
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    },
+    {
+      "day": "2024-06-15",
+      "anchor": "2024-06-14T23:00:00+00:00",
+      "prefix": 720,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "170",
+          "sigma": 3,
+          "nonzero_all": 90,
+          "nonzero_to_T": 46,
+          "nonzero_window": 26,
+          "sum_Z_window": "-1405",
+          "sum_Z_prefix_T": "-3280",
+          "sum_g2_prefix_T": "3670744",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 24,
+              "largest_exponent": "0",
+              "at_max": 149,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "0",
+              "at_max": 145,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "170",
+          "sigma": 3,
+          "nonzero_all": 594,
+          "nonzero_to_T": 210,
+          "nonzero_window": 190,
+          "sum_Z_window": "16548",
+          "sum_Z_prefix_T": "14673",
+          "sum_g2_prefix_T": "42572801",
+          "p_144": "1",
+          "p_336": "0.260918398696568290119683",
+          "window_min_p_diagnostic": "0.031608424505552639349904",
+          "at_min": 253,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 36,
+              "largest_exponent": "116316225/26623286",
+              "at_max": 253,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": 506,
+                "status": "late",
+                "offset_from_tick_145": 361,
+                "intervals_to_end": 362,
+                "publication": "2024-06-22T12:00:00Z",
+                "reveal": "2024-06-22T12:00:00Z",
+                "publication_h": 181.0,
+                "reveal_h": 181.0,
+                "calendar_timely": false
+              },
+              "E241_first": {
+                "tick": 596,
+                "status": "late",
+                "offset_from_tick_145": 451,
+                "intervals_to_end": 452,
+                "publication": "2024-06-24T09:00:00Z",
+                "reveal": "2024-06-24T09:00:00Z",
+                "publication_h": 226.0,
+                "reveal_h": 226.0,
+                "calendar_timely": false
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "116316225/26623286",
+              "at_max": 253,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": 506,
+                "status": "late",
+                "offset_from_tick_145": 361,
+                "intervals_to_end": 362,
+                "publication": "2024-06-22T12:00:00Z",
+                "reveal": "2024-06-22T12:00:00Z",
+                "publication_h": 181.0,
+                "reveal_h": 181.0,
+                "calendar_timely": false
+              },
+              "E241_first": {
+                "tick": 515,
+                "status": "late",
+                "offset_from_tick_145": 370,
+                "intervals_to_end": 371,
+                "publication": "2024-06-22T16:30:00Z",
+                "reveal": "2024-06-22T16:30:00Z",
+                "publication_h": 185.5,
+                "reveal_h": 185.5,
+                "calendar_timely": false
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "72221/192",
+        "F": "15029/32",
+        "B": "12271/32"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        },
+        "standalone": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    },
+    {
+      "day": "2025-02-15",
+      "anchor": "2025-02-15T00:00:00+00:00",
+      "prefix": 720,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "429",
+          "sigma": 7,
+          "nonzero_all": 117,
+          "nonzero_to_T": 69,
+          "nonzero_window": 37,
+          "sum_Z_window": "-901",
+          "sum_Z_prefix_T": "-2242",
+          "sum_g2_prefix_T": "13752216",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 13,
+              "largest_exponent": "0",
+              "at_max": 145,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "0",
+              "at_max": 145,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "429",
+          "sigma": 7,
+          "nonzero_all": 595,
+          "nonzero_to_T": 224,
+          "nonzero_window": 192,
+          "sum_Z_window": "8319",
+          "sum_Z_prefix_T": "6978",
+          "sum_g2_prefix_T": "74847186",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 16,
+              "largest_exponent": "21780889/142510742",
+              "at_max": 327,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": 635,
+                "status": "late",
+                "offset_from_tick_145": 490,
+                "intervals_to_end": 491,
+                "publication": "2025-02-25T05:30:00Z",
+                "reveal": "2025-02-25T05:30:00Z",
+                "publication_h": 245.5,
+                "reveal_h": 245.5,
+                "calendar_timely": false
+              },
+              "E241_first": {
+                "tick": 662,
+                "status": "late",
+                "offset_from_tick_145": 517,
+                "intervals_to_end": 518,
+                "publication": "2025-02-25T19:00:00Z",
+                "reveal": "2025-02-25T19:00:00Z",
+                "publication_h": 259.0,
+                "reveal_h": 259.0,
+                "calendar_timely": false
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "1352569/4158177",
+              "at_max": 336,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": 635,
+                "status": "late",
+                "offset_from_tick_145": 490,
+                "intervals_to_end": 491,
+                "publication": "2025-02-25T05:30:00Z",
+                "reveal": "2025-02-25T05:30:00Z",
+                "publication_h": 245.5,
+                "reveal_h": 245.5,
+                "calendar_timely": false
+              },
+              "E241_first": {
+                "tick": 662,
+                "status": "late",
+                "offset_from_tick_145": 517,
+                "intervals_to_end": 518,
+                "publication": "2025-02-25T19:00:00Z",
+                "reveal": "2025-02-25T19:00:00Z",
+                "publication_h": 259.0,
+                "reveal_h": 259.0,
+                "calendar_timely": false
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "41587/96",
+        "F": "15399/32",
+        "B": "28025/64"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        },
+        "standalone": {
+          "upper": false,
+          "window_possible": false,
+          "window_crossing": false,
+          "switched_early": false,
+          "timely": false,
+          "current_by_T": false,
+          "success": false,
+          "E241_switched_early": false,
+          "E241_timely": false,
+          "E241_current_by_T": false,
+          "E241_success": false,
+          "lost_to_early": false,
+          "calendar_success": false
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    },
+    {
+      "day": "2025-06-15",
+      "anchor": "2025-06-14T23:00:00+00:00",
+      "prefix": 720,
+      "available": true,
+      "arms": {
+        "current": {
+          "u": "398",
+          "sigma": 21,
+          "nonzero_all": 99,
+          "nonzero_to_T": 46,
+          "nonzero_window": 27,
+          "sum_Z_window": "-3152",
+          "sum_Z_prefix_T": "-4815",
+          "sum_g2_prefix_T": "4242285",
+          "p_144": "1",
+          "p_336": "1",
+          "window_min_p_diagnostic": "1",
+          "at_min": 145,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 17,
+              "largest_exponent": "0",
+              "at_max": 163,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "0",
+              "at_max": 145,
+              "possible_ticks": 0,
+              "first_possible": null,
+              "crossings": 0,
+              "first_crossing_in_window": null,
+              "first": {
+                "tick": null,
+                "status": "none"
+              },
+              "E241_first": {
+                "tick": null,
+                "status": "none"
+              }
+            }
+          }
+        },
+        "switched": {
+          "u": "398",
+          "sigma": 21,
+          "nonzero_all": 584,
+          "nonzero_to_T": 207,
+          "nonzero_window": 188,
+          "sum_Z_window": "42373",
+          "sum_Z_prefix_T": "40710",
+          "sum_g2_prefix_T": "90028098",
+          "p_144": "1",
+          "p_336": "0.000364866406839062298681",
+          "window_min_p_diagnostic": "0.000016001295521770236439",
+          "at_min": 319,
+          "modes": {
+            "flags": {
+              "admitted_ticks": 40,
+              "largest_exponent": "319372641/25060180",
+              "at_max": 275,
+              "possible_ticks": 28,
+              "first_possible": 225,
+              "crossings": 22,
+              "first_crossing_in_window": 240,
+              "first": {
+                "tick": 240,
+                "status": "timely",
+                "offset_from_tick_145": 95,
+                "intervals_to_end": 96,
+                "publication": "2025-06-16T23:00:00Z",
+                "reveal": "2025-06-16T23:00:00Z",
+                "publication_h": 48.0,
+                "reveal_h": 48.0,
+                "calendar_timely": true
+              },
+              "E241_first": {
+                "tick": 212,
+                "status": "timely",
+                "offset_from_tick_145": 67,
+                "intervals_to_end": 68,
+                "publication": "2025-06-16T09:00:00Z",
+                "reveal": "2025-06-16T09:00:00Z",
+                "publication_h": 34.0,
+                "reveal_h": 34.0,
+                "calendar_timely": true
+              }
+            },
+            "standalone": {
+              "admitted_ticks": 192,
+              "largest_exponent": "319372641/25060180",
+              "at_max": 275,
+              "possible_ticks": 112,
+              "first_possible": 225,
+              "crossings": 97,
+              "first_crossing_in_window": 240,
+              "first": {
+                "tick": 240,
+                "status": "timely",
+                "offset_from_tick_145": 95,
+                "intervals_to_end": 96,
+                "publication": "2025-06-16T23:00:00Z",
+                "reveal": "2025-06-16T23:00:00Z",
+                "publication_h": 48.0,
+                "reveal_h": 48.0,
+                "calendar_timely": true
+              },
+              "E241_first": {
+                "tick": 211,
+                "status": "timely",
+                "offset_from_tick_145": 66,
+                "intervals_to_end": 67,
+                "publication": "2025-06-16T08:30:00Z",
+                "reveal": "2025-06-16T08:30:00Z",
+                "publication_h": 33.5,
+                "reveal_h": 33.5,
+                "calendar_timely": true
+              }
+            }
+          }
+        }
+      },
+      "MAE": {
+        "N": "67661/192",
+        "F": "56593/96",
+        "B": "70813/192"
+      },
+      "growth": true,
+      "modes": {
+        "flags": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": true,
+          "switched_early": false,
+          "timely": true,
+          "current_by_T": false,
+          "success": true,
+          "E241_switched_early": false,
+          "E241_timely": true,
+          "E241_current_by_T": false,
+          "E241_success": true,
+          "lost_to_early": false,
+          "calendar_success": true
+        },
+        "standalone": {
+          "upper": true,
+          "window_possible": true,
+          "window_crossing": true,
+          "switched_early": false,
+          "timely": true,
+          "current_by_T": false,
+          "success": true,
+          "E241_switched_early": false,
+          "E241_timely": true,
+          "E241_current_by_T": false,
+          "E241_success": true,
+          "lost_to_early": false,
+          "calendar_success": true
+        }
+      },
+      "loss_flag_upper": false,
+      "loss_flag_crossing": false,
+      "loss_flag_success": false
+    }
+  ]
+}

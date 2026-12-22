@@ -1,0 +1,35 @@
+{
+  "goal": "Break the AWC feedback loop. E218–E222 reused dates, source and investigator-defined faults. Here use external dates or blinded human marks, no fabricated input, no shifts by us, no parameter selection, no stopping upon a good result, no weather data. Report every source independently including zeros. Do not equate any source with a label that conditional risk rose.",
+  "frozen": "One standalone RecurrentMonitor exactly as E218 fixed90, first_mass .5, delta .025, stride 6, recovery 18 consecutive arrived observations, alpha .05 over each full predeclared source fleet. Each file one address, one horizon for its remaining forecast slots after warmup. Equivalent per-address alpha .05/K. No resets on labels. PH+24 secondary on same model loss. Keep every native flag with p and its operational status. Never spend the two policies together. No new nuisance fitting from test labels.",
+  "signal": "For numeric sequences a single generic forecast of the next distribution of readings. Non-overlapping complete blocks with median over finite entries, stamped at the last original index. Block length 1 for TCPD and PRONTO, 5 for 50 Hz HAS, 10 for 1 Hz 3W. First R=max(8,min(256,floor(n_blocks/10))) blocks initialize each channel. Keep channels with >=max(4,ceil(R/2)) observed values in R. Predict which empirical quartile the next measurement occupies using its midrank among the frozen reference (ties at their midpoint, clip to bin 3). Compare its fixed initial frequency vector with the same model updated only AFTER scoring each observation using a 1/24 exponential gain. Half multiclass Brier, averaged over available channels. Skip fully missing observations; never interpolate. This asks if recent marginal frequencies predict better than the old ones, not whether P(y|X) changed. No source-specific feature discovery.",
+  "sources": {
+    "tcpd": "All 27 real series supplied as JSON in TCPD v1.0.0, exclude 5 quality_control simulation files. Ten additional recipe-only series not part of this archive replay. Five blind annotation sets. Consensus centers: every annotated index with votes from >=3 different annotators within +/-5; choose most votes, then smallest sum of nearest distances over the voters, then earliest. Suppress further candidates within 10 samples of each selected one. Preserve all original annotations. Match only first 5 observations from consensus forward. Annotation uncertainty is not a class label.",
+    "has": "All 125 records marked private in HAS 2023, no use of public subset. All accelerometer and gyro axes. If unavailable no fabricated values. Each human-labeled activity transition at its published index. Match first 250 samples (5 s). Repeated recordings and related subjects are not independent.",
+    "pronto": "All four available SCADA test days of Cranfield PRONTO. Common analog FT PT LI /OUT.CV measurements, not controller setpoints. Explicitly logged manual blockage/leakage/diversion and setpoint changes including returns. Merge simultaneous notes. First row of minute after logged minute as conservative start (in-minute alarms do not count as following this intervention), 120 samples. Do not infer labels from measurement markers or ambiguous state notes. PRONTO is a physical rig, not a stream of field failures.",
+    "wells": "Petrobras 3W 2.0.0 real files only, first 3 WELL- names lexicographically per directory 0–9 in pinned release, 30 slots regardless of labels. All pressure, temperature and flow fields. Source class transitions between two adjacent known labels only, including entry into a transient, established fault and return. A missing initial label is not normal. Retain all unmatched releases, including those outside labeled coverage. 600 samples (10 min).",
+    "insects": "Supervised external test of the same p-value method. USP INSECTS five balanced streams as published, real sensor observations but ordered by the authors. Class response, all 33 features. First 2048 train. Frozen 5-NN vs rolling 5-NN with the same training length, updated in groups of 128 already scored examples. Standardize with frozen training mean and sd (constant scale 1), Euclidean neighbors, vote frequencies, half multiclass Brier. No feature or training selection. Author table 2 in arXiv:2005.00113, use counts of preceding observations as zero-based indices for new phase. For incremental-gradual 14028 is an anchor, not a precise onset. Incremental-only is throughout with no invented point. Count 1000 observations post-anchor clipped to next. Report accuracy and change-point matches separately. Assumed label at end of example, no evidence of real delivery times."
+  },
+  "anchors": {
+    "abrupt_balanced": [
+      14352,
+      19500,
+      33240,
+      38682,
+      39510
+    ],
+    "gradual_balanced": [
+      14028
+    ],
+    "incremental_abrupt_balanced": [
+      26568,
+      53364
+    ],
+    "incremental_reoccurring_balanced": [
+      26568,
+      53364
+    ],
+    "incremental_balanced": []
+  },
+  "evaluation": "For each original-index marker start include first release within [start,min(start+width,next,n)), at most once. Keep all marks in denominator, identify impossible windows, count off-window and duplicate releases. Count every tick in time order, without using labels to decide. Circularly shift each entire issued pattern through every monitored fact position and average number of windows hit: diagnostic for coincidental hits at that volume, not a p-value. Report hits, coverage, matched/total releases, offsets, false rate unknown. Conservative operational go per family only if >=50% of marks hit, >=50% of releases matched, strictly above circular baseline and >=5 marks. Thresholds for this screening chosen before testing, no retuning on failed families. No combined confidence claim or pooling. No threshold change if a family fails.",
+  "execution": "From code, Python -X utf8 experiments/E223-transfer/run.py --pilot on toy cases before full --verify. Inputs under ../tmp/drift-{cp,industrial,3w,insects}. SHA-256, JSON and JSONL only. FDR not estimable from annotations. Costs are label-index delays, not clocks of label delivery."
+}

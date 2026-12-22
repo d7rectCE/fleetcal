@@ -1,0 +1,35 @@
+{
+  "artifacts": {
+    "report/addresses.csv": "dc68a9ba99001821371d4c2f816ca776eb6b7a25c6bafdeafbb6327a77c09b8d",
+    "report/minima.png": "69ec9a89e04da333612929515454f9d0bcb67e7ddd313362060c2de11ec0a31b",
+    "results/summary.json": "89fdf8c5223004f5053b5473ebe1da8164cb405c2625d5c4f5b1e517d04997e9"
+  },
+  "hash_scope": "SHA-256 LF-normalized, README through pre-results section",
+  "sources": {
+    "experiments/E182-ar-phase/reproduce.py": "8d70f1b9f03609bc9ac66efe49401f2140145d0b56ae2b15b47b05f115cf8e5b",
+    "experiments/E182-ar-phase/results/summary.json": "1fbab297b52f4888cc8d7bed05ecd53205e00e1156a38a167b77f8d4640f9217",
+    "experiments/E184-sum-ranks/reproduce.py": "2fe81f74303b429a3390307cd8ea551da5fb1669f56b253d494f458f0a3215e3",
+    "experiments/E184-sum-ranks/results/summary.json": "952c6017d2002c53eb8cd8ff03e535ea97aa7229ff8affc02721c19f387097eb",
+    "experiments/E187-symmetric-ranks/reproduce.py": "fddd3a5bb577b1f364389079674998379ca27bdc8ed61ff96e1b22f896aad6c5",
+    "experiments/E187-symmetric-ranks/results/summary.json": "463c446c83d6c378635d3f27b64b61e4e134e54fac2e1698abd66a90efab2f3b",
+    "experiments/E189-center-bias/reproduce.py": "b85ff6843d53b2ad42cd7e0edbf7078374895b0af2f5f2dc3f332549ff5b2c1f",
+    "experiments/E189-center-bias/results/summary.json": "b8824343d8c5de19213771fa98da308ef8b45d9919da4a133cc644cfc38cf505",
+    "experiments/E191-phase-centers/README.md": "c51902eeb9607f7fef9aae9467f4804234fc3e71137508a8be2c53762a107252",
+    "experiments/E191-phase-centers/reproduce.py": "2b1a7925df154f621ca8ca42d91be265669ab9d87e2444687013e4f35b3c3aad",
+    "fleetcal/detectors.py": "b8e4a7f4a5a9db562de0f4553a05a5f5e7022267a8805a49ff9498a85b9e02a4",
+    "fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "fleetcal/online.py": "3f35768e031b856a22e9b6a1af00bf40ade68f16da8d24d3fa89d3a50beb965f",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670",
+    "fleetcal/phases.py": "28b7cd72a6ed610cc2fb2be9d9e9fca48b47dafae52ee983e43b2e4a0859b24b",
+    "fleetcal/ranksums.py": "59618f7e789ac7de6cbba94559a3ea1b65c93e65c1ed381176c8b359009e24bd",
+    "fleetcal/signed_ranks.py": "0dc4fce9b02c3e9e0dde89b2a2a42c6597bf7b8d65c30b26716c84eb35e0e0a5"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.2.0",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

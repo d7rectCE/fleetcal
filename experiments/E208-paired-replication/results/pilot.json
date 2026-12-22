@@ -1,0 +1,106 @@
+{
+  "cases": {
+    "dependent": {
+      "control_path_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "first_releases": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    },
+    "identical": {
+      "control_path_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "first_releases": [
+        [
+          324,
+          324
+        ],
+        [
+          273,
+          273
+        ],
+        [
+          320,
+          0
+        ],
+        [
+          271,
+          271
+        ],
+        [
+          269,
+          269
+        ],
+        [
+          275,
+          275
+        ]
+      ]
+    },
+    "near": {
+      "control_path_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "first_releases": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0
+        ]
+      ]
+    }
+  },
+  "generator_reference_paths": 24,
+  "min_feasible_log_threshold_margin": 0.0004290547913843312,
+  "paths_per_case": 6,
+  "protocol_sha256": "30488ded592a7e8aa5450495845079003c5fa618b3782d40e2f79399c0ae8633",
+  "seed": 208016,
+  "synthetic_flag_paths": 3
+}

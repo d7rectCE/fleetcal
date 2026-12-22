@@ -1,0 +1,42 @@
+{
+  "Bonf": {
+    "threshold": 12446.077718186878,
+    "count": 960,
+    "available": 2000000
+  },
+  "BH": {
+    "threshold": 12600.112058949288,
+    "count": 960,
+    "available": 2000000
+  },
+  "edBonf": {
+    "threshold": 1016771.4525225749,
+    "count": 960,
+    "available": 2000000
+  },
+  "edBH": {
+    "threshold": 1019495.5662289109,
+    "count": 960,
+    "available": 1998624
+  },
+  "SR1": {
+    "threshold": 75507762.10358214,
+    "count": 960,
+    "available": 2000000
+  },
+  "SR20": {
+    "threshold": 1184307.5211784388,
+    "count": 960,
+    "available": 2000000
+  },
+  "local": {
+    "threshold": 0.6344041149948932,
+    "count": 960,
+    "available": 44709
+  },
+  "noflag": {
+    "threshold": 1.1784319883655219,
+    "count": 960,
+    "available": 68859
+  }
+}

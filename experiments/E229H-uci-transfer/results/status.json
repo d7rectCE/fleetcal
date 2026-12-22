@@ -1,0 +1,37 @@
+{
+  "state": "complete",
+  "pilot": false,
+  "source": {
+    "run.py": "d2b46fc0cf1a403c0e4323a1e5583924aef2959de94fad4cae4d3c5aff52befd",
+    "sensor.py": "022f07f7143a30a3d3b1579521382a37503e6de23b428b57a2c84b002ddc370c",
+    "fetch.py": "988f0005656fd00d4d28e6c5ba8cbdf291750b9495983ff7c359ea5cadf6990d",
+    "protocol.json": "74cf434fd211fc36448e429ded2fd9fe3f77247d6c6671f33d51e63917d91043",
+    "../E229E-output-replay/replay.py": "f7451b707e2162a53fc6b5b835486ef5c4446bc6be7eed4cf48e1f8173fdbdbc",
+    "../E229G-direction/run.py": "d9f44cba6d345dbe4abfa101c7d8e00c690d1957e0d7bf25250c271921b565bb",
+    "../E229G-direction/fetch.py": "12a5606f6326bc63bf1d458887277cf9e1eabf2ef18f1010d84a52b61dec0fda",
+    "../E229G-direction/protocol.json": "8b39c7a4ff23fc6a2c638497b8ea287866d5a6b951885478e37167de3210f4c8",
+    "../../fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472"
+  },
+  "input": {
+    "archive": "8b6323b801363e11343ba1a5a7718e76666b715e753b3a40dbdfd1838d953fe7",
+    "streams": {
+      "ethylene_CO.txt": {
+        "member": "ethylene_CO.txt",
+        "sha256": "eb979ebf40f22bb7206b4fdd335fad6da51ad0289d2a37fdb1fff2f6e425487e",
+        "crc": 489814878,
+        "size": 642945087
+      },
+      "ethylene_methane.txt": {
+        "member": "ethylene_methane.txt",
+        "sha256": "a00f383f2734850cf61370dc687cb09e9b400648549567a2f6a43e5c6a99aaf2",
+        "crc": 3160548371,
+        "size": 638311247
+      }
+    }
+  },
+  "outputs": {
+    "summary.json": "b64a7837181029f089affacb9c9656ab6d99125dc6bd633d19afa95d2fb9d401",
+    "events.json": "3c0d528ebb2e6fe4cb5b8dd8a1cd9ab85305991e71ac357f55ff803b24c1c6b8",
+    "markers.json": "ff1215763036f76e145bd1d4b3eec7da17f9475bd8641c8116250e67347310bc"
+  }
+}

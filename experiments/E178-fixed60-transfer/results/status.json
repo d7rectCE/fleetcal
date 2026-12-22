@@ -1,0 +1,30 @@
+{
+  "artifacts": {
+    "report/transfer.png": "737149297f0f2cdc39a23f5d7a69f619e858eb86b1a557eee384657f851d31c4",
+    "results/daily.json": "e60fa723f4b46ceb9dc2453619e85ecc4f5075ba49549988e65f726a035fed11",
+    "results/summary.json": "b1e54371ffbf3a896365af01094bea623918cdbf7d6d2b0e3bf583df7c32c392"
+  },
+  "hash_scope": "SHA-256, LF-normalized text. README covers pre-run protocol up to result heading.",
+  "inputs": {
+    "experiments/E176-native-panel-replay/results/bike.json": "02b69a19032cba045c97e146231289eaffb8ce805f4f8d39164bb9579aafc929",
+    "experiments/E177-rolling-panel/results/daily.json": "c2eeb2aa59bdc4e36ba575868ab86cdf4cc781a697fa2a72ff0483a7bce41dda",
+    "experiments/E78-bike-sharing-chronological/results/paths.npz": "83fec204518aaf48c350bd891341a147fc84fc67eb720813aaaf7e3459dfcdab",
+    "experiments/E78-bike-sharing-chronological/results/summary.json": "45b55d2254138f8ccdf9519384f5a79d7cf01ed498ffd9b229c4529d0ecd5e15",
+    "experiments/E85-household-transfer/results/paths.npz": "0f0a32789a640248366f87b35c16c60b8e410c141d545431ecb5c023ef569ab7",
+    "experiments/E85-household-transfer/results/summary.json": "bbdbf489fec3426066864713077b8a98201429be0cfa25a62c4447e7d1469617"
+  },
+  "sources": {
+    "experiments/E178-fixed60-transfer/README.md": "d55467dedffa5021e0c48928214e9a1d7e7d85c51e727e58f81ace9aebd2f70d",
+    "experiments/E178-fixed60-transfer/reproduce.py": "9ac447cdafcaeba19b1ff76969d265009bfb591373e84efc8a65e17da14b88a2",
+    "fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670",
+    "fleetcal/quality.py": "0794ac26807236aa8089901cd3a5461e12df4605dbe6f2fafaeb053b9a2d8321"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.2.0",
+    "numpy": "2.3.5",
+    "python": "3.12.10"
+  }
+}

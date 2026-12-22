@@ -1,0 +1,126 @@
+{
+  "start": "2026-12-17T00:17:08+05:00",
+  "end": "2026-12-17T00:17:17+05:00",
+  "main_wall_seconds": 9.027888500015251,
+  "artifact_bytes": 321483951,
+  "max_workers": 3,
+  "projected_bytes": 1179070427,
+  "inputs": {
+    "pilot": {
+      "protocol_sha256": "6a0077b5c8583b41e78dd263474f95d87c167a140914d7d280c11d93868a589c",
+      "versions": {
+        "python": "3.12.10",
+        "numpy": "2.3.5",
+        "scipy": "1.18.1",
+        "river": "0.26.1",
+        "numba": "0.68.1"
+      },
+      "sha256": {
+        "experiments/E234-flag-ceiling/pilot.py": "37c5d0309fe1d0e06816ffa02a9a3fe16cc6cc798804b20378e77cdac64722c8",
+        "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+        "experiments/E234-flag-ceiling/test_engine.py": "9ffbaf94849cea169b346efdc8ceb582049728e5f02688f7dae8599513ffc8e2",
+        "docs/research/markov-selective/night/review-04.json": "2db1e7a1b06dcc06ede53f060112c1b7bb81d5298e46c0165440a7a812252b0d",
+        "docs/research/markov-selective/night/step-04.json": "2f434d5e41e670758dd3d2c08ba3127a09e9776fa5396da286e6e65c951b6a14",
+        "tools/markov_weighted.py": "01e177425e4cfd855bcbc49d32f2b3ad6ab03e6b06dfbe675733b2fbf5d7a92b",
+        "tools/markov_scores.py": "370c867bd281b8527342906d7cfa96b2c921eed7178f03a5644e2791f67ab51a",
+        "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+        "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+        "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+        "tools/markov_selected.py": "1dfb6897fe3e810b23ec30899e40995ba16534fe5199d2bdf0d1bc4aa7f65835",
+        "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+        "fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472",
+        ".venv/Lib/site-packages/river/drift/adwin.py": "7642bb8fa92109ee0f51da25af4f4c5e8254643fc9eaa48120c8f3e317245313",
+        ".venv/Lib/site-packages/river/drift/binary/ddm.py": "87e0f09241146edb715bda46d3784972035e783ded8a1d6523bb4ea2da26184b",
+        ".venv/Lib/site-packages/river/drift/page_hinkley.py": "9722e459becb6e0845992d63e89582a179d93ef9506c9b0d5107d5fd1de2133d",
+        ".venv/Lib/site-packages/river/stats/mean.py": "3ceb9ab288b664231dce7336e3c2be2f7bb5de0e1fba8d88c5b2371d708310b8",
+        ".venv/Lib/site-packages/river/_river_rust.cp312-win_amd64.pyd": "6c83b482e02b01efe5d925554f7255800c1b0a521b08d8e03166ff8e19b19ffb"
+      }
+    },
+    "pilot_sha256": "76faa81d7d47e95cc9294da4d47d9dd514dc2acb0768898174fe094d8081e5ce",
+    "source_hashes": {
+      "reproduce.py": "8aaf01dfa03d44e8244c8059293811fc956b91f34f87e4a8eaad9f3b07940f4b",
+      "analysis.py": "ec9d1084e78a16ac3421014010d883fe80b2f6b34947bf509e81b875e42030d2",
+      "textreport.py": "7d28de07a313fe4db6a0cb13042bcf0165e53af154604e313d20d6b8ef19b9ee"
+    }
+  },
+  "cells": [
+    {
+      "seed": 23411,
+      "law": "A",
+      "n": 40000,
+      "stream_sha256": "eebe59bbeaa860ddf137df819ae6099e6552e3e71d0fddf394a7c3e0ed2df5b7",
+      "engine_seconds": 4.347920799977146,
+      "events": 1573316,
+      "reference_rows": 8,
+      "file": "main-23411-A.npz",
+      "bytes": 18695478,
+      "sha256": "75e7521464af965df685a6069f376d4d736b04e9ab9dbb227d29545a9b6372a4",
+      "seconds": 4.45461929999874
+    },
+    {
+      "seed": 23411,
+      "law": "B",
+      "n": 40000,
+      "stream_sha256": "5e2353ca67cf86bcca3e2d01c8aaef175bcf029e182479330e173b8edc635618",
+      "engine_seconds": 4.111159000021871,
+      "events": 2235653,
+      "reference_rows": 8,
+      "file": "main-23411-B.npz",
+      "bytes": 21344826,
+      "sha256": "904193223937299ba09f4eb8b2ede1e8cb3eb196f9026e0153c94e0028620a53",
+      "seconds": 4.192292299994733
+    },
+    {
+      "seed": 23411,
+      "law": "D",
+      "n": 40000,
+      "stream_sha256": "9c04e97ef80b6ddeafcfdb352eb3dd1c867e8416cee08dca0c86597dbb267a42",
+      "engine_seconds": 4.445299200015143,
+      "events": 4938936,
+      "reference_rows": 8,
+      "file": "main-23411-D.npz",
+      "bytes": 117580934,
+      "sha256": "72d08550ebad299aee15e4e734e5bd50364db5d4bbfc37de05bbba5fefc27201",
+      "seconds": 4.646558499982348
+    },
+    {
+      "seed": 23412,
+      "law": "A",
+      "n": 40000,
+      "stream_sha256": "7d003aab841e66662fd808d1e7dfbcf1ea09d3e266e147949256e1d4bd2337bd",
+      "engine_seconds": 2.635417300014524,
+      "events": 1575485,
+      "reference_rows": 8,
+      "file": "main-23412-A.npz",
+      "bytes": 18704154,
+      "sha256": "ff4fbfd05a40b04d2e9e43a16e6f9c84bf44ed9dc8338eb043f86ec6e10517d5",
+      "seconds": 2.761972500011325
+    },
+    {
+      "seed": 23412,
+      "law": "B",
+      "n": 40000,
+      "stream_sha256": "e34d2d5cfbbebdff0a4ea4524d0c060e3fb9a50422540668372b949bb59334ee",
+      "engine_seconds": 2.676615300006233,
+      "events": 2235166,
+      "reference_rows": 8,
+      "file": "main-23412-B.npz",
+      "bytes": 21342878,
+      "sha256": "72c3d8a2e590a2a3f9bfdbe5ec5634123bb1994de1b05782cc5124b33eafa9cf",
+      "seconds": 2.7673833000008017
+    },
+    {
+      "seed": 23412,
+      "law": "D",
+      "n": 40000,
+      "stream_sha256": "173b26a93f0cec05bcf80db27c70a0f6cf00674c18e10a06a3e326b6ee24b26b",
+      "engine_seconds": 2.734263499994995,
+      "events": 4937152,
+      "reference_rows": 8,
+      "file": "main-23412-D.npz",
+      "bytes": 117545254,
+      "sha256": "29249468f49a49b1eaa6a119b369118c045887ca6605c10e3c3af41db69ccc97",
+      "seconds": 2.913247499993304
+    }
+  ]
+}

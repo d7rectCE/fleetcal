@@ -1,0 +1,24 @@
+{
+  "columns": [
+    "date",
+    "local/U",
+    "local/A",
+    "homogeneous/U",
+    "homogeneous/A",
+    "protected/A/U",
+    "protected/A/A",
+    "protected/oneQ/U",
+    "protected/oneQ/A",
+    "protected/twoQ/U",
+    "protected/twoQ/A",
+    "protected/halfHL/U",
+    "protected/halfHL/0",
+    "protected/halfHL/1",
+    "protected/HL/U",
+    "protected/HL/0",
+    "protected/HL/1",
+    "blocks/copies4/U",
+    "blocks/copies4/A"
+  ],
+  "sha256": "ae0c92815cf2b5d353995219fd7144a75fc4e2578e24f961dedc73b1cc2fa71f"
+}

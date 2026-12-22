@@ -1,0 +1,593 @@
+{
+  "config": {
+    "H": 720,
+    "K": 100,
+    "first_changed_tick": 145,
+    "power_target": 0.8,
+    "q": 0.0005,
+    "step": 24,
+    "tail_per_direction": 0.002777777777777778
+  },
+  "joint": {
+    "alternatives": {
+      "identical": {
+        "PH+192": {
+          "joint_status": "confirmed",
+          "power_status": "confirmed",
+          "worst_seed_lower": 0.8450673139388688,
+          "worst_seed_upper": 0.8669427214807518
+        },
+        "standalone": {
+          "joint_status": "confirmed",
+          "power_status": "confirmed",
+          "worst_seed_lower": 0.9137252685501065,
+          "worst_seed_upper": 0.930442414068077
+        }
+      },
+      "small": {
+        "PH+192": {
+          "joint_status": "inconclusive",
+          "power_status": "inconclusive",
+          "worst_seed_lower": 0.7910405231090566,
+          "worst_seed_upper": 0.8157922719735298
+        },
+        "standalone": {
+          "joint_status": "confirmed",
+          "power_status": "confirmed",
+          "worst_seed_lower": 0.998125224546663,
+          "worst_seed_upper": 0.9998828967118627
+        }
+      },
+      "two_pct": {
+        "PH+192": {
+          "joint_status": "rejected",
+          "power_status": "rejected",
+          "worst_seed_lower": 0.3882981428053924,
+          "worst_seed_upper": 0.4188342804271152
+        },
+        "standalone": {
+          "joint_status": "rejected",
+          "power_status": "rejected",
+          "worst_seed_lower": 0.4112837219992081,
+          "worst_seed_upper": 0.44206696309898086
+        }
+      }
+    },
+    "level_status": "confirmed",
+    "max_fleet_upper": 0.03020623091012475
+  },
+  "series": {
+    "208016": {
+      "dependent": {
+        "control_path_indices": [
+          0,
+          3918
+        ],
+        "d": 0.04,
+        "effect": 0.0,
+        "methods": {
+          "standalone": {
+            "false_alerts": 91,
+            "n": 400000,
+            "probability": {
+              "estimate": 0.0002275,
+              "lower": 0.00016692747815436675,
+              "upper": 0.0003020623091012475
+            }
+          }
+        },
+        "scenario_index": 2
+      },
+      "identical": {
+        "control_path_indices": [
+          0
+        ],
+        "d": 0.0,
+        "effect": 0.1,
+        "methods": {
+          "PH+192": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 1114,
+                "penalized_delay": 142.703625,
+                "timely": 6850
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 153.29475,
+                "timely": 7964
+              },
+              "96": {
+                "after_deadline": 7253,
+                "penalized_delay": 94.967,
+                "timely": 711
+              }
+            },
+            "issued": 7964,
+            "n": 8000,
+            "no_release": 36,
+            "power": {
+              "estimate": 0.85625,
+              "lower": 0.8450673139388688,
+              "upper": 0.8669427214807518
+            }
+          },
+          "standalone": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 621,
+                "penalized_delay": 138.280875,
+                "timely": 7379
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 140.02675,
+                "timely": 8000
+              },
+              "96": {
+                "after_deadline": 7231,
+                "penalized_delay": 94.904625,
+                "timely": 769
+              }
+            },
+            "issued": 8000,
+            "n": 8000,
+            "no_release": 0,
+            "power": {
+              "estimate": 0.922375,
+              "lower": 0.9137252685501065,
+              "upper": 0.930442414068077
+            }
+          }
+        },
+        "scenario_index": 3
+      },
+      "near": {
+        "control_path_indices": [
+          0,
+          33037
+        ],
+        "d": 0.01,
+        "effect": 0.0,
+        "methods": {
+          "standalone": {
+            "false_alerts": 23,
+            "n": 400000,
+            "probability": {
+              "estimate": 5.75e-05,
+              "lower": 2.9768235248753092e-05,
+              "upper": 9.953561513157002e-05
+            }
+          }
+        },
+        "scenario_index": 0
+      },
+      "noisy": {
+        "control_path_indices": [
+          0,
+          6497
+        ],
+        "d": 0.12,
+        "effect": 0.0,
+        "methods": {
+          "standalone": {
+            "false_alerts": 91,
+            "n": 400000,
+            "probability": {
+              "estimate": 0.0002275,
+              "lower": 0.00016692747815436675,
+              "upper": 0.0003020623091012475
+            }
+          }
+        },
+        "scenario_index": 1
+      },
+      "small": {
+        "control_path_indices": [
+          0
+        ],
+        "d": 0.0,
+        "effect": 0.05,
+        "methods": {
+          "PH+192": {
+            "deadline": 576,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 5774,
+                "penalized_delay": 189.970875,
+                "timely": 655
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 358.9695,
+                "timely": 6429
+              },
+              "96": {
+                "after_deadline": 6427,
+                "penalized_delay": 95.9965,
+                "timely": 2
+              }
+            },
+            "issued": 6429,
+            "n": 8000,
+            "no_release": 1571,
+            "power": {
+              "estimate": 0.803625,
+              "lower": 0.7910405231090566,
+              "upper": 0.8157922719735298
+            }
+          },
+          "standalone": {
+            "deadline": 576,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 7194,
+                "penalized_delay": 189.5605,
+                "timely": 801
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 280.277375,
+                "timely": 7995
+              },
+              "96": {
+                "after_deadline": 7993,
+                "penalized_delay": 95.9965,
+                "timely": 2
+              }
+            },
+            "issued": 7995,
+            "n": 8000,
+            "no_release": 5,
+            "power": {
+              "estimate": 0.999375,
+              "lower": 0.998125224546663,
+              "upper": 0.9998828967118627
+            }
+          }
+        },
+        "scenario_index": 6
+      },
+      "two_pct": {
+        "control_path_indices": [
+          0
+        ],
+        "d": 0.01,
+        "effect": 0.1,
+        "methods": {
+          "PH+192": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 4225,
+                "penalized_delay": 172.624,
+                "timely": 3228
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 249.029,
+                "timely": 7453
+              },
+              "96": {
+                "after_deadline": 7131,
+                "penalized_delay": 95.3505,
+                "timely": 322
+              }
+            },
+            "issued": 7453,
+            "n": 8000,
+            "no_release": 547,
+            "power": {
+              "estimate": 0.4035,
+              "lower": 0.3882981428053924,
+              "upper": 0.4188342804271152
+            }
+          },
+          "standalone": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 4582,
+                "penalized_delay": 171.091375,
+                "timely": 3413
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 213.198875,
+                "timely": 7995
+              },
+              "96": {
+                "after_deadline": 7619,
+                "penalized_delay": 95.22975,
+                "timely": 376
+              }
+            },
+            "issued": 7995,
+            "n": 8000,
+            "no_release": 5,
+            "power": {
+              "estimate": 0.426625,
+              "lower": 0.4112837219992081,
+              "upper": 0.44206696309898086
+            }
+          }
+        },
+        "scenario_index": 4
+      }
+    },
+    "208116": {
+      "dependent": {
+        "control_path_indices": [
+          0,
+          434
+        ],
+        "d": 0.04,
+        "effect": 0.0,
+        "methods": {
+          "standalone": {
+            "false_alerts": 67,
+            "n": 400000,
+            "probability": {
+              "estimate": 0.0001675,
+              "lower": 0.0001163068917944276,
+              "upper": 0.00023273883181478642
+            }
+          }
+        },
+        "scenario_index": 2
+      },
+      "identical": {
+        "control_path_indices": [
+          0
+        ],
+        "d": 0.0,
+        "effect": 0.1,
+        "methods": {
+          "PH+192": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 1082,
+                "penalized_delay": 142.369125,
+                "timely": 6874
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 152.84225,
+                "timely": 7956
+              },
+              "96": {
+                "after_deadline": 7238,
+                "penalized_delay": 94.9825,
+                "timely": 718
+              }
+            },
+            "issued": 7956,
+            "n": 8000,
+            "no_release": 44,
+            "power": {
+              "estimate": 0.85925,
+              "lower": 0.8481604255375278,
+              "upper": 0.8698454497072479
+            }
+          },
+          "standalone": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 616,
+                "penalized_delay": 138.035375,
+                "timely": 7384
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 139.722875,
+                "timely": 8000
+              },
+              "96": {
+                "after_deadline": 7221,
+                "penalized_delay": 94.909875,
+                "timely": 779
+              }
+            },
+            "issued": 8000,
+            "n": 8000,
+            "no_release": 0,
+            "power": {
+              "estimate": 0.923,
+              "lower": 0.9143804646790946,
+              "upper": 0.9310363343083211
+            }
+          }
+        },
+        "scenario_index": 3
+      },
+      "near": {
+        "control_path_indices": [
+          0,
+          79922
+        ],
+        "d": 0.01,
+        "effect": 0.0,
+        "methods": {
+          "standalone": {
+            "false_alerts": 7,
+            "n": 400000,
+            "probability": {
+              "estimate": 1.75e-05,
+              "lower": 4.564741596736234e-06,
+              "upper": 4.515877581194221e-05
+            }
+          }
+        },
+        "scenario_index": 0
+      },
+      "noisy": {
+        "control_path_indices": [
+          0,
+          4145
+        ],
+        "d": 0.12,
+        "effect": 0.0,
+        "methods": {
+          "standalone": {
+            "false_alerts": 82,
+            "n": 400000,
+            "probability": {
+              "estimate": 0.000205,
+              "lower": 0.0001477803353377544,
+              "upper": 0.00027622771772441694
+            }
+          }
+        },
+        "scenario_index": 1
+      },
+      "small": {
+        "control_path_indices": [
+          0
+        ],
+        "d": 0.0,
+        "effect": 0.05,
+        "methods": {
+          "PH+192": {
+            "deadline": 576,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 5780,
+                "penalized_delay": 189.87075,
+                "timely": 682
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 357.46825,
+                "timely": 6462
+              },
+              "96": {
+                "after_deadline": 6458,
+                "penalized_delay": 95.99675,
+                "timely": 4
+              }
+            },
+            "issued": 6462,
+            "n": 8000,
+            "no_release": 1538,
+            "power": {
+              "estimate": 0.80775,
+              "lower": 0.7952614188183438,
+              "upper": 0.8198156844576676
+            }
+          },
+          "standalone": {
+            "deadline": 576,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 7145,
+                "penalized_delay": 189.34525,
+                "timely": 850
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 279.53925,
+                "timely": 7995
+              },
+              "96": {
+                "after_deadline": 7991,
+                "penalized_delay": 95.99675,
+                "timely": 4
+              }
+            },
+            "issued": 7995,
+            "n": 8000,
+            "no_release": 5,
+            "power": {
+              "estimate": 0.999375,
+              "lower": 0.998125224546663,
+              "upper": 0.9998828967118627
+            }
+          }
+        },
+        "scenario_index": 6
+      },
+      "two_pct": {
+        "control_path_indices": [
+          0
+        ],
+        "d": 0.01,
+        "effect": 0.1,
+        "methods": {
+          "PH+192": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 4068,
+                "penalized_delay": 172.56925,
+                "timely": 3343
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 249.57275,
+                "timely": 7411
+              },
+              "96": {
+                "after_deadline": 7109,
+                "penalized_delay": 95.411,
+                "timely": 302
+              }
+            },
+            "issued": 7411,
+            "n": 8000,
+            "no_release": 589,
+            "power": {
+              "estimate": 0.417875,
+              "lower": 0.40258240654446187,
+              "upper": 0.43328028705903865
+            }
+          },
+          "standalone": {
+            "deadline": 192,
+            "early": 0,
+            "horizons": {
+              "192": {
+                "after_deadline": 4504,
+                "penalized_delay": 171.18875,
+                "timely": 3490
+              },
+              "576": {
+                "after_deadline": 0,
+                "penalized_delay": 214.003375,
+                "timely": 7994
+              },
+              "96": {
+                "after_deadline": 7637,
+                "penalized_delay": 95.264,
+                "timely": 357
+              }
+            },
+            "issued": 7994,
+            "n": 8000,
+            "no_release": 6,
+            "power": {
+              "estimate": 0.43625,
+              "lower": 0.42086083029903987,
+              "upper": 0.4517266460664207
+            }
+          }
+        },
+        "scenario_index": 4
+      }
+    }
+  }
+}

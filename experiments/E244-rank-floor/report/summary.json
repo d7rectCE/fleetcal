@@ -1,0 +1,131 @@
+{
+  "E243_success": 0,
+  "alpha": "1/20",
+  "current": {
+    "E243": {
+      "G": {
+        "K_upper": 0,
+        "U": 0,
+        "all_8_at_100": 0,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 0,
+        "U": 0,
+        "all_8_at_100": 0,
+        "excluded_at_100": true
+      }
+    },
+    "atom": {
+      "G": {
+        "K_upper": 30,
+        "U": 1,
+        "all_8_at_100": 2,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 38,
+        "U": 2,
+        "all_8_at_100": 3,
+        "excluded_at_100": true
+      }
+    },
+    "convex": {
+      "G": {
+        "K_upper": 0,
+        "U": 0,
+        "all_8_at_100": 0,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 1,
+        "U": 0,
+        "all_8_at_100": 1,
+        "excluded_at_100": true
+      }
+    },
+    "up": {
+      "G": {
+        "K_upper": 0,
+        "U": 0,
+        "all_8_at_100": 0,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 0,
+        "U": 0,
+        "all_8_at_100": 0,
+        "excluded_at_100": true
+      }
+    }
+  },
+  "days": 8,
+  "fleet": 100,
+  "gate_counts": {
+    "current": 8,
+    "switched": 8
+  },
+  "growth": 6,
+  "h": "1/500",
+  "m": 1055,
+  "quota": "1/2000",
+  "switched": {
+    "E243": {
+      "G": {
+        "K_upper": 0,
+        "U": 0,
+        "all_8_at_100": 0,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 0,
+        "U": 0,
+        "all_8_at_100": 0,
+        "excluded_at_100": true
+      }
+    },
+    "atom": {
+      "G": {
+        "K_upper": 69,
+        "U": 3,
+        "all_8_at_100": 4,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 86,
+        "U": 3,
+        "all_8_at_100": 4,
+        "excluded_at_100": true
+      }
+    },
+    "convex": {
+      "G": {
+        "K_upper": 1,
+        "U": 1,
+        "all_8_at_100": 2,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 2,
+        "U": 1,
+        "all_8_at_100": 2,
+        "excluded_at_100": true
+      }
+    },
+    "up": {
+      "G": {
+        "K_upper": 1,
+        "U": 1,
+        "all_8_at_100": 2,
+        "excluded_at_100": true
+      },
+      "raw": {
+        "K_upper": 1,
+        "U": 1,
+        "all_8_at_100": 2,
+        "excluded_at_100": true
+      }
+    }
+  },
+  "target": 4
+}

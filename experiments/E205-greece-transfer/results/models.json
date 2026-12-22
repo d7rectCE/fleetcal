@@ -1,0 +1,182 @@
+{
+  "WT01": {
+    "fit_n": 1079,
+    "validation_n": 360,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 808.6209840488051,
+    "coefficients": [
+      -14.10235484374901,
+      763.5210017118295,
+      1.8500891362672276,
+      4.744107121178166,
+      -0.17948056938061205
+    ],
+    "validation_mae_w": 254.33944216125442,
+    "validation_persistence_mae_w": 238.62259259259258,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT02": {
+    "fit_n": 1079,
+    "validation_n": 360,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 737.8494884613526,
+    "coefficients": [
+      28.103066043434602,
+      738.1355676854041,
+      -25.534368638804768,
+      9.228688280720581,
+      -0.32684588924628427
+    ],
+    "validation_mae_w": 241.5930014874551,
+    "validation_persistence_mae_w": 232.30828703703702,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT03": {
+    "fit_n": 1077,
+    "validation_n": 277,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 812.914793522372,
+    "coefficients": [
+      -53.033264275264536,
+      911.176086219646,
+      35.05544270846998,
+      -2.6667428794236634,
+      0.05474004767726495
+    ],
+    "validation_mae_w": 252.80121976967655,
+    "validation_persistence_mae_w": 247.40210589651022,
+    "validation_clipped": 14,
+    "reference_n": 702
+  },
+  "WT04": {
+    "fit_n": 1079,
+    "validation_n": 360,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 672.5946848138099,
+    "coefficients": [
+      57.945421701962594,
+      630.9053331380833,
+      -54.50984130320662,
+      16.165022334104034,
+      -0.5695692679174504
+    ],
+    "validation_mae_w": 224.4826950895173,
+    "validation_persistence_mae_w": 214.54013888888883,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT05": {
+    "fit_n": 1079,
+    "validation_n": 360,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 758.0561180266832,
+    "coefficients": [
+      48.63114089934031,
+      588.1000030382071,
+      -51.250121987333856,
+      16.166449709201217,
+      -0.5552084310436637
+    ],
+    "validation_mae_w": 230.78914889351552,
+    "validation_persistence_mae_w": 223.87291666666667,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT06": {
+    "fit_n": 1079,
+    "validation_n": 358,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 815.0496835540731,
+    "coefficients": [
+      -10.129017874495974,
+      739.2844991682935,
+      -3.616284722058323,
+      6.186320482856942,
+      -0.21856135031628668
+    ],
+    "validation_mae_w": 260.8782468693362,
+    "validation_persistence_mae_w": 253.3344506517691,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT07": {
+    "fit_n": 1079,
+    "validation_n": 360,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 769.3049469887369,
+    "coefficients": [
+      67.04427631062765,
+      486.29089193869294,
+      -70.58048429623545,
+      20.510887425405052,
+      -0.6909307360113981
+    ],
+    "validation_mae_w": 263.41368462156356,
+    "validation_persistence_mae_w": 252.97025925925925,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT08": {
+    "fit_n": 1077,
+    "validation_n": 360,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 716.3057524657117,
+    "coefficients": [
+      -55.60420982590256,
+      764.3480542009559,
+      21.535613285724853,
+      3.0545131145326345,
+      -0.13444534249141657
+    ],
+    "validation_mae_w": 261.1791831368173,
+    "validation_persistence_mae_w": 244.43109259259262,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT09": {
+    "fit_n": 1079,
+    "validation_n": 360,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 700.188896658056,
+    "coefficients": [
+      -74.12595310591169,
+      941.6963411663329,
+      49.80088401278362,
+      -5.319917281561542,
+      0.15703279162442954
+    ],
+    "validation_mae_w": 263.76591323997195,
+    "validation_persistence_mae_w": 259.1582314814815,
+    "validation_clipped": 18,
+    "reference_n": 720
+  },
+  "WT10": {
+    "fit_n": 1079,
+    "validation_n": 357,
+    "parser": {},
+    "rank": 5,
+    "q95_w": 767.6703819963678,
+    "coefficients": [
+      -38.16399140743933,
+      776.3014556956999,
+      13.219837268530082,
+      3.185022260193243,
+      -0.11791072969968107
+    ],
+    "validation_mae_w": 270.96457258518876,
+    "validation_persistence_mae_w": 265.0945845004669,
+    "validation_clipped": 18,
+    "reference_n": 720
+  }
+}

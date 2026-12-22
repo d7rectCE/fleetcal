@@ -1,0 +1,326 @@
+{
+  "27201": {
+    "max_reference_flags_at_same_tick": 94,
+    "minimum_possible_conditional_p": [
+      1,
+      95
+    ],
+    "fixed_score_strictly_above": 4.238916348744339,
+    "criterion": true,
+    "null": {
+      "all_ticks": 43792,
+      "target_ticks": 43792,
+      "raw_paths_in_target": 24656,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 0,
+          "passed": 0,
+          "ticks": 0
+        },
+        "ddm": {
+          "issued": 4,
+          "passed": 4,
+          "ticks": 16793
+        },
+        "ph": {
+          "issued": 3,
+          "passed": 3,
+          "ticks": 27635
+        }
+      },
+      "duplicates": 0,
+      "ev": 0.0175,
+      "ev_ci95": [
+        0.007036187822035815,
+        0.03605334301430971
+      ],
+      "issued": 7,
+      "passed": 7,
+      "reduction": 0.9998401534526854,
+      "target_passed": 7,
+      "tick_retention": 0.00015984654731457802,
+      "at_first_target_flag": 1,
+      "at_later_target_flag": 6
+    },
+    "step25": {
+      "all_ticks": 11486,
+      "target_ticks": 9861,
+      "raw_paths_in_target": 3965,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 7,
+          "passed": 8,
+          "ticks": 42
+        },
+        "ddm": {
+          "issued": 8,
+          "passed": 8,
+          "ticks": 3702
+        },
+        "ph": {
+          "issued": 9,
+          "passed": 9,
+          "ticks": 6255
+        }
+      },
+      "duplicates": 1,
+      "early": 0,
+      "early_lost": 0,
+      "immediate": 2,
+      "issued": 23,
+      "lost": 3942,
+      "median_extra": 102.0,
+      "no_post_flag": 35,
+      "passed": 24,
+      "retained": 23,
+      "retention": 0.005800756620428752,
+      "retention_lower": 0.0034366339772743215,
+      "target_passed": 24,
+      "tick_retention": 0.002433830240340736,
+      "at_first_target_flag": 2,
+      "at_later_target_flag": 21
+    },
+    "step45": {
+      "all_ticks": 17964,
+      "target_ticks": 16285,
+      "raw_paths_in_target": 4000,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 2489,
+          "passed": 3236,
+          "ticks": 3990
+        },
+        "ddm": {
+          "issued": 489,
+          "passed": 708,
+          "ticks": 4298
+        },
+        "ph": {
+          "issued": 612,
+          "passed": 2057,
+          "ticks": 8141
+        }
+      },
+      "duplicates": 2403,
+      "early": 0,
+      "early_lost": 0,
+      "immediate": 48,
+      "issued": 3571,
+      "lost": 429,
+      "median_extra": 84.0,
+      "no_post_flag": 0,
+      "passed": 5974,
+      "retained": 3571,
+      "retention": 0.89275,
+      "retention_lower": 0.8812926816511955,
+      "target_passed": 5974,
+      "tick_retention": 0.36684065090574147,
+      "at_first_target_flag": 48,
+      "at_later_target_flag": 3523
+    },
+    "ramp45": {
+      "all_ticks": 20902,
+      "target_ticks": 19186,
+      "raw_paths_in_target": 4000,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 1916,
+          "passed": 2831,
+          "ticks": 3971
+        },
+        "ddm": {
+          "issued": 484,
+          "passed": 989,
+          "ticks": 5427
+        },
+        "ph": {
+          "issued": 1069,
+          "passed": 2536,
+          "ticks": 10006
+        }
+      },
+      "duplicates": 2862,
+      "early": 0,
+      "early_lost": 0,
+      "immediate": 2,
+      "issued": 3426,
+      "lost": 574,
+      "median_extra": 172.0,
+      "no_post_flag": 0,
+      "passed": 6288,
+      "retained": 3426,
+      "retention": 0.8565,
+      "retention_lower": 0.8436202424798442,
+      "target_passed": 6288,
+      "tick_retention": 0.32773897633691235,
+      "at_first_target_flag": 2,
+      "at_later_target_flag": 3424
+    }
+  },
+  "27202": {
+    "max_reference_flags_at_same_tick": 99,
+    "minimum_possible_conditional_p": [
+      1,
+      100
+    ],
+    "fixed_score_strictly_above": 4.281988171609084,
+    "criterion": true,
+    "null": {
+      "all_ticks": 43127,
+      "target_ticks": 43127,
+      "raw_paths_in_target": 24394,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 0,
+          "passed": 0,
+          "ticks": 1
+        },
+        "ddm": {
+          "issued": 1,
+          "passed": 1,
+          "ticks": 16497
+        },
+        "ph": {
+          "issued": 4,
+          "passed": 4,
+          "ticks": 27256
+        }
+      },
+      "duplicates": 0,
+      "ev": 0.0125,
+      "ev_ci95": [
+        0.004058836551465991,
+        0.029168398755248563
+      ],
+      "issued": 5,
+      "passed": 5,
+      "reduction": 0.9998840633477868,
+      "target_passed": 5,
+      "tick_retention": 0.00011593665221323068,
+      "at_first_target_flag": 2,
+      "at_later_target_flag": 3
+    },
+    "step25": {
+      "all_ticks": 11519,
+      "target_ticks": 9906,
+      "raw_paths_in_target": 3960,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 1,
+          "passed": 2,
+          "ticks": 39
+        },
+        "ddm": {
+          "issued": 7,
+          "passed": 7,
+          "ticks": 3650
+        },
+        "ph": {
+          "issued": 8,
+          "passed": 8,
+          "ticks": 6362
+        }
+      },
+      "duplicates": 1,
+      "early": 0,
+      "early_lost": 0,
+      "immediate": 0,
+      "issued": 15,
+      "lost": 3945,
+      "median_extra": 128.0,
+      "no_post_flag": 40,
+      "passed": 16,
+      "retained": 15,
+      "retention": 0.003787878787878788,
+      "retention_lower": 0.0019417208587019358,
+      "target_passed": 16,
+      "tick_retention": 0.0016151827175449223,
+      "at_first_target_flag": 0,
+      "at_later_target_flag": 15
+    },
+    "step45": {
+      "all_ticks": 17963,
+      "target_ticks": 16302,
+      "raw_paths_in_target": 4000,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 2473,
+          "passed": 3212,
+          "ticks": 3992
+        },
+        "ddm": {
+          "issued": 460,
+          "passed": 665,
+          "ticks": 4307
+        },
+        "ph": {
+          "issued": 607,
+          "passed": 1921,
+          "ticks": 8156
+        }
+      },
+      "duplicates": 2244,
+      "early": 0,
+      "early_lost": 0,
+      "immediate": 45,
+      "issued": 3525,
+      "lost": 475,
+      "median_extra": 85.0,
+      "no_post_flag": 0,
+      "passed": 5769,
+      "retained": 3525,
+      "retention": 0.88125,
+      "retention_lower": 0.8693057881936224,
+      "target_passed": 5769,
+      "tick_retention": 0.35388295914611706,
+      "at_first_target_flag": 45,
+      "at_later_target_flag": 3480
+    },
+    "ramp45": {
+      "all_ticks": 20882,
+      "target_ticks": 19243,
+      "raw_paths_in_target": 4000,
+      "cutoff": 4,
+      "detectors": {
+        "adwin": {
+          "issued": 1931,
+          "passed": 2790,
+          "ticks": 3982
+        },
+        "ddm": {
+          "issued": 493,
+          "passed": 948,
+          "ticks": 5461
+        },
+        "ph": {
+          "issued": 1017,
+          "passed": 2443,
+          "ticks": 10014
+        }
+      },
+      "duplicates": 2730,
+      "early": 1,
+      "early_lost": 1,
+      "immediate": 1,
+      "issued": 3390,
+      "lost": 611,
+      "median_extra": 171.0,
+      "no_post_flag": 0,
+      "passed": 6120,
+      "retained": 3389,
+      "retention": 0.84725,
+      "retention_lower": 0.8340545098155574,
+      "target_passed": 6119,
+      "tick_retention": 0.31798576105596843,
+      "at_first_target_flag": 1,
+      "at_later_target_flag": 3388
+    }
+  }
+}

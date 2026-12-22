@@ -1,0 +1,144 @@
+{
+  "artifacts": {
+    "report/REPORT.md": "e03e06de238d164543262e117de437f2f4118c81902a55961ed7046a0025fbd2",
+    "report/power.png": "3f7df4c61a9c5d7688f8b20c360bd3394fb08053ae1310a1289839e118cc5098",
+    "results/204016-dependent.npy": "a09c3d4659c0663bc4302860a91369e65a013dd5adf47be0dc48c72d4d7e36c0",
+    "results/204016-iid15.npy": "4a715698e54c048d79d3757017c1bb98457cbfd7e67a15e4b41254798589af18",
+    "results/204016-iid35.npy": "35abc3b460b76e48c8bd5d66b1d4f6f6d10bcf0a02201dcbc2251c022faa08df",
+    "results/204016-p20-t145.npy": "c8c1711a618c8210a644288bd524ca70816b54cddef0b59146a4f1a4e71f681f",
+    "results/204016-p25-t145.npy": "b2e9312bf44d477a793e6c3098e292b9583968282d372e67c8f44aedbc394e61",
+    "results/204016-p25-t212.npy": "7373abce78f985017c339c762900ad8e097a098275ef8bf15996c8534d42119d",
+    "results/204016-p30-t145.npy": "07053c1082c6389132e4c723e8cbde5c5413bbb0c44c05a71290a42f981a7bde",
+    "results/204016-p45-t145.npy": "ddae8efbfe10e663d51ef1b1ee5e811dc7892fbeb4515395981da7001183360b",
+    "results/204116-dependent.npy": "783137cafc8bd0298b7e0a3fcc928e18372410ccd29be27a4f3cbe5449bda2f1",
+    "results/204116-iid15.npy": "55a541d27f439ed74026ec2d052fcc97e1f4f4c5d9d98d35b762965472dd932d",
+    "results/204116-iid35.npy": "9f0892431eb11daf794a46d3f47013aaa675b2777a08897db78193bfd2ef5a7f",
+    "results/204116-p20-t145.npy": "584bed63ce49a26c46e8e31bed2f508dac8abf2e815b185f8732c8084d05ae28",
+    "results/204116-p25-t145.npy": "e3ac93723cf228bdb023f7af30cfcea467e279e815bf467fef13889a978a6971",
+    "results/204116-p25-t212.npy": "ac7c37ad07ebb088b2b0d5ea4edcac28994cf862207df05a45a71fc6410534a9",
+    "results/204116-p30-t145.npy": "2f021275c91f1176f73f7f0773b62a7431f46b7be426430faffa17ada179d97f",
+    "results/204116-p45-t145.npy": "e5e44e58d5874b255ac97aee45223b186c3b3cbcf1c09f5b20307c1c660b8e4b",
+    "results/summary.json": "e13e38fc675684de466c3b3ff69ced2793caa21d9434af3bfdec660d850e8571"
+  },
+  "bit_sha256_c_order_uint8_rows_reference_then_live": {
+    "204016-dependent.npy": "bbfd4fa07cdf8a6bcfb12ea12f796a830249b9e0c0b8ebee75b3d45fdada7dd4",
+    "204016-iid15.npy": "b2c0f6b94c44b731a0b7adf68b2650c2aa23d57636a783372657b907dd3e1239",
+    "204016-iid35.npy": "d831ab96ce5884033c1fef8156af6b89eed8047960320a2fe262981a76afb534",
+    "204016-p20-t145.npy": "78de716b6127cf0dd116d21bb9f9517250675dc9921970b9d4ee4540abd1dcc7",
+    "204016-p25-t145.npy": "571a9fe6fa868d02ab4806f3f2f8f83fea43e147c220848977b48f0eba4cbec5",
+    "204016-p25-t212.npy": "d842ac4035af7ffbfc118e7f862dbcfa77dfb84dc9c89cd6d55b379046a36852",
+    "204016-p30-t145.npy": "b19d50238b63a3e5c6962ecf9e84704745381ea06a2202ba2d0f56ba4aab306a",
+    "204016-p45-t145.npy": "3585c7d6c64b7b121020d1fbdca0c69d63d580a3f169bb95e9ff446e3ea1d4c6",
+    "204116-dependent.npy": "eb31732b9e3f7de14e00f33523884135493d2157ea0f240caa9e6f590b5b5c8e",
+    "204116-iid15.npy": "32bf1c0be14b8bcefdde96c643d9846a43309c565e9cb6a1d8f7debfd5917237",
+    "204116-iid35.npy": "29515e836d31b7eb3f36e46133f3adcee281fbed4c4fddc0138908d5cae66058",
+    "204116-p20-t145.npy": "cb79896d19d43a45d0d14aa27e2da50183e479a954463b8e7f3580e331909e9d",
+    "204116-p25-t145.npy": "9554f100c936eb3ddd5e28ecf70ae4653375029cea0fea2586b263695ce2dcb2",
+    "204116-p25-t212.npy": "7c5c68e02ec72705ed4abc762e5ef12f694359ffc6c3a2304d47aa9e93ce47f4",
+    "204116-p30-t145.npy": "326c3bcde6efdc77ecce262fe7dd8b8e952fb231f460f0296f19528f1c50a516",
+    "204116-p45-t145.npy": "6ddf8e957229d323a508404b35cd519a94827eea9289651d52ae22010a9a0067"
+  },
+  "cases_index_order": [
+    [
+      "iid15",
+      0,
+      0.15
+    ],
+    [
+      "iid35",
+      0,
+      0.35
+    ],
+    [
+      "dependent",
+      0,
+      0.15
+    ],
+    [
+      "p20-t145",
+      145,
+      0.2
+    ],
+    [
+      "p25-t145",
+      145,
+      0.25
+    ],
+    [
+      "p30-t145",
+      145,
+      0.3
+    ],
+    [
+      "p45-t145",
+      145,
+      0.45
+    ],
+    [
+      "p25-t212",
+      212,
+      0.25
+    ]
+  ],
+  "columns": [
+    "E200 scan 0.0005",
+    "E200 PH+0 0.0005",
+    "E200 PH+96 0.0005",
+    "E204 scan 0.0005",
+    "E204 PH+0 0.0005",
+    "E204 PH+96 0.0005",
+    "E200 scan 0.05",
+    "E200 PH+0 0.05",
+    "E200 PH+96 0.05",
+    "E204 scan 0.05",
+    "E204 PH+0 0.05",
+    "E204 PH+96 0.05",
+    "PH raw",
+    "mean",
+    "fixed",
+    "split"
+  ],
+  "horizon": 720,
+  "inputs": {
+    "experiments/E200-immediate-risk/reproduce.py": "1d4bb15a28fa0e5ccdf2f150d5c6a0f8e41a753b4e57231d6de09e8f0addc545",
+    "experiments/E204-planned-risk/README.md": "183e75a12843f8a9ca119f7b3cf36e3d49c77c3dc84c29836d2ffc752c517273",
+    "experiments/E204-planned-risk/report_e204.py": "285f1dfd9b58413660d7c4a0b984ced76292f848e17db32eafdb89007a631e80",
+    "experiments/E204-planned-risk/reproduce.py": "57f3d18f4ca86100068bda1e22fec319a4b78483f1190df92d0f7770b2ae3d42",
+    "fleetcal/planned.py": "cc94b667644d64af2d17a7fb0fae56612d8788080c134081ab0a1e84a43a9c2d",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3",
+    "tests/test_planned.py": "09386e07fc45b802dba5058de34bcaf53fd636b3b4b56ca840868c21a64f83d4"
+  },
+  "joint_tail": 0.00018115942028985507,
+  "no_release": 0,
+  "planned": {
+    "n_star": [
+      72,
+      192,
+      480
+    ],
+    "p0": 0.15,
+    "p1": [
+      0.25,
+      0.45
+    ]
+  },
+  "quotas": [
+    0.0005,
+    0.05
+  ],
+  "reference_length": 720,
+  "seeds": [
+    204016,
+    204116
+  ],
+  "state": "complete",
+  "stride": 24,
+  "versions": {
+    "matplotlib": "3.11.2",
+    "numba": "0.68.1",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  }
+}

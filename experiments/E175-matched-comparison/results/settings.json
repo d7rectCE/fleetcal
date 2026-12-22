@@ -1,0 +1,38 @@
+{
+  "inputs": {
+    "checks.py": "97f115b1010607d7d5a4b515ec871073c427ad862b12700d55701a2b3efd978b",
+    "engine.py": "e6393077740ea585d2e8d228eac7a9d9270490ffc7d25ab60e2060ccfa486e6b",
+    "reproduce.py": "de2f05c0d1dcc5108b38d336271165793aeca1d4c8637eddbc9eb038865c2803"
+  },
+  "versions": [
+    "3.12.10",
+    "2.3.5",
+    "0.68.1",
+    "0.26.1"
+  ],
+  "seeds": [
+    175014,
+    175915
+  ],
+  "rules": [
+    "ph_peak",
+    "mean64",
+    "cusum",
+    "rank40",
+    "rank25",
+    "free40",
+    "free25"
+  ],
+  "cases": [
+    "moderate",
+    "strong",
+    "pulse"
+  ],
+  "banks": 2000,
+  "size": 1999,
+  "n_test": 500000,
+  "block": 20,
+  "n_alts": 64,
+  "start_before": 144,
+  "length": 720
+}

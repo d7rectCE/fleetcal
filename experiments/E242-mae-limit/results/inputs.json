@@ -1,0 +1,26 @@
+{
+  "pilot": "18fcb4f3e6031db4e64751a23d8ea668dcd79d3d3ee4300d8f11a60849ffa79b",
+  "protocol": "0c6473d1786b50c0e208b97dda04a5d1c9ad7a1c54efb7d49803bc8cb42dc559",
+  "design": "057fb4ab2d19394c97e0c050c62bf71b8717f72d845c09f9d25251b33f1d3ccd",
+  "sha256_relative_to_code": {
+    "experiments/E241-forecast-gap/results/manifest.json": "44d242bf35859fa5938c8cbb3db425269d4aabd8adc3cf624d4b82e3ab3511e8",
+    "experiments/E241-forecast-gap/results/2022-02-15.json.gz": "4b61aa651216f8bfb5e072edb67cfd93e131166c57c91461fc43042fa6204801",
+    "experiments/E241-forecast-gap/results/2022-06-15.json.gz": "a6a1be0fd4e86a32e02088f8d05f9cf5a7fde14b47aaf9c203fa4e576aa061cf",
+    "experiments/E241-forecast-gap/results/2023-02-15.json.gz": "b705011fec8b086cae5c23dc2e7315e7d67fcab2c45e3a6983fdd8e9bc27bdf4",
+    "experiments/E241-forecast-gap/results/2023-06-15.json.gz": "1d3f3cfc20dcec30d5e0e54d7eadb28a8146a3547d133f32d611edbe55973648",
+    "experiments/E241-forecast-gap/results/2024-02-15.json.gz": "c7ebcb2264f2424293f7c9533a073a3effc21f34ec1bcd77e839b2ef7560a1d1",
+    "experiments/E241-forecast-gap/results/2024-06-15.json.gz": "5910a9cc66564aadc7dfc384a4bfc29457568d7325b28d0e98b170c6d21a1ffc",
+    "experiments/E241-forecast-gap/results/2025-02-15.json.gz": "5901f098612865f4194a07eec1047a3ca33b711136799cc6654a505544c1bd23",
+    "experiments/E241-forecast-gap/results/2025-06-15.json.gz": "1717b8fe10f86a22ba3e538ad6fdd6729e3c07c6856ba4be9231afea3337f941"
+  },
+  "pilot_files": {
+    "experiments/E242-mae-limit/results/protocol.md": "0c6473d1786b50c0e208b97dda04a5d1c9ad7a1c54efb7d49803bc8cb42dc559",
+    "docs/research/forecast-mae.md": "057fb4ab2d19394c97e0c050c62bf71b8717f72d845c09f9d25251b33f1d3ccd",
+    "experiments/E242-mae-limit/mae_exact.py": "63d959ca59f1059e2173826d8a3aa4f1638ce513ab41c1c3a08bfeb352953ff8",
+    "experiments/E242-mae-limit/technical.py": "6858227528955ca9feef4c7ad83a4abf056957def5b26bb2552d75a4dcddb302",
+    "experiments/E242-mae-limit/test_mae_limit.py": "6536585e87d3ef56072edf8dfcb67aa5fe88367df8c565d71c18c6d157c15c4e",
+    "experiments/E242-mae-limit/reproduce.py": "ac5764c8589b707ead2145cec22671e406c81823f5125d0e7d6ad5a6c1ee095e",
+    "experiments/E242-mae-limit/mae_report.py": "91bc0c21db2b5466b27d9de207b6bb30ff4185bc3ba322b2ec0f99910a9fae71"
+  },
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026."
+}

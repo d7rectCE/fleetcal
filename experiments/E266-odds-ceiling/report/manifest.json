@@ -1,0 +1,16 @@
+{
+  "state": "complete",
+  "sha256": {
+    "docs/research/hidden-onset/blocks.md": "fbc6443f38a174c66ab381cf3d9e1e6779a831f08617d8f920065ead5410a1fe",
+    "experiments/E250-stopping-bound/bound.py": "c93c4e65486b69f42bb80160f01dd93a138de438167b74f52a87c2b9bc65d260",
+    "experiments/E250-stopping-bound/test_bound.py": "f26a6a5dda13bf0e98ad854212f58772ecf054aff0a82bc84fb51bb193300388",
+    "experiments/E264-block-evidence/publish.py": "73cc7abb0bc41a7b018b452d5350375237de542833795e2263dcd4510531c1ca",
+    "experiments/E266-odds-ceiling/ceiling.py": "fea88463eb2cc01c2be4be21930a3fe59cf200ed5e9d5667de301ef42d3ecd4c",
+    "experiments/E266-odds-ceiling/README.md": "f7f15a588d086def66834927a0192646798a8ac7793a0575ae3a5e92c9d3ebb2",
+    "experiments/E266-odds-ceiling/report/REPORT.md": "565fa0af57863a789831607916419efc5fc3168803b872f61966a196149da2ef",
+    "experiments/E266-odds-ceiling/results/26601.npy": "7e6f2b899017b20d77a7d3f3b84d6bf034fb68bd3dd595205636c28a6e5b5a24",
+    "experiments/E266-odds-ceiling/results/26611.npy": "8d3b640fd3309de4bb7a583dbc9b764fe7f76ca5d5b5627263b837d8ed5c6263",
+    "experiments/E266-odds-ceiling/results/26612.npy": "00e1c9743367e7583622c4e7ab1ad61a97d3195cebb7561bace4c0b6f51def90",
+    "experiments/E266-odds-ceiling/results/summary.json": "0adb4876c80909d633c61365910a0c6ae6b046cc71c9efd52c48e38306afe5fb"
+  }
+}

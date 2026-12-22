@@ -1,0 +1,22 @@
+{
+  "addresses": [
+    "KFAT",
+    "KTUS",
+    "KELP",
+    "KOMA",
+    "KLIT",
+    "KMEM"
+  ],
+  "scale": 4,
+  "guard_mode": "agreement",
+  "horizon": 240,
+  "stride": 6,
+  "delta": 0.025,
+  "rule": "fixed90",
+  "first_mass": 0.5,
+  "alpha": 0.05,
+  "mode": "standalone",
+  "recovery": 18,
+  "agreement_limit": 0.35,
+  "loss_limit": 0.4
+}

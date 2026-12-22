@@ -1,0 +1,4749 @@
+{
+  "configuration": [
+    4,
+    0.025,
+    18,
+    "fixed90",
+    0.5
+  ],
+  "eligible": 105,
+  "screen": [
+    {
+      "config": [
+        2,
+        0.0,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 14,
+      "two8": 16
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 6,
+      "two4": 14,
+      "two8": 16
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 3,
+      "two4": 15,
+      "two8": 16
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 6,
+      "two4": 15,
+      "two8": 16
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 6,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 6,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 5,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 12
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 12
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 4,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        2,
+        0.0,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 3,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 17
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 2,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 17
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 5,
+      "two4": 14,
+      "two8": 17
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 3,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 2,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 15
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 3,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 4,
+      "two4": 9,
+      "two8": 10
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 2,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 3,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 8,
+      "two8": 11
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 4,
+      "two4": 8,
+      "two8": 9
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 2,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 8,
+      "two8": 11
+    },
+    {
+      "config": [
+        2,
+        0.025,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 4,
+      "two4": 8,
+      "two8": 11
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 2,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 2,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 2,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 2,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 14
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 3,
+      "two4": 6,
+      "two8": 9
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 3,
+      "two4": 6,
+      "two8": 9
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 8,
+      "two8": 9
+    },
+    {
+      "config": [
+        2,
+        0.05,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 3,
+      "two4": 7,
+      "two8": 9
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 5,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 2,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 7,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 5,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 2,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 7,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 2,
+      "two4": 9,
+      "two8": 13
+    },
+    {
+      "config": [
+        2,
+        0.1,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 5,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 11,
+      "negative2": 7,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 5,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 7,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 12
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 2,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 10
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 2,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.0,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 11,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 6,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 12,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 11,
+      "negative2": 6,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 11,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 10,
+      "negative2": 6,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 12,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 11,
+      "negative2": 6,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 12
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 12
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 12
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 12
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.025,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 2,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 2,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 2,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 2,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 1,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.05,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 6,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 17
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 14,
+      "two8": 17
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 2,
+      "two2": 9,
+      "negative2": 2,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 14,
+      "two8": 17
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 14,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 9,
+      "negative2": 2,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 14,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 2,
+      "two4": 13,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 13,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 2,
+      "two4": 15,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 16
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 2,
+      "two4": 13,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 13,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 2,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        3,
+        0.1,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 15
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 7,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 7,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 13,
+      "negative2": 8,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 8,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 5,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        4,
+        0.0,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 10,
+      "two8": 11
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 7,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 12,
+      "negative2": 7,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 6,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 6,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 9,
+      "negative2": 4,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        4,
+        0.025,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 5,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 16
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 16
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 16
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 16
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 4,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.05,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 12,
+      "two8": 13
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 2,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 2,
+      "two4": 17,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 2,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 3,
+      "negative2": 2,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 4,
+      "negative2": 2,
+      "two4": 16,
+      "two8": 16
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 6,
+      "negative2": 2,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 1,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 2,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 2,
+      "two4": 17,
+      "two8": 17
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 2,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 3,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 14
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        4,
+        0.1,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 3,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 6,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 10,
+      "negative2": 6,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 6,
+      "two4": 15,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 13
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 5,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 2,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        6,
+        0.0,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 6,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 3,
+      "two4": 11,
+      "two8": 11
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 5,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 8,
+      "negative2": 4,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 6,
+      "negative2": 7,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 3,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 7,
+      "negative2": 3,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 5,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 3,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 3,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 3,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 5,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 2,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 2,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 2,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        6,
+        0.025,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 4,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 4,
+      "two4": 11,
+      "two8": 12
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 1,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 2,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 1,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 2,
+      "sustain8": 0,
+      "two2": 4,
+      "negative2": 2,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 1,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 1,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 2,
+      "sustain8": 0,
+      "two2": 3,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 1,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 1,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 2,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 2,
+      "two4": 14,
+      "two8": 15
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 1,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 1,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 1,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 1,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.05,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 2,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 2,
+      "two4": 13,
+      "two8": 14
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        18,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        18,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 0,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        18,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        18,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        24,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        24,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 0,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        24,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        24,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        36,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        36,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 0,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        36,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 2,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        36,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 17,
+      "two8": 18
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        48,
+        "fixed80",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 0,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        48,
+        "fixed80",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 0,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        48,
+        "fixed90",
+        0.0
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    },
+    {
+      "config": [
+        6,
+        0.1,
+        48,
+        "fixed90",
+        0.5
+      ],
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 0,
+      "negative2": 0,
+      "two4": 16,
+      "two8": 17
+    }
+  ],
+  "groups": [
+    {
+      "meta": {
+        "KCLT": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 4
+        },
+        "KCLE": {
+          "fit": 93,
+          "n": 239,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 3
+        },
+        "KBNA": {
+          "fit": 93,
+          "n": 239,
+          "superseded": 1,
+          "invalid": 0,
+          "corrections": 2
+        },
+        "KCVG": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 0
+        },
+        "KDEN": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 1
+        },
+        "KRDU": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 0
+        }
+      },
+      "n": 1438,
+      "plan_sha": "52bb5f98c10c6eeeae0a6a5ab8e33dfc300a4ffa5b01ba8fc23ead29a75c6b33",
+      "facts_sha": "dcda4743ac1d8618a4ee4847c2ad1354d3a02b2e14015680c6ed507b17913b2c",
+      "primary": {
+        "natural": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [],
+            "KCLE": [],
+            "KCLT": [],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": []
+          }
+        },
+        "sustain8": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [
+              32.9026575
+            ],
+            "KCLE": [
+              28.90291388888889
+            ],
+            "KCLT": [
+              21.94868
+            ],
+            "KCVG": [
+              23.939921944444446
+            ],
+            "KBNA": [
+              27.952288888888887
+            ],
+            "KDEN": [
+              28.941595833333334
+            ]
+          }
+        },
+        "two2": {
+          "count": 1,
+          "alerts": {
+            "KRDU": [
+              74.90242611111111
+            ],
+            "KCLE": [
+              202.90298055555556
+            ],
+            "KCLT": [
+              76.93675361111111
+            ],
+            "KCVG": [],
+            "KBNA": [
+              80.94117527777777
+            ],
+            "KDEN": [
+              56.93808861111111,
+              178.9459261111111
+            ]
+          }
+        },
+        "negative2": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [],
+            "KCLE": [],
+            "KCLT": [
+              65.93690305555556
+            ],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": [
+              211.9433936111111
+            ]
+          }
+        },
+        "two4": {
+          "count": 6,
+          "alerts": {
+            "KRDU": [
+              40.90274888888889,
+              172.90283666666667
+            ],
+            "KCLE": [
+              32.90298222222222,
+              176.90308944444445
+            ],
+            "KCLT": [
+              37.94809444444444,
+              172.94789166666666
+            ],
+            "KCVG": [
+              26.938538333333334,
+              175.94538777777777
+            ],
+            "KBNA": [
+              31.93855138888889,
+              170.94825444444444
+            ],
+            "KDEN": [
+              29.940295833333334,
+              169.94729972222223
+            ]
+          }
+        },
+        "two8": {
+          "count": 6,
+          "alerts": {
+            "KRDU": [
+              32.9026575,
+              171.90297666666666
+            ],
+            "KCLE": [
+              28.90291388888889,
+              167.90248944444446
+            ],
+            "KCLT": [
+              21.94868,
+              168.94788527777777
+            ],
+            "KCVG": [
+              23.939921944444446,
+              168.94789722222222
+            ],
+            "KBNA": [
+              27.952288888888887,
+              165.94561972222223
+            ],
+            "KDEN": [
+              28.941595833333334,
+              162.94332555555556
+            ]
+          }
+        }
+      },
+      "PH24": {
+        "natural": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [],
+            "KCLE": [],
+            "KCLT": [],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": []
+          }
+        },
+        "sustain8": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [
+              33.906165
+            ],
+            "KCLE": [
+              29.902300833333335
+            ],
+            "KCLT": [
+              35.94075472222222
+            ],
+            "KCVG": [
+              29.93968277777778
+            ],
+            "KBNA": [
+              32.94133277777778
+            ],
+            "KDEN": [
+              29.940295833333334
+            ]
+          }
+        },
+        "two2": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [
+              74.90242611111111
+            ],
+            "KCLE": [],
+            "KCLT": [
+              76.93675361111111
+            ],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": [
+              56.93808861111111
+            ]
+          }
+        },
+        "negative2": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [],
+            "KCLE": [],
+            "KCLT": [],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": []
+          }
+        },
+        "two4": {
+          "count": 5,
+          "alerts": {
+            "KRDU": [
+              40.90274888888889,
+              172.90283666666667
+            ],
+            "KCLE": [
+              32.90298222222222,
+              176.90308944444445
+            ],
+            "KCLT": [
+              46.93629333333333
+            ],
+            "KCVG": [
+              32.94181361111111,
+              175.94538777777777
+            ],
+            "KBNA": [
+              36.94201861111111,
+              170.94825444444444
+            ],
+            "KDEN": [
+              29.940295833333334,
+              169.94729972222223
+            ]
+          }
+        },
+        "two8": {
+          "count": 6,
+          "alerts": {
+            "KRDU": [
+              33.906165,
+              171.90297666666666
+            ],
+            "KCLE": [
+              29.902300833333335,
+              167.90248944444446
+            ],
+            "KCLT": [
+              35.94075472222222,
+              168.94788527777777
+            ],
+            "KCVG": [
+              29.93968277777778,
+              168.94789722222222
+            ],
+            "KBNA": [
+              32.94133277777778,
+              165.94561972222223
+            ],
+            "KDEN": [
+              29.940295833333334,
+              162.94332555555556
+            ]
+          }
+        }
+      },
+      "prior": {
+        "natural": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [],
+            "KCLE": [],
+            "KCLT": [],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": []
+          }
+        },
+        "sustain8": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [
+              41.90218361111111
+            ],
+            "KCLE": [
+              41.90244777777778
+            ],
+            "KCLT": [
+              40.94209111111111
+            ],
+            "KCVG": [
+              33.94936138888889
+            ],
+            "KBNA": [
+              42.94125722222222
+            ],
+            "KDEN": [
+              36.943126666666664
+            ]
+          }
+        },
+        "two2": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [],
+            "KCLE": [],
+            "KCLT": [],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": [
+              198.9432625
+            ]
+          }
+        },
+        "negative2": {
+          "count": 0,
+          "alerts": {
+            "KRDU": [],
+            "KCLE": [],
+            "KCLT": [],
+            "KCVG": [],
+            "KBNA": [],
+            "KDEN": []
+          }
+        },
+        "two4": {
+          "count": 6,
+          "alerts": {
+            "KRDU": [
+              50.90316027777778,
+              178.90220666666667
+            ],
+            "KCLE": [
+              47.90190027777778,
+              182.9024677777778
+            ],
+            "KCLT": [
+              51.96748888888889,
+              176.94796
+            ],
+            "KCVG": [
+              56.939350555555556,
+              181.938625
+            ],
+            "KBNA": [
+              52.94003861111111,
+              176.94473583333334
+            ],
+            "KDEN": [
+              39.189456388888885,
+              174.9481288888889
+            ]
+          }
+        },
+        "two8": {
+          "count": 6,
+          "alerts": {
+            "KRDU": [
+              41.90218361111111,
+              176.9028847222222
+            ],
+            "KCLE": [
+              41.90244777777778,
+              171.90261722222223
+            ],
+            "KCLT": [
+              40.94209111111111,
+              172.94789166666666
+            ],
+            "KCVG": [
+              33.94936138888889,
+              172.94790111111112
+            ],
+            "KBNA": [
+              42.94125722222222,
+              169.94743944444446
+            ],
+            "KDEN": [
+              36.943126666666664,
+              169.94729972222223
+            ]
+          }
+        }
+      }
+    },
+    {
+      "meta": {
+        "KSAN": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 0
+        },
+        "KMDW": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 1
+        },
+        "KOKC": {
+          "fit": 92,
+          "n": 238,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 0
+        },
+        "KMCI": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 3
+        },
+        "KTPA": {
+          "fit": 93,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 1
+        },
+        "KSLC": {
+          "fit": 92,
+          "n": 240,
+          "superseded": 0,
+          "invalid": 0,
+          "corrections": 8
+        }
+      },
+      "n": 1438,
+      "plan_sha": "725d76b3745f5e7670953c5cd51ea72d9b354a31ac0d996be0017f961f5113e4",
+      "facts_sha": "649a55d379be8368d42c9332c4d058854b163aef94af3055bd23b586e65bd2c8",
+      "primary": {
+        "natural": {
+          "count": 0,
+          "alerts": {
+            "KSAN": [],
+            "KTPA": [],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": []
+          }
+        },
+        "sustain8": {
+          "count": 0,
+          "alerts": {
+            "KSAN": [
+              24.902692777777776
+            ],
+            "KTPA": [
+              23.941303055555554
+            ],
+            "KOKC": [
+              75.94017166666667
+            ],
+            "KMDW": [
+              28.94194388888889
+            ],
+            "KMCI": [
+              39.97477
+            ],
+            "KSLC": [
+              24.974626944444445
+            ]
+          }
+        },
+        "two2": {
+          "count": 4,
+          "alerts": {
+            "KSAN": [
+              49.90307361111111,
+              170.902675
+            ],
+            "KTPA": [
+              36.94122055555555,
+              214.9417938888889
+            ],
+            "KOKC": [],
+            "KMDW": [
+              75.94199222222223,
+              202.94151527777777
+            ],
+            "KMCI": [],
+            "KSLC": [
+              51.978225,
+              183.9685613888889
+            ]
+          }
+        },
+        "negative2": {
+          "count": 2,
+          "alerts": {
+            "KSAN": [],
+            "KTPA": [
+              39.96534833333333,
+              204.94117222222224
+            ],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": [
+              44.97219694444444,
+              202.97866666666667
+            ]
+          }
+        },
+        "two4": {
+          "count": 5,
+          "alerts": {
+            "KSAN": [
+              31.902265833333335,
+              156.90278138888888
+            ],
+            "KTPA": [
+              27.951662777777777,
+              180.95266055555555
+            ],
+            "KOKC": [
+              163.94711777777778
+            ],
+            "KMDW": [
+              28.94194388888889,
+              167.9418613888889
+            ],
+            "KMCI": [
+              45.94851111111111,
+              173.94788916666667
+            ],
+            "KSLC": [
+              29.971815555555555,
+              159.9710861111111
+            ]
+          }
+        },
+        "two8": {
+          "count": 6,
+          "alerts": {
+            "KSAN": [
+              24.902692777777776,
+              156.90278138888888
+            ],
+            "KTPA": [
+              23.941303055555554,
+              173.94847972222223
+            ],
+            "KOKC": [
+              75.94017166666667,
+              159.94636277777778
+            ],
+            "KMDW": [
+              28.94194388888889,
+              160.9800775
+            ],
+            "KMCI": [
+              39.97477,
+              160.9805838888889
+            ],
+            "KSLC": [
+              24.974626944444445,
+              158.97293055555556
+            ]
+          }
+        }
+      },
+      "PH24": {
+        "natural": {
+          "count": 0,
+          "alerts": {
+            "KSAN": [],
+            "KTPA": [],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": []
+          }
+        },
+        "sustain8": {
+          "count": 0,
+          "alerts": {
+            "KSAN": [
+              36.90275777777778
+            ],
+            "KTPA": [
+              29.94139861111111
+            ],
+            "KOKC": [],
+            "KMDW": [
+              29.939790555555554
+            ],
+            "KMCI": [
+              39.97477
+            ],
+            "KSLC": [
+              29.971815555555555
+            ]
+          }
+        },
+        "two2": {
+          "count": 1,
+          "alerts": {
+            "KSAN": [
+              77.90216277777778
+            ],
+            "KTPA": [
+              73.94288611111111
+            ],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": [
+              59.97318472222222,
+              183.9685613888889
+            ]
+          }
+        },
+        "negative2": {
+          "count": 0,
+          "alerts": {
+            "KSAN": [],
+            "KTPA": [
+              204.94117222222224
+            ],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": [
+              210.96802833333334
+            ]
+          }
+        },
+        "two4": {
+          "count": 4,
+          "alerts": {
+            "KSAN": [
+              53.902208055555555,
+              176.90289805555557
+            ],
+            "KTPA": [
+              30.940186944444445
+            ],
+            "KOKC": [
+              178.9419963888889
+            ],
+            "KMDW": [
+              29.939790555555554,
+              167.9418613888889
+            ],
+            "KMCI": [
+              45.94851111111111,
+              173.94788916666667
+            ],
+            "KSLC": [
+              29.971815555555555,
+              159.9710861111111
+            ]
+          }
+        },
+        "two8": {
+          "count": 5,
+          "alerts": {
+            "KSAN": [
+              36.90275777777778,
+              167.90184527777777
+            ],
+            "KTPA": [
+              29.94139861111111,
+              173.94847972222223
+            ],
+            "KOKC": [
+              179.94219305555555
+            ],
+            "KMDW": [
+              29.939790555555554,
+              160.9800775
+            ],
+            "KMCI": [
+              39.97477,
+              160.9805838888889
+            ],
+            "KSLC": [
+              29.971815555555555,
+              158.97293055555556
+            ]
+          }
+        }
+      },
+      "prior": {
+        "natural": {
+          "count": 0,
+          "alerts": {
+            "KSAN": [],
+            "KTPA": [],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": []
+          }
+        },
+        "sustain8": {
+          "count": 0,
+          "alerts": {
+            "KSAN": [
+              34.90263361111111
+            ],
+            "KTPA": [
+              31.941091666666665
+            ],
+            "KOKC": [
+              93.9406636111111
+            ],
+            "KMDW": [
+              36.94262333333333
+            ],
+            "KMCI": [
+              69.9416313888889
+            ],
+            "KSLC": [
+              31.96846638888889
+            ]
+          }
+        },
+        "two2": {
+          "count": 1,
+          "alerts": {
+            "KSAN": [
+              78.90178333333333,
+              178.90222694444444
+            ],
+            "KTPA": [
+              67.94065916666666
+            ],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": [
+              73.96830777777778
+            ]
+          }
+        },
+        "negative2": {
+          "count": 1,
+          "alerts": {
+            "KSAN": [],
+            "KTPA": [
+              66.94041166666666
+            ],
+            "KOKC": [],
+            "KMDW": [],
+            "KMCI": [],
+            "KSLC": [
+              68.96962416666666,
+              215.96987055555556
+            ]
+          }
+        },
+        "two4": {
+          "count": 4,
+          "alerts": {
+            "KSAN": [
+              50.90318,
+              165.90259972222222
+            ],
+            "KTPA": [
+              35.94233638888889,
+              187.94038305555554
+            ],
+            "KOKC": [
+              172.9480061111111
+            ],
+            "KMDW": [
+              37.95061333333334,
+              171.94720777777778
+            ],
+            "KMCI": [],
+            "KSLC": [
+              36.96989888888889,
+              167.97614083333335
+            ]
+          }
+        },
+        "two8": {
+          "count": 5,
+          "alerts": {
+            "KSAN": [
+              34.90263361111111,
+              161.90404916666665
+            ],
+            "KTPA": [
+              31.941091666666665,
+              177.9462661111111
+            ],
+            "KOKC": [
+              168.94803805555554
+            ],
+            "KMDW": [
+              36.94262333333333,
+              164.94706666666667
+            ],
+            "KMCI": [
+              69.9416313888889,
+              177.9501627777778
+            ],
+            "KSLC": [
+              31.96846638888889,
+              162.9708425
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "sources": {
+    "experiments/E218-small-receipt/run.py": "0f2bd32bffc397b768ed313b0a163cb1a31fe4f4006da24e9e135de917dd625a",
+    "experiments/E215-receipt/run.py": "f5dfad7c57da5be42a3edde56e51bdcc408f323161d9616ca6d17db098b92830",
+    "experiments/E216-rolling/results/facts.jsonl": "77e4596af0c46e43fc1b3d2bddf1569e61069f16b8cfa1b46af4d0b04885ab38",
+    "experiments/E217-distinct/results/facts.jsonl": "496d9305355e4a3e741a8b07c323b92271c58beeb9c6f373202ac95ead0735f2",
+    "experiments/E218-small-receipt/fetch.py": "b0e35268735b0079a63deedb08513f34b1449feade3dbf70a349b55e24d3440f",
+    "experiments/E218-small-receipt/protocol.json": "8c15c1afc0f5f422b3195e7f3769fe13f4ccffe66f7abcebb26454879efafd51",
+    "experiments/E218-small-receipt/input/manifest.json": "f718b70d83b932949aba42f7e00e3f53beb033a695e20ac09d65e96e30a027f3",
+    "experiments/E218-small-receipt/input/early-manifest.json": "b15cf43baf2eba68d1dd66f6bd2df2f34b6a17697119199249a3933d5345ed7f",
+    "fleetcal/episodes.py": "b592277d95662c42c86c6927fd2921ac003c4e70bf846122af479eb8effce066",
+    "fleetcal/recurrent.py": "2b58c572583cbf6f9b0bd2e4e0f2a122557e97dfa82538695752bbd1c30fd262",
+    "fleetcal/live.py": "a61db1e4775f1c164e27c4fadbdc8edc6657d510b67f5f921c3b1b38a293e6b5"
+  },
+  "total": {
+    "primary": {
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 5,
+      "negative2": 2,
+      "two4": 11,
+      "two8": 12
+    },
+    "PH24": {
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 0,
+      "two4": 9,
+      "two8": 11
+    },
+    "prior": {
+      "natural": 0,
+      "sustain8": 0,
+      "two2": 1,
+      "negative2": 1,
+      "two4": 10,
+      "two8": 11
+    }
+  },
+  "checks": {
+    "coverage": true,
+    "positive2": false,
+    "negative2": false,
+    "positive4": true,
+    "positive8": true,
+    "natural_workload": true,
+    "persistent_duplicates": true
+  },
+  "trace_sha": "92c2e52369023a978123592d326ea6e166572e1adc341be5b005b4086af3b087"
+}

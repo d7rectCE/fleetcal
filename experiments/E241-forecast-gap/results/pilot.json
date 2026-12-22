@@ -1,0 +1,177 @@
+{
+  "inputs": {
+    "versions": [
+      "3.12.10",
+      "0.26.1",
+      "2.3.5"
+    ],
+    "sha256": {
+      "docs/research/forecast-gap.md": "38f4db544183d100cae4770ea63b0950b2903d93a3d534c92da3a89cb3ef6ed5",
+      "fleetcal/forecast_gap.py": "877b1c39f59f3969b8e81535ef2748a90bf048f25d85dd111bac5d3b4fe6faee",
+      "fleetcal/annotate_gap.py": "9c40db68699d68e573082e9997b6c1efe41a36a003d470ea5c971733884e547e",
+      "tests/test_forecast_gap.py": "3f3e61288d8c2e99cce74e8f7154f4ecfe82e45478f9c0d94cc6a2ecc95543fe",
+      "tests/test_forecast_gap_cli.py": "0a6e08299a579930b2308cfaeffc5d401beb4af344363972ea824263a3da20e8",
+      "docs/forecast-gap-log.md": "f280d9881a103fac8461a998b180ce79c6fc34d408b588b2ac92bed378472f13",
+      "experiments/E240-elexon-schedule/schedule.py": "4e90c0b43f4ae5c261429cfa579a496d2149bc762c55c70a47e4e7bf5a8b8a82",
+      "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+      "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+      "docs/research/markov-selective/night/step-15.json": "4cb3cd3c655193def09f46998378bcb0756e382e7338b314fe6c35be009121dc",
+      "experiments/E241-forecast-gap/results/protocol.md": "c8c3340bb05516a2e2f1ac0c56547f0e563f7287d2864392a98fc1a59585b2bb",
+      "experiments/E241-forecast-gap/pilot.py": "59e585253a010a8661f0f498ae8a40c350fffd63fa001055732d26181a4b5822",
+      "experiments/E241-forecast-gap/gap_path.py": "b24f495c1546e8d19317383442584f7ec14cfd21db35988db5d760f0f8916536",
+      "experiments/E241-forecast-gap/gap_grid.py": "02bf10d8a9a46acffc5251f991f240b798e31f812a1df79aa4f03433356d1817",
+      "experiments/E241-forecast-gap/acquire.py": "7cf665455ff62762cec2b8b5991803382040d968a6649bcd416ebdf11a9ee12a",
+      "experiments/E241-forecast-gap/test_gap_pilot.py": "3fa24248ef98fbb55a9d7fb6533824f1164b46563de500b5d457a2ba9c49bc98"
+    }
+  },
+  "cases": [
+    {
+      "case": 0,
+      "coverage": {
+        "anchor": "2022-02-15T00:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 1,
+        "delayed": 0,
+        "max_extra_s": 0,
+        "publication_T": "2022-02-19T00:00:00Z",
+        "reveal_T": "2022-02-19T00:00:00Z",
+        "raw": {
+          "NDF_rows": 2161,
+          "NDF_duplicates": 1,
+          "INDO_rows": 721,
+          "INDO_duplicates": 0,
+          "ambiguous": 0
+        }
+      },
+      "decisions": {
+        "gap": {
+          "flags": 160,
+          "standalone": 157,
+          "adwin": null,
+          "ddm": null,
+          "ph": 160,
+          "cusum": null,
+          "zmax": null
+        },
+        "binary": {
+          "flags": 160,
+          "standalone": 157,
+          "adwin": null,
+          "ddm": null,
+          "ph": 160,
+          "cusum": null,
+          "zmax": null
+        }
+      },
+      "cli": {
+        "flags": "6cc10ac2eafa7f3e22c005654416ae24d45f1a382962290d49f4cfb4d898023f",
+        "standalone": "ad9fb46fba50406ce22ee50ba8c7fe2905b939b796a2ca9b40862e7bae8afe05"
+      },
+      "sha256": "73195c05853e0bdd8db893155053d097426cd98ce6cb7ed3c8aebaa60880db93"
+    },
+    {
+      "case": 1,
+      "coverage": {
+        "anchor": "2022-06-14T23:00:00Z",
+        "prefix": 720,
+        "through_T": 336,
+        "valid": 720,
+        "first_gap": null,
+        "errors": {},
+        "early_INDO": 1,
+        "delayed": 0,
+        "max_extra_s": 0,
+        "publication_T": "2022-06-18T23:00:00Z",
+        "reveal_T": "2022-06-18T23:00:00Z",
+        "raw": {
+          "NDF_rows": 2161,
+          "NDF_duplicates": 1,
+          "INDO_rows": 721,
+          "INDO_duplicates": 0,
+          "ambiguous": 0
+        }
+      },
+      "decisions": {
+        "gap": {
+          "flags": 210,
+          "standalone": 210,
+          "adwin": null,
+          "ddm": null,
+          "ph": null,
+          "cusum": 210,
+          "zmax": 214
+        },
+        "binary": {
+          "flags": 419,
+          "standalone": 419,
+          "adwin": null,
+          "ddm": null,
+          "ph": null,
+          "cusum": 420,
+          "zmax": 419
+        }
+      },
+      "cli": {},
+      "sha256": "0c32d2f103f331c53f81598b30ed94b92b1feffb12434548d561697dc55e4fae"
+    },
+    {
+      "case": 2,
+      "coverage": {
+        "anchor": "2022-02-15T00:00:00Z",
+        "prefix": 204,
+        "through_T": 204,
+        "valid": 718,
+        "first_gap": {
+          "tick": 205,
+          "start": "2022-02-16T06:00:00Z",
+          "errors": [
+            "actual_missing"
+          ]
+        },
+        "errors": {
+          "actual_missing": 1,
+          "N_ambiguous": 1
+        },
+        "early_INDO": 1,
+        "delayed": 2,
+        "max_extra_s": 1801.0,
+        "publication_T": null,
+        "reveal_T": null,
+        "raw": {
+          "NDF_rows": 2162,
+          "NDF_duplicates": 1,
+          "INDO_rows": 720,
+          "INDO_duplicates": 0,
+          "ambiguous": 1
+        }
+      },
+      "decisions": {
+        "gap": {
+          "flags": 159,
+          "standalone": 157,
+          "adwin": 160,
+          "ddm": null,
+          "ph": null,
+          "cusum": 159,
+          "zmax": 159
+        },
+        "binary": {
+          "flags": 159,
+          "standalone": 157,
+          "adwin": 160,
+          "ddm": null,
+          "ph": null,
+          "cusum": 159,
+          "zmax": 159
+        }
+      },
+      "cli": {},
+      "sha256": "aebd1e73bf1a7b35dd8b800457d2491d390cc83367d078b5f2ead002c7d90b1d"
+    }
+  ],
+  "seconds": 3.1545231000054628
+}

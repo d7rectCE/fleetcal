@@ -1,0 +1,19 @@
+{
+  "addresses": [
+    "KDTW",
+    "KIAD",
+    "KSTL",
+    "KBWI",
+    "KPDX",
+    "KLAS"
+  ],
+  "horizon": 240,
+  "stride": 6,
+  "recovery": 36,
+  "alpha": 0.05,
+  "delta": 0.1,
+  "rule": "fixed80",
+  "first_mass": 0,
+  "mode": "standalone",
+  "scale": 4
+}

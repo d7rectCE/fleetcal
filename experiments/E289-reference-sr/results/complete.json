@@ -1,0 +1,29 @@
+{
+  "seeds": [
+    28911,
+    28912
+  ],
+  "per_seed": {
+    "A": 20000,
+    "B": 5000,
+    "C": 5000,
+    "hetero": 5000,
+    "AQ": 8000,
+    "BQ": 8000
+  },
+  "fields": [
+    "onset",
+    "safe",
+    "full",
+    "plug",
+    "nominal",
+    "solo",
+    "oracleA",
+    "meanA",
+    "tuned",
+    "equal",
+    "empty529",
+    "empty720"
+  ],
+  "seconds": 90.57800000003772
+}

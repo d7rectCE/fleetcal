@@ -1,0 +1,22 @@
+{
+  "cases": [
+    {
+      "n": 14400,
+      "raw": 0,
+      "issues": 0,
+      "last_complete": true
+    },
+    {
+      "n": 14400,
+      "raw": 3,
+      "issues": 1,
+      "last_complete": true
+    },
+    {
+      "n": 14483,
+      "raw": 80,
+      "issues": 0,
+      "last_complete": false
+    }
+  ]
+}

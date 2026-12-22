@@ -1,0 +1,450 @@
+{
+  "tuning": {
+    "E208": 0.44225,
+    "sum": 0.51675,
+    "flat": 0.4875,
+    "sparse": 0.56575,
+    "blend": 0.55075,
+    "early": 0.56325
+  },
+  "selected": "sparse",
+  "pilot": 60,
+  "seeds": {
+    "214116": {
+      "near": {
+        "total": 1,
+        "n": 400000,
+        "EV": 0.00025,
+        "upper": 0.002054000508230857,
+        "pass": true
+      },
+      "noisy": {
+        "total": 112,
+        "n": 400000,
+        "EV": 0.027999999999999997,
+        "upper": 0.03630075631444098,
+        "pass": true
+      },
+      "dependent": {
+        "total": 93,
+        "n": 400000,
+        "EV": 0.02325,
+        "upper": 0.030892423983503746,
+        "pass": true
+      },
+      "same": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.925875,
+          "after": 0.813375,
+          "bounds": [
+            0.8008671664998356,
+            0.825442200103325
+          ],
+          "wins": 0,
+          "losses": 900,
+          "gain_lower": -0.12275122998107114,
+          "penalized_delay": [
+            138.23075,
+            155.2805
+          ]
+        },
+        "PH192": {
+          "before": 0.861625,
+          "after": 0.764,
+          "bounds": [
+            0.7504288679563078,
+            0.7772001385035757
+          ],
+          "wins": 0,
+          "losses": 781,
+          "gain_lower": -0.10728559183142654,
+          "penalized_delay": [
+            142.4815,
+            157.45925
+          ]
+        }
+      },
+      "two": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.433625,
+          "after": 0.562,
+          "bounds": [
+            0.5463276167445149,
+            0.5775853368796209
+          ],
+          "wins": 1111,
+          "losses": 84,
+          "gain_lower": 0.114093792644042,
+          "penalized_delay": [
+            171.193125,
+            166.70775
+          ]
+        },
+        "PH192": {
+          "before": 0.4095,
+          "after": 0.52975,
+          "bounds": [
+            0.5140070033210984,
+            0.5454512298332899
+          ],
+          "wins": 1033,
+          "losses": 71,
+          "gain_lower": 0.1065569131235311,
+          "penalized_delay": [
+            172.713625,
+            168.209375
+          ]
+        }
+      },
+      "six": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.167375,
+          "after": 0.26875,
+          "bounds": [
+            0.25494067650535596,
+            0.282884206028093
+          ],
+          "wins": 858,
+          "losses": 47,
+          "gain_lower": 0.0890478873785137,
+          "penalized_delay": [
+            184.756,
+            179.44425
+          ]
+        },
+        "PH192": {
+          "before": 0.158625,
+          "after": 0.2565,
+          "bounds": [
+            0.2429065780982133,
+            0.27043554634986444
+          ],
+          "wins": 827,
+          "losses": 44,
+          "gain_lower": 0.08578314495425855,
+          "penalized_delay": [
+            185.263875,
+            180.0595
+          ]
+        }
+      },
+      "twelve": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.05675,
+          "after": 0.104,
+          "bounds": [
+            0.094636759364649,
+            0.11392112402184053
+          ],
+          "wins": 412,
+          "losses": 34,
+          "gain_lower": 0.03808664806252845,
+          "penalized_delay": [
+            189.269375,
+            186.58725
+          ]
+        },
+        "PH192": {
+          "before": 0.05375,
+          "after": 0.097375,
+          "bounds": [
+            0.08829223178649624,
+            0.10702513357752184
+          ],
+          "wins": 383,
+          "losses": 34,
+          "gain_lower": 0.0346998782800376,
+          "penalized_delay": [
+            189.46125,
+            186.982
+          ]
+        }
+      },
+      "small": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.668,
+          "after": 0.765625,
+          "bounds": [
+            0.7520845468016155,
+            0.7787921703313201
+          ],
+          "wins": 847,
+          "losses": 66,
+          "gain_lower": 0.08491930723277744,
+          "penalized_delay": [
+            451.390375,
+            415.669375
+          ]
+        },
+        "PH192": {
+          "before": 0.419125,
+          "after": 0.513,
+          "bounds": [
+            0.49724627736173,
+            0.5287354717234971
+          ],
+          "wins": 803,
+          "losses": 52,
+          "gain_lower": 0.08171105772533871,
+          "penalized_delay": [
+            497.23875,
+            470.221125
+          ]
+        }
+      },
+      "repeat": {
+        "both": 0.230625,
+        "lower": 0.21753495315715446,
+        "third": 0,
+        "n": 8000
+      },
+      "sustained": {
+        "duplicate": 0.0,
+        "upper": 0.0007486526880177829,
+        "n": 8000
+      }
+    },
+    "214216": {
+      "near": {
+        "total": 5,
+        "n": 400000,
+        "EV": 0.00125,
+        "upper": 0.0037916575934023007,
+        "pass": true
+      },
+      "noisy": {
+        "total": 150,
+        "n": 400000,
+        "EV": 0.0375,
+        "upper": 0.04696885963966017,
+        "pass": true
+      },
+      "dependent": {
+        "total": 128,
+        "n": 400000,
+        "EV": 0.032,
+        "upper": 0.04081333834632312,
+        "pass": true
+      },
+      "same": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.917875,
+          "after": 0.810125,
+          "bounds": [
+            0.7975381704881408,
+            0.822275786052674
+          ],
+          "wins": 0,
+          "losses": 862,
+          "gain_lower": -0.11781909005260179,
+          "penalized_delay": [
+            138.605125,
+            155.269875
+          ]
+        },
+        "PH192": {
+          "before": 0.849875,
+          "after": 0.757,
+          "bounds": [
+            0.743299779677383,
+            0.7703390868725781
+          ],
+          "wins": 0,
+          "losses": 743,
+          "gain_lower": -0.10233360960864302,
+          "penalized_delay": [
+            143.0145,
+            157.628
+          ]
+        }
+      },
+      "two": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.4445,
+          "after": 0.573625,
+          "bounds": [
+            0.5579943731412178,
+            0.5891522574491836
+          ],
+          "wins": 1086,
+          "losses": 53,
+          "gain_lower": 0.11559434016283059,
+          "penalized_delay": [
+            170.51425,
+            165.976625
+          ]
+        },
+        "PH192": {
+          "before": 0.416875,
+          "after": 0.538375,
+          "bounds": [
+            0.5226444224440832,
+            0.5540517014851825
+          ],
+          "wins": 1015,
+          "losses": 43,
+          "gain_lower": 0.10852722908710856,
+          "penalized_delay": [
+            172.172125,
+            167.694
+          ]
+        }
+      },
+      "six": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.1625,
+          "after": 0.272375,
+          "bounds": [
+            0.25850440460912405,
+            0.28656537687698447
+          ],
+          "wins": 929,
+          "losses": 50,
+          "gain_lower": 0.09712452378302051,
+          "penalized_delay": [
+            184.771125,
+            179.307
+          ]
+        },
+        "PH192": {
+          "before": 0.156375,
+          "after": 0.260125,
+          "bounds": [
+            0.24646624561225075,
+            0.2741207759841642
+          ],
+          "wins": 875,
+          "losses": 45,
+          "gain_lower": 0.091387920939893,
+          "penalized_delay": [
+            185.214,
+            179.947375
+          ]
+        }
+      },
+      "twelve": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.05775,
+          "after": 0.10675,
+          "bounds": [
+            0.09727395231233793,
+            0.11678000079364859
+          ],
+          "wins": 433,
+          "losses": 41,
+          "gain_lower": 0.03947411995697825,
+          "penalized_delay": [
+            189.405125,
+            186.411125
+          ]
+        },
+        "PH192": {
+          "before": 0.0545,
+          "after": 0.1,
+          "bounds": [
+            0.09080458515501119,
+            0.10975902077807626
+          ],
+          "wins": 404,
+          "losses": 40,
+          "gain_lower": 0.03623226158316729,
+          "penalized_delay": [
+            189.538,
+            186.743875
+          ]
+        }
+      },
+      "small": {
+        "n": 8000,
+        "standalone": {
+          "before": 0.67575,
+          "after": 0.773375,
+          "bounds": [
+            0.7599846420152314,
+            0.7863811547101692
+          ],
+          "wins": 835,
+          "losses": 54,
+          "gain_lower": 0.0852465807496893,
+          "penalized_delay": [
+            450.26575,
+            415.818875
+          ]
+        },
+        "PH192": {
+          "before": 0.428625,
+          "after": 0.519,
+          "bounds": [
+            0.5032480911025077,
+            0.5347252344273229
+          ],
+          "wins": 781,
+          "losses": 58,
+          "gain_lower": 0.07819015503930085,
+          "penalized_delay": [
+            495.772875,
+            470.107125
+          ]
+        }
+      },
+      "repeat": {
+        "both": 0.239625,
+        "lower": 0.22635228901587784,
+        "third": 0,
+        "n": 8000
+      },
+      "sustained": {
+        "duplicate": 0.0,
+        "upper": 0.0007486526880177829,
+        "n": 8000
+      }
+    }
+  },
+  "sources": {
+    "experiments/E214-episodes/run.py": "932f7cedcf3f9b4a0b4a7a6d81c65573d657df0727af5dcd5a8be205b175e72c",
+    "experiments/E214-episodes/protocol.json": "901ddbfefe09e93295ff22043b0734ab80b284c8d6eba6816e83199a12d8c640",
+    "experiments/E208-paired-replication/reproduce.py": "08e137b706fa97d8e36c794e6730d8a1de5274433b5822fae37a974a76c20962",
+    "fleetcal/episodes.py": "b592277d95662c42c86c6927fd2921ac003c4e70bf846122af479eb8effce066",
+    "fleetcal/paired.py": "c618c591adf1de9221fa8da53267e9ec63204207092fd40e4afe8474c66b5c02",
+    "fleetcal/risk.py": "de017bdc17643efaf8508b96edcfb97d9cb001b034fa9f1dfc6ba1ab034331d3",
+    "fleetcal/live.py": "a61db1e4775f1c164e27c4fadbdc8edc6657d510b67f5f921c3b1b38a293e6b5"
+  },
+  "files": {
+    "214116-near.npy": "3acba4fabc8d2d91eec7df7d8caced669c2c69320340c194cc08dfe19d2fe373",
+    "214116-noisy.npy": "f0426bc5b920a3593c30c6d12b59625a37bedc2d5b855670b1543f24cd6b495d",
+    "214116-dependent.npy": "ed0ba6421cc61bb11308ba38c9c2328035159a7f445187bf9a1c6596d10bb5d1",
+    "214116-same.npy": "045a129f06111f2db0af65513a669394bf51ec7ec0b54a9bc56dcdf6ef406e11",
+    "214116-two.npy": "d10529bdcfd304c174677f09f227baa88f19f8357c5267e473f70fbdc5c3e2aa",
+    "214116-six.npy": "2ea2808bbbf76852b377ee346a04d743ebe20c574e8144738f6761285108efb4",
+    "214116-twelve.npy": "d86fc6707d1f4d0416d8bca9833e094ae8a8750b200b797db7f0425ccee5ab0e",
+    "214116-small.npy": "ba0588a9187369f7ecb348c909b71195f02b5f6edf350e7add66e14860d69068",
+    "214116-repeat.npy": "f0b96fe0edff73a3f918a6af3c91e4f0d31fcbd1c2116cba7dd3caaf9b0c020b",
+    "214116-sustained.npy": "57108060ee35d1aaeec3ec481f64c9ff7385c551d738007880bd0c4adbc7f428",
+    "214216-near.npy": "5c0d1ac545955edc819f0d48ae47ccdf9a9395bad678f3daa50668e3adfc3101",
+    "214216-noisy.npy": "fff372d7b4071b662df138a9c108c02b8f414d8649e0c947a144df359c5cf322",
+    "214216-dependent.npy": "1229e1ba53c8f9f7472a163d69b637b0467c351498cb99facbbeabafa62b3466",
+    "214216-same.npy": "508bf4609ec005f41044394a7a574ee73f8ebca84026a8b3f205b3dfa30c26d5",
+    "214216-two.npy": "8cad04b01f35ba42201ff43477aec146740de46fe79e04aa2855c45026a46389",
+    "214216-six.npy": "2fd946e5df3a4c8673ff829eec416f241720935c6bb0ef3090a4bdf1b4b8d1db",
+    "214216-twelve.npy": "5ef5f85eec1dd705607c72434a02afd653e357873a8267e3ba3233a14a7a804a",
+    "214216-small.npy": "6964beb1cfa1b69f8c4a5c4835bee59c7502232f7cdf27a81fc10a4b6c61261b",
+    "214216-repeat.npy": "bbd88bf35416465e233c4abec7bf892119083e431519070032e657fe5b4b309c",
+    "214216-sustained.npy": "976d644353ca83a122fd8448a45520beef0957db4b30b868c8e8131385e0b0ad"
+  },
+  "checks": {
+    "null": true,
+    "gain": true,
+    "absolute": false,
+    "repeat": false,
+    "duplicate": true
+  }
+}

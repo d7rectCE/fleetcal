@@ -1,0 +1,93 @@
+{
+  "inputs": {
+    "protocol": "c8c3340bb05516a2e2f1ac0c56547f0e563f7287d2864392a98fc1a59585b2bb",
+    "cache_index": "8974c0b4b8478379a1d5a09ae63fb7337e7653ecd66279c9eea7c7eb09498abc",
+    "pilot_inputs": {
+      "versions": [
+        "3.12.10",
+        "0.26.1",
+        "2.3.5"
+      ],
+      "sha256": {
+        "docs/research/forecast-gap.md": "38f4db544183d100cae4770ea63b0950b2903d93a3d534c92da3a89cb3ef6ed5",
+        "fleetcal/forecast_gap.py": "877b1c39f59f3969b8e81535ef2748a90bf048f25d85dd111bac5d3b4fe6faee",
+        "fleetcal/annotate_gap.py": "9c40db68699d68e573082e9997b6c1efe41a36a003d470ea5c971733884e547e",
+        "tests/test_forecast_gap.py": "3f3e61288d8c2e99cce74e8f7154f4ecfe82e45478f9c0d94cc6a2ecc95543fe",
+        "tests/test_forecast_gap_cli.py": "0a6e08299a579930b2308cfaeffc5d401beb4af344363972ea824263a3da20e8",
+        "docs/forecast-gap-log.md": "f280d9881a103fac8461a998b180ce79c6fc34d408b588b2ac92bed378472f13",
+        "experiments/E240-elexon-schedule/schedule.py": "4e90c0b43f4ae5c261429cfa579a496d2149bc762c55c70a47e4e7bf5a8b8a82",
+        "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+        "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+        "docs/research/markov-selective/night/step-15.json": "4cb3cd3c655193def09f46998378bcb0756e382e7338b314fe6c35be009121dc",
+        "experiments/E241-forecast-gap/results/protocol.md": "c8c3340bb05516a2e2f1ac0c56547f0e563f7287d2864392a98fc1a59585b2bb",
+        "experiments/E241-forecast-gap/pilot.py": "59e585253a010a8661f0f498ae8a40c350fffd63fa001055732d26181a4b5822",
+        "experiments/E241-forecast-gap/gap_path.py": "b24f495c1546e8d19317383442584f7ec14cfd21db35988db5d760f0f8916536",
+        "experiments/E241-forecast-gap/gap_grid.py": "02bf10d8a9a46acffc5251f991f240b798e31f812a1df79aa4f03433356d1817",
+        "experiments/E241-forecast-gap/acquire.py": "7cf665455ff62762cec2b8b5991803382040d968a6649bcd416ebdf11a9ee12a",
+        "experiments/E241-forecast-gap/test_gap_pilot.py": "3fa24248ef98fbb55a9d7fb6533824f1164b46563de500b5d457a2ba9c49bc98"
+      }
+    },
+    "sha256_relative_to_code": {
+      "experiments/E241-forecast-gap/results/pilot.json": "2acc5cb7eb77a3a777d2a2e99dd35456d1932999bd4d5797c3f243db0449a7c8",
+      "experiments/E241-forecast-gap/reproduce.py": "62c8175b1f0b95fcdbac417c459b6ab9afd83f0ddbdf4d43cedf876e00f543cf",
+      "experiments/E241-forecast-gap/gap_summary.py": "e0f48284cdc94ca726277ca4a3fa45a11c3988f8e66e72ea96e4a53516b5d3f1",
+      "experiments/E241-forecast-gap/gap_report.py": "0c18259f29645ec7d7dce54728ce125af160d2557b49c4926f888ef658ebde76",
+      "experiments/E241-forecast-gap/test_gap_replay.py": "088824380265742f0b0eed7ecdf6c7bc09b7fae45787f7b44c6d121ec7bf9605"
+    },
+    "old_sha256_relative_to_workspace": {
+      "code/docs/research/markov-selective/night/step-14.json": "adee3865a72941c29e552b37bc64fb94fd084fe54c4b66ec428f9d595d6e9a18",
+      "code/experiments/E240-elexon-schedule/results/manifest.json": "22434d6a3f3dccd895b3e54c246c61ec8328c2738fcbc4c2e6d9870231eb3b2b",
+      "tmp/elexon-forecast/index.json": "f2927cad0dc834a5f2c04ba621f198ff17391e7c5a89492addeb6718b25d1136",
+      "code/experiments/E240-elexon-schedule/results/protocol.md": "065bd14f153e78f789891acf20d98d2f4b8913884cde6870be1f278c41efc6ea",
+      "code/experiments/E240-elexon-schedule/results/2022-08-29.json.gz": "ba7fdb24588ab968d086884a15eab310112c2dbc96e3125cadf0390bd6e07160",
+      "code/experiments/E240-elexon-schedule/results/2022-12-25.json.gz": "7f1b536ae46f32424e83dc980bb446803b46703a920823d7d35828de547454e3",
+      "code/experiments/E240-elexon-schedule/results/2023-08-28.json.gz": "f90c6cec77e7bf2351cc9734772bf42b56e5c2f0c7333d36ca0159bbfa1d43ab",
+      "code/experiments/E240-elexon-schedule/results/2023-12-25.json.gz": "e3541464146a2f0f6f5e93b13a87b4d4944d7e0d8f4268224105abf395552e5c",
+      "code/experiments/E240-elexon-schedule/results/2024-08-26.json.gz": "5ab33c999728c73ba39f3ef285519dbc7cabcb64d3b107e725a67c3eb5c4f53b",
+      "code/experiments/E240-elexon-schedule/results/2024-12-25.json.gz": "22db7536f5666c235d30e1a18394bb104edcd178fb3890b54eb98bd2527aac1d",
+      "code/experiments/E240-elexon-schedule/results/2025-08-25.json.gz": "489ba58c59b625773c84a812905e27acde74372a29ae5240b0996de4b1c714b7",
+      "code/experiments/E240-elexon-schedule/results/2025-12-25.json.gz": "1c9c20798adac52ad30098f169bf1e97972686b11d488645aac1b6f9a86e1ed3"
+    },
+    "new_requests": 272,
+    "new_datasets": {
+      "NDF": 140,
+      "INDO": 132
+    },
+    "new_rows": 392558,
+    "retries": 0,
+    "start_utc": "2026-12-16T22:47:52.659145Z",
+    "finish_utc": "2026-12-16T22:51:15.508933Z",
+    "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026."
+  },
+  "outputs_sha256": {
+    "results/inputs.json": "2e975d82f126a74c669231ed70f73fc4022ba5217b6aa8c325f9e36967207dec",
+    "results/requests.json": "0f5b409c56c8cda7ed1d1be87d88932f0c951b1d22155283194b3bd69730bc70",
+    "results/2022-02-15.json.gz": "4b61aa651216f8bfb5e072edb67cfd93e131166c57c91461fc43042fa6204801",
+    "results/2022-06-15.json.gz": "a6a1be0fd4e86a32e02088f8d05f9cf5a7fde14b47aaf9c203fa4e576aa061cf",
+    "results/2023-02-15.json.gz": "b705011fec8b086cae5c23dc2e7315e7d67fcab2c45e3a6983fdd8e9bc27bdf4",
+    "results/2023-06-15.json.gz": "1d3f3cfc20dcec30d5e0e54d7eadb28a8146a3547d133f32d611edbe55973648",
+    "results/2024-02-15.json.gz": "c7ebcb2264f2424293f7c9533a073a3effc21f34ec1bcd77e839b2ef7560a1d1",
+    "results/2024-06-15.json.gz": "5910a9cc66564aadc7dfc384a4bfc29457568d7325b28d0e98b170c6d21a1ffc",
+    "results/2025-02-15.json.gz": "5901f098612865f4194a07eec1047a3ca33b711136799cc6654a505544c1bd23",
+    "results/2025-06-15.json.gz": "1717b8fe10f86a22ba3e538ad6fdd6729e3c07c6856ba4be9231afea3337f941",
+    "results/2022-08-29.json.gz": "02cee4fa82dc17333e2498c7296549155e7b5d262c8c3d156defb38a15feec9a",
+    "results/2022-12-25.json.gz": "4c8216274c90b30438e82cf3d810f232b3c4bda5b99364c825225908b6ee793c",
+    "results/2023-08-28.json.gz": "accfc10f36e1561fa1c1a4465f8b8a109058b6f26d7c7a023b1441a1efa0f781",
+    "results/2023-12-25.json.gz": "71b96a8f101396b1c23094fe549bcedb6591a6edbebf162e7f7b0781ad5b74ce",
+    "results/2024-08-26.json.gz": "a34bc9d5f26d743ec4c76a63f486fe43e542c77565d40f2100d570a163e73827",
+    "results/2024-12-25.json.gz": "0f863ada1943c854298d402836715635af016fbe6688ef3452dfdb4025ae9f24",
+    "results/2025-08-25.json.gz": "7e201522055d10c98163c5d42a583c033d47fce1dffc1b54c9e7875c2c8047b0",
+    "results/2025-12-25.json.gz": "319c83391320dc90cfbf1b47b5cefdec7f0309c6f6ae6e162c5a6f927e2b4437",
+    "report/summary.json": "f0ac56579d6254332db3450cd944f2084ae9fc0cf50dac6164aa35a7a8391f40",
+    "report/REPORT.md": "c568eb4c3f0476a28a296a6e9975ef50f30c8986a0812f61997d88b0ae9e39b9"
+  },
+  "measurements": {
+    "created_utc": "2026-12-16T22:52:05.631272Z",
+    "pilot_s": 3.1545231000054628,
+    "retrieval_span_s": 202.849788,
+    "input_checks_this_run_s": 1.0448496000026353,
+    "analysis_s": 16.685250100010308,
+    "new_cache_bytes": 3804172,
+    "before_manifest_bytes": 5564709
+  }
+}

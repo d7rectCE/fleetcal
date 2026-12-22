@@ -1,0 +1,588 @@
+{
+  "primary": [
+    {
+      "cell": "21201_adwin",
+      "policy": "empty",
+      "r": 2,
+      "null": 0,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.012404638050409018
+        ],
+        "status": "pilot"
+      }
+    },
+    {
+      "cell": "21201_ddm",
+      "policy": "restart",
+      "r": 7,
+      "null": 0,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.012404638050409018
+        ],
+        "status": "pilot"
+      }
+    },
+    {
+      "cell": "21201_ph",
+      "policy": "restart",
+      "r": 11,
+      "null": 0,
+      "step45": {
+        "certain": 0,
+        "possible": 0,
+        "any_crossing": 0,
+        "timely_cp_bounds": [
+          0.0,
+          0.012404638050409018
+        ],
+        "status": "pilot"
+      }
+    }
+  ],
+  "counterexamples": [
+    {
+      "policy": "empty",
+      "burst": 2,
+      "passing_nonempty_counts": [
+        0
+      ],
+      "pi": 0.03225806451612903,
+      "null_ev": 0.45103678127269664,
+      "p_at_burst_with_empty_bank": 0.00014549573589441828
+    },
+    {
+      "policy": "restart",
+      "burst": 3,
+      "passing_nonempty_counts": [
+        0,
+        1,
+        2
+      ],
+      "pi": 0.047619047619047616,
+      "null_ev": 2.147794226496259,
+      "p_at_burst_with_empty_bank": 2.518193951298129e-05
+    }
+  ],
+  "by_policy": {
+    "21201_adwin": {
+      "restart": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 3,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 2,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": 2,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 0,
+        "bank_flags": 0,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      }
+    },
+    "21201_ddm": {
+      "restart": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": 7,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": 5,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 1,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 16,
+        "bank_flags": 22,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      }
+    },
+    "21201_ph": {
+      "restart": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": 11,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "empty": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "poisson": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": 5,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 1,
+            "any_crossing": 4,
+            "timely_cp_bounds": [
+              0.0,
+              0.019612599628702352
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 4,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      },
+      "rank": {
+        "nonempty": 26,
+        "bank_flags": 31,
+        "first_passing_ordinal": null,
+        "false": 0,
+        "ev_bounds": [
+          0.0,
+          1.2404638050409018
+        ],
+        "alternatives": {
+          "step25": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "step45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          },
+          "ramp45": {
+            "certain": 0,
+            "possible": 0,
+            "any_crossing": 0,
+            "timely_cp_bounds": [
+              0.0,
+              0.012404638050409018
+            ],
+            "status": "pilot"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "stage": "Before E224 field scoring, after toy pilot. Additional coverage audit, no change to the primary plan. Also show the subset of files without any shared (well,timestamp) in E223. Preserve the originally charged K=30 and do not claim independent wells.",
+  "duplicates": {
+    "3w-0-WELL-00001_20170201160311": 3410,
+    "3w-4-WELL-00001_20170316170000": 3575,
+    "3w-1-WELL-00006_20180617190257": 1801,
+    "3w-5-WELL-00016_20180426135108": 3177
+  },
+  "note": "11963 matching timestamps have identical 16 signal values, treating paired NaNs as equal. No shared labeled starts. File ranks 5 and 6 for class 1 do not exist. No replacements."
+}

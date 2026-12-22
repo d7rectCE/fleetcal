@@ -1,0 +1,44 @@
+{
+  "source": {
+    "run": "23c446689d657430b9e2eaf71ca39f7835bcc68959975b96bd1bc86bc839f58e",
+    "engine": "0b13c30d14386f99829cfd006b759040f94052fb05bd3be925176c2752b34210",
+    "protocol": "a08cd3023608784b69941e1bb520d16deb7c1beb4d31acd5a1ce81ae49040151"
+  },
+  "INSECTS": {
+    "manifest": "ae5f1f06ca3e58865553635d92834efa51a2719d6950b6730f14e0716ab62661",
+    "input": {
+      "E223_protocol": "daf3a2c5297027f533427afcd9e595f9916740b7d6ca2b50112b4ba8b536a394",
+      "E223_summary": "3e70d74079ed87f4c7690f429c9ff4de4a4b7e693b96294e68aceb67881b12e5",
+      "abrupt_balanced.csv": "f368a6f4b7f28ce2e9aa0a9e542e1f6924999cae3e8607f0637549798cb7b94a",
+      "gradual_balanced.csv": "69128fe3743645e6ac04727603d22a71e6a5d4611b2b4c6b342959d642f48c0b",
+      "incremental_abrupt_balanced.csv": "c1cd19d429844349009311fa372ee700d5bf0e21545fb61d0d3fba724123188b",
+      "incremental_reoccurring_balanced.csv": "f267c0fb1f4e1d68967e2a694305146425181c19a7d3c282b67b252b98407c7a",
+      "incremental_balanced.csv": "0f2a87e7f1bf9a2ede162deff83dec21fa39a3bdd1d3311c93301fea5c088a34"
+    }
+  },
+  "UCI gas": {
+    "manifest": "3f37832117a5f8c47b13c5083b40788b1d974adda0a25f823f613c88e148ed4c",
+    "input": {
+      "archive": "8b6323b801363e11343ba1a5a7718e76666b715e753b3a40dbdfd1838d953fe7",
+      "streams": {
+        "ethylene_CO.txt": {
+          "member": "ethylene_CO.txt",
+          "sha256": "eb979ebf40f22bb7206b4fdd335fad6da51ad0289d2a37fdb1fff2f6e425487e",
+          "crc": 489814878,
+          "size": 642945087
+        },
+        "ethylene_methane.txt": {
+          "member": "ethylene_methane.txt",
+          "sha256": "a00f383f2734850cf61370dc687cb09e9b400648549567a2f6a43e5c6a99aaf2",
+          "crc": 3160548371,
+          "size": 638311247
+        }
+      }
+    }
+  },
+  "outputs": {
+    "summary.json": "9c044cc13e97b20ee90b0ca739892ac5a3cee6aaa5eeb305846bf563026b134d",
+    "details.json": "a400e5f840fc4df043756e7afcddeadb51a7e23e3214182b8d6cb23d676b3bb9",
+    "table.csv": "ce3b127ec0d0e59a707649be8fb5ecdbe6f12ccb740ef810c42d64d323e65ba4"
+  }
+}

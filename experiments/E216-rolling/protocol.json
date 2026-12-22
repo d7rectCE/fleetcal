@@ -1,0 +1,29 @@
+{
+  "previous": "E214 first detection d=.01 at 192 increased 43–44 to 56–57%, but two sustained changes were separated in only 23–24%, E215 known-bias replay 0/6 second alarms.",
+  "fixed": "Retain grid, thresholds, null, recovery=96 for H=720 unless screening selects another length. Rolling check at each tick after complete recovery window. Start only at next unused global grid start. Fixed mass on grid never renews. H=720,K=100,step=24, nominal E[V]<=.05. Before seeing outcomes of any new station.",
+  "screen": {
+    "seed": 216016,
+    "n": 4000,
+    "durations": [
+      36,
+      48,
+      60,
+      72,
+      96
+    ],
+    "profiles": "weights extra first 0, .25, .50 crossed with (a) stake .8 (b) .9 (c) .99 before the first discrepancy in previous ticks, .8 otherwise (d) .85 before first discrepancy; thereafter .1/(.1+2*running fraction of negative differences), clipped .35 to .90. Stake constant within each start. Compare paired outcomes with same oracle-free decision threshold.",
+    "selection": "Choose profile maximizing 0.25 hit(d=0)+0.50 hit(d=.01)+0.25 hit(d=.03) by 192 after +.10; require >=.85 at d=0 and >=.53 at d=.01 or retain E214 sparse. Same E214 timing and generator. Then choose highest joint within-window detection at d=.01 g=.25, breaking ties by longer recovery, requiring <=2% duplicates on single +.25 and <=10% on +.10. If none pass use longest. No further tuning on validation or NOAA."
+  },
+  "validation": {
+    "seeds": [
+      216116,
+      216216
+    ],
+    "n_null": 400000,
+    "n_alt": 8000,
+    "scenarios": "E214 plus sustained +.10. Record comparative first hits using E208 max; compare by 192, 288, 384, 576 facts. Secondary PH+192 first alarms and repeated gated alarms checked by API. Descriptive adverse noise tests at d=.03,.06 and g=.05 d=.01.",
+    "primary": "Per seed upper expected total false count <=.05 in near, noisy, dependent; lower gain >=.05 and lower hit >=.80 at d=.01 g=.10 by 192 assessed separately, additional deadline 288 and 384. Joint hit lower >=.80 for two .25 shifts; duplicates upper <=.05 for .25 sustained and <=.10 for .10 sustained. E214 conditional restart proof. One-sided CP tail .05/32, separately for either direction, unmatched realized levels. Synthetic validation only."
+  },
+  "real": "E215 replay original 6 plus new holdout KBOS KPHL KMSP KIAH KSFO KPHX, same forecast, timestamp, delivery and fault protocol as E215, fixed 48 rolling recovery for 240-hour window, grid 6. First and second alerts within respective injected windows by receipt at >=4/6 on holdout. Output all issues incl natural w/out truth. Exclude training data lost due to API retention. Official source https://aviationweather.gov/data/schema/openapi.yaml",
+  "run": "python -X utf8 experiments/E216-rolling/run.py then field.py in code. Python 3.12.10 and E214 environment. Toy pilot quiet, repeated, dependent, compare with API. JSON only."
+}

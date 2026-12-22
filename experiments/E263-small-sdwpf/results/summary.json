@@ -1,0 +1,153 @@
+{
+  "source_md5": "16e40b93890d43a18946bafbd6aa3577",
+  "n": 2300,
+  "full": 2299,
+  "full_window": 2299,
+  "groups": 115,
+  "mean_corr": 0.49577241343553036,
+  "missing_lags": 27495,
+  "window_ticks": 441486,
+  "cal_seed": 26221,
+  "archive": {
+    "raw": {
+      "alerts": 37,
+      "timely": 1,
+      "early": 0,
+      "late": 36,
+      "none": 2263,
+      "funnel": [
+        2070,
+        1836,
+        11,
+        1
+      ],
+      "strong": 0,
+      "strong_hits": 0,
+      "new": 0,
+      "errors": 51539
+    },
+    "day": {
+      "alerts": 998,
+      "timely": 378,
+      "early": 0,
+      "late": 620,
+      "none": 1302,
+      "funnel": [
+        2248,
+        2011,
+        429,
+        378
+      ],
+      "strong": 666,
+      "strong_hits": 106,
+      "new": 377,
+      "errors": 171630
+    },
+    "flip1": {
+      "alerts": 1740,
+      "timely": 934,
+      "early": 0,
+      "late": 806,
+      "none": 560,
+      "funnel": [
+        2300,
+        2072,
+        934,
+        934
+      ],
+      "strong": 646,
+      "strong_hits": 269,
+      "new": 933,
+      "errors": 196717
+    },
+    "flip2": {
+      "alerts": 1734,
+      "timely": 944,
+      "early": 0,
+      "late": 790,
+      "none": 566,
+      "funnel": [
+        2300,
+        2077,
+        944,
+        944
+      ],
+      "strong": 661,
+      "strong_hits": 268,
+      "new": 943,
+      "errors": 196809
+    }
+  },
+  "swap": {
+    "26331": {
+      "model": {
+        "alerts": 2215,
+        "timely": 1851,
+        "early": 0,
+        "late": 364,
+        "none": 85,
+        "funnel": [
+          2300,
+          2300,
+          2209,
+          1851
+        ]
+      },
+      "real": {
+        "alerts": 1013,
+        "timely": 435,
+        "early": 0,
+        "late": 578,
+        "none": 1287,
+        "funnel": [
+          2300,
+          2076,
+          473,
+          435
+        ]
+      },
+      "lost": 1430,
+      "gained": 14
+    },
+    "26332": {
+      "model": {
+        "alerts": 2202,
+        "timely": 1881,
+        "early": 0,
+        "late": 321,
+        "none": 98,
+        "funnel": [
+          2300,
+          2300,
+          2189,
+          1881
+        ]
+      },
+      "real": {
+        "alerts": 994,
+        "timely": 458,
+        "early": 0,
+        "late": 536,
+        "none": 1306,
+        "funnel": [
+          2300,
+          2077,
+          485,
+          458
+        ]
+      },
+      "lost": 1434,
+      "gained": 11
+    }
+  },
+  "natural": {
+    "labels": 701,
+    "success": 19,
+    "strong": 0,
+    "strong_periods": 0,
+    "strong_hits": 0,
+    "verdict": "open"
+  },
+  "swap_pass": false,
+  "input_sha256": "18eb553152b943085b15134d1942bf1944eb03837a7022e0c022931726888f08"
+}

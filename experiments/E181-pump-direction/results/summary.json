@@ -1,0 +1,1442 @@
+{
+  "baseline": {
+    "normal": {
+      "addresses": 304,
+      "by30": 304,
+      "cycles": 304,
+      "found": 304,
+      "median": 10.0,
+      "per_address": [
+        304
+      ],
+      "rate": 1.0
+    },
+    "strong": {
+      "addresses": 280,
+      "by30": 280,
+      "cycles": 280,
+      "found": 280,
+      "median": 10.0,
+      "per_address": [
+        280
+      ],
+      "rate": 1.0
+    },
+    "weak": {
+      "addresses": 280,
+      "by30": 280,
+      "cycles": 280,
+      "found": 280,
+      "median": 11.0,
+      "per_address": [
+        280
+      ],
+      "rate": 1.0
+    }
+  },
+  "ceilings": {
+    "cusum": {
+      "normal": {
+        "addresses": 15,
+        "by30": 15,
+        "cycles": 304,
+        "found": 15,
+        "median": 10.0,
+        "per_address": [
+          15
+        ],
+        "rate": 0.049342105263157895
+      },
+      "strong": {
+        "addresses": 280,
+        "by30": 280,
+        "cycles": 280,
+        "found": 280,
+        "median": 21.0,
+        "per_address": [
+          280
+        ],
+        "rate": 1.0
+      },
+      "tested": 862,
+      "threshold": 33.97649999999999,
+      "weak": {
+        "addresses": 280,
+        "by30": 135,
+        "cycles": 280,
+        "found": 280,
+        "median": 31.0,
+        "per_address": [
+          280
+        ],
+        "rate": 1.0
+      }
+    },
+    "mean": {
+      "normal": {
+        "addresses": 15,
+        "by30": 0,
+        "cycles": 304,
+        "found": 15,
+        "median": 60.0,
+        "per_address": [
+          15
+        ],
+        "rate": 0.049342105263157895
+      },
+      "strong": {
+        "addresses": 280,
+        "by30": 0,
+        "cycles": 280,
+        "found": 280,
+        "median": 60.0,
+        "per_address": [
+          280
+        ],
+        "rate": 1.0
+      },
+      "tested": 865,
+      "threshold": -0.040383333333333306,
+      "weak": {
+        "addresses": 280,
+        "by30": 0,
+        "cycles": 280,
+        "found": 280,
+        "median": 60.0,
+        "per_address": [
+          280
+        ],
+        "rate": 1.0
+      }
+    },
+    "ph": {
+      "normal": {
+        "addresses": 15,
+        "by30": 15,
+        "cycles": 304,
+        "found": 15,
+        "median": 10.0,
+        "per_address": [
+          15
+        ],
+        "rate": 0.049342105263157895
+      },
+      "strong": {
+        "addresses": 23,
+        "by30": 23,
+        "cycles": 280,
+        "found": 23,
+        "median": 10.0,
+        "per_address": [
+          23
+        ],
+        "rate": 0.08214285714285714
+      },
+      "tested": 865,
+      "threshold": 30.700080558619348,
+      "weak": {
+        "addresses": 17,
+        "by30": 17,
+        "cycles": 280,
+        "found": 17,
+        "median": 10.0,
+        "per_address": [
+          17
+        ],
+        "rate": 0.060714285714285714
+      }
+    }
+  },
+  "checks": {
+    "active": true,
+    "budget": true,
+    "sensitivity": false
+  },
+  "grid": {
+    "cusum125": {
+      "cdf_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        26,
+        29,
+        32,
+        46,
+        47,
+        49,
+        51,
+        56,
+        58,
+        59,
+        59,
+        59,
+        64,
+        66,
+        67,
+        67,
+        68,
+        68,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        70,
+        71,
+        73,
+        73,
+        73,
+        74,
+        74,
+        76,
+        76,
+        77,
+        80,
+        81,
+        81,
+        85,
+        85,
+        85,
+        85,
+        88,
+        88,
+        88,
+        89,
+        89,
+        91,
+        91,
+        96,
+        97,
+        98,
+        102,
+        103,
+        104,
+        106,
+        106,
+        107,
+        109,
+        114,
+        114,
+        115,
+        115,
+        117,
+        120,
+        120,
+        120,
+        120,
+        120,
+        121,
+        121,
+        123,
+        123,
+        304
+      ],
+      "first_violation": null,
+      "max_excess": 0.0,
+      "max_excess_at": null
+    },
+    "cusum60": {
+      "cdf_counts": [
+        0,
+        0,
+        0,
+        29,
+        47,
+        51,
+        59,
+        59,
+        64,
+        67,
+        68,
+        68,
+        70,
+        70,
+        70,
+        70,
+        73,
+        73,
+        74,
+        74,
+        76,
+        76,
+        80,
+        81,
+        81,
+        85,
+        85,
+        85,
+        85,
+        88,
+        88,
+        88,
+        89,
+        89,
+        91,
+        91,
+        96,
+        97,
+        98,
+        102,
+        103,
+        104,
+        106,
+        106,
+        107,
+        109,
+        114,
+        114,
+        115,
+        115,
+        117,
+        120,
+        120,
+        120,
+        120,
+        120,
+        121,
+        121,
+        123,
+        123,
+        304
+      ],
+      "first_violation": 4,
+      "max_excess": 0.07932484900776532,
+      "max_excess_at": 7
+    },
+    "mean125": {
+      "cdf_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        16,
+        16,
+        19,
+        20,
+        28,
+        32,
+        34,
+        34,
+        35,
+        61,
+        88,
+        92,
+        93,
+        93,
+        100,
+        106,
+        107,
+        122,
+        129,
+        143,
+        154,
+        155,
+        161,
+        162,
+        304
+      ],
+      "first_violation": null,
+      "max_excess": 0.0,
+      "max_excess_at": null
+    },
+    "mean60": {
+      "cdf_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        16,
+        16,
+        19,
+        20,
+        28,
+        32,
+        34,
+        34,
+        35,
+        61,
+        88,
+        92,
+        93,
+        93,
+        100,
+        106,
+        107,
+        122,
+        129,
+        143,
+        154,
+        155,
+        161,
+        162,
+        304
+      ],
+      "first_violation": null,
+      "max_excess": 0.0,
+      "max_excess_at": null
+    },
+    "ph125": {
+      "cdf_counts": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        18,
+        27,
+        28,
+        34,
+        46,
+        47,
+        50,
+        50,
+        56,
+        58,
+        59,
+        59,
+        62,
+        64,
+        67,
+        67,
+        67,
+        67,
+        68,
+        70,
+        70,
+        71,
+        72,
+        72,
+        72,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        74,
+        76,
+        77,
+        77,
+        79,
+        79,
+        83,
+        84,
+        85,
+        85,
+        85,
+        86,
+        86,
+        86,
+        86,
+        89,
+        89,
+        89,
+        90,
+        90,
+        90,
+        93,
+        93,
+        95,
+        95,
+        96,
+        102,
+        102,
+        103,
+        106,
+        107,
+        108,
+        110,
+        111,
+        116,
+        129,
+        132,
+        134,
+        138,
+        151,
+        214,
+        233,
+        235,
+        253,
+        253,
+        258,
+        272,
+        284,
+        287,
+        288,
+        293,
+        304
+      ],
+      "first_violation": null,
+      "max_excess": 0.0,
+      "max_excess_at": null
+    },
+    "ph60": {
+      "cdf_counts": [
+        0,
+        0,
+        0,
+        27,
+        47,
+        50,
+        59,
+        59,
+        64,
+        67,
+        67,
+        68,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        73,
+        74,
+        76,
+        77,
+        79,
+        79,
+        108,
+        111,
+        116,
+        129,
+        134,
+        138,
+        151,
+        214,
+        233,
+        235,
+        253,
+        253,
+        258,
+        272,
+        287,
+        288,
+        293,
+        304
+      ],
+      "first_violation": 4,
+      "max_excess": 0.07932484900776532,
+      "max_excess_at": 7
+    }
+  },
+  "inspection": {
+    "181001": {
+      "observed": 0,
+      "sampled": 152,
+      "total_interval": [
+        0,
+        5
+      ]
+    },
+    "181002": {
+      "observed": 0,
+      "sampled": 152,
+      "total_interval": [
+        0,
+        5
+      ]
+    }
+  },
+  "passed": false,
+  "strategies": {
+    "cusum_fixed125": {
+      "calibration": {
+        "finite_support": 125,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 59,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.007936507936507936,
+        "ready": true,
+        "reference_periods": 125,
+        "rule": "fixed_maximum",
+        "status": "ready",
+        "threshold": 2680.959000000001,
+        "threshold_order": 1
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "cusum_fixed60": {
+      "calibration": {
+        "finite_support": 60,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 59,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.01639344262295082,
+        "ready": true,
+        "reference_periods": 60,
+        "rule": "fixed_maximum",
+        "status": "ready",
+        "threshold": 1966.57,
+        "threshold_order": 1
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "cusum_rank125": {
+      "calibration": {
+        "finite_support": 125,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 19,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.007936507936507936,
+        "ready": true,
+        "reference_periods": 125,
+        "rule": "capped",
+        "status": "ready",
+        "threshold": 1954.2485,
+        "threshold_order": 6
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "cusum_rank60": {
+      "calibration": {
+        "finite_support": 60,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 19,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.01639344262295082,
+        "ready": true,
+        "reference_periods": 60,
+        "rule": "capped",
+        "status": "ready",
+        "threshold": 34.52549999999999,
+        "threshold_order": 3
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 280,
+        "by30": 280,
+        "cycles": 280,
+        "found": 280,
+        "median": 21.0,
+        "per_address": [
+          280
+        ],
+        "rate": 1.0
+      },
+      "weak": {
+        "addresses": 280,
+        "by30": 128,
+        "cycles": 280,
+        "found": 280,
+        "median": 32.0,
+        "per_address": [
+          280
+        ],
+        "rate": 1.0
+      }
+    },
+    "mean_fixed125": {
+      "calibration": {
+        "finite_support": 125,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 59,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.007936507936507936,
+        "ready": true,
+        "reference_periods": 125,
+        "rule": "fixed_maximum",
+        "status": "ready",
+        "threshold": 4.46205,
+        "threshold_order": 1
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "mean_fixed60": {
+      "calibration": {
+        "finite_support": 60,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 59,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.01639344262295082,
+        "ready": true,
+        "reference_periods": 60,
+        "rule": "fixed_maximum",
+        "status": "ready",
+        "threshold": 3.223771666666666,
+        "threshold_order": 1
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "mean_rank125": {
+      "calibration": {
+        "finite_support": 125,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 19,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.007936507936507936,
+        "ready": true,
+        "reference_periods": 125,
+        "rule": "capped",
+        "status": "ready",
+        "threshold": 3.179835,
+        "threshold_order": 6
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "mean_rank60": {
+      "calibration": {
+        "finite_support": 60,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 19,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.01639344262295082,
+        "ready": true,
+        "reference_periods": 60,
+        "rule": "capped",
+        "status": "ready",
+        "threshold": 0.05566333333333337,
+        "threshold_order": 3
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 280,
+        "by30": 0,
+        "cycles": 280,
+        "found": 280,
+        "median": 60.0,
+        "per_address": [
+          280
+        ],
+        "rate": 1.0
+      },
+      "weak": {
+        "addresses": 277,
+        "by30": 0,
+        "cycles": 280,
+        "found": 277,
+        "median": 60.0,
+        "per_address": [
+          277
+        ],
+        "rate": 0.9892857142857143
+      }
+    },
+    "ph_fixed125": {
+      "calibration": {
+        "finite_support": 125,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 59,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.007936507936507936,
+        "ready": true,
+        "reference_periods": 125,
+        "rule": "fixed_maximum",
+        "status": "ready",
+        "threshold": 109.2227752310443,
+        "threshold_order": 1
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "ph_fixed60": {
+      "calibration": {
+        "finite_support": 60,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 59,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.01639344262295082,
+        "ready": true,
+        "reference_periods": 60,
+        "rule": "fixed_maximum",
+        "status": "ready",
+        "threshold": 55.22449695577092,
+        "threshold_order": 1
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "ph_rank125": {
+      "calibration": {
+        "finite_support": 125,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 19,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.007936507936507936,
+        "ready": true,
+        "reference_periods": 125,
+        "rule": "capped",
+        "status": "ready",
+        "threshold": 64.3927255315963,
+        "threshold_order": 6
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "weak": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 280,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      }
+    },
+    "ph_rank60": {
+      "calibration": {
+        "finite_support": 60,
+        "fleet_budget": 0.05,
+        "fleet_minimum_periods": 19,
+        "local_minimum_periods": 19,
+        "local_p_values": false,
+        "max_alerts": 1,
+        "members": 1,
+        "minimum_periods": 19,
+        "missing_periods": 0,
+        "p_value_scope": "empirical",
+        "proposal_scope": "empirical",
+        "rank_floor": 0.01639344262295082,
+        "ready": true,
+        "reference_periods": 60,
+        "rule": "capped",
+        "status": "ready",
+        "threshold": 31.144967848351396,
+        "threshold_order": 3
+      },
+      "normal": {
+        "addresses": 0,
+        "by30": 0,
+        "cycles": 304,
+        "found": 0,
+        "median": null,
+        "per_address": [
+          0
+        ],
+        "rate": 0.0
+      },
+      "strong": {
+        "addresses": 9,
+        "by30": 9,
+        "cycles": 280,
+        "found": 9,
+        "median": 10.0,
+        "per_address": [
+          9
+        ],
+        "rate": 0.03214285714285714
+      },
+      "weak": {
+        "addresses": 4,
+        "by30": 4,
+        "cycles": 280,
+        "found": 4,
+        "median": 10.0,
+        "per_address": [
+          4
+        ],
+        "rate": 0.014285714285714285
+      }
+    }
+  },
+  "whole_grid": false
+}

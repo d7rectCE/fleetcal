@@ -1,0 +1,132 @@
+{
+  "flag_ages_checked": [
+    0,
+    96,
+    97
+  ],
+  "invalid_transitions_rejected": true,
+  "known_step_releases": {
+    "d0": 2,
+    "d05": 2,
+    "d10": 2,
+    "mean": 2,
+    "or": 2,
+    "scheduled": 4
+  },
+  "null": [
+    {
+      "addresses": 2,
+      "conservative_95_ev_per_period": {
+        "d0": [
+          0.0,
+          0.28494719544505126
+        ],
+        "d05": [
+          0.0,
+          0.28494719544505126
+        ],
+        "d10": [
+          0.0,
+          0.28494719544505126
+        ],
+        "mean": [
+          0.0,
+          0.28494719544505126
+        ],
+        "or": [
+          0.11054845267333926,
+          1.2671387086872752
+        ],
+        "scheduled": [
+          0.42876320113873717,
+          2.0
+        ]
+      },
+      "families": 24,
+      "families_with_release": {
+        "d0": 0,
+        "d05": 0,
+        "d10": 0,
+        "mean": 0,
+        "or": 10,
+        "scheduled": 24
+      },
+      "horizon": 60,
+      "observed_releases_per_period": {
+        "d0": 0.0,
+        "d05": 0.0,
+        "d10": 0.0,
+        "mean": 0.0,
+        "or": 0.22916666666666666,
+        "scheduled": 2.0
+      },
+      "periods_per_family": 2,
+      "seed": 213014,
+      "total_releases": {
+        "d0": 0,
+        "d05": 0,
+        "d10": 0,
+        "mean": 0,
+        "or": 11,
+        "scheduled": 96
+      }
+    },
+    {
+      "addresses": 2,
+      "conservative_95_ev_per_period": {
+        "d0": [
+          0.0,
+          0.28494719544505126
+        ],
+        "d05": [
+          0.0,
+          0.28494719544505126
+        ],
+        "d10": [
+          0.0,
+          0.28494719544505126
+        ],
+        "mean": [
+          0.0,
+          0.28494719544505126
+        ],
+        "or": [
+          0.14562088991810598,
+          1.417516440327576
+        ],
+        "scheduled": [
+          0.42876320113873717,
+          2.0
+        ]
+      },
+      "families": 24,
+      "families_with_release": {
+        "d0": 0,
+        "d05": 0,
+        "d10": 0,
+        "mean": 0,
+        "or": 12,
+        "scheduled": 24
+      },
+      "horizon": 60,
+      "observed_releases_per_period": {
+        "d0": 0.0,
+        "d05": 0.0,
+        "d10": 0.0,
+        "mean": 0.0,
+        "or": 0.2708333333333333,
+        "scheduled": 2.0
+      },
+      "periods_per_family": 2,
+      "seed": 213114,
+      "total_releases": {
+        "d0": 0,
+        "d05": 0,
+        "d10": 0,
+        "mean": 0,
+        "or": 13,
+        "scheduled": 96
+      }
+    }
+  ]
+}

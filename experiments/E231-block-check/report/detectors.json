@@ -1,0 +1,959 @@
+{
+  "scope": "Synthetic K=100 T=1 H=720 q=1/2000. L=1 except repeat24 (L=24). Choose one detector or their union. Confirmation checks at multiples of 24 after any flag until period close.",
+  "synthetic_design": "River 0.26.1. Independent binary losses with probability .15 through tick 240, then .45/.25 or a ramp to .45 by tick 480. Timely first release in 241..432. Two independent 4000-path series per alternative.",
+  "field_design": "Original first reviews and paired stress on 25 paths (10 Kelmarsh, 10 Penmanshiel, 5 Siemens). Two masks applied to the same paths. Neither original nor labeled archives define false reviews.",
+  "hashes": {
+    "experiments/E231-block-check/report/summary.json": "023a65726743d6fd7e62f1c58634599fd135ef2621d5cbbfe6d688070d5850b2",
+    "experiments/E232-block-field/results/summary.json": "f5f279b7e750a917e98df4d9588e9a238b0a63376c15047e8d6f765c7ca5e76c",
+    "experiments/E233-block-labels/results/table.csv": "ce3b127ec0d0e59a707649be8fb5ecdbe6f12ccb740ef810c42d64d323e65ba4",
+    "experiments/E231-block-check/adwin_bound.py": "77fa56fe109608e803db5f2e78904db07055b60e9045bfc4a04571ea4e465417",
+    "experiments/E231-block-check/ddm_bound.py": "84671d4bcf7074fa8f78453575dbf13683fc4318452a8d9d831850cb3c2c226e",
+    "tools/window_probability.py": "d2d8981f15bdef72d49a78df44d5acf91c060d2b17af7fabfaf0a5a2ba564363"
+  },
+  "methods": {
+    "adwin": {
+      "step45_confirm_lower": 0.8494596114629461,
+      "synthetic": {
+        "iid": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "step45": {
+          "strict": {
+            "n": 8000,
+            "hits": 6852,
+            "share": 0.8565,
+            "flag_by_deadline": 6922,
+            "post_flag_by_deadline": 6922,
+            "early": 0,
+            "penalized_delay": 121.97149999999999
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 6922,
+            "share": 0.86525,
+            "compatibility": [
+              {
+                "seed": 23101,
+                "lower": 0.843945707688545,
+                "upper": 0.8829268860797761,
+                "test": "compatible"
+              },
+              {
+                "seed": 23102,
+                "lower": 0.8460619419479197,
+                "upper": 0.8848016283548962,
+                "test": "compatible"
+              }
+            ],
+            "flag_by_deadline": 6922,
+            "post_flag_by_deadline": 6922,
+            "early": 0,
+            "penalized_delay": 121.22775
+          }
+        },
+        "step25": {
+          "strict": {
+            "n": 8000,
+            "hits": 3,
+            "share": 0.000375,
+            "flag_by_deadline": 10,
+            "post_flag_by_deadline": 10,
+            "early": 0,
+            "penalized_delay": 191.981625
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 6,
+            "share": 0.00075,
+            "flag_by_deadline": 10,
+            "post_flag_by_deadline": 10,
+            "early": 0,
+            "penalized_delay": 191.97825
+          }
+        },
+        "ramp": {
+          "strict": {
+            "n": 8000,
+            "hits": 97,
+            "share": 0.012125,
+            "flag_by_deadline": 116,
+            "post_flag_by_deadline": 116,
+            "early": 0,
+            "penalized_delay": 191.769875
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 108,
+            "share": 0.0135,
+            "flag_by_deadline": 116,
+            "post_flag_by_deadline": 116,
+            "early": 0,
+            "penalized_delay": 191.7595
+          }
+        },
+        "markov": {
+          "strict": {
+            "n": 80000,
+            "hits": 5429,
+            "share": 0.0678625
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 6015,
+            "share": 0.0751875
+          }
+        },
+        "season": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "repeat": {
+          "strict": {
+            "n": 80000,
+            "hits": 76413,
+            "share": 0.9551625
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 78622,
+            "share": 0.982775
+          }
+        },
+        "repeat24": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 2,
+            "share": 2.5e-05
+          }
+        }
+      },
+      "field": {
+        "raw": {
+          "original_reviews": 7,
+          "timely": [
+            11,
+            15
+          ],
+          "new_timely": [
+            9,
+            13
+          ],
+          "lost_timely": [
+            5,
+            5
+          ]
+        },
+        "strict": {
+          "original_reviews": 2,
+          "timely": [
+            11,
+            15
+          ],
+          "new_timely": [
+            9,
+            13
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        },
+        "confirm": {
+          "original_reviews": 2,
+          "timely": [
+            11,
+            15
+          ],
+          "new_timely": [
+            9,
+            13
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        }
+      },
+      "markers": {
+        "raw": {
+          "INSECTS": {
+            "hits": 4,
+            "markers": 10,
+            "signals": 20,
+            "matched_signals": 4,
+            "outside_windows": 16
+          },
+          "UCI gas": {
+            "hits": 229,
+            "markers": 244,
+            "signals": 676,
+            "matched_signals": 237,
+            "outside_windows": 439
+          }
+        },
+        "strict": {
+          "INSECTS": {
+            "hits": 2,
+            "markers": 10,
+            "signals": 17,
+            "matched_signals": 2,
+            "outside_windows": 15
+          },
+          "UCI gas": {
+            "hits": 208,
+            "markers": 244,
+            "signals": 454,
+            "matched_signals": 208,
+            "outside_windows": 246
+          }
+        },
+        "confirm": {
+          "INSECTS": {
+            "hits": 2,
+            "markers": 10,
+            "signals": 17,
+            "matched_signals": 2,
+            "outside_windows": 15
+          },
+          "UCI gas": {
+            "hits": 208,
+            "markers": 244,
+            "signals": 454,
+            "matched_signals": 208,
+            "outside_windows": 246
+          }
+        }
+      }
+    },
+    "ddm": {
+      "step45_confirm_lower": 0.9941161893745882,
+      "synthetic": {
+        "iid": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "step45": {
+          "strict": {
+            "n": 8000,
+            "hits": 1018,
+            "share": 0.12725,
+            "flag_by_deadline": 7984,
+            "post_flag_by_deadline": 7902,
+            "early": 0,
+            "penalized_delay": 180.027
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 7970,
+            "share": 0.99625,
+            "compatibility": [
+              {
+                "seed": 23101,
+                "lower": 0.9914339135717277,
+                "upper": 0.9987797988693439,
+                "test": "compatible"
+              },
+              {
+                "seed": 23102,
+                "lower": 0.9914339135717277,
+                "upper": 0.9987797988693439,
+                "test": "compatible"
+              }
+            ],
+            "flag_by_deadline": 7984,
+            "post_flag_by_deadline": 7902,
+            "early": 0,
+            "penalized_delay": 87.4705
+          }
+        },
+        "step25": {
+          "strict": {
+            "n": 8000,
+            "hits": 5,
+            "share": 0.000625,
+            "flag_by_deadline": 5280,
+            "post_flag_by_deadline": 4406,
+            "early": 0,
+            "penalized_delay": 191.953625
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 102,
+            "share": 0.01275,
+            "flag_by_deadline": 5280,
+            "post_flag_by_deadline": 4406,
+            "early": 0,
+            "penalized_delay": 191.5005
+          }
+        },
+        "ramp": {
+          "strict": {
+            "n": 8000,
+            "hits": 73,
+            "share": 0.009125,
+            "flag_by_deadline": 6377,
+            "post_flag_by_deadline": 5887,
+            "early": 0,
+            "penalized_delay": 191.85199999999998
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 887,
+            "share": 0.110875,
+            "flag_by_deadline": 6377,
+            "post_flag_by_deadline": 5887,
+            "early": 0,
+            "penalized_delay": 190.92225
+          }
+        },
+        "markov": {
+          "strict": {
+            "n": 80000,
+            "hits": 10060,
+            "share": 0.12575
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 23399,
+            "share": 0.2924875
+          }
+        },
+        "season": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "repeat": {
+          "strict": {
+            "n": 80000,
+            "hits": 67892,
+            "share": 0.84865
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 79139,
+            "share": 0.9892375
+          }
+        },
+        "repeat24": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 2,
+            "share": 2.5e-05
+          }
+        }
+      },
+      "field": {
+        "raw": {
+          "original_reviews": 11,
+          "timely": [
+            10,
+            10
+          ],
+          "new_timely": [
+            8,
+            8
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        },
+        "strict": {
+          "original_reviews": 2,
+          "timely": [
+            13,
+            8
+          ],
+          "new_timely": [
+            12,
+            7
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        },
+        "confirm": {
+          "original_reviews": 5,
+          "timely": [
+            19,
+            19
+          ],
+          "new_timely": [
+            16,
+            16
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        }
+      },
+      "markers": {
+        "raw": {
+          "INSECTS": {
+            "hits": 0,
+            "markers": 10,
+            "signals": 29,
+            "matched_signals": 0,
+            "outside_windows": 29
+          },
+          "UCI gas": {
+            "hits": 138,
+            "markers": 244,
+            "signals": 430,
+            "matched_signals": 142,
+            "outside_windows": 288
+          }
+        },
+        "strict": {
+          "INSECTS": {
+            "hits": 0,
+            "markers": 10,
+            "signals": 14,
+            "matched_signals": 0,
+            "outside_windows": 14
+          },
+          "UCI gas": {
+            "hits": 15,
+            "markers": 244,
+            "signals": 125,
+            "matched_signals": 16,
+            "outside_windows": 109
+          }
+        },
+        "confirm": {
+          "INSECTS": {
+            "hits": 0,
+            "markers": 10,
+            "signals": 20,
+            "matched_signals": 0,
+            "outside_windows": 20
+          },
+          "UCI gas": {
+            "hits": 133,
+            "markers": 244,
+            "signals": 327,
+            "matched_signals": 134,
+            "outside_windows": 193
+          }
+        }
+      }
+    },
+    "ph": {
+      "step45_confirm_lower": 0.9960809338258616,
+      "synthetic": {
+        "iid": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "step45": {
+          "strict": {
+            "n": 8000,
+            "hits": 2205,
+            "share": 0.275625,
+            "flag_by_deadline": 8000,
+            "post_flag_by_deadline": 7954,
+            "early": 0,
+            "penalized_delay": 176.35
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 7985,
+            "share": 0.998125,
+            "compatibility": [
+              {
+                "seed": 23101,
+                "lower": 0.9948759517779656,
+                "upper": 0.99980213448227,
+                "test": "compatible"
+              },
+              {
+                "seed": 23102,
+                "lower": 0.9936709385983579,
+                "upper": 0.999520702201525,
+                "test": "compatible"
+              }
+            ],
+            "flag_by_deadline": 8000,
+            "post_flag_by_deadline": 7954,
+            "early": 0,
+            "penalized_delay": 86.63925
+          }
+        },
+        "step25": {
+          "strict": {
+            "n": 8000,
+            "hits": 2,
+            "share": 0.00025,
+            "flag_by_deadline": 7689,
+            "post_flag_by_deadline": 7396,
+            "early": 0,
+            "penalized_delay": 191.99450000000002
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 103,
+            "share": 0.012875,
+            "flag_by_deadline": 7689,
+            "post_flag_by_deadline": 7396,
+            "early": 0,
+            "penalized_delay": 191.507875
+          }
+        },
+        "ramp": {
+          "strict": {
+            "n": 8000,
+            "hits": 127,
+            "share": 0.015875,
+            "flag_by_deadline": 7959,
+            "post_flag_by_deadline": 7922,
+            "early": 0,
+            "penalized_delay": 191.758125
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 930,
+            "share": 0.11625,
+            "flag_by_deadline": 7959,
+            "post_flag_by_deadline": 7922,
+            "early": 0,
+            "penalized_delay": 190.82725
+          }
+        },
+        "markov": {
+          "strict": {
+            "n": 80000,
+            "hits": 10126,
+            "share": 0.126575
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 24314,
+            "share": 0.303925
+          }
+        },
+        "season": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "repeat": {
+          "strict": {
+            "n": 80000,
+            "hits": 62579,
+            "share": 0.7822375
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 79239,
+            "share": 0.9904875
+          }
+        },
+        "repeat24": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 2,
+            "share": 2.5e-05
+          }
+        }
+      },
+      "field": {
+        "raw": {
+          "original_reviews": 22,
+          "timely": [
+            14,
+            14
+          ],
+          "new_timely": [
+            8,
+            8
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        },
+        "strict": {
+          "original_reviews": 4,
+          "timely": [
+            18,
+            11
+          ],
+          "new_timely": [
+            16,
+            9
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        },
+        "confirm": {
+          "original_reviews": 9,
+          "timely": [
+            23,
+            23
+          ],
+          "new_timely": [
+            19,
+            19
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        }
+      },
+      "markers": {
+        "raw": {
+          "INSECTS": {
+            "hits": 0,
+            "markers": 10,
+            "signals": 460,
+            "matched_signals": 0,
+            "outside_windows": 460
+          },
+          "UCI gas": {
+            "hits": 144,
+            "markers": 244,
+            "signals": 441,
+            "matched_signals": 148,
+            "outside_windows": 293
+          }
+        },
+        "strict": {
+          "INSECTS": {
+            "hits": 0,
+            "markers": 10,
+            "signals": 142,
+            "matched_signals": 0,
+            "outside_windows": 142
+          },
+          "UCI gas": {
+            "hits": 135,
+            "markers": 244,
+            "signals": 345,
+            "matched_signals": 136,
+            "outside_windows": 209
+          }
+        },
+        "confirm": {
+          "INSECTS": {
+            "hits": 0,
+            "markers": 10,
+            "signals": 171,
+            "matched_signals": 0,
+            "outside_windows": 171
+          },
+          "UCI gas": {
+            "hits": 135,
+            "markers": 244,
+            "signals": 345,
+            "matched_signals": 136,
+            "outside_windows": 209
+          }
+        }
+      }
+    },
+    "or": {
+      "step45_confirm_lower": 0.9960809338258616,
+      "synthetic": {
+        "iid": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "step45": {
+          "strict": {
+            "n": 8000,
+            "hits": 7248,
+            "share": 0.906,
+            "flag_by_deadline": 8000,
+            "post_flag_by_deadline": 7999,
+            "early": 0,
+            "penalized_delay": 114.61337499999999
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 7985,
+            "share": 0.998125,
+            "compatibility": [
+              {
+                "seed": 23101,
+                "lower": 0.9948759517779656,
+                "upper": 0.99980213448227,
+                "test": "compatible"
+              },
+              {
+                "seed": 23102,
+                "lower": 0.9936709385983579,
+                "upper": 0.999520702201525,
+                "test": "compatible"
+              }
+            ],
+            "flag_by_deadline": 8000,
+            "post_flag_by_deadline": 7999,
+            "early": 0,
+            "penalized_delay": 85.53075
+          }
+        },
+        "step25": {
+          "strict": {
+            "n": 8000,
+            "hits": 10,
+            "share": 0.00125,
+            "flag_by_deadline": 7717,
+            "post_flag_by_deadline": 7500,
+            "early": 0,
+            "penalized_delay": 191.92975
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 104,
+            "share": 0.013,
+            "flag_by_deadline": 7717,
+            "post_flag_by_deadline": 7500,
+            "early": 0,
+            "penalized_delay": 191.495
+          }
+        },
+        "ramp": {
+          "strict": {
+            "n": 8000,
+            "hits": 261,
+            "share": 0.032625,
+            "flag_by_deadline": 7962,
+            "post_flag_by_deadline": 7936,
+            "early": 0,
+            "penalized_delay": 191.449625
+          },
+          "confirm": {
+            "n": 8000,
+            "hits": 937,
+            "share": 0.117125,
+            "flag_by_deadline": 7962,
+            "post_flag_by_deadline": 7936,
+            "early": 0,
+            "penalized_delay": 190.72637500000002
+          }
+        },
+        "markov": {
+          "strict": {
+            "n": 80000,
+            "hits": 18986,
+            "share": 0.237325
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 27198,
+            "share": 0.339975
+          }
+        },
+        "season": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          }
+        },
+        "repeat": {
+          "strict": {
+            "n": 80000,
+            "hits": 78516,
+            "share": 0.98145
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 79283,
+            "share": 0.9910375
+          }
+        },
+        "repeat24": {
+          "strict": {
+            "n": 80000,
+            "hits": 0,
+            "share": 0.0
+          },
+          "confirm": {
+            "n": 80000,
+            "hits": 2,
+            "share": 2.5e-05
+          }
+        }
+      },
+      "field": {
+        "raw": {
+          "original_reviews": 25,
+          "timely": [
+            9,
+            9
+          ],
+          "new_timely": [
+            0,
+            0
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        },
+        "strict": {
+          "original_reviews": 5,
+          "timely": [
+            18,
+            19
+          ],
+          "new_timely": [
+            16,
+            17
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        },
+        "confirm": {
+          "original_reviews": 9,
+          "timely": [
+            23,
+            23
+          ],
+          "new_timely": [
+            19,
+            19
+          ],
+          "lost_timely": [
+            0,
+            0
+          ]
+        }
+      },
+      "markers": {
+        "raw": {
+          "INSECTS": {
+            "hits": 4,
+            "markers": 10,
+            "signals": 508,
+            "matched_signals": 4,
+            "outside_windows": 504
+          },
+          "UCI gas": {
+            "hits": 238,
+            "markers": 244,
+            "signals": 1537,
+            "matched_signals": 527,
+            "outside_windows": 1010
+          }
+        },
+        "strict": {
+          "INSECTS": {
+            "hits": 2,
+            "markers": 10,
+            "signals": 150,
+            "matched_signals": 2,
+            "outside_windows": 148
+          },
+          "UCI gas": {
+            "hits": 216,
+            "markers": 244,
+            "signals": 470,
+            "matched_signals": 216,
+            "outside_windows": 254
+          }
+        },
+        "confirm": {
+          "INSECTS": {
+            "hits": 2,
+            "markers": 10,
+            "signals": 173,
+            "matched_signals": 2,
+            "outside_windows": 171
+          },
+          "UCI gas": {
+            "hits": 217,
+            "markers": 244,
+            "signals": 473,
+            "matched_signals": 217,
+            "outside_windows": 256
+          }
+        }
+      }
+    }
+  }
+}

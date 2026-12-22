@@ -1,0 +1,15 @@
+{
+  "state": "complete",
+  "python": "3.12.10",
+  "matplotlib": "3.11.2",
+  "artifacts": {
+    "results/exact.json": "5ac7290089030a02bc54e7edfb8846bf5472da1a087742ade32cf484b20e71af",
+    "report/REPORT.md": "446939e853a23c86b00d716c0ed70885b75991de0ec4c0bdb5d6c68abf4133df",
+    "report/deadline.png": "1918c208659ae717d9836e468d2c0743a1b4b996e81acc9c4e74d676690fddb3"
+  },
+  "inputs": {
+    "experiments/E209-paired-exact/reproduce.py": "2ef514c960f0ce25711d9ff7637129c8d16cefa8f759a6846239b8d45bb3217c",
+    "fleetcal/paired.py": "c618c591adf1de9221fa8da53267e9ec63204207092fd40e4afe8474c66b5c02"
+  },
+  "protocol_sha256": "01176032321ed80fe083dc36a0409109493559ce1b3b9918ff6dedc4bdd22b6b"
+}

@@ -1,0 +1,324 @@
+{
+  "start": "2026-12-17T00:38:38+05:00",
+  "end": "2026-12-17T00:38:55+05:00",
+  "seconds": 16.979338700009976,
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1",
+      "river": "0.26.1",
+      "numba": "0.68.1"
+    },
+    "sha256": {
+      "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+      "experiments/E235-markov-followup/results/protocol.md": "527f5647d6136daedf06bbeb55e094b8e3e3da10d311b20950b905a60fce8911",
+      "tests/test_markov_followup.py": "8b5373c37020fce3355659d95540be026ef4ef4a1e0914c9f77bc27bd2013537",
+      "experiments/E235-markov-followup/delayed.py": "343385de3a866b3f03411b10d9755dd9419dae36faefb14e737e2f1edb1d4587",
+      "experiments/E235-markov-followup/measures.py": "1dd591951d39f9966748259446b7e984f62e2c5b5b4ab6d356cb3ceeeb35ca82",
+      "experiments/E235-markov-followup/publication.py": "e9584b8e0327e17914006b2a3bcbb8e89cdf15f162f1dcc1011d2ed242a7962b",
+      "experiments/E235-markov-followup/reproduce.py": "91bf73e0df268289887f96d542d2706bd33d97da20e4e7c7cdd5bcfeb0c5c8d4",
+      "experiments/E235-markov-followup/test_delayed.py": "ad4a3c8d2e332248bb1bb13f541c585111630c41fe7a1127e86909bf0a66ccaa",
+      "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+      "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+      "tools/markov_selected.py": "1dfb6897fe3e810b23ec30899e40995ba16534fe5199d2bdf0d1bc4aa7f65835",
+      "fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472",
+      ".venv/Lib/site-packages/river/drift/adwin.py": "7642bb8fa92109ee0f51da25af4f4c5e8254643fc9eaa48120c8f3e317245313",
+      ".venv/Lib/site-packages/river/drift/binary/ddm.py": "87e0f09241146edb715bda46d3784972035e783ded8a1d6523bb4ea2da26184b",
+      ".venv/Lib/site-packages/river/drift/page_hinkley.py": "9722e459becb6e0845992d63e89582a179d93ef9506c9b0d5107d5fd1de2133d",
+      ".venv/Lib/site-packages/river/stats/mean.py": "3ceb9ab288b664231dce7336e3c2be2f7bb5de0e1fba8d88c5b2371d708310b8",
+      ".venv/Lib/site-packages/river/_river_rust.cp312-win_amd64.pyd": "6c83b482e02b01efe5d925554f7255800c1b0a521b08d8e03166ff8e19b19ffb"
+    }
+  },
+  "cells": [
+    {
+      "file": "pilot-23501-A.npz",
+      "bytes": 2448,
+      "sha256": "466441941cd25f0bf1cccf2d42bb81bed1ed6153d60e77745244419c96f9f0c1",
+      "info": {
+        "seed": 23501,
+        "law": "A",
+        "n": 2,
+        "stream_sha256": "bded78bc455baa1894280f92acb2ebb6c9855de68e3041a6a296cccff30f65e5",
+        "flags": 72,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 64,
+            "groups": 48,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 64,
+            "groups": 54,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 33,
+            "groups": 26,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 0,
+        "reference_rows": 2,
+        "audit": {
+          "rows": 2,
+          "comparisons": 161,
+          "unavailable": 55,
+          "max_relative_error": 8.667482042154018e-16,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 0.0002921000123023987,
+        "grouped": 0.0020739999890793115,
+        "audit": 0.7586582000076305
+      },
+      "elapsed_seconds": 0.7682032999873627
+    },
+    {
+      "file": "pilot-23501-B.npz",
+      "bytes": 2553,
+      "sha256": "dd7667ec04954ae4a52b27b9769bb543053df88d28a4ef4a935c89790f6c9524",
+      "info": {
+        "seed": 23501,
+        "law": "B",
+        "n": 2,
+        "stream_sha256": "9cef626866becc2bf31fe5162d53713e0695978f6fa5f3e827d6a6ca2876cbe4",
+        "flags": 107,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 94,
+            "groups": 64,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 75,
+            "groups": 58,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 49,
+            "groups": 37,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 0,
+        "reference_rows": 2,
+        "audit": {
+          "rows": 2,
+          "comparisons": 218,
+          "unavailable": 103,
+          "max_relative_error": 1.0287446159278041e-15,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 0.0003029000072274357,
+        "grouped": 0.003097500011790544,
+        "audit": 1.545156499982113
+      },
+      "elapsed_seconds": 1.556184499990195
+    },
+    {
+      "file": "pilot-23501-D.npz",
+      "bytes": 3426,
+      "sha256": "764af0c182d23a30e8d51c4c01cc157550c87d48c94754754862cc2a8dcdd36c",
+      "info": {
+        "seed": 23501,
+        "law": "D",
+        "n": 2,
+        "stream_sha256": "e496026ee85a329c63275ceb4d4c88b955dde27b548042ae798da56dd065efef",
+        "flags": 251,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 208,
+            "groups": 135,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 177,
+            "groups": 101,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 78,
+            "groups": 55,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 49,
+        "reference_rows": 2,
+        "audit": {
+          "rows": 2,
+          "comparisons": 463,
+          "unavailable": 290,
+          "max_relative_error": 1.5239200458363905e-15,
+          "releases": 49
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 0.0003056999994441867,
+        "grouped": 0.006695799995213747,
+        "audit": 4.897622400021646
+      },
+      "elapsed_seconds": 4.911590100004105
+    },
+    {
+      "file": "pilot-23502-A.npz",
+      "bytes": 2517,
+      "sha256": "63bbebe03daea15ae6abd49fec307ded13b342bff995dbf705fd2151f07a7964",
+      "info": {
+        "seed": 23502,
+        "law": "A",
+        "n": 2,
+        "stream_sha256": "4a7996786078376abde1501ad403bdfd1e580870de8354a8945456d8cf8dcd9b",
+        "flags": 95,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 89,
+            "groups": 69,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 81,
+            "groups": 61,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 56,
+            "groups": 39,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 0,
+        "reference_rows": 2,
+        "audit": {
+          "rows": 2,
+          "comparisons": 226,
+          "unavailable": 59,
+          "max_relative_error": 8.49234701963478e-16,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 0.00032140000257641077,
+        "grouped": 0.0026381000061519444,
+        "audit": 1.1579495999903884
+      },
+      "elapsed_seconds": 1.1682856999977957
+    },
+    {
+      "file": "pilot-23502-B.npz",
+      "bytes": 2592,
+      "sha256": "49e3f09c7e440024f81ed04932c29afa5f4966fa83242f05db62cf72818c504b",
+      "info": {
+        "seed": 23502,
+        "law": "B",
+        "n": 2,
+        "stream_sha256": "57bf92e21fc38a29a474abeae053b2aaa683d98ea5d02261d14dfdd662e00c35",
+        "flags": 120,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 93,
+            "groups": 72,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 75,
+            "groups": 57,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 44,
+            "groups": 36,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 0,
+        "reference_rows": 2,
+        "audit": {
+          "rows": 2,
+          "comparisons": 212,
+          "unavailable": 148,
+          "max_relative_error": 7.006424187742924e-16,
+          "releases": 0
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 0.00029999998514540493,
+        "grouped": 0.003328399994643405,
+        "audit": 1.6340393000282347
+      },
+      "elapsed_seconds": 1.644391599984374
+    },
+    {
+      "file": "pilot-23502-D.npz",
+      "bytes": 4170,
+      "sha256": "358953aac0a096afacb17638a08ed7f8867774cbcd7d6b22ed178de53df67c45",
+      "info": {
+        "seed": 23502,
+        "law": "D",
+        "n": 2,
+        "stream_sha256": "f59ea20a51edf72ad3aaa04fe5e78aa44d0876047abdbccb92d99c59434c39ab",
+        "flags": 274,
+        "looks": [
+          {
+            "h": 96,
+            "closed": 246,
+            "groups": 142,
+            "exact_fallback": 0
+          },
+          {
+            "h": 192,
+            "closed": 204,
+            "groups": 145,
+            "exact_fallback": 0
+          },
+          {
+            "h": 384,
+            "closed": 105,
+            "groups": 74,
+            "exact_fallback": 0
+          }
+        ],
+        "releases": 124,
+        "reference_rows": 2,
+        "audit": {
+          "rows": 2,
+          "comparisons": 555,
+          "unavailable": 267,
+          "max_relative_error": 1.2158680997516184e-15,
+          "releases": 124
+        }
+      },
+      "work_seconds": {
+        "generation_flags": 0.00036299999919719994,
+        "grouped": 0.007874000002630055,
+        "audit": 4.550868899998022
+      },
+      "elapsed_seconds": 4.566764099989086
+    }
+  ],
+  "forecast": {
+    "slowest_two_paths_seconds": 0.008237000001827255,
+    "projected_seconds": 793.5042950462084,
+    "max_bytes_with_reserve": 1253520000
+  }
+}

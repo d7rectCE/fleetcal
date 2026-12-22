@@ -1,0 +1,550 @@
+{
+  "addresses": [
+    "casual",
+    "registered"
+  ],
+  "dates": 184,
+  "discrepancies": 0,
+  "panels": 736,
+  "passed": false,
+  "primary": "rolling60",
+  "quarters": {
+    "3": {
+      "dual": 27,
+      "fixed125": {
+        "all_hit_days": 0,
+        "below": [
+          4,
+          7
+        ],
+        "blocked": [
+          3,
+          17
+        ],
+        "false": [
+          0,
+          0
+        ],
+        "hit_days": 23,
+        "hits": [
+          20,
+          3
+        ],
+        "holiday_alerts": [
+          2,
+          0
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.0
+          ],
+          "78002": [
+            0.0,
+            0.0
+          ]
+        },
+        "meets_limits": true,
+        "rate": 0.0,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 0,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 0,
+            "lost": 0
+          }
+        }
+      },
+      "fixed60": {
+        "all_hit_days": 0,
+        "below": [
+          4,
+          8
+        ],
+        "blocked": [
+          3,
+          16
+        ],
+        "false": [
+          0,
+          0
+        ],
+        "hit_days": 23,
+        "hits": [
+          20,
+          3
+        ],
+        "holiday_alerts": [
+          2,
+          0
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.0
+          ],
+          "78002": [
+            0.0,
+            0.0
+          ]
+        },
+        "meets_limits": true,
+        "rate": 0.0,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 0,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 0,
+            "lost": 0
+          }
+        }
+      },
+      "local60": {
+        "all_hit_days": 23,
+        "below": [
+          4,
+          0
+        ],
+        "blocked": [
+          0,
+          0
+        ],
+        "false": [
+          1,
+          1
+        ],
+        "hit_days": 27,
+        "hits": [
+          23,
+          27
+        ],
+        "holiday_alerts": [
+          2,
+          2
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.078125
+          ],
+          "78002": [
+            0.0,
+            0.078125
+          ]
+        },
+        "rate": 0.031746031746031744,
+        "uncovered_alerts": [
+          0,
+          0
+        ]
+      },
+      "roles": {
+        "holiday": [
+          2,
+          2
+        ],
+        "weekend": [
+          27,
+          27
+        ],
+        "workday": [
+          63,
+          63
+        ]
+      },
+      "rolling125": {
+        "all_hit_days": 0,
+        "below": [
+          4,
+          7
+        ],
+        "blocked": [
+          3,
+          17
+        ],
+        "false": [
+          0,
+          0
+        ],
+        "hit_days": 23,
+        "hits": [
+          20,
+          3
+        ],
+        "holiday_alerts": [
+          2,
+          0
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.0
+          ],
+          "78002": [
+            0.0,
+            0.0
+          ]
+        },
+        "meets_limits": true,
+        "rate": 0.0,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 0,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 0,
+            "lost": 0
+          }
+        }
+      },
+      "rolling60": {
+        "all_hit_days": 0,
+        "below": [
+          3,
+          3
+        ],
+        "blocked": [
+          22,
+          2
+        ],
+        "false": [
+          2,
+          0
+        ],
+        "hit_days": 24,
+        "hits": [
+          2,
+          22
+        ],
+        "holiday_alerts": [
+          1,
+          1
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.078125
+          ],
+          "78002": [
+            0.0,
+            0.078125
+          ]
+        },
+        "meets_limits": true,
+        "rate": 0.031746031746031744,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 1,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 2,
+            "lost": 0
+          }
+        }
+      },
+      "target_days": 27,
+      "targets": [
+        27,
+        27
+      ]
+    },
+    "4": {
+      "dual": 18,
+      "fixed125": {
+        "all_hit_days": 0,
+        "below": [
+          3,
+          15
+        ],
+        "blocked": [
+          3,
+          5
+        ],
+        "false": [
+          2,
+          1
+        ],
+        "hit_days": 16,
+        "hits": [
+          12,
+          4
+        ],
+        "holiday_alerts": [
+          2,
+          0
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.10714285714285714
+          ],
+          "78002": [
+            0.0,
+            0.10714285714285714
+          ]
+        },
+        "meets_limits": false,
+        "rate": 0.05084745762711865,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 0,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 0,
+            "lost": 0
+          }
+        }
+      },
+      "fixed60": {
+        "all_hit_days": 0,
+        "below": [
+          3,
+          15
+        ],
+        "blocked": [
+          3,
+          5
+        ],
+        "false": [
+          2,
+          1
+        ],
+        "hit_days": 16,
+        "hits": [
+          12,
+          4
+        ],
+        "holiday_alerts": [
+          2,
+          0
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.10714285714285714
+          ],
+          "78002": [
+            0.0,
+            0.10714285714285714
+          ]
+        },
+        "meets_limits": false,
+        "rate": 0.05084745762711865,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 0,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 0,
+            "lost": 0
+          }
+        }
+      },
+      "local60": {
+        "all_hit_days": 15,
+        "below": [
+          9,
+          0
+        ],
+        "blocked": [
+          0,
+          0
+        ],
+        "false": [
+          2,
+          2
+        ],
+        "hit_days": 24,
+        "hits": [
+          9,
+          24
+        ],
+        "holiday_alerts": [
+          0,
+          1
+        ],
+        "interval": {
+          "78001": [
+            0.0,
+            0.15
+          ],
+          "78002": [
+            0.0,
+            0.15254237288135594
+          ]
+        },
+        "rate": 0.06779661016949153,
+        "uncovered_alerts": [
+          0,
+          0
+        ]
+      },
+      "roles": {
+        "holiday": [
+          4,
+          4
+        ],
+        "weekend": [
+          26,
+          26
+        ],
+        "workday": [
+          62,
+          59
+        ]
+      },
+      "rolling125": {
+        "all_hit_days": 6,
+        "below": [
+          2,
+          0
+        ],
+        "blocked": [
+          14,
+          2
+        ],
+        "false": [
+          4,
+          2
+        ],
+        "hit_days": 24,
+        "hits": [
+          2,
+          22
+        ],
+        "holiday_alerts": [
+          2,
+          1
+        ],
+        "interval": {
+          "78001": [
+            0.017241379310344827,
+            0.2222222222222222
+          ],
+          "78002": [
+            0.017241379310344827,
+            0.22033898305084745
+          ]
+        },
+        "meets_limits": false,
+        "rate": 0.1016949152542373,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 8,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 3,
+            "lost": 0
+          }
+        }
+      },
+      "rolling60": {
+        "all_hit_days": 2,
+        "below": [
+          3,
+          7
+        ],
+        "blocked": [
+          11,
+          2
+        ],
+        "false": [
+          3,
+          1
+        ],
+        "hit_days": 19,
+        "hits": [
+          4,
+          15
+        ],
+        "holiday_alerts": [
+          2,
+          0
+        ],
+        "interval": {
+          "78001": [
+            0.016666666666666666,
+            0.125
+          ],
+          "78002": [
+            0.016666666666666666,
+            0.125
+          ]
+        },
+        "meets_limits": false,
+        "rate": 0.06779661016949153,
+        "uncovered_alerts": [
+          0,
+          0
+        ],
+        "vs_fixed125": {
+          "correct_days": {
+            "added": 3,
+            "lost": 0
+          },
+          "false_days": {
+            "added": 1,
+            "lost": 0
+          }
+        }
+      },
+      "target_days": 24,
+      "targets": [
+        18,
+        24
+      ]
+    }
+  },
+  "repeats": 4000,
+  "scales": [
+    2.0,
+    10.0
+  ],
+  "seeds": [
+    78001,
+    78002
+  ],
+  "target_limits": [
+    15.35470008630379,
+    50.29257599592454
+  ],
+  "ticks": 17664,
+  "weeks_from": "2011-01-01"
+}

@@ -1,0 +1,32 @@
+{
+  "KBOS": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KBOS&format=json&hours=100&date=2026-12-06T00:00:00Z",
+    "sha256": "79db784ae1d759c076f13522a14e7dc07fe369e2db24046ef20bd122b1d57d1f",
+    "records": 106
+  },
+  "KPHL": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KPHL&format=json&hours=100&date=2026-12-06T00:00:00Z",
+    "sha256": "9466511241f6d96885b86c32146064fdd7fed1864f63c983212a9544d865f178",
+    "records": 129
+  },
+  "KMSP": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KMSP&format=json&hours=100&date=2026-12-06T00:00:00Z",
+    "sha256": "283253dc010b1a5cd5061971e6a5b5a360bb19481b926bb1ce35d31ec95ecc70",
+    "records": 133
+  },
+  "KIAH": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KIAH&format=json&hours=100&date=2026-12-06T00:00:00Z",
+    "sha256": "f582a647c404f6e1ec402a8d660e50c621a97148386c4fd414c4a8339cb84107",
+    "records": 139
+  },
+  "KSFO": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KSFO&format=json&hours=100&date=2026-12-06T00:00:00Z",
+    "sha256": "eb03b9ad2667efb8eed5ae482fd6264f3df1972891cf7ebe6395679cb09515a4",
+    "records": 110
+  },
+  "KPHX": {
+    "url": "https://aviationweather.gov/api/data/metar?ids=KPHX&format=json&hours=100&date=2026-12-06T00:00:00Z",
+    "sha256": "ee68419a899988e273a095ef40ffd649912696119ab4664ea6699eac1e731ee7",
+    "records": 110
+  }
+}

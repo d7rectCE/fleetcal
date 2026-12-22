@@ -1,0 +1,39 @@
+{
+  "independent": {
+    "id_rejected": [],
+    "edges": 0,
+    "clique": [],
+    "status": "reject"
+  },
+  "different": {
+    "id_rejected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "edges": 0,
+    "clique": [],
+    "status": "reject"
+  },
+  "shared": {
+    "id_rejected": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "edges": 4950,
+    "clique": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "status": "reject"
+  }
+}

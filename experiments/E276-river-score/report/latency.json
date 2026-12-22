@@ -1,0 +1,442 @@
+{
+  "ms_p50_p95_p99_max": [
+    0.05815,
+    0.31685000000000074,
+    5.440027000000101,
+    16.911
+  ],
+  "scores": [
+    {
+      "zone": "CAPITL",
+      "n": 30,
+      "draws": 13,
+      "ns": 50500
+    },
+    {
+      "zone": "CAPITL",
+      "n": 60,
+      "draws": 15,
+      "ns": 38800
+    },
+    {
+      "zone": "CAPITL",
+      "n": 90,
+      "draws": 10,
+      "ns": 53100
+    },
+    {
+      "zone": "CAPITL",
+      "n": 120,
+      "draws": 13,
+      "ns": 43000
+    },
+    {
+      "zone": "CAPITL",
+      "n": 150,
+      "draws": 27,
+      "ns": 52000
+    },
+    {
+      "zone": "CAPITL",
+      "n": 180,
+      "draws": 13,
+      "ns": 44400
+    },
+    {
+      "zone": "CAPITL",
+      "n": 210,
+      "draws": 8,
+      "ns": 38600
+    },
+    {
+      "zone": "CAPITL",
+      "n": 240,
+      "draws": 9,
+      "ns": 42100
+    },
+    {
+      "zone": "CAPITL",
+      "n": 270,
+      "draws": 10,
+      "ns": 48100
+    },
+    {
+      "zone": "CAPITL",
+      "n": 300,
+      "draws": 63,
+      "ns": 124100
+    },
+    {
+      "zone": "CAPITL",
+      "n": 330,
+      "draws": 10,
+      "ns": 46300
+    },
+    {
+      "zone": "CAPITL",
+      "n": 360,
+      "draws": 10,
+      "ns": 46800
+    },
+    {
+      "zone": "CAPITL",
+      "n": 390,
+      "draws": 10,
+      "ns": 48700
+    },
+    {
+      "zone": "CAPITL",
+      "n": 420,
+      "draws": 15,
+      "ns": 62300
+    },
+    {
+      "zone": "CAPITL",
+      "n": 450,
+      "draws": 20,
+      "ns": 71600
+    },
+    {
+      "zone": "CAPITL",
+      "n": 480,
+      "draws": 13,
+      "ns": 59400
+    },
+    {
+      "zone": "CAPITL",
+      "n": 510,
+      "draws": 10,
+      "ns": 55100
+    },
+    {
+      "zone": "CAPITL",
+      "n": 540,
+      "draws": 8,
+      "ns": 50500
+    },
+    {
+      "zone": "CAPITL",
+      "n": 570,
+      "draws": 9,
+      "ns": 56900
+    },
+    {
+      "zone": "CAPITL",
+      "n": 600,
+      "draws": 10,
+      "ns": 58900
+    },
+    {
+      "zone": "CAPITL",
+      "n": 630,
+      "draws": 13,
+      "ns": 68500
+    },
+    {
+      "zone": "CAPITL",
+      "n": 660,
+      "draws": 10,
+      "ns": 60900
+    },
+    {
+      "zone": "CAPITL",
+      "n": 690,
+      "draws": 9,
+      "ns": 60400
+    },
+    {
+      "zone": "CAPITL",
+      "n": 720,
+      "draws": 8,
+      "ns": 59700
+    },
+    {
+      "zone": "CENTRL",
+      "n": 30,
+      "draws": 21,
+      "ns": 47900
+    },
+    {
+      "zone": "CENTRL",
+      "n": 60,
+      "draws": 12,
+      "ns": 36600
+    },
+    {
+      "zone": "CENTRL",
+      "n": 90,
+      "draws": 8,
+      "ns": 37900
+    },
+    {
+      "zone": "CENTRL",
+      "n": 120,
+      "draws": 9,
+      "ns": 34700
+    },
+    {
+      "zone": "CENTRL",
+      "n": 150,
+      "draws": 9,
+      "ns": 35200
+    },
+    {
+      "zone": "CENTRL",
+      "n": 180,
+      "draws": 26,
+      "ns": 50100
+    },
+    {
+      "zone": "CENTRL",
+      "n": 210,
+      "draws": 36,
+      "ns": 65300
+    },
+    {
+      "zone": "CENTRL",
+      "n": 240,
+      "draws": 8,
+      "ns": 37300
+    },
+    {
+      "zone": "CENTRL",
+      "n": 270,
+      "draws": 8,
+      "ns": 38400
+    },
+    {
+      "zone": "CENTRL",
+      "n": 300,
+      "draws": 8,
+      "ns": 39600
+    },
+    {
+      "zone": "CENTRL",
+      "n": 330,
+      "draws": 10,
+      "ns": 43300
+    },
+    {
+      "zone": "CENTRL",
+      "n": 360,
+      "draws": 20,
+      "ns": 64600
+    },
+    {
+      "zone": "CENTRL",
+      "n": 390,
+      "draws": 12,
+      "ns": 51500
+    },
+    {
+      "zone": "CENTRL",
+      "n": 420,
+      "draws": 230,
+      "ns": 475900
+    },
+    {
+      "zone": "CENTRL",
+      "n": 450,
+      "draws": 32,
+      "ns": 94300
+    },
+    {
+      "zone": "CENTRL",
+      "n": 480,
+      "draws": 9,
+      "ns": 48000
+    },
+    {
+      "zone": "CENTRL",
+      "n": 510,
+      "draws": 8,
+      "ns": 52400
+    },
+    {
+      "zone": "CENTRL",
+      "n": 540,
+      "draws": 11,
+      "ns": 61100
+    },
+    {
+      "zone": "CENTRL",
+      "n": 570,
+      "draws": 18,
+      "ns": 81100
+    },
+    {
+      "zone": "CENTRL",
+      "n": 600,
+      "draws": 10,
+      "ns": 57400
+    },
+    {
+      "zone": "CENTRL",
+      "n": 630,
+      "draws": 43,
+      "ns": 157100
+    },
+    {
+      "zone": "CENTRL",
+      "n": 660,
+      "draws": 15,
+      "ns": 79600
+    },
+    {
+      "zone": "CENTRL",
+      "n": 690,
+      "draws": 18,
+      "ns": 88600
+    },
+    {
+      "zone": "CENTRL",
+      "n": 720,
+      "draws": 127,
+      "ns": 458200
+    },
+    {
+      "zone": "WEST",
+      "n": 30,
+      "draws": 122,
+      "ns": 70100
+    },
+    {
+      "zone": "WEST",
+      "n": 60,
+      "draws": 8,
+      "ns": 33600
+    },
+    {
+      "zone": "WEST",
+      "n": 90,
+      "draws": 26,
+      "ns": 40700
+    },
+    {
+      "zone": "WEST",
+      "n": 120,
+      "draws": 29169,
+      "ns": 16911000
+    },
+    {
+      "zone": "WEST",
+      "n": 150,
+      "draws": 66,
+      "ns": 87800
+    },
+    {
+      "zone": "WEST",
+      "n": 180,
+      "draws": 10,
+      "ns": 39500
+    },
+    {
+      "zone": "WEST",
+      "n": 210,
+      "draws": 86,
+      "ns": 115000
+    },
+    {
+      "zone": "WEST",
+      "n": 240,
+      "draws": 14,
+      "ns": 51400
+    },
+    {
+      "zone": "WEST",
+      "n": 270,
+      "draws": 43,
+      "ns": 84500
+    },
+    {
+      "zone": "WEST",
+      "n": 300,
+      "draws": 9,
+      "ns": 43100
+    },
+    {
+      "zone": "WEST",
+      "n": 330,
+      "draws": 37,
+      "ns": 87400
+    },
+    {
+      "zone": "WEST",
+      "n": 360,
+      "draws": 11,
+      "ns": 49300
+    },
+    {
+      "zone": "WEST",
+      "n": 390,
+      "draws": 17,
+      "ns": 62300
+    },
+    {
+      "zone": "WEST",
+      "n": 420,
+      "draws": 8,
+      "ns": 45800
+    },
+    {
+      "zone": "WEST",
+      "n": 450,
+      "draws": 345,
+      "ns": 754700
+    },
+    {
+      "zone": "WEST",
+      "n": 480,
+      "draws": 19,
+      "ns": 73800
+    },
+    {
+      "zone": "WEST",
+      "n": 510,
+      "draws": 17,
+      "ns": 70500
+    },
+    {
+      "zone": "WEST",
+      "n": 540,
+      "draws": 12,
+      "ns": 61500
+    },
+    {
+      "zone": "WEST",
+      "n": 570,
+      "draws": 12,
+      "ns": 63100
+    },
+    {
+      "zone": "WEST",
+      "n": 600,
+      "draws": 17,
+      "ns": 78300
+    },
+    {
+      "zone": "WEST",
+      "n": 630,
+      "draws": 59,
+      "ns": 201200
+    },
+    {
+      "zone": "WEST",
+      "n": 660,
+      "draws": 12,
+      "ns": 67200
+    },
+    {
+      "zone": "WEST",
+      "n": 690,
+      "draws": 10,
+      "ns": 87200
+    },
+    {
+      "zone": "WEST",
+      "n": 720,
+      "draws": 10,
+      "ns": 77100
+    }
+  ]
+}

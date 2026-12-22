@@ -1,0 +1,25 @@
+{
+  "artifacts": {
+    "report/addresses.csv": "f4e39fa51f9ce5db78a9f229df068718eb56aa4edea772bd56e9ba60788e1a44",
+    "report/addresses.png": "1377e57a413b72af65a2942a99d008c160440a9e121e96abcef8f692b13af9c5",
+    "results/summary.json": "1fbab297b52f4888cc8d7bed05ecd53205e00e1156a38a167b77f8d4640f9217"
+  },
+  "hash_scope": "SHA-256 LF-normalized, README through pre-results section",
+  "sources": {
+    "experiments/E182-ar-phase/README.md": "18cd4e1af348b69d9c1b10827875de467532c75cea453db52bf9e2f9cb59e6fc",
+    "experiments/E182-ar-phase/reproduce.py": "8d70f1b9f03609bc9ac66efe49401f2140145d0b56ae2b15b47b05f115cf8e5b",
+    "fleetcal/detectors.py": "b8e4a7f4a5a9db562de0f4553a05a5f5e7022267a8805a49ff9498a85b9e02a4",
+    "fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "fleetcal/online.py": "3f35768e031b856a22e9b6a1af00bf40ade68f16da8d24d3fa89d3a50beb965f",
+    "fleetcal/panel.py": "b49063199d82c61ea886a87269ce8edb5b46dba3d6cc68e866dec9126bbea66f",
+    "fleetcal/period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670",
+    "fleetcal/phases.py": "28b7cd72a6ed610cc2fb2be9d9e9fca48b47dafae52ee983e43b2e4a0859b24b"
+  },
+  "state": "complete",
+  "versions": {
+    "fleetcal": "0.2.0",
+    "numpy": "2.3.5",
+    "python": "3.12.10",
+    "scipy": "1.18.1"
+  }
+}

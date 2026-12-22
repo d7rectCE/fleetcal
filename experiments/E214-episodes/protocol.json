@@ -1,0 +1,45 @@
+{
+  "previous": "E208 standalone detection at lag 192 for d=0.01 and gap=0.10 was 42.66% and 43.62%. One slot.",
+  "goal": "At nominal expected false releases per fleet per period 0.05, improve sensitivity to discordant losses, allow new releases after recovery without reusing starts.",
+  "loss": "E208, Y,C binary, D=Y-C, delta=0. Null means conditional difference averaged on each eligible suffix <=0. Aggregate rejects intersection, it cannot identify which suffix. No historical sample.",
+  "parameters": {
+    "H": 720,
+    "K": 100,
+    "q": 0.0005,
+    "step": 24,
+    "recovery": 96,
+    "slots": "no fixed count, block until first complete non-overlapping post-alarm 96-fact block with sum D<=0. Restart at next unused global grid start."
+  },
+  "methods": [
+    "E208 weighted maximum",
+    "sum of same stakes and start weights",
+    "equal starts, same stakes",
+    "equal starts, lambda=.80",
+    "equal starts, lambda=.55/.80/.96 weights .15/.65/.20",
+    "10% extra mass on first start, same tuned stakes"
+  ],
+  "tuning": {
+    "seed": 214016,
+    "n": 4000,
+    "condition": "E208 d=.01 g=.10 shift at 145, .15 base",
+    "criterion": "choose highest first detection by 336 on tuning only, ties by lower index. Only summed rules eligible."
+  },
+  "validation": {
+    "seeds": [
+      214116,
+      214216
+    ],
+    "n_null_per_seed": 400000,
+    "null": [
+      "d=.01",
+      "d=.12",
+      "dependent as E208"
+    ],
+    "n_alt_per_seed": 8000,
+    "alt": "E208 g=.10 onset 145 d=0,.01,.03,.06 and g=.05 d=.01. Compare standalone and PH+192 first detection. Repeats d=.01, g=.25 at 73..264 and 409..600 inclusive, compare sustained from 73. Keep prior releases and early false activations in denominators.",
+    "criteria": "Standalone primary, per seed require 95% simultaneous lower gain >=.05 for g=.10 d=.01 at 192, separately check .80 absolute; require >=.80 for first two releases in both shifted windows and <=.05 duplicate rate under sustained shift. For iid and dependent global null probability of 1st times 100/(1-q) bounds expected total, by conditional restart bound. Upper <=.05 per cell. PH+192 secondary. Explicitly report unmatched actual levels.",
+    "intervals": "One-sided CP tail .05/20 per side. Paired improvement lower = lower wins - upper losses. 6 null cells and 2x (2 discordant components, absolute sensitivity, repeat, duplicate).",
+    "pilot": "all-zero, two changes, E208 dependent. Confirm public API for each new rule against optimized loop, real River for PH.",
+    "run": "Python 3.12.10, NumPy 2.3.5, River .26.1, numba. CPU estimate minutes. python -X utf8 experiments/E214-episodes/run.py"
+  }
+}

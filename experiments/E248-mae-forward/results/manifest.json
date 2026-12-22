@@ -1,0 +1,53 @@
+{
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026.",
+  "protocol": "041bc466dda8a69e660b7ce2144fc68718639c7deb8ea058781cb24e6ff3660d",
+  "inputs_relative_to_code": {
+    "experiments/E247-common-mixture/results/certificates.json": "3164b4a511f98cd0ff1fc80d074e30a29dd0ea158ee83ee033bac7f0845c84ff",
+    "experiments/E247-common-mixture/results/manifest.json": "1b89f2bbf7a7a546e8c26c4dbc925ff3a67eff3d189c9d7b89d6712e02a86cd0",
+    "experiments/E247-common-mixture/results/validation.json": "572704d46ee4722ffd536cea24d57b149376c8794bc8c7c6745cce6d1c63fec5",
+    "experiments/E245-mae-factor/results/2023-04-15.json.gz": "212b42af4a30c48208f8fa3dfa80da0f44e48a83e44bf3b091098b5d889734cf",
+    "experiments/E245-mae-factor/results/manifest.json": "a7efce651805d368e2a9d1e82841f95023c544dd981cc09abcd856382705f601",
+    "experiments/E241-forecast-gap/gap_grid.py": "02bf10d8a9a46acffc5251f991f240b798e31f812a1df79aa4f03433356d1817",
+    "experiments/E241-forecast-gap/gap_path.py": "b24f495c1546e8d19317383442584f7ec14cfd21db35988db5d760f0f8916536",
+    "experiments/E240-elexon-schedule/schedule.py": "4e90c0b43f4ae5c261429cfa579a496d2149bc762c55c70a47e4e7bf5a8b8a82",
+    "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+    "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+    "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+    "docs/research/mae-factor.md": "233bed6057cb6700258c87af9af7bd6b7ba64e8174248966598e43712fea6f37",
+    "experiments/E247-common-mixture/certificate.py": "19bb12ce8d88a49b1369e250a6fe41e0860be0c53ad5e8ab49c8b647c824ad87",
+    "experiments/E247-common-mixture/record.py": "e296a4a6143e0d392489e91c47576cf2f43a49e5d7de7e9128880b6790a3e4f7",
+    "experiments/E248-mae-forward/forward_gate.py": "3ab8d0345f23263a1b96f5d11221f843bf6c154aa6dc9c94e836c564e7192674",
+    "experiments/E248-mae-forward/forward_grid.py": "e01d5484fc6db7eb27dc7e0c13f6bf9fa2229ffebf0c298bd30c18314de98aed",
+    "experiments/E248-mae-forward/forward_rule.py": "bb0ecee9c88ec9deb1889cc166abf83dfee3aa12d694f23031b583833b0cfbe0",
+    "experiments/E248-mae-forward/forward_fetch.py": "5a46eba2747f362bc9deea5e5a5c68afdac142ea907c2286471a717078ffc69a",
+    "experiments/E248-mae-forward/forward_decision.py": "dddec0cbbe66ac1f3e3539d66e851f680a2b3f1b2ae3dcd30af83604ab219ce2",
+    "experiments/E248-mae-forward/results/protocol.md": "041bc466dda8a69e660b7ce2144fc68718639c7deb8ea058781cb24e6ff3660d",
+    "experiments/E248-mae-forward/results/requests.json": "65f969f34ca46d232bf82d0f8717ca9eeaf34a415fbf2388b160ad708fdfea08",
+    "experiments/E248-mae-forward/forward_report.py": "842931229c7d1bc0a79cb8953bbc53b4eec857512da17e079c47dfe3a0a5d349",
+    "experiments/E248-mae-forward/reproduce.py": "52864ea825fb78f7da0d993a91a2e521ee49a5a4f133ddd12158780cb8d81071",
+    "experiments/E248-mae-forward/test_forward.py": "8b4ec419ec64ccd36206c1140d3e65cd6537f41dbb04f7cfc487acb8173e4f44"
+  },
+  "index_sha256_relative_to_root": {
+    "tmp/elexon-mae-factor/index.json": "cbea66d93262dddd80bfdfad9d2e2fc27e9b500ef37d0fea44c5a512a6a7704d",
+    "tmp/elexon-forecast/index.json": "f2927cad0dc834a5f2c04ba621f198ff17391e7c5a89492addeb6718b25d1136",
+    "tmp/elexon-gap/index.json": "8974c0b4b8478379a1d5a09ae63fb7337e7653ecd66279c9eea7c7eb09498abc",
+    "tmp/elexon-mae-forward/index.json": "2fbf446920e22070adfbf9da7460311fd9a88f57a4cc1a5297d61c791e241505"
+  },
+  "outputs_relative_to_experiment": {
+    "results/pilot.json": "57f64f604d52d1e8ffc14bd4b685e2fc1e312a4e603e5bc677d98eee6e942265",
+    "results/protocol.md": "041bc466dda8a69e660b7ce2144fc68718639c7deb8ea058781cb24e6ff3660d",
+    "results/requests.json": "65f969f34ca46d232bf82d0f8717ca9eeaf34a415fbf2388b160ad708fdfea08",
+    "results/2026-02-15.json.gz": "ff8b8c165319c6e69fc69ac37420bf3da908870eb21f44df3a061661359634d3",
+    "results/2026-03-15.json.gz": "7e5b25b3862c369810b0a35815952415142aba6e2c6c558de1aa16428cbf4038",
+    "results/2026-04-15.json.gz": "e27893dec5fad0944a6f5344fcdb392e73941be1800e452ee5a9cbdeb280fb0f",
+    "results/2026-05-15.json.gz": "240bab7dd76d4341827e122efdd7aca967b23e28e2367f561eefd8da1945486c",
+    "results/2026-06-15.json.gz": "7e880f01803487b6c0747e82868599a0dfa1fceed479e0dfeea3e05099f47e8a",
+    "results/2026-07-15.json.gz": "db2fde6c0bf1c19afaf3195df09cec73e3306e4a1c955cfc628d7c162d44e8be",
+    "results/2026-08-15.json.gz": "1d53847f8db38590177a994f6e72464c37ef6211f36bec0b075bfb0d0fad2d49",
+    "results/2026-09-15.json.gz": "095efeb520cc2b6424da3f5152c0db2b864a717975761e40e4b455aaad5137d7",
+    "results/episodes.json": "c19b322a825c5d2dba3ae464f0c9452c3956d576475a3741b065bab24a84fd00",
+    "results/inputs.json": "614a2d03950fdad51d8f13e07de98c0b0baa9961e5019edf98e02e24d552a3df",
+    "report/summary.json": "db7593c5f8481d3461b2113c5539e352c4e2e56130138b47b72bcab2e5bdd9f8",
+    "report/REPORT.md": "9e84d9379f01d94636e5b80aa5d271d9889f7211416c8c40988511c332e9e40c"
+  }
+}

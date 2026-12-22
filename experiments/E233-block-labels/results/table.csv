@@ -1,0 +1,154 @@
+source,stream,policy,markers,signals,hits,matched_signals,outside_windows
+INSECTS,abrupt_balanced,raw.adwin,5,5,1,1,4
+INSECTS,abrupt_balanced,raw.ddm,5,10,0,0,10
+INSECTS,abrupt_balanced,raw.ph,5,99,0,0,99
+INSECTS,abrupt_balanced,raw.or,5,114,1,1,113
+INSECTS,abrupt_balanced,raw_first.adwin,5,4,0,0,4
+INSECTS,abrupt_balanced,raw_first.ddm,5,10,0,0,10
+INSECTS,abrupt_balanced,raw_first.ph,5,53,0,0,53
+INSECTS,abrupt_balanced,raw_first.or,5,53,0,0,53
+INSECTS,abrupt_balanced,strict.adwin,5,4,0,0,4
+INSECTS,abrupt_balanced,strict.ddm,5,3,0,0,3
+INSECTS,abrupt_balanced,strict.ph,5,17,0,0,17
+INSECTS,abrupt_balanced,strict.or,5,20,0,0,20
+INSECTS,abrupt_balanced,confirm.adwin,5,4,0,0,4
+INSECTS,abrupt_balanced,confirm.ddm,5,7,0,0,7
+INSECTS,abrupt_balanced,confirm.ph,5,29,0,0,29
+INSECTS,abrupt_balanced,confirm.or,5,29,0,0,29
+INSECTS,abrupt_balanced,mean,5,49,1,1,48
+INSECTS,gradual_balanced,raw.adwin,1,5,0,0,5
+INSECTS,gradual_balanced,raw.ddm,1,6,0,0,6
+INSECTS,gradual_balanced,raw.ph,1,31,0,0,31
+INSECTS,gradual_balanced,raw.or,1,42,0,0,42
+INSECTS,gradual_balanced,raw_first.adwin,1,4,0,0,4
+INSECTS,gradual_balanced,raw_first.ddm,1,4,0,0,4
+INSECTS,gradual_balanced,raw_first.ph,1,18,0,0,18
+INSECTS,gradual_balanced,raw_first.or,1,18,0,0,18
+INSECTS,gradual_balanced,strict.adwin,1,4,0,0,4
+INSECTS,gradual_balanced,strict.ddm,1,3,0,0,3
+INSECTS,gradual_balanced,strict.ph,1,18,0,0,18
+INSECTS,gradual_balanced,strict.or,1,18,0,0,18
+INSECTS,gradual_balanced,confirm.adwin,1,4,0,0,4
+INSECTS,gradual_balanced,confirm.ddm,1,4,0,0,4
+INSECTS,gradual_balanced,confirm.ph,1,18,0,0,18
+INSECTS,gradual_balanced,confirm.or,1,18,0,0,18
+INSECTS,gradual_balanced,mean,1,29,0,0,29
+INSECTS,incremental_abrupt_balanced,raw.adwin,2,7,2,2,5
+INSECTS,incremental_abrupt_balanced,raw.ddm,2,7,0,0,7
+INSECTS,incremental_abrupt_balanced,raw.ph,2,143,0,0,143
+INSECTS,incremental_abrupt_balanced,raw.or,2,156,2,2,154
+INSECTS,incremental_abrupt_balanced,raw_first.adwin,2,7,2,2,5
+INSECTS,incremental_abrupt_balanced,raw_first.ddm,2,7,0,0,7
+INSECTS,incremental_abrupt_balanced,raw_first.ph,2,70,0,0,70
+INSECTS,incremental_abrupt_balanced,raw_first.or,2,71,2,2,69
+INSECTS,incremental_abrupt_balanced,strict.adwin,2,6,1,1,5
+INSECTS,incremental_abrupt_balanced,strict.ddm,2,4,0,0,4
+INSECTS,incremental_abrupt_balanced,strict.ph,2,34,0,0,34
+INSECTS,incremental_abrupt_balanced,strict.or,2,37,1,1,36
+INSECTS,incremental_abrupt_balanced,confirm.adwin,2,6,1,1,5
+INSECTS,incremental_abrupt_balanced,confirm.ddm,2,4,0,0,4
+INSECTS,incremental_abrupt_balanced,confirm.ph,2,42,0,0,42
+INSECTS,incremental_abrupt_balanced,confirm.or,2,43,1,1,42
+INSECTS,incremental_abrupt_balanced,mean,2,80,0,0,80
+INSECTS,incremental_reoccurring_balanced,raw.adwin,2,3,1,1,2
+INSECTS,incremental_reoccurring_balanced,raw.ddm,2,6,0,0,6
+INSECTS,incremental_reoccurring_balanced,raw.ph,2,117,0,0,117
+INSECTS,incremental_reoccurring_balanced,raw.or,2,126,1,1,125
+INSECTS,incremental_reoccurring_balanced,raw_first.adwin,2,3,1,1,2
+INSECTS,incremental_reoccurring_balanced,raw_first.ddm,2,6,0,0,6
+INSECTS,incremental_reoccurring_balanced,raw_first.ph,2,62,0,0,62
+INSECTS,incremental_reoccurring_balanced,raw_first.or,2,63,1,1,62
+INSECTS,incremental_reoccurring_balanced,strict.adwin,2,3,1,1,2
+INSECTS,incremental_reoccurring_balanced,strict.ddm,2,4,0,0,4
+INSECTS,incremental_reoccurring_balanced,strict.ph,2,42,0,0,42
+INSECTS,incremental_reoccurring_balanced,strict.or,2,44,1,1,43
+INSECTS,incremental_reoccurring_balanced,confirm.adwin,2,3,1,1,2
+INSECTS,incremental_reoccurring_balanced,confirm.ddm,2,5,0,0,5
+INSECTS,incremental_reoccurring_balanced,confirm.ph,2,46,0,0,46
+INSECTS,incremental_reoccurring_balanced,confirm.or,2,47,1,1,46
+INSECTS,incremental_reoccurring_balanced,mean,2,90,0,0,90
+INSECTS,incremental_balanced,raw.adwin,0,0,0,0,0
+INSECTS,incremental_balanced,raw.ddm,0,0,0,0,0
+INSECTS,incremental_balanced,raw.ph,0,70,0,0,70
+INSECTS,incremental_balanced,raw.or,0,70,0,0,70
+INSECTS,incremental_balanced,raw_first.adwin,0,0,0,0,0
+INSECTS,incremental_balanced,raw_first.ddm,0,0,0,0,0
+INSECTS,incremental_balanced,raw_first.ph,0,44,0,0,44
+INSECTS,incremental_balanced,raw_first.or,0,44,0,0,44
+INSECTS,incremental_balanced,strict.adwin,0,0,0,0,0
+INSECTS,incremental_balanced,strict.ddm,0,0,0,0,0
+INSECTS,incremental_balanced,strict.ph,0,31,0,0,31
+INSECTS,incremental_balanced,strict.or,0,31,0,0,31
+INSECTS,incremental_balanced,confirm.adwin,0,0,0,0,0
+INSECTS,incremental_balanced,confirm.ddm,0,0,0,0,0
+INSECTS,incremental_balanced,confirm.ph,0,36,0,0,36
+INSECTS,incremental_balanced,confirm.or,0,36,0,0,36
+INSECTS,incremental_balanced,mean,0,70,0,0,70
+UCI gas,ethylene_CO.txt,raw.adwin,128,457,119,127,330
+UCI gas,ethylene_CO.txt,raw.ddm,128,263,82,86,177
+UCI gas,ethylene_CO.txt,raw.ph,128,288,87,91,197
+UCI gas,ethylene_CO.txt,raw.or,128,1001,123,304,697
+UCI gas,ethylene_CO.txt,raw_first.adwin,128,284,102,102,182
+UCI gas,ethylene_CO.txt,raw_first.ddm,128,205,78,79,126
+UCI gas,ethylene_CO.txt,raw_first.ph,128,220,80,81,139
+UCI gas,ethylene_CO.txt,raw_first.or,128,293,108,108,185
+UCI gas,ethylene_CO.txt,strict.adwin,128,283,102,102,181
+UCI gas,ethylene_CO.txt,strict.ddm,128,81,9,10,71
+UCI gas,ethylene_CO.txt,strict.ph,128,220,80,81,139
+UCI gas,ethylene_CO.txt,strict.or,128,287,107,107,180
+UCI gas,ethylene_CO.txt,confirm.adwin,128,283,102,102,181
+UCI gas,ethylene_CO.txt,confirm.ddm,128,202,78,79,123
+UCI gas,ethylene_CO.txt,confirm.ph,128,220,80,81,139
+UCI gas,ethylene_CO.txt,confirm.or,128,289,108,108,181
+UCI gas,ethylene_CO.txt,mean,128,419,30,30,389
+UCI gas,ethylene_methane.txt,raw.adwin,116,219,110,110,109
+UCI gas,ethylene_methane.txt,raw.ddm,116,167,56,56,111
+UCI gas,ethylene_methane.txt,raw.ph,116,153,57,57,96
+UCI gas,ethylene_methane.txt,raw.or,116,536,115,223,313
+UCI gas,ethylene_methane.txt,raw_first.adwin,116,172,106,106,66
+UCI gas,ethylene_methane.txt,raw_first.ddm,116,135,54,54,81
+UCI gas,ethylene_methane.txt,raw_first.ph,116,125,55,55,70
+UCI gas,ethylene_methane.txt,raw_first.or,116,195,108,108,87
+UCI gas,ethylene_methane.txt,strict.adwin,116,171,106,106,65
+UCI gas,ethylene_methane.txt,strict.ddm,116,44,6,6,38
+UCI gas,ethylene_methane.txt,strict.ph,116,125,55,55,70
+UCI gas,ethylene_methane.txt,strict.or,116,183,109,109,74
+UCI gas,ethylene_methane.txt,confirm.adwin,116,171,106,106,65
+UCI gas,ethylene_methane.txt,confirm.ddm,116,125,55,55,70
+UCI gas,ethylene_methane.txt,confirm.ph,116,125,55,55,70
+UCI gas,ethylene_methane.txt,confirm.or,116,184,109,109,75
+UCI gas,ethylene_methane.txt,mean,116,342,27,27,315
+INSECTS,TOTAL,raw.adwin,10,20,4,4,16
+INSECTS,TOTAL,raw.ddm,10,29,0,0,29
+INSECTS,TOTAL,raw.ph,10,460,0,0,460
+INSECTS,TOTAL,raw.or,10,508,4,4,504
+INSECTS,TOTAL,raw_first.adwin,10,18,3,3,15
+INSECTS,TOTAL,raw_first.ddm,10,27,0,0,27
+INSECTS,TOTAL,raw_first.ph,10,247,0,0,247
+INSECTS,TOTAL,raw_first.or,10,249,3,3,246
+INSECTS,TOTAL,strict.adwin,10,17,2,2,15
+INSECTS,TOTAL,strict.ddm,10,14,0,0,14
+INSECTS,TOTAL,strict.ph,10,142,0,0,142
+INSECTS,TOTAL,strict.or,10,150,2,2,148
+INSECTS,TOTAL,confirm.adwin,10,17,2,2,15
+INSECTS,TOTAL,confirm.ddm,10,20,0,0,20
+INSECTS,TOTAL,confirm.ph,10,171,0,0,171
+INSECTS,TOTAL,confirm.or,10,173,2,2,171
+INSECTS,TOTAL,mean,10,318,1,1,317
+UCI gas,TOTAL,raw.adwin,244,676,229,237,439
+UCI gas,TOTAL,raw.ddm,244,430,138,142,288
+UCI gas,TOTAL,raw.ph,244,441,144,148,293
+UCI gas,TOTAL,raw.or,244,1537,238,527,1010
+UCI gas,TOTAL,raw_first.adwin,244,456,208,208,248
+UCI gas,TOTAL,raw_first.ddm,244,340,132,133,207
+UCI gas,TOTAL,raw_first.ph,244,345,135,136,209
+UCI gas,TOTAL,raw_first.or,244,488,216,216,272
+UCI gas,TOTAL,strict.adwin,244,454,208,208,246
+UCI gas,TOTAL,strict.ddm,244,125,15,16,109
+UCI gas,TOTAL,strict.ph,244,345,135,136,209
+UCI gas,TOTAL,strict.or,244,470,216,216,254
+UCI gas,TOTAL,confirm.adwin,244,454,208,208,246
+UCI gas,TOTAL,confirm.ddm,244,327,133,134,193
+UCI gas,TOTAL,confirm.ph,244,345,135,136,209
+UCI gas,TOTAL,confirm.or,244,473,217,217,256
+UCI gas,TOTAL,mean,244,761,57,57,704

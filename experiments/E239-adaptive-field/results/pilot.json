@@ -1,0 +1,617 @@
+{
+  "start": "2026-12-17T02:50:33+05:00",
+  "end": "2026-12-17T02:50:48+05:00",
+  "seconds": 14.936628999974346,
+  "inputs": {
+    "versions": {
+      "python": "3.12.10",
+      "river": "0.26.1",
+      "numpy": "2.3.5",
+      "scipy": "1.18.1"
+    },
+    "sha256": {
+      "fleetcal/_adaptive_exact.py": "c447f76653150179e6615148a25a628b7200ff900bb27f302cab02f5cd169378",
+      "fleetcal/adaptive_markov.py": "e22f18d738c3e244ab7089704337cbf9cb11fe9b19e67651e9452680e60c43e0",
+      "fleetcal/annotate_adaptive.py": "2936ac86a6a5f8331b7c01bbb30789daac83852d83b64b73617d5d8405fae746",
+      "tests/test_adaptive_markov_exact.py": "e9e4405528a83f3a3f522d961b498b355339f5eac2052475b2c6d7f25c4c2302",
+      "tests/test_adaptive_markov_stream.py": "808cf48cd5f6cb8b9af8809f35ae204e917a710aeac47d2c5c49bf4b3795f886",
+      "docs/adaptive-markov-log.md": "ac4ac87ede306731a56a3277eeae05a4a7f858b8c888284719a9506c726ae999",
+      "docs/research/markov-selective/adaptive-design.md": "eeade7f28ca4eb3bb8259106e99b5fa208467b7fea258f42fea2c975633d69d4",
+      "tools/markov_switch_bound.py": "295890110abf3edecfaf1b3ec97436d788e1304edfd0739da308d874eac9a4d8",
+      "fleetcal/markov.py": "5e168fcaae266040bbaef416b021b9519ea13934342f5cc1dbdd1c3d3a05d6f7",
+      "fleetcal/_markov_exact.py": "1da28330a5050b0cac4c0e7d2b93eda994934151325d94b2d48082100b179b79",
+      "fleetcal/annotate_markov.py": "633d84b6b1c7512d014996752c96f02a0865e89453cc8e4206dfce34db5114cc",
+      "experiments/E238-markov-field/results/protocol.md": "d4628991b6fa57b9c1d6e61bb5df4c30570fcd901a6da15cc7faa6298d970392",
+      "experiments/E238-markov-field/reproduce.py": "0524e65c3b164b0a80988568e74d999532715bcd114ca79c0c9c6fa1912c070e",
+      "experiments/E238-markov-field/field_checks.py": "8f0203e01d55f2f0c9048d8a1b255b39fa970b0c60927b27c4f575f7a1430b48",
+      "experiments/E238-markov-field/field_report.py": "29bc0a9639fa86e79d046578273825888be4ea656336ce5fa0aca4e29e8545a4",
+      "experiments/E238-markov-field/field_monitor.py": "6b644a26c6bc57c4f515d88d3f672078563ecde1fa214714d3699bc083679bb1",
+      "experiments/E238-markov-field/losses.py": "aea549acc04f004dac9700154773c0d8cf9b919081dd488e07c2a68b16cd99b8",
+      "experiments/E238-markov-field/windows.py": "6f50eea6e22a3aae08d62b57db76586517bfb112ffe71ab17301e30c311a9251",
+      "experiments/E238-markov-field/test_field.py": "f046b87ae1766fbb253e46dcd5c2ce5c84f49b17cf70b7821c66d288a8ecf7c8",
+      "experiments/E234-flag-ceiling/engine.py": "5d0ca6ab272b46b9536d4c846ac97ce254fa59fbd279337f306fe461e8b27de3",
+      "experiments/E234-flag-ceiling/results/protocol.md": "6a0077b5c8583b41e78dd263474f95d87c167a140914d7d280c11d93868a589c",
+      "experiments/E236-markov-stream/results/protocol.md": "3b3cad510d83ee34be7d37131aa802f3a20620bbd4435b368a5fdc4c6987395f",
+      "tools/markov_charts.py": "e003bd03e5a9b265def0505ec104aa5d324a5dc0dd3644c90c69dcd70d613725",
+      "tools/markov_fiber.py": "b0da270fa96f07c50590192dc684ca69cced9df4efe6b3527b7f80c95e01d405",
+      "tools/markov_terminal.py": "67cbdcbb9ffbce89ddd033f7577f9c35f1222694175aa1cf254a47697ee19e62",
+      "tools/markov_followup.py": "514bb50bd0ef324be72fc85b2d91951284f2eccc4107ac5a2b7363882d5144a2",
+      "tools/markov_oracle.py": "979baf784e98bfb3cd451876a17553ed617ae423d0e031d4dfa423858109a068",
+      "experiments/E239-adaptive-field/results/protocol.md": "25164a663b6db11b098ea3d721028b21346b89e6178eb37e39a14f2b69d399f3",
+      "docs/research/markov-selective/night/step-12.json": "adeba730e4fc515975c48c03b1b583ac444faae7f6a650c5cbf2cfcdb0de58fa",
+      "experiments/E238-markov-field/results/manifest.json": "3f5c4e8e8bef418529b8dd7a0747350ab47d77571fc1cda9de2a6d2b9300fcc2",
+      "experiments/E239-adaptive-field/reproduce.py": "6032af2ede099424ab63368ca76208a749dc51d5c1a4eaf7a6bf726b98ff256b",
+      "experiments/E239-adaptive-field/adaptive_replay.py": "64832407dfb402a7a0b7d9ff5399d2d85ae651586c11e56a10ed128586c2aa03",
+      "experiments/E239-adaptive-field/field_pairs.py": "e9b273d5e9e829735112b5ac8dc832f3bbb7babaddb97397149c760df9d6b94a",
+      "experiments/E239-adaptive-field/adaptive_report.py": "39242a0ccd7289bd62ab27d87721f151902fc8aa275f336c159070e363925d14",
+      "experiments/E239-adaptive-field/pilot_cases.py": "471785e125b00b407133461b99ada32afc1ed46bba628478ad15e98e81d5435c",
+      "experiments/E239-adaptive-field/test_replay.py": "2a0f8a39315d549eeaec6c807af275f669aa7a7094a89f7f302aa711ff85b80e"
+    }
+  },
+  "checks": {
+    "small": {
+      "ranks": 1248,
+      "ties": 400,
+      "positive_fee": 574
+    },
+    "paths": [
+      {
+        "case": 0,
+        "exact_now_sha256": "60d927f2e753debe49d147ead34aa31b26426575b6d32e5717795289e94c805d",
+        "alerts": {
+          "standalone": null,
+          "or": null,
+          "adwin": null,
+          "ddm": null,
+          "ph": null,
+          "cusum": null,
+          "zmax": null
+        },
+        "crossings": 0,
+        "flag_ticks": 0,
+        "cuts": {
+          "144": {
+            "c": 144,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          },
+          "145": {
+            "c": 145,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          },
+          "146": {
+            "c": 146,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          }
+        },
+        "cli": []
+      },
+      {
+        "case": 1,
+        "exact_now_sha256": "60d927f2e753debe49d147ead34aa31b26426575b6d32e5717795289e94c805d",
+        "alerts": {
+          "standalone": null,
+          "or": null,
+          "adwin": null,
+          "ddm": null,
+          "ph": null,
+          "cusum": null,
+          "zmax": null
+        },
+        "crossings": 0,
+        "flag_ticks": 336,
+        "cuts": {
+          "144": {
+            "c": 144,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [
+              "cusum",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          },
+          "145": {
+            "c": 145,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [
+              "cusum",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          },
+          "146": {
+            "c": 146,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [
+              "cusum",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          }
+        },
+        "cli": []
+      },
+      {
+        "case": 2,
+        "exact_now_sha256": "b8ba020caed8e0e7fed9f9080411d8e9287eebcd4d7b5d4241b8728863d680c0",
+        "alerts": {
+          "standalone": 148,
+          "or": 150,
+          "adwin": 224,
+          "ddm": 174,
+          "ph": 161,
+          "cusum": 150,
+          "zmax": 152
+        },
+        "crossings": 573,
+        "flag_ticks": 120,
+        "cuts": {
+          "144": {
+            "c": 144,
+            "r": "1/4482952981075591550528645189392934263973847539478977193008179228229872564511909204147907939623890500247831041812102123710664537954633331988327116585770751039752008428",
+            "p_fixed": "1/4482952981075591550528645189392934263973847539478977193008179228229872564511909204147907939623890500247831041812102123710664537954633331988327116585770751039752008428",
+            "B": false,
+            "D_star": false,
+            "active_flags": [
+              "adwin",
+              "cusum",
+              "ddm",
+              "ph",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": 336,
+              "ph": 336,
+              "cusum": 336,
+              "zmax": 336
+            },
+            "alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": 336,
+              "ph": 336,
+              "cusum": 336,
+              "zmax": 336
+            }
+          },
+          "145": {
+            "c": 145,
+            "r": "1/4482952981075591550528645189392934263973847539478977193008179228229872564511909204147907939623890500247831041812102123710664537954633331988327116585770751039752008428",
+            "p_fixed": "1/4482952981075591550528645189392934263973847539478977193008179228229872564511909204147907939623890500247831041812102123710664537954633331988327116585770751039752008428",
+            "B": false,
+            "D_star": false,
+            "active_flags": [
+              "adwin",
+              "cusum",
+              "ddm",
+              "ph",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": 336,
+              "ph": 336,
+              "cusum": 336,
+              "zmax": 336
+            },
+            "alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": 336,
+              "ph": 336,
+              "cusum": 336,
+              "zmax": 336
+            }
+          },
+          "146": {
+            "c": 146,
+            "r": "4/41508823898848069912302270272156798740498588328509048083409066928054375597332492630999147589110097224516954090852797441765412388468827148040065894312692139256963041",
+            "p_fixed": "4/41508823898848069912302270272156798740498588328509048083409066928054375597332492630999147589110097224516954090852797441765412388468827148040065894312692139256963041",
+            "B": false,
+            "D_star": false,
+            "active_flags": [
+              "adwin",
+              "cusum",
+              "ddm",
+              "ph",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": 336,
+              "ph": 336,
+              "cusum": 336,
+              "zmax": 336
+            },
+            "alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": 336,
+              "ph": 336,
+              "cusum": 336,
+              "zmax": 336
+            }
+          }
+        },
+        "cli": [
+          "b3dcf746ed9aad3ad5aaf66be4aa1492acb9351108b80effb1f8018080abf21e",
+          "b3dcf746ed9aad3ad5aaf66be4aa1492acb9351108b80effb1f8018080abf21e"
+        ]
+      },
+      {
+        "case": 3,
+        "exact_now_sha256": "60d927f2e753debe49d147ead34aa31b26426575b6d32e5717795289e94c805d",
+        "alerts": {
+          "standalone": null,
+          "or": null,
+          "adwin": null,
+          "ddm": null,
+          "ph": null,
+          "cusum": null,
+          "zmax": null
+        },
+        "crossings": 0,
+        "flag_ticks": 271,
+        "cuts": {
+          "144": {
+            "c": 144,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [
+              "adwin",
+              "cusum",
+              "ddm",
+              "ph",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          },
+          "145": {
+            "c": 145,
+            "r": "1",
+            "p_fixed": "1/2081",
+            "B": true,
+            "D_star": true,
+            "active_flags": [
+              "adwin",
+              "cusum",
+              "ddm",
+              "ph",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": 336,
+              "ph": 336,
+              "cusum": 336,
+              "zmax": 336
+            }
+          },
+          "146": {
+            "c": 146,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [
+              "adwin",
+              "cusum",
+              "ph",
+              "zmax"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          }
+        },
+        "cli": []
+      },
+      {
+        "case": 4,
+        "exact_now_sha256": "60d927f2e753debe49d147ead34aa31b26426575b6d32e5717795289e94c805d",
+        "alerts": {
+          "standalone": null,
+          "or": null,
+          "adwin": null,
+          "ddm": null,
+          "ph": null,
+          "cusum": null,
+          "zmax": null
+        },
+        "crossings": 0,
+        "flag_ticks": 68,
+        "cuts": {
+          "144": {
+            "c": 144,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [
+              "adwin",
+              "cusum"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          },
+          "145": {
+            "c": 145,
+            "r": "1",
+            "p_fixed": "1/2081",
+            "B": true,
+            "D_star": true,
+            "active_flags": [
+              "adwin"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": 336,
+              "or": 336,
+              "adwin": 336,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          },
+          "146": {
+            "c": 146,
+            "r": "1",
+            "p_fixed": "1",
+            "B": true,
+            "D_star": false,
+            "active_flags": [
+              "adwin"
+            ],
+            "raw_alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            },
+            "alerts": {
+              "standalone": null,
+              "or": null,
+              "adwin": null,
+              "ddm": null,
+              "ph": null,
+              "cusum": null,
+              "zmax": null
+            }
+          }
+        },
+        "cli": []
+      }
+    ]
+  },
+  "costs": [
+    [
+      0.15451540000503883,
+      0.03261930000735447
+    ],
+    [
+      0.1429478000209201,
+      0.0372845999954734
+    ],
+    [
+      0.2574892999837175,
+      0.10855470001115464
+    ],
+    [
+      0.1444807999941986,
+      0.035805399995297194
+    ],
+    [
+      0.15763659999356605,
+      0.03630989999510348
+    ]
+  ],
+  "forecast_seconds": 1059.7011284748442
+}

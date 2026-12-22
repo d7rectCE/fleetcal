@@ -1,0 +1,33 @@
+{
+  "inputs_relative_to_code": {
+    "docs/research/mae-prefix-limit.md": "7a35ada6011f203eec2c808be12e9bf8973ba3a09e8aab95a9494f92020da456",
+    "experiments/E245-mae-factor/report/summary.json": "607049c57c3142e53189ac8f7f3842175a6ca599e456d016caad3318c3464804",
+    "experiments/E245-mae-factor/results/2022-04-15.json.gz": "c90ede0cc98bea4f268e4cd559150add687eb7eebf3fa74e713830e5d80eef13",
+    "experiments/E245-mae-factor/results/2022-11-15.json.gz": "f42d3c98119ae8ee33face3eb3e92b454480b94a3884badb53a1d4da15e4bf0d",
+    "experiments/E245-mae-factor/results/2023-04-15.json.gz": "212b42af4a30c48208f8fa3dfa80da0f44e48a83e44bf3b091098b5d889734cf",
+    "experiments/E245-mae-factor/results/2023-11-15.json.gz": "d69447417ad1b71e4c14f5dea28c2711de00c919749cb7cfb389b320dd1c20a7",
+    "experiments/E245-mae-factor/results/2024-04-15.json.gz": "ad3d434dfff122acb3adcc0a4af4b3d649322c6224d0573bfed26a6bdedc6dd9",
+    "experiments/E245-mae-factor/results/2024-11-15.json.gz": "3db9faee90ea67977de9403a98f6486d4b215b2ad304e2a2114eb583386b9aae",
+    "experiments/E245-mae-factor/results/2025-04-15.json.gz": "2075998ea05cfb4f5448a80a8a40a84d1ec989459368eab98a0f8c19e2036e68",
+    "experiments/E245-mae-factor/results/2025-11-15.json.gz": "18e06832916f2157b245c2e07d7a8161d30fa1891ba845464796e70b74eeb4e4",
+    "experiments/E245-mae-factor/results/episodes.json": "798950d36b49e80303b5b0bcd1b7619192582a55207d7b349d4db9ccc4cc38a5",
+    "experiments/E245-mae-factor/results/manifest.json": "a7efce651805d368e2a9d1e82841f95023c544dd981cc09abcd856382705f601",
+    "experiments/E245-mae-factor/results/new.json": "fbab38b66435b8941f52aa2523808c04e904ae1632013c773ebd0a4aa8cacc84",
+    "experiments/E245-mae-factor/results/protocol.md": "c99af53e99d550625f47042d993f83ba7b814fdcc59ca594e137b06c49179054",
+    "experiments/E246-mae-prefix-limit/prefix_bounds.py": "7a7aec4c855349121011eec6dd00c22269bf6c09d69b7b80be9aa7bf3b65c13b",
+    "experiments/E246-mae-prefix-limit/prefix_pilot.py": "abfb5c9ff13e4e1b632aede39f1d1c0887b276b86edeafa8e9c37a4ef2453282",
+    "experiments/E246-mae-prefix-limit/prefix_record.py": "6374a9d185b42a69e81d3a702e5370500b819ab57c18f7f8e89e435008b83b94",
+    "experiments/E246-mae-prefix-limit/prefix_report.py": "0dcbdb38e17a63e098aed2ecc05adba68def93ba3a491b744860a02ac03added",
+    "experiments/E246-mae-prefix-limit/prefix_source.py": "02b4c2dcdcffa68ceae50924627fd1ce59870638c79e6add78228b7345f26b20",
+    "experiments/E246-mae-prefix-limit/reproduce.py": "a8b1de8a3f5513792bf7692deb507ad00a2b345be86b23d1808c6db7628eff13",
+    "experiments/E246-mae-prefix-limit/test_prefix_bounds.py": "45e57fe1baa5db782fbeb83fdd81a50e8ada0adc04a29b0d0ddeb5cb7179b3b3"
+  },
+  "outputs_relative_to_experiment": {
+    "report/REPORT.md": "706dc47f3fd2e5ff9c62d2d677a0e36ed0c9f3d75e79e9b8b86df5907f58703f",
+    "report/summary.json": "b07acb40a8089d7c214f7d2e21ff666adcf6f704b5ac9822d1aea7b853088873",
+    "results/pilot.json": "70caa46ce385ea8c887dfdd82c05ada7363110d5956137453ca013e612b314f9",
+    "results/prefixes.jsonl": "2dcf7b1ca01910e31caa57ad7e17cb76d9e78f3f832f8367cdc1d65166ba4fb4",
+    "results/protocol.md": "124f1567e09fc344ca2deff6666bdd3b7bd3f16009633657943e79ad8baf342d"
+  },
+  "rights": "Contains BMRS data © Elexon Limited copyright and database right 2026."
+}

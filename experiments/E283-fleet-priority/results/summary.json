@@ -1,0 +1,543 @@
+{
+  "e275": {
+    "nyiso": {
+      "ar27501": false,
+      "ar27502": false,
+      "rank": false
+    },
+    "paired": {
+      "EV": 0.02,
+      "at_close": 186,
+      "before": 0,
+      "break_even_vs_native": 42.88022944469728,
+      "cost": 0.337713,
+      "false": 32,
+      "hits": 885,
+      "hours": 2.8548299999999998,
+      "interval": [
+        0.8635844321371672,
+        0.9041166200267362
+      ],
+      "median_h": 335.0,
+      "miss": 0.00115,
+      "missed": 115,
+      "n_alt": 1000,
+      "n_null": 16000,
+      "review": 0.01083,
+      "upper": 0.026854811570624217
+    },
+    "zema": {
+      "3": {
+        "median_s": [
+          10.0,
+          10.0
+        ],
+        "native": [
+          40,
+          40
+        ],
+        "opened": [
+          40,
+          40
+        ]
+      },
+      "20": {
+        "median_s": [
+          13.0,
+          15.0
+        ],
+        "native": [
+          40,
+          40
+        ],
+        "opened": [
+          40,
+          40
+        ]
+      },
+      "100": {
+        "native": [
+          14,
+          21
+        ],
+        "opened": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "farms": {
+    "Kelmarsh": {
+      "blocks": 365,
+      "cards": 1643,
+      "competition": 313,
+      "complete_targets": 42,
+      "complete_unique": 22,
+      "discriminating": 36,
+      "flagged_targets": 42,
+      "flagged_unique": 22,
+      "rank_vs": {
+        "fifo": {
+          "better": 22.0,
+          "equal": 304.0,
+          "net": 12.533333333333333,
+          "worse": 8.0
+        },
+        "scaled": {
+          "better": 0.0,
+          "equal": 334.0,
+          "net": 0.0,
+          "worse": 0.0
+        },
+        "score": {
+          "better": 0.0,
+          "equal": 333.0,
+          "net": -1.0,
+          "worse": 1.0
+        }
+      },
+      "rules": {
+        "fifo": {
+          "early": 1.2,
+          "hits": 17.466666666666665,
+          "other": 316.53333333333336,
+          "ties": 231.0,
+          "unique_hits": 14.510026041666666
+        },
+        "rank": {
+          "early": 2.0,
+          "hits": 30.0,
+          "other": 304.0,
+          "ties": 0.0,
+          "unique_hits": 17.0
+        },
+        "scaled": {
+          "early": 2.0,
+          "hits": 30.0,
+          "other": 304.0,
+          "ties": 0.0,
+          "unique_hits": 17.0
+        },
+        "score": {
+          "early": 2.0,
+          "hits": 31.0,
+          "other": 303.0,
+          "ties": 0.0,
+          "unique_hits": 17.0
+        }
+      },
+      "target_competition": 36,
+      "targets": 63,
+      "unique": 32,
+      "used": 334
+    },
+    "Penmanshiel": {
+      "blocks": 365,
+      "cards": 1512,
+      "competition": 325,
+      "complete_targets": 23,
+      "complete_unique": 17,
+      "discriminating": 20,
+      "flagged_targets": 22,
+      "flagged_unique": 17,
+      "rank_vs": {
+        "fifo": {
+          "better": 12.0,
+          "equal": 313.0,
+          "net": 6.383333333333334,
+          "worse": 6.0
+        },
+        "scaled": {
+          "better": 0.0,
+          "equal": 330.0,
+          "net": -0.5,
+          "worse": 1.0
+        },
+        "score": {
+          "better": 0.0,
+          "equal": 330.0,
+          "net": -0.5,
+          "worse": 1.0
+        }
+      },
+      "rules": {
+        "fifo": {
+          "early": 1.3333333333333333,
+          "hits": 7.116666666666666,
+          "other": 323.8833333333333,
+          "ties": 237.0,
+          "unique_hits": 7.91
+        },
+        "rank": {
+          "early": 0.0,
+          "hits": 13.5,
+          "other": 317.5,
+          "ties": 5.0,
+          "unique_hits": 14.5
+        },
+        "scaled": {
+          "early": 0.0,
+          "hits": 14.0,
+          "other": 317.0,
+          "ties": 0.0,
+          "unique_hits": 15.0
+        },
+        "score": {
+          "early": 0.0,
+          "hits": 14.0,
+          "other": 317.0,
+          "ties": 0.0,
+          "unique_hits": 15.0
+        }
+      },
+      "target_competition": 20,
+      "targets": 48,
+      "unique": 32,
+      "used": 331
+    }
+  },
+  "hvac": {
+    "28101": {
+      "blocks": 66,
+      "cards": 117,
+      "competition": 53,
+      "complete_targets": 56,
+      "complete_unique": 1,
+      "discriminating": 46,
+      "flagged_targets": 48,
+      "flagged_unique": 1,
+      "rank_vs": {
+        "fifo": {
+          "better": 13.0,
+          "equal": 31.0,
+          "net": -7.5,
+          "worse": 20.0
+        },
+        "scaled": {
+          "better": 0.0,
+          "equal": 38.0,
+          "net": -23.5,
+          "worse": 26.0
+        },
+        "score": {
+          "better": 10.0,
+          "equal": 50.0,
+          "net": 4.5,
+          "worse": 4.0
+        }
+      },
+      "rules": {
+        "fifo": {
+          "early": 0.0,
+          "hits": 32.0,
+          "other": 32.0,
+          "ties": 2.0,
+          "unique_hits": 1.0
+        },
+        "milford": {
+          "early": 0.0,
+          "hits": 48.0,
+          "other": 16.0,
+          "ties": 0.0,
+          "unique_hits": 1.0
+        },
+        "rank": {
+          "early": 0.0,
+          "hits": 24.5,
+          "other": 39.5,
+          "ties": 5.0,
+          "unique_hits": 1.0
+        },
+        "scaled": {
+          "early": 0.0,
+          "hits": 48.0,
+          "other": 16.0,
+          "ties": 0.0,
+          "unique_hits": 1.0
+        },
+        "score": {
+          "early": 0.0,
+          "hits": 20.0,
+          "other": 44.0,
+          "ties": 0.0,
+          "unique_hits": 1.0
+        }
+      },
+      "target_competition": 46,
+      "targets": 56,
+      "unique": 1,
+      "used": 64
+    },
+    "28102": {
+      "blocks": 66,
+      "cards": 117,
+      "competition": 53,
+      "complete_targets": 56,
+      "complete_unique": 1,
+      "discriminating": 46,
+      "flagged_targets": 48,
+      "flagged_unique": 1,
+      "rank_vs": {
+        "fifo": {
+          "better": 12.0,
+          "equal": 34.0,
+          "net": -5.5,
+          "worse": 18.0
+        },
+        "scaled": {
+          "better": 0.0,
+          "equal": 41.0,
+          "net": -21.5,
+          "worse": 23.0
+        },
+        "score": {
+          "better": 11.0,
+          "equal": 50.0,
+          "net": 6.5,
+          "worse": 3.0
+        }
+      },
+      "rules": {
+        "fifo": {
+          "early": 0.0,
+          "hits": 32.0,
+          "other": 32.0,
+          "ties": 2.0,
+          "unique_hits": 1.0
+        },
+        "milford": {
+          "early": 0.0,
+          "hits": 48.0,
+          "other": 16.0,
+          "ties": 0.0,
+          "unique_hits": 1.0
+        },
+        "rank": {
+          "early": 0.0,
+          "hits": 26.5,
+          "other": 37.5,
+          "ties": 3.0,
+          "unique_hits": 1.0
+        },
+        "scaled": {
+          "early": 0.0,
+          "hits": 48.0,
+          "other": 16.0,
+          "ties": 0.0,
+          "unique_hits": 1.0
+        },
+        "score": {
+          "early": 0.0,
+          "hits": 20.0,
+          "other": 44.0,
+          "ties": 0.0,
+          "unique_hits": 1.0
+        }
+      },
+      "target_competition": 46,
+      "targets": 56,
+      "unique": 1,
+      "used": 64
+    }
+  },
+  "verdict": "fail",
+  "versions": [
+    "0.26.1",
+    "2.3.5"
+  ],
+  "wind": {
+    "blocks": 365,
+    "cards": 3155,
+    "competition": 356,
+    "complete_targets": 65,
+    "complete_unique": 39,
+    "discriminating": 58,
+    "flagged_targets": 64,
+    "flagged_unique": 39,
+    "rank_vs": {
+      "fifo": {
+        "better": 34.0,
+        "equal": 311.0,
+        "net": 22.91360028860029,
+        "worse": 15.0
+      },
+      "scaled": {
+        "better": 1.0,
+        "equal": 357.0,
+        "net": -0.5,
+        "worse": 2.0
+      },
+      "score": {
+        "better": 2.0,
+        "equal": 357.0,
+        "net": 1.5,
+        "worse": 1.0
+      }
+    },
+    "rules": {
+      "fifo": {
+        "early": 1.3365440115440115,
+        "hits": 14.58639971139971,
+        "other": 345.41360028860026,
+        "ties": 301.0,
+        "unique_hits": 16.561931012870406
+      },
+      "rank": {
+        "early": 2.0,
+        "hits": 37.5,
+        "other": 322.5,
+        "ties": 5.0,
+        "unique_hits": 26.5
+      },
+      "scaled": {
+        "early": 1.0,
+        "hits": 38.0,
+        "other": 322.0,
+        "ties": 0.0,
+        "unique_hits": 28.0
+      },
+      "score": {
+        "early": 1.0,
+        "hits": 36.0,
+        "other": 324.0,
+        "ties": 0.0,
+        "unique_hits": 27.0
+      }
+    },
+    "target_competition": 58,
+    "targets": 111,
+    "unique": 64,
+    "used": 360
+  },
+  "years": {
+    "2023": {
+      "blocks": 182,
+      "cards": 1557,
+      "competition": 178,
+      "complete_targets": 22,
+      "complete_unique": 13,
+      "discriminating": 19,
+      "flagged_targets": 21,
+      "flagged_unique": 13,
+      "rank_vs": {
+        "fifo": {
+          "better": 13.0,
+          "equal": 164.0,
+          "net": 8.588888888888889,
+          "worse": 3.0
+        },
+        "scaled": {
+          "better": 0.0,
+          "equal": 180.0,
+          "net": 0.0,
+          "worse": 0.0
+        },
+        "score": {
+          "better": 0.0,
+          "equal": 180.0,
+          "net": 0.0,
+          "worse": 0.0
+        }
+      },
+      "rules": {
+        "fifo": {
+          "early": 0.2111111111111111,
+          "hits": 5.411111111111111,
+          "other": 174.5888888888889,
+          "ties": 151.0,
+          "unique_hits": 5.380345679012346
+        },
+        "rank": {
+          "early": 0.0,
+          "hits": 14.0,
+          "other": 166.0,
+          "ties": 2.0,
+          "unique_hits": 10.0
+        },
+        "scaled": {
+          "early": 0.0,
+          "hits": 14.0,
+          "other": 166.0,
+          "ties": 0.0,
+          "unique_hits": 10.0
+        },
+        "score": {
+          "early": 0.0,
+          "hits": 14.0,
+          "other": 166.0,
+          "ties": 0.0,
+          "unique_hits": 10.0
+        }
+      },
+      "target_competition": 19,
+      "targets": 38,
+      "unique": 26,
+      "used": 180
+    },
+    "2024": {
+      "blocks": 183,
+      "cards": 1598,
+      "competition": 178,
+      "complete_targets": 43,
+      "complete_unique": 26,
+      "discriminating": 39,
+      "flagged_targets": 43,
+      "flagged_unique": 26,
+      "rank_vs": {
+        "fifo": {
+          "better": 21.0,
+          "equal": 147.0,
+          "net": 14.324711399711399,
+          "worse": 12.0
+        },
+        "scaled": {
+          "better": 1.0,
+          "equal": 177.0,
+          "net": -0.5,
+          "worse": 2.0
+        },
+        "score": {
+          "better": 2.0,
+          "equal": 177.0,
+          "net": 1.5,
+          "worse": 1.0
+        }
+      },
+      "rules": {
+        "fifo": {
+          "early": 1.1254329004329005,
+          "hits": 9.175288600288601,
+          "other": 170.8247113997114,
+          "ties": 150.0,
+          "unique_hits": 11.181585333858061
+        },
+        "rank": {
+          "early": 2.0,
+          "hits": 23.5,
+          "other": 156.5,
+          "ties": 3.0,
+          "unique_hits": 16.5
+        },
+        "scaled": {
+          "early": 1.0,
+          "hits": 24.0,
+          "other": 156.0,
+          "ties": 0.0,
+          "unique_hits": 18.0
+        },
+        "score": {
+          "early": 1.0,
+          "hits": 22.0,
+          "other": 158.0,
+          "ties": 0.0,
+          "unique_hits": 17.0
+        }
+      },
+      "target_competition": 39,
+      "targets": 73,
+      "unique": 38,
+      "used": 180
+    }
+  }
+}

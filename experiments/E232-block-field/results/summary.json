@@ -1,0 +1,5013 @@
+{
+  "design": {
+    "horizon": 720,
+    "onset": 241,
+    "deadline": 432,
+    "quota": "1/2000",
+    "block": 1,
+    "periods_per_path": 1,
+    "confirm_every": 24,
+    "seeds": [
+      23201,
+      23202
+    ]
+  },
+  "versions": {
+    "python": "3.12.10",
+    "numpy": "2.3.5",
+    "river": "0.26.1",
+    "scipy": "1.18.1"
+  },
+  "protocol_sha256": "ae462d6ce967c6659307e8051c8d6860726053d921a6b949b8f48ee39ad91a56",
+  "input_sha256": {
+    "code/fleetcal/live_scada.json": "1c973062353b2ff3852597c44fd0dfc0e3a04caa2d6a664c622ee627124d08d5",
+    "code/experiments/E210-live-scada/results/input.json": "0b95b44a6e2c4f33ed8c4720a488747d64e557ba0c26bf4d119c40c7e4a99c5b",
+    "code/experiments/E207-siemens-paired/reproduce.py": "4517c89c8d5400f623a2391d9ad63c0728fb7c08fc1b011e267773c91c1a4e0f",
+    "tmp/production-holdout/siemens-aoi-99jzmh9658-v1.zip": "da43c707e3783e4767fd614855960338b0e417c9fe35139918eb6f80515cf6ee",
+    "code/experiments/E231-block-check/block_engine.py": "0b13c30d14386f99829cfd006b759040f94052fb05bd3be925176c2752b34210",
+    "code/experiments/E232-block-field/run.py": "4521429403325455b1b9417b32f8b86da00aa7dd882075d3657fd59cc59f5e02",
+    "code/fleetcal/block_tail.py": "c4672c041b8a9233cc8deb75e0b229061d84214ca0e8e077f24570411ec385da",
+    "code/fleetcal/block_flags.py": "e2fb9a3ae277177972a311628467d5044a1da9fd4892f6638126fe38985fc42b",
+    "code/fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472"
+  },
+  "screen": "passed",
+  "summary": {
+    "Kelmarsh": {
+      "paths": 10,
+      "original_first": {
+        "raw.adwin": 6,
+        "raw.ddm": 2,
+        "raw.ph": 10,
+        "raw.or": 10,
+        "strict.adwin": 1,
+        "strict.ddm": 1,
+        "strict.ph": 2,
+        "strict.or": 2,
+        "confirm.adwin": 1,
+        "confirm.ddm": 1,
+        "confirm.ph": 2,
+        "confirm.or": 2,
+        "mean": 1
+      },
+      "original_flags": {
+        "adwin": 6,
+        "ddm": 3,
+        "ph": 30,
+        "or": 38
+      },
+      "native_deterioration_annotations": null,
+      "stress": {
+        "23201": {
+          "new_errors": 1253,
+          "flags": {
+            "adwin": 5,
+            "ddm": 12,
+            "ph": 43,
+            "or": 59
+          },
+          "policies": {
+            "raw.adwin": {
+              "timely": 1,
+              "new_timely": 0,
+              "lost_timely": 5,
+              "early": 0,
+              "late": 4,
+              "absent": 5,
+              "missed_deadline": 9,
+              "flagless_paths": 5,
+              "timely_delays": [
+                47
+              ],
+              "penalized_delay_sum": 1775
+            },
+            "raw.ddm": {
+              "timely": 3,
+              "new_timely": 2,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 3,
+              "absent": 3,
+              "missed_deadline": 7,
+              "flagless_paths": 3,
+              "timely_delays": [
+                76,
+                67,
+                125
+              ],
+              "penalized_delay_sum": 1612
+            },
+            "raw.ph": {
+              "timely": 4,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 6,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                53,
+                76,
+                59,
+                74
+              ],
+              "penalized_delay_sum": 1414
+            },
+            "raw.or": {
+              "timely": 4,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 6,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                53,
+                76,
+                59,
+                74
+              ],
+              "penalized_delay_sum": 1414
+            },
+            "strict.adwin": {
+              "timely": 1,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 4,
+              "absent": 5,
+              "missed_deadline": 9,
+              "flagless_paths": 5,
+              "timely_delays": [
+                47
+              ],
+              "penalized_delay_sum": 1775
+            },
+            "strict.ddm": {
+              "timely": 3,
+              "new_timely": 2,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 3,
+              "absent": 4,
+              "missed_deadline": 7,
+              "flagless_paths": 3,
+              "timely_delays": [
+                129,
+                67,
+                125
+              ],
+              "penalized_delay_sum": 1665
+            },
+            "strict.ph": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 4,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                156,
+                98,
+                129,
+                19,
+                129
+              ],
+              "penalized_delay_sum": 1491
+            },
+            "strict.or": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 4,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                156,
+                98,
+                129,
+                19,
+                125
+              ],
+              "penalized_delay_sum": 1487
+            },
+            "confirm.adwin": {
+              "timely": 1,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 4,
+              "absent": 5,
+              "missed_deadline": 9,
+              "flagless_paths": 5,
+              "timely_delays": [
+                47
+              ],
+              "penalized_delay_sum": 1775
+            },
+            "confirm.ddm": {
+              "timely": 4,
+              "new_timely": 3,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 3,
+              "absent": 3,
+              "missed_deadline": 6,
+              "flagless_paths": 3,
+              "timely_delays": [
+                119,
+                119,
+                67,
+                125
+              ],
+              "penalized_delay_sum": 1582
+            },
+            "confirm.ph": {
+              "timely": 8,
+              "new_timely": 7,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 1,
+              "absent": 0,
+              "missed_deadline": 2,
+              "flagless_paths": 0,
+              "timely_delays": [
+                119,
+                156,
+                95,
+                98,
+                119,
+                119,
+                19,
+                119
+              ],
+              "penalized_delay_sum": 1228
+            },
+            "confirm.or": {
+              "timely": 8,
+              "new_timely": 7,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 1,
+              "absent": 0,
+              "missed_deadline": 2,
+              "flagless_paths": 0,
+              "timely_delays": [
+                119,
+                156,
+                95,
+                98,
+                119,
+                119,
+                19,
+                119
+              ],
+              "penalized_delay_sum": 1228
+            },
+            "mean": {
+              "timely": 0,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 10,
+              "absent": 0,
+              "missed_deadline": 10,
+              "flagless_paths": null,
+              "timely_delays": [],
+              "penalized_delay_sum": 1920
+            }
+          },
+          "screen": {
+            "timely_80_percent": true,
+            "new_timely": true,
+            "original_workload_halved": true
+          }
+        },
+        "23202": {
+          "new_errors": 1244,
+          "flags": {
+            "adwin": 4,
+            "ddm": 13,
+            "ph": 38,
+            "or": 55
+          },
+          "policies": {
+            "raw.adwin": {
+              "timely": 3,
+              "new_timely": 2,
+              "lost_timely": 5,
+              "early": 0,
+              "late": 1,
+              "absent": 6,
+              "missed_deadline": 7,
+              "flagless_paths": 6,
+              "timely_delays": [
+                111,
+                143,
+                47
+              ],
+              "penalized_delay_sum": 1645
+            },
+            "raw.ddm": {
+              "timely": 3,
+              "new_timely": 2,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 5,
+              "absent": 1,
+              "missed_deadline": 7,
+              "flagless_paths": 1,
+              "timely_delays": [
+                116,
+                70,
+                173
+              ],
+              "penalized_delay_sum": 1703
+            },
+            "raw.ph": {
+              "timely": 4,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 6,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                155,
+                149,
+                115,
+                62
+              ],
+              "penalized_delay_sum": 1633
+            },
+            "raw.or": {
+              "timely": 4,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 6,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                155,
+                149,
+                115,
+                62
+              ],
+              "penalized_delay_sum": 1633
+            },
+            "strict.adwin": {
+              "timely": 3,
+              "new_timely": 2,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 1,
+              "absent": 6,
+              "missed_deadline": 7,
+              "flagless_paths": 6,
+              "timely_delays": [
+                111,
+                143,
+                47
+              ],
+              "penalized_delay_sum": 1645
+            },
+            "strict.ddm": {
+              "timely": 2,
+              "new_timely": 1,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 5,
+              "absent": 3,
+              "missed_deadline": 8,
+              "flagless_paths": 1,
+              "timely_delays": [
+                70,
+                173
+              ],
+              "penalized_delay_sum": 1779
+            },
+            "strict.ph": {
+              "timely": 2,
+              "new_timely": 1,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 4,
+              "absent": 3,
+              "missed_deadline": 8,
+              "flagless_paths": 0,
+              "timely_delays": [
+                135,
+                19
+              ],
+              "penalized_delay_sum": 1690
+            },
+            "strict.or": {
+              "timely": 4,
+              "new_timely": 3,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 5,
+              "absent": 0,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                111,
+                135,
+                19,
+                173
+              ],
+              "penalized_delay_sum": 1590
+            },
+            "confirm.adwin": {
+              "timely": 3,
+              "new_timely": 2,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 1,
+              "absent": 6,
+              "missed_deadline": 7,
+              "flagless_paths": 6,
+              "timely_delays": [
+                111,
+                143,
+                47
+              ],
+              "penalized_delay_sum": 1645
+            },
+            "confirm.ddm": {
+              "timely": 4,
+              "new_timely": 3,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 5,
+              "absent": 1,
+              "missed_deadline": 6,
+              "flagless_paths": 1,
+              "timely_delays": [
+                143,
+                95,
+                70,
+                173
+              ],
+              "penalized_delay_sum": 1633
+            },
+            "confirm.ph": {
+              "timely": 8,
+              "new_timely": 7,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 1,
+              "absent": 0,
+              "missed_deadline": 2,
+              "flagless_paths": 0,
+              "timely_delays": [
+                191,
+                167,
+                143,
+                71,
+                143,
+                95,
+                19,
+                143
+              ],
+              "penalized_delay_sum": 1356
+            },
+            "confirm.or": {
+              "timely": 8,
+              "new_timely": 7,
+              "lost_timely": 0,
+              "early": 1,
+              "late": 1,
+              "absent": 0,
+              "missed_deadline": 2,
+              "flagless_paths": 0,
+              "timely_delays": [
+                191,
+                167,
+                143,
+                71,
+                143,
+                95,
+                19,
+                143
+              ],
+              "penalized_delay_sum": 1356
+            },
+            "mean": {
+              "timely": 0,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 10,
+              "absent": 0,
+              "missed_deadline": 10,
+              "flagless_paths": null,
+              "timely_delays": [],
+              "penalized_delay_sum": 1920
+            }
+          },
+          "screen": {
+            "timely_80_percent": true,
+            "new_timely": true,
+            "original_workload_halved": true
+          }
+        }
+      }
+    },
+    "Penmanshiel": {
+      "paths": 10,
+      "original_first": {
+        "raw.adwin": 0,
+        "raw.ddm": 4,
+        "raw.ph": 10,
+        "raw.or": 10,
+        "strict.adwin": 0,
+        "strict.ddm": 1,
+        "strict.ph": 0,
+        "strict.or": 1,
+        "confirm.adwin": 0,
+        "confirm.ddm": 3,
+        "confirm.ph": 5,
+        "confirm.or": 5,
+        "mean": 10
+      },
+      "original_flags": {
+        "adwin": 0,
+        "ddm": 14,
+        "ph": 24,
+        "or": 36
+      },
+      "native_deterioration_annotations": null,
+      "stress": {
+        "23201": {
+          "new_errors": 1286,
+          "flags": {
+            "adwin": 10,
+            "ddm": 17,
+            "ph": 34,
+            "or": 60
+          },
+          "policies": {
+            "raw.adwin": {
+              "timely": 5,
+              "new_timely": 5,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 5,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                143,
+                175,
+                111,
+                175,
+                175
+              ],
+              "penalized_delay_sum": 1739
+            },
+            "raw.ddm": {
+              "timely": 6,
+              "new_timely": 6,
+              "lost_timely": 0,
+              "early": 4,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 4,
+              "flagless_paths": 0,
+              "timely_delays": [
+                38,
+                135,
+                93,
+                134,
+                38,
+                46
+              ],
+              "penalized_delay_sum": 1252
+            },
+            "raw.ph": {
+              "timely": 5,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 5,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                30,
+                17,
+                19,
+                23,
+                23
+              ],
+              "penalized_delay_sum": 1072
+            },
+            "raw.or": {
+              "timely": 4,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 6,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                30,
+                17,
+                19,
+                23
+              ],
+              "penalized_delay_sum": 1241
+            },
+            "strict.adwin": {
+              "timely": 5,
+              "new_timely": 5,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 5,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                143,
+                175,
+                111,
+                175,
+                175
+              ],
+              "penalized_delay_sum": 1739
+            },
+            "strict.ddm": {
+              "timely": 8,
+              "new_timely": 8,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 2,
+              "missed_deadline": 2,
+              "flagless_paths": 0,
+              "timely_delays": [
+                38,
+                135,
+                93,
+                134,
+                32,
+                38,
+                46,
+                125
+              ],
+              "penalized_delay_sum": 1025
+            },
+            "strict.ph": {
+              "timely": 8,
+              "new_timely": 8,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 2,
+              "absent": 0,
+              "missed_deadline": 2,
+              "flagless_paths": 0,
+              "timely_delays": [
+                151,
+                141,
+                96,
+                159,
+                164,
+                156,
+                129,
+                115
+              ],
+              "penalized_delay_sum": 1495
+            },
+            "strict.or": {
+              "timely": 8,
+              "new_timely": 8,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 2,
+              "absent": 0,
+              "missed_deadline": 2,
+              "flagless_paths": 0,
+              "timely_delays": [
+                38,
+                135,
+                93,
+                134,
+                32,
+                38,
+                46,
+                115
+              ],
+              "penalized_delay_sum": 1015
+            },
+            "confirm.adwin": {
+              "timely": 5,
+              "new_timely": 5,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 5,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                143,
+                175,
+                111,
+                175,
+                175
+              ],
+              "penalized_delay_sum": 1739
+            },
+            "confirm.ddm": {
+              "timely": 10,
+              "new_timely": 9,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                38,
+                71,
+                135,
+                93,
+                134,
+                23,
+                38,
+                46,
+                95
+              ],
+              "penalized_delay_sum": 720
+            },
+            "confirm.ph": {
+              "timely": 10,
+              "new_timely": 8,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                47,
+                71,
+                141,
+                47,
+                47,
+                23,
+                47,
+                47,
+                95
+              ],
+              "penalized_delay_sum": 612
+            },
+            "confirm.or": {
+              "timely": 10,
+              "new_timely": 8,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                38,
+                71,
+                135,
+                47,
+                47,
+                23,
+                38,
+                46,
+                95
+              ],
+              "penalized_delay_sum": 587
+            },
+            "mean": {
+              "timely": 0,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 10,
+              "absent": 0,
+              "missed_deadline": 10,
+              "flagless_paths": null,
+              "timely_delays": [],
+              "penalized_delay_sum": 1920
+            }
+          },
+          "screen": {
+            "timely_80_percent": true,
+            "new_timely": true,
+            "original_workload_halved": true
+          }
+        },
+        "23202": {
+          "new_errors": 1313,
+          "flags": {
+            "adwin": 10,
+            "ddm": 16,
+            "ph": 27,
+            "or": 52
+          },
+          "policies": {
+            "raw.adwin": {
+              "timely": 7,
+              "new_timely": 7,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 3,
+              "absent": 0,
+              "missed_deadline": 3,
+              "flagless_paths": 0,
+              "timely_delays": [
+                143,
+                79,
+                79,
+                175,
+                175,
+                175,
+                111
+              ],
+              "penalized_delay_sum": 1513
+            },
+            "raw.ddm": {
+              "timely": 6,
+              "new_timely": 6,
+              "lost_timely": 0,
+              "early": 4,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 4,
+              "flagless_paths": 0,
+              "timely_delays": [
+                31,
+                66,
+                68,
+                150,
+                56,
+                54
+              ],
+              "penalized_delay_sum": 1193
+            },
+            "raw.ph": {
+              "timely": 5,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 5,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                38,
+                35,
+                14,
+                14,
+                17
+              ],
+              "penalized_delay_sum": 1078
+            },
+            "raw.or": {
+              "timely": 4,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 6,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                38,
+                35,
+                14,
+                14
+              ],
+              "penalized_delay_sum": 1253
+            },
+            "strict.adwin": {
+              "timely": 7,
+              "new_timely": 7,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 3,
+              "absent": 0,
+              "missed_deadline": 3,
+              "flagless_paths": 0,
+              "timely_delays": [
+                143,
+                79,
+                79,
+                175,
+                175,
+                175,
+                111
+              ],
+              "penalized_delay_sum": 1513
+            },
+            "strict.ddm": {
+              "timely": 5,
+              "new_timely": 5,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 5,
+              "missed_deadline": 5,
+              "flagless_paths": 0,
+              "timely_delays": [
+                31,
+                66,
+                68,
+                150,
+                40
+              ],
+              "penalized_delay_sum": 1315
+            },
+            "strict.ph": {
+              "timely": 4,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 4,
+              "absent": 2,
+              "missed_deadline": 6,
+              "flagless_paths": 0,
+              "timely_delays": [
+                53,
+                163,
+                130,
+                59
+              ],
+              "penalized_delay_sum": 1557
+            },
+            "strict.or": {
+              "timely": 10,
+              "new_timely": 10,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                143,
+                31,
+                79,
+                66,
+                53,
+                150,
+                40,
+                130,
+                59,
+                111
+              ],
+              "penalized_delay_sum": 862
+            },
+            "confirm.adwin": {
+              "timely": 7,
+              "new_timely": 7,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 3,
+              "absent": 0,
+              "missed_deadline": 3,
+              "flagless_paths": 0,
+              "timely_delays": [
+                143,
+                79,
+                79,
+                175,
+                175,
+                175,
+                111
+              ],
+              "penalized_delay_sum": 1513
+            },
+            "confirm.ddm": {
+              "timely": 10,
+              "new_timely": 9,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                31,
+                47,
+                66,
+                68,
+                150,
+                23,
+                71,
+                71,
+                47
+              ],
+              "penalized_delay_sum": 621
+            },
+            "confirm.ph": {
+              "timely": 10,
+              "new_timely": 8,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                47,
+                47,
+                71,
+                47,
+                71,
+                23,
+                71,
+                59,
+                47
+              ],
+              "penalized_delay_sum": 530
+            },
+            "confirm.or": {
+              "timely": 10,
+              "new_timely": 8,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                31,
+                47,
+                66,
+                47,
+                71,
+                23,
+                71,
+                59,
+                47
+              ],
+              "penalized_delay_sum": 509
+            },
+            "mean": {
+              "timely": 0,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 10,
+              "absent": 0,
+              "missed_deadline": 10,
+              "flagless_paths": null,
+              "timely_delays": [],
+              "penalized_delay_sum": 1920
+            }
+          },
+          "screen": {
+            "timely_80_percent": true,
+            "new_timely": true,
+            "original_workload_halved": true
+          }
+        }
+      }
+    },
+    "Siemens AOI": {
+      "paths": 5,
+      "original_first": {
+        "raw.adwin": 1,
+        "raw.ddm": 5,
+        "raw.ph": 2,
+        "raw.or": 5,
+        "strict.adwin": 1,
+        "strict.ddm": 0,
+        "strict.ph": 2,
+        "strict.or": 2,
+        "confirm.adwin": 1,
+        "confirm.ddm": 1,
+        "confirm.ph": 2,
+        "confirm.or": 2,
+        "mean": 2
+      },
+      "original_flags": {
+        "adwin": 2,
+        "ddm": 9,
+        "ph": 2,
+        "or": 13
+      },
+      "native_deterioration_annotations": null,
+      "stress": {
+        "23201": {
+          "new_errors": 768,
+          "flags": {
+            "adwin": 6,
+            "ddm": 12,
+            "ph": 13,
+            "or": 31
+          },
+          "policies": {
+            "raw.adwin": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                47,
+                47,
+                79,
+                79
+              ],
+              "penalized_delay_sum": 299
+            },
+            "raw.ddm": {
+              "timely": 1,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 4,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 4,
+              "flagless_paths": 0,
+              "timely_delays": [
+                8
+              ],
+              "penalized_delay_sum": 776
+            },
+            "raw.ph": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                20,
+                14,
+                16,
+                21,
+                28
+              ],
+              "penalized_delay_sum": 99
+            },
+            "raw.or": {
+              "timely": 1,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 4,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 4,
+              "flagless_paths": 0,
+              "timely_delays": [
+                8
+              ],
+              "penalized_delay_sum": 776
+            },
+            "strict.adwin": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                47,
+                47,
+                79,
+                79
+              ],
+              "penalized_delay_sum": 299
+            },
+            "strict.ddm": {
+              "timely": 2,
+              "new_timely": 2,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 1,
+              "absent": 2,
+              "missed_deadline": 3,
+              "flagless_paths": 0,
+              "timely_delays": [
+                122,
+                130
+              ],
+              "penalized_delay_sum": 828
+            },
+            "strict.ph": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                20,
+                115,
+                16,
+                21,
+                28
+              ],
+              "penalized_delay_sum": 200
+            },
+            "strict.or": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                20,
+                47,
+                16,
+                21,
+                28
+              ],
+              "penalized_delay_sum": 132
+            },
+            "confirm.adwin": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                47,
+                47,
+                79,
+                79
+              ],
+              "penalized_delay_sum": 299
+            },
+            "confirm.ddm": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                23,
+                23,
+                23,
+                23,
+                23
+              ],
+              "penalized_delay_sum": 115
+            },
+            "confirm.ph": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                20,
+                23,
+                16,
+                21,
+                28
+              ],
+              "penalized_delay_sum": 108
+            },
+            "confirm.or": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                20,
+                23,
+                16,
+                21,
+                23
+              ],
+              "penalized_delay_sum": 103
+            },
+            "mean": {
+              "timely": 0,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 5,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": null,
+              "timely_delays": [],
+              "penalized_delay_sum": 960
+            }
+          },
+          "screen": {
+            "timely_80_percent": true,
+            "new_timely": true,
+            "original_workload_halved": true
+          }
+        },
+        "23202": {
+          "new_errors": 810,
+          "flags": {
+            "adwin": 6,
+            "ddm": 10,
+            "ph": 9,
+            "or": 25
+          },
+          "policies": {
+            "raw.adwin": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                79,
+                47,
+                47,
+                47
+              ],
+              "penalized_delay_sum": 267
+            },
+            "raw.ddm": {
+              "timely": 1,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 4,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 4,
+              "flagless_paths": 0,
+              "timely_delays": [
+                22
+              ],
+              "penalized_delay_sum": 790
+            },
+            "raw.ph": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                19,
+                28,
+                19,
+                25,
+                16
+              ],
+              "penalized_delay_sum": 107
+            },
+            "raw.or": {
+              "timely": 1,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 4,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 4,
+              "flagless_paths": 0,
+              "timely_delays": [
+                22
+              ],
+              "penalized_delay_sum": 790
+            },
+            "strict.adwin": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                79,
+                47,
+                47,
+                47
+              ],
+              "penalized_delay_sum": 267
+            },
+            "strict.ddm": {
+              "timely": 1,
+              "new_timely": 1,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 4,
+              "missed_deadline": 4,
+              "flagless_paths": 0,
+              "timely_delays": [
+                124
+              ],
+              "penalized_delay_sum": 892
+            },
+            "strict.ph": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                19,
+                116,
+                19,
+                25,
+                16
+              ],
+              "penalized_delay_sum": 195
+            },
+            "strict.or": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                19,
+                79,
+                19,
+                25,
+                16
+              ],
+              "penalized_delay_sum": 158
+            },
+            "confirm.adwin": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                47,
+                79,
+                47,
+                47,
+                47
+              ],
+              "penalized_delay_sum": 267
+            },
+            "confirm.ddm": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                23,
+                47,
+                23,
+                23,
+                23
+              ],
+              "penalized_delay_sum": 139
+            },
+            "confirm.ph": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                19,
+                47,
+                19,
+                25,
+                16
+              ],
+              "penalized_delay_sum": 126
+            },
+            "confirm.or": {
+              "timely": 5,
+              "new_timely": 4,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 0,
+              "absent": 0,
+              "missed_deadline": 0,
+              "flagless_paths": 0,
+              "timely_delays": [
+                19,
+                47,
+                19,
+                23,
+                16
+              ],
+              "penalized_delay_sum": 124
+            },
+            "mean": {
+              "timely": 0,
+              "new_timely": 0,
+              "lost_timely": 0,
+              "early": 0,
+              "late": 5,
+              "absent": 0,
+              "missed_deadline": 5,
+              "flagless_paths": null,
+              "timely_delays": [],
+              "penalized_delay_sum": 960
+            }
+          },
+          "screen": {
+            "timely_80_percent": true,
+            "new_timely": true,
+            "original_workload_halved": true
+          }
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_01",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 160,
+      "original_errors": 165,
+      "original_errors_at_241_to_432": 17,
+      "original": {
+        "first": {
+          "raw.adwin": 320,
+          "raw.ddm": null,
+          "raw.ph": 629,
+          "raw.or": 320,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [
+            320
+          ],
+          "ddm": [],
+          "ph": [
+            629
+          ],
+          "or": [
+            320,
+            629
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": null,
+            "raw.ph": 294,
+            "raw.or": 294,
+            "strict.adwin": null,
+            "strict.ddm": null,
+            "strict.ph": 456,
+            "strict.or": 456,
+            "confirm.adwin": null,
+            "confirm.ddm": null,
+            "confirm.ph": 360,
+            "confirm.or": 360,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [],
+            "ph": [
+              294,
+              456,
+              508,
+              618
+            ],
+            "or": [
+              294,
+              456,
+              508,
+              618
+            ]
+          },
+          "new_errors": 146,
+          "new_errors_at_241_to_432": 72
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 720,
+            "raw.ph": 396,
+            "raw.or": 396,
+            "strict.adwin": null,
+            "strict.ddm": 720,
+            "strict.ph": 634,
+            "strict.or": 634,
+            "confirm.adwin": null,
+            "confirm.ddm": 720,
+            "confirm.ph": 432,
+            "confirm.or": 432,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              720
+            ],
+            "ph": [
+              396,
+              634,
+              696
+            ],
+            "or": [
+              396,
+              634,
+              696,
+              720
+            ]
+          },
+          "new_errors": 140,
+          "new_errors_at_241_to_432": 66
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_02",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 152,
+      "original_errors": 164,
+      "original_errors_at_241_to_432": 25,
+      "original": {
+        "first": {
+          "raw.adwin": 352,
+          "raw.ddm": null,
+          "raw.ph": 638,
+          "raw.or": 352,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [
+            352
+          ],
+          "ddm": [],
+          "ph": [
+            638,
+            699
+          ],
+          "or": [
+            352,
+            638,
+            699
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 487,
+            "raw.ph": 317,
+            "raw.or": 317,
+            "strict.adwin": null,
+            "strict.ddm": 487,
+            "strict.ph": 397,
+            "strict.or": 397,
+            "confirm.adwin": null,
+            "confirm.ddm": 487,
+            "confirm.ph": 397,
+            "confirm.or": 397,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              487,
+              667
+            ],
+            "ph": [
+              317,
+              397,
+              664
+            ],
+            "or": [
+              317,
+              397,
+              487,
+              664,
+              667
+            ]
+          },
+          "new_errors": 145,
+          "new_errors_at_241_to_432": 60
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 637,
+            "raw.ph": 390,
+            "raw.or": 390,
+            "strict.adwin": null,
+            "strict.ddm": 637,
+            "strict.ph": null,
+            "strict.or": 637,
+            "confirm.adwin": null,
+            "confirm.ddm": 637,
+            "confirm.ph": 408,
+            "confirm.or": 408,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              637
+            ],
+            "ph": [
+              390
+            ],
+            "or": [
+              390,
+              637
+            ]
+          },
+          "new_errors": 136,
+          "new_errors_at_241_to_432": 57
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_03",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 127,
+      "original_errors": 134,
+      "original_errors_at_241_to_432": 17,
+      "original": {
+        "first": {
+          "raw.adwin": 384,
+          "raw.ddm": null,
+          "raw.ph": 692,
+          "raw.or": 384,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [
+            384
+          ],
+          "ddm": [],
+          "ph": [
+            692
+          ],
+          "or": [
+            384,
+            692
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 639,
+            "raw.ph": 300,
+            "raw.or": 300,
+            "strict.adwin": null,
+            "strict.ddm": 639,
+            "strict.ph": 645,
+            "strict.or": 639,
+            "confirm.adwin": null,
+            "confirm.ddm": 639,
+            "confirm.ph": 336,
+            "confirm.or": 336,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              639
+            ],
+            "ph": [
+              300,
+              645
+            ],
+            "or": [
+              300,
+              639,
+              645
+            ]
+          },
+          "new_errors": 144,
+          "new_errors_at_241_to_432": 65
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 505,
+            "raw.ph": 356,
+            "raw.or": 356,
+            "strict.adwin": null,
+            "strict.ddm": 505,
+            "strict.ph": 522,
+            "strict.or": 505,
+            "confirm.adwin": null,
+            "confirm.ddm": 505,
+            "confirm.ph": 384,
+            "confirm.or": 384,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              505
+            ],
+            "ph": [
+              356,
+              522,
+              573,
+              661
+            ],
+            "or": [
+              356,
+              505,
+              522,
+              573,
+              661
+            ]
+          },
+          "new_errors": 154,
+          "new_errors_at_241_to_432": 67
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_04",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 163,
+      "original_errors": 141,
+      "original_errors_at_241_to_432": 15,
+      "original": {
+        "first": {
+          "raw.adwin": 384,
+          "raw.ddm": null,
+          "raw.ph": 638,
+          "raw.or": 384,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [
+            384
+          ],
+          "ddm": [],
+          "ph": [
+            638
+          ],
+          "or": [
+            384,
+            638
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 519,
+            "raw.ph": 315,
+            "raw.or": 315,
+            "strict.adwin": null,
+            "strict.ddm": 671,
+            "strict.ph": 636,
+            "strict.or": 636,
+            "confirm.adwin": null,
+            "confirm.ddm": 624,
+            "confirm.ph": 624,
+            "confirm.or": 624,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              519,
+              671
+            ],
+            "ph": [
+              315,
+              499,
+              636
+            ],
+            "or": [
+              315,
+              499,
+              519,
+              636,
+              671
+            ]
+          },
+          "new_errors": 148,
+          "new_errors_at_241_to_432": 58
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 441,
+            "raw.ph": 303,
+            "raw.or": 303,
+            "strict.adwin": null,
+            "strict.ddm": 710,
+            "strict.ph": 655,
+            "strict.or": 655,
+            "confirm.adwin": null,
+            "confirm.ddm": 456,
+            "confirm.ph": 456,
+            "confirm.or": 456,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              441,
+              710
+            ],
+            "ph": [
+              303,
+              444,
+              655,
+              716
+            ],
+            "or": [
+              303,
+              441,
+              444,
+              655,
+              710,
+              716
+            ]
+          },
+          "new_errors": 145,
+          "new_errors_at_241_to_432": 70
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_05",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 155,
+      "original_errors": 171,
+      "original_errors_at_241_to_432": 17,
+      "original": {
+        "first": {
+          "raw.adwin": 352,
+          "raw.ddm": null,
+          "raw.ph": 164,
+          "raw.or": 164,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": 164,
+          "strict.or": 164,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": 164,
+          "confirm.or": 164,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [
+            352
+          ],
+          "ddm": [],
+          "ph": [
+            164,
+            624
+          ],
+          "or": [
+            164,
+            352,
+            624
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": null,
+            "raw.ph": 164,
+            "raw.or": 164,
+            "strict.adwin": null,
+            "strict.ddm": null,
+            "strict.ph": 164,
+            "strict.or": 164,
+            "confirm.adwin": null,
+            "confirm.ddm": null,
+            "confirm.ph": 164,
+            "confirm.or": 164,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [],
+            "ph": [
+              164,
+              342,
+              461,
+              515,
+              616
+            ],
+            "or": [
+              164,
+              342,
+              461,
+              515,
+              616
+            ]
+          },
+          "new_errors": 149,
+          "new_errors_at_241_to_432": 61
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": null,
+            "raw.ph": 164,
+            "raw.or": 164,
+            "strict.adwin": null,
+            "strict.ddm": null,
+            "strict.ph": 164,
+            "strict.or": 164,
+            "confirm.adwin": null,
+            "confirm.ddm": null,
+            "confirm.ph": 164,
+            "confirm.or": 164,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [],
+            "ph": [
+              164,
+              293,
+              447,
+              621
+            ],
+            "or": [
+              164,
+              293,
+              447,
+              621
+            ]
+          },
+          "new_errors": 154,
+          "new_errors_at_241_to_432": 64
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_01",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T09:00:00Z",
+        "missing_hours": 7,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 160,
+      "original_errors": 213,
+      "original_errors_at_241_to_432": 61,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 57,
+          "raw.or": 57,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            57,
+            130,
+            215,
+            296,
+            366,
+            475,
+            563
+          ],
+          "or": [
+            57,
+            130,
+            215,
+            296,
+            366,
+            475,
+            563
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 480,
+            "raw.ddm": null,
+            "raw.ph": 57,
+            "raw.or": 57,
+            "strict.adwin": 480,
+            "strict.ddm": null,
+            "strict.ph": 339,
+            "strict.or": 339,
+            "confirm.adwin": 480,
+            "confirm.ddm": null,
+            "confirm.ph": 339,
+            "confirm.or": 339,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              480
+            ],
+            "ddm": [],
+            "ph": [
+              57,
+              130,
+              215,
+              271,
+              339,
+              461,
+              583
+            ],
+            "or": [
+              57,
+              130,
+              215,
+              271,
+              339,
+              461,
+              480,
+              583
+            ]
+          },
+          "new_errors": 117,
+          "new_errors_at_241_to_432": 42
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 352,
+            "raw.ddm": 494,
+            "raw.ph": 57,
+            "raw.or": 57,
+            "strict.adwin": 352,
+            "strict.ddm": 494,
+            "strict.ph": null,
+            "strict.or": 352,
+            "confirm.adwin": 352,
+            "confirm.ddm": 494,
+            "confirm.ph": 312,
+            "confirm.or": 312,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              352
+            ],
+            "ddm": [
+              494,
+              585
+            ],
+            "ph": [
+              57,
+              130,
+              215,
+              262
+            ],
+            "or": [
+              57,
+              130,
+              215,
+              262,
+              352,
+              494,
+              585
+            ]
+          },
+          "new_errors": 139,
+          "new_errors_at_241_to_432": 54
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_02",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T09:00:00Z",
+        "missing_hours": 7,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 152,
+      "original_errors": 198,
+      "original_errors_at_241_to_432": 51,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 56,
+          "raw.or": 56,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            56,
+            127,
+            215,
+            366
+          ],
+          "or": [
+            56,
+            127,
+            215,
+            366
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 448,
+            "raw.ddm": 317,
+            "raw.ph": 56,
+            "raw.or": 56,
+            "strict.adwin": 448,
+            "strict.ddm": 370,
+            "strict.ph": 370,
+            "strict.or": 370,
+            "confirm.adwin": 448,
+            "confirm.ddm": 360,
+            "confirm.ph": 360,
+            "confirm.or": 360,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              448
+            ],
+            "ddm": [
+              317,
+              370
+            ],
+            "ph": [
+              56,
+              127,
+              215,
+              294,
+              370
+            ],
+            "or": [
+              56,
+              127,
+              215,
+              294,
+              317,
+              370,
+              448
+            ]
+          },
+          "new_errors": 140,
+          "new_errors_at_241_to_432": 57
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": null,
+            "raw.ddm": 357,
+            "raw.ph": 56,
+            "raw.or": 56,
+            "strict.adwin": null,
+            "strict.ddm": null,
+            "strict.ph": 437,
+            "strict.or": 437,
+            "confirm.adwin": null,
+            "confirm.ddm": 384,
+            "confirm.ph": 384,
+            "confirm.or": 384,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [],
+            "ddm": [
+              357
+            ],
+            "ph": [
+              56,
+              127,
+              215,
+              309,
+              437,
+              559
+            ],
+            "or": [
+              56,
+              127,
+              215,
+              309,
+              357,
+              437,
+              559
+            ]
+          },
+          "new_errors": 121,
+          "new_errors_at_241_to_432": 46
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_03",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T09:00:00Z",
+        "missing_hours": 7,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 127,
+      "original_errors": 172,
+      "original_errors_at_241_to_432": 41,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 58,
+          "raw.ph": 53,
+          "raw.or": 53,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            58,
+            100
+          ],
+          "ph": [
+            53,
+            125,
+            475,
+            568
+          ],
+          "or": [
+            53,
+            58,
+            100,
+            125,
+            475,
+            568
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 480,
+            "raw.ddm": 58,
+            "raw.ph": 53,
+            "raw.or": 53,
+            "strict.adwin": 480,
+            "strict.ddm": null,
+            "strict.ph": 574,
+            "strict.or": 480,
+            "confirm.adwin": 480,
+            "confirm.ddm": 360,
+            "confirm.ph": 360,
+            "confirm.or": 360,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              480
+            ],
+            "ddm": [
+              58,
+              100,
+              356
+            ],
+            "ph": [
+              53,
+              125,
+              271,
+              351,
+              574
+            ],
+            "or": [
+              53,
+              58,
+              100,
+              125,
+              271,
+              351,
+              356,
+              480,
+              574
+            ]
+          },
+          "new_errors": 126,
+          "new_errors_at_241_to_432": 51
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 384,
+            "raw.ddm": 58,
+            "raw.ph": 53,
+            "raw.or": 53,
+            "strict.adwin": 384,
+            "strict.ddm": null,
+            "strict.ph": 376,
+            "strict.or": 376,
+            "confirm.adwin": 384,
+            "confirm.ddm": 336,
+            "confirm.ph": 336,
+            "confirm.or": 336,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              384
+            ],
+            "ddm": [
+              58,
+              100,
+              327
+            ],
+            "ph": [
+              53,
+              125,
+              297,
+              376,
+              564
+            ],
+            "or": [
+              53,
+              58,
+              100,
+              125,
+              297,
+              327,
+              376,
+              384,
+              564
+            ]
+          },
+          "new_errors": 131,
+          "new_errors_at_241_to_432": 56
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_04",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T09:00:00Z",
+        "missing_hours": 7,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 163,
+      "original_errors": 551,
+      "original_errors_at_241_to_432": 183,
+      "original": {
+        "first": {
+          "raw.adwin": 288,
+          "raw.ddm": 315,
+          "raw.ph": 47,
+          "raw.or": 47,
+          "strict.adwin": 288,
+          "strict.ddm": 315,
+          "strict.ph": 260,
+          "strict.or": 260,
+          "confirm.adwin": 288,
+          "confirm.ddm": 315,
+          "confirm.ph": 260,
+          "confirm.or": 260,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [
+            288
+          ],
+          "ddm": [
+            315
+          ],
+          "ph": [
+            47,
+            223,
+            260,
+            315
+          ],
+          "or": [
+            47,
+            223,
+            260,
+            288,
+            315
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 308,
+            "raw.ph": 47,
+            "raw.or": 47,
+            "strict.adwin": 288,
+            "strict.ddm": 308,
+            "strict.ph": 260,
+            "strict.or": 260,
+            "confirm.adwin": 288,
+            "confirm.ddm": 308,
+            "confirm.ph": 260,
+            "confirm.or": 260,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              308
+            ],
+            "ph": [
+              47,
+              223,
+              260,
+              370
+            ],
+            "or": [
+              47,
+              223,
+              260,
+              288,
+              308,
+              370
+            ]
+          },
+          "new_errors": 7,
+          "new_errors_at_241_to_432": 3
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 311,
+            "raw.ph": 47,
+            "raw.or": 47,
+            "strict.adwin": 288,
+            "strict.ddm": 311,
+            "strict.ph": 260,
+            "strict.or": 260,
+            "confirm.adwin": 288,
+            "confirm.ddm": 311,
+            "confirm.ph": 260,
+            "confirm.or": 260,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              311
+            ],
+            "ph": [
+              47,
+              223,
+              260,
+              342
+            ],
+            "or": [
+              47,
+              223,
+              260,
+              288,
+              311,
+              342
+            ]
+          },
+          "new_errors": 6,
+          "new_errors_at_241_to_432": 2
+        }
+      }
+    },
+    {
+      "source": "Kelmarsh",
+      "address": "Kelmarsh_05",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-01-31T06:00:00Z",
+          "missing_hours": 4
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T09:00:00Z",
+        "missing_hours": 7,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 155,
+      "original_errors": 206,
+      "original_errors_at_241_to_432": 50,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 57,
+          "raw.or": 57,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            57,
+            114,
+            367,
+            598
+          ],
+          "or": [
+            57,
+            114,
+            367,
+            598
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 608,
+            "raw.ddm": 366,
+            "raw.ph": 57,
+            "raw.or": 57,
+            "strict.adwin": 608,
+            "strict.ddm": 366,
+            "strict.ph": 370,
+            "strict.or": 366,
+            "confirm.adwin": 608,
+            "confirm.ddm": 366,
+            "confirm.ph": 360,
+            "confirm.or": 360,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              608
+            ],
+            "ddm": [
+              366
+            ],
+            "ph": [
+              57,
+              114,
+              266,
+              370,
+              568
+            ],
+            "or": [
+              57,
+              114,
+              266,
+              366,
+              370,
+              568,
+              608
+            ]
+          },
+          "new_errors": 131,
+          "new_errors_at_241_to_432": 52
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 608,
+            "raw.ddm": 414,
+            "raw.ph": 57,
+            "raw.or": 57,
+            "strict.adwin": 608,
+            "strict.ddm": 414,
+            "strict.ph": null,
+            "strict.or": 414,
+            "confirm.adwin": 608,
+            "confirm.ddm": 414,
+            "confirm.ph": 384,
+            "confirm.or": 384,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              608
+            ],
+            "ddm": [
+              414
+            ],
+            "ph": [
+              57,
+              114,
+              343
+            ],
+            "or": [
+              57,
+              114,
+              343,
+              414,
+              608
+            ]
+          },
+          "new_errors": 118,
+          "new_errors_at_241_to_432": 41
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_11",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 100,
+      "original_errors": 156,
+      "original_errors_at_241_to_432": 36,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 85,
+          "raw.ph": 172,
+          "raw.or": 85,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": 696,
+          "confirm.ph": 696,
+          "confirm.or": 696,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            85,
+            144
+          ],
+          "ph": [
+            172,
+            302,
+            387,
+            680
+          ],
+          "or": [
+            85,
+            144,
+            172,
+            302,
+            387,
+            680
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 448,
+            "raw.ddm": 85,
+            "raw.ph": 172,
+            "raw.or": 85,
+            "strict.adwin": 448,
+            "strict.ddm": null,
+            "strict.ph": 652,
+            "strict.or": 448,
+            "confirm.adwin": 448,
+            "confirm.ddm": 288,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              448
+            ],
+            "ddm": [
+              85,
+              144,
+              267
+            ],
+            "ph": [
+              172,
+              263,
+              652
+            ],
+            "or": [
+              85,
+              144,
+              172,
+              263,
+              267,
+              448,
+              652
+            ]
+          },
+          "new_errors": 131,
+          "new_errors_at_241_to_432": 51
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 384,
+            "raw.ddm": 85,
+            "raw.ph": 172,
+            "raw.or": 85,
+            "strict.adwin": 384,
+            "strict.ddm": null,
+            "strict.ph": 690,
+            "strict.or": 384,
+            "confirm.adwin": 384,
+            "confirm.ddm": 288,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              384
+            ],
+            "ddm": [
+              85,
+              144,
+              259
+            ],
+            "ph": [
+              172,
+              258,
+              690
+            ],
+            "or": [
+              85,
+              144,
+              172,
+              258,
+              259,
+              384,
+              690
+            ]
+          },
+          "new_errors": 138,
+          "new_errors_at_241_to_432": 64
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_12",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 92,
+      "original_errors": 158,
+      "original_errors_at_241_to_432": 47,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 161,
+          "raw.or": 161,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            161,
+            277,
+            684
+          ],
+          "or": [
+            161,
+            277,
+            684
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 384,
+            "raw.ddm": 279,
+            "raw.ph": 161,
+            "raw.or": 161,
+            "strict.adwin": 384,
+            "strict.ddm": 279,
+            "strict.ph": 392,
+            "strict.or": 279,
+            "confirm.adwin": 384,
+            "confirm.ddm": 279,
+            "confirm.ph": 288,
+            "confirm.or": 279,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              384
+            ],
+            "ddm": [
+              279
+            ],
+            "ph": [
+              161,
+              269,
+              392,
+              455,
+              566,
+              616,
+              689
+            ],
+            "or": [
+              161,
+              269,
+              279,
+              384,
+              392,
+              455,
+              566,
+              616,
+              689
+            ]
+          },
+          "new_errors": 124,
+          "new_errors_at_241_to_432": 41
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 320,
+            "raw.ddm": 272,
+            "raw.ph": 161,
+            "raw.or": 161,
+            "strict.adwin": 320,
+            "strict.ddm": 272,
+            "strict.ph": 683,
+            "strict.or": 272,
+            "confirm.adwin": 320,
+            "confirm.ddm": 272,
+            "confirm.ph": 288,
+            "confirm.or": 272,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              320
+            ],
+            "ddm": [
+              272
+            ],
+            "ph": [
+              161,
+              261,
+              683
+            ],
+            "or": [
+              161,
+              261,
+              272,
+              320,
+              683
+            ]
+          },
+          "new_errors": 135,
+          "new_errors_at_241_to_432": 60
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_13",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 97,
+      "original_errors": 155,
+      "original_errors_at_241_to_432": 44,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 178,
+          "raw.ph": 156,
+          "raw.or": 156,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            178,
+            227,
+            278,
+            390,
+            451,
+            507,
+            614,
+            662
+          ],
+          "ph": [
+            156,
+            282,
+            390,
+            683
+          ],
+          "or": [
+            156,
+            178,
+            227,
+            278,
+            282,
+            390,
+            451,
+            507,
+            614,
+            662,
+            683
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 448,
+            "raw.ddm": 178,
+            "raw.ph": 156,
+            "raw.or": 156,
+            "strict.adwin": 448,
+            "strict.ddm": null,
+            "strict.ph": 520,
+            "strict.or": 448,
+            "confirm.adwin": 448,
+            "confirm.ddm": 312,
+            "confirm.ph": 312,
+            "confirm.or": 312,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              448
+            ],
+            "ddm": [
+              178,
+              227
+            ],
+            "ph": [
+              156,
+              271,
+              520,
+              615,
+              686
+            ],
+            "or": [
+              156,
+              178,
+              227,
+              271,
+              448,
+              520,
+              615,
+              686
+            ]
+          },
+          "new_errors": 112,
+          "new_errors_at_241_to_432": 39
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 320,
+            "raw.ddm": 178,
+            "raw.ph": 156,
+            "raw.or": 156,
+            "strict.adwin": 320,
+            "strict.ddm": null,
+            "strict.ph": 546,
+            "strict.or": 320,
+            "confirm.adwin": 320,
+            "confirm.ddm": 288,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              320
+            ],
+            "ddm": [
+              178,
+              227
+            ],
+            "ph": [
+              156,
+              261,
+              546,
+              615,
+              684
+            ],
+            "or": [
+              156,
+              178,
+              227,
+              261,
+              320,
+              546,
+              615,
+              684
+            ]
+          },
+          "new_errors": 132,
+          "new_errors_at_241_to_432": 43
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_14",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 92,
+      "original_errors": 150,
+      "original_errors_at_241_to_432": 34,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 392,
+          "raw.or": 392,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            392,
+            682
+          ],
+          "or": [
+            392,
+            682
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 480,
+            "raw.ddm": 376,
+            "raw.ph": 271,
+            "raw.or": 271,
+            "strict.adwin": 480,
+            "strict.ddm": 376,
+            "strict.ph": 382,
+            "strict.or": 376,
+            "confirm.adwin": 480,
+            "confirm.ddm": 376,
+            "confirm.ph": 382,
+            "confirm.or": 376,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              480
+            ],
+            "ddm": [
+              376
+            ],
+            "ph": [
+              271,
+              382
+            ],
+            "or": [
+              271,
+              376,
+              382,
+              480
+            ]
+          },
+          "new_errors": 136,
+          "new_errors_at_241_to_432": 52
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 416,
+            "raw.ddm": 307,
+            "raw.ph": 279,
+            "raw.or": 279,
+            "strict.adwin": 416,
+            "strict.ddm": 307,
+            "strict.ph": 663,
+            "strict.or": 307,
+            "confirm.adwin": 416,
+            "confirm.ddm": 307,
+            "confirm.ph": 312,
+            "confirm.or": 307,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              416
+            ],
+            "ddm": [
+              307,
+              389
+            ],
+            "ph": [
+              279,
+              663
+            ],
+            "or": [
+              279,
+              307,
+              389,
+              416,
+              663
+            ]
+          },
+          "new_errors": 131,
+          "new_errors_at_241_to_432": 58
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_15",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-01T03:00:00Z",
+        "last_fact": "2022-01-31T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-01-11T03:00:00Z",
+        "stress_deadline_fact": "2022-01-19T02:00:00Z"
+      },
+      "reference_errors": 83,
+      "original_errors": 159,
+      "original_errors_at_241_to_432": 32,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 181,
+          "raw.or": 181,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": 696,
+          "confirm.or": 696,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            181,
+            302,
+            392,
+            681
+          ],
+          "or": [
+            181,
+            302,
+            392,
+            681
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 704,
+            "raw.ddm": 334,
+            "raw.ph": 181,
+            "raw.or": 181,
+            "strict.adwin": 704,
+            "strict.ddm": 334,
+            "strict.ph": 337,
+            "strict.or": 334,
+            "confirm.adwin": 704,
+            "confirm.ddm": 334,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              704
+            ],
+            "ddm": [
+              334
+            ],
+            "ph": [
+              181,
+              246,
+              337,
+              666
+            ],
+            "or": [
+              181,
+              246,
+              334,
+              337,
+              666,
+              704
+            ]
+          },
+          "new_errors": 133,
+          "new_errors_at_241_to_432": 54
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 544,
+            "raw.ddm": 309,
+            "raw.ph": 181,
+            "raw.or": 181,
+            "strict.adwin": 544,
+            "strict.ddm": 309,
+            "strict.ph": 294,
+            "strict.or": 294,
+            "confirm.adwin": 544,
+            "confirm.ddm": 309,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              544
+            ],
+            "ddm": [
+              309
+            ],
+            "ph": [
+              181,
+              246,
+              294,
+              690
+            ],
+            "or": [
+              181,
+              246,
+              294,
+              309,
+              544,
+              690
+            ]
+          },
+          "new_errors": 132,
+          "new_errors_at_241_to_432": 58
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_11",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 100,
+      "original_errors": 173,
+      "original_errors_at_241_to_432": 53,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 398,
+          "raw.or": 398,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            398
+          ],
+          "or": [
+            398
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 416,
+            "raw.ddm": 375,
+            "raw.ph": 258,
+            "raw.or": 258,
+            "strict.adwin": 416,
+            "strict.ddm": 375,
+            "strict.ph": 400,
+            "strict.or": 375,
+            "confirm.adwin": 416,
+            "confirm.ddm": 375,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              416
+            ],
+            "ddm": [
+              375
+            ],
+            "ph": [
+              258,
+              400
+            ],
+            "or": [
+              258,
+              375,
+              400,
+              416
+            ]
+          },
+          "new_errors": 130,
+          "new_errors_at_241_to_432": 53
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 416,
+            "raw.ddm": 391,
+            "raw.ph": 276,
+            "raw.or": 276,
+            "strict.adwin": 416,
+            "strict.ddm": 391,
+            "strict.ph": 404,
+            "strict.or": 391,
+            "confirm.adwin": 416,
+            "confirm.ddm": 391,
+            "confirm.ph": 312,
+            "confirm.or": 312,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              416
+            ],
+            "ddm": [
+              391
+            ],
+            "ph": [
+              276,
+              404
+            ],
+            "or": [
+              276,
+              391,
+              404,
+              416
+            ]
+          },
+          "new_errors": 136,
+          "new_errors_at_241_to_432": 54
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_12",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 92,
+      "original_errors": 166,
+      "original_errors_at_241_to_432": 49,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 76,
+          "raw.ph": 76,
+          "raw.or": 76,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": 456,
+          "confirm.ph": 456,
+          "confirm.or": 456,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            76
+          ],
+          "ph": [
+            76,
+            401
+          ],
+          "or": [
+            76,
+            401
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 480,
+            "raw.ddm": 76,
+            "raw.ph": 76,
+            "raw.or": 76,
+            "strict.adwin": 480,
+            "strict.ddm": 273,
+            "strict.ph": 405,
+            "strict.or": 273,
+            "confirm.adwin": 480,
+            "confirm.ddm": 264,
+            "confirm.ph": 264,
+            "confirm.or": 264,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              480
+            ],
+            "ddm": [
+              76,
+              273
+            ],
+            "ph": [
+              76,
+              255,
+              405,
+              455,
+              566
+            ],
+            "or": [
+              76,
+              255,
+              273,
+              405,
+              455,
+              480,
+              566
+            ]
+          },
+          "new_errors": 148,
+          "new_errors_at_241_to_432": 53
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 608,
+            "raw.ddm": 76,
+            "raw.ph": 76,
+            "raw.or": 76,
+            "strict.adwin": 608,
+            "strict.ddm": 281,
+            "strict.ph": null,
+            "strict.or": 281,
+            "confirm.adwin": 608,
+            "confirm.ddm": 264,
+            "confirm.ph": 264,
+            "confirm.or": 264,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              608
+            ],
+            "ddm": [
+              76,
+              281
+            ],
+            "ph": [
+              76,
+              255
+            ],
+            "or": [
+              76,
+              255,
+              281,
+              608
+            ]
+          },
+          "new_errors": 127,
+          "new_errors_at_241_to_432": 51
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_13",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 97,
+      "original_errors": 165,
+      "original_errors_at_241_to_432": 50,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 396,
+          "raw.or": 396,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            396,
+            565
+          ],
+          "or": [
+            396,
+            565
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 352,
+            "raw.ddm": 279,
+            "raw.ph": 260,
+            "raw.or": 260,
+            "strict.adwin": 352,
+            "strict.ddm": 279,
+            "strict.ph": 397,
+            "strict.or": 279,
+            "confirm.adwin": 352,
+            "confirm.ddm": 279,
+            "confirm.ph": 288,
+            "confirm.or": 279,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              352
+            ],
+            "ddm": [
+              279
+            ],
+            "ph": [
+              260,
+              397
+            ],
+            "or": [
+              260,
+              279,
+              352,
+              397
+            ]
+          },
+          "new_errors": 127,
+          "new_errors_at_241_to_432": 61
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 448,
+            "raw.ddm": 297,
+            "raw.ph": 255,
+            "raw.or": 255,
+            "strict.adwin": 448,
+            "strict.ddm": null,
+            "strict.ph": 371,
+            "strict.or": 371,
+            "confirm.adwin": 448,
+            "confirm.ddm": 312,
+            "confirm.ph": 312,
+            "confirm.or": 312,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              448
+            ],
+            "ddm": [
+              297
+            ],
+            "ph": [
+              255,
+              371
+            ],
+            "or": [
+              255,
+              297,
+              371,
+              448
+            ]
+          },
+          "new_errors": 133,
+          "new_errors_at_241_to_432": 48
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_14",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 92,
+      "original_errors": 170,
+      "original_errors_at_241_to_432": 56,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": null,
+          "raw.ph": 393,
+          "raw.or": 393,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": 408,
+          "confirm.or": 408,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [],
+          "ph": [
+            393
+          ],
+          "or": [
+            393
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 416,
+            "raw.ddm": 287,
+            "raw.ph": 264,
+            "raw.or": 264,
+            "strict.adwin": 416,
+            "strict.ddm": 287,
+            "strict.ph": 370,
+            "strict.or": 287,
+            "confirm.adwin": 416,
+            "confirm.ddm": 287,
+            "confirm.ph": 288,
+            "confirm.or": 287,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              416
+            ],
+            "ddm": [
+              287,
+              338
+            ],
+            "ph": [
+              264,
+              370
+            ],
+            "or": [
+              264,
+              287,
+              338,
+              370,
+              416
+            ]
+          },
+          "new_errors": 117,
+          "new_errors_at_241_to_432": 42
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 416,
+            "raw.ddm": 295,
+            "raw.ph": 255,
+            "raw.or": 255,
+            "strict.adwin": 416,
+            "strict.ddm": null,
+            "strict.ph": 300,
+            "strict.or": 300,
+            "confirm.adwin": 416,
+            "confirm.ddm": 312,
+            "confirm.ph": 300,
+            "confirm.or": 300,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              416
+            ],
+            "ddm": [
+              295
+            ],
+            "ph": [
+              255,
+              300,
+              392
+            ],
+            "or": [
+              255,
+              295,
+              300,
+              392,
+              416
+            ]
+          },
+          "new_errors": 119,
+          "new_errors_at_241_to_432": 46
+        }
+      }
+    },
+    {
+      "source": "Penmanshiel",
+      "address": "Penmanshiel_15",
+      "period": 2,
+      "calendar": {
+        "reference": {
+          "facts": 720,
+          "first_fact": "2021-01-01T03:00:00Z",
+          "last_fact": "2021-02-07T12:00:00Z",
+          "missing_hours": 178
+        },
+        "first_fact": "2022-01-31T03:00:00Z",
+        "last_fact": "2022-03-02T02:00:00Z",
+        "missing_hours": 0,
+        "stress_onset_fact": "2022-02-10T03:00:00Z",
+        "stress_deadline_fact": "2022-02-18T02:00:00Z"
+      },
+      "reference_errors": 83,
+      "original_errors": 162,
+      "original_errors_at_241_to_432": 54,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 38,
+          "raw.ph": 390,
+          "raw.or": 38,
+          "strict.adwin": null,
+          "strict.ddm": 455,
+          "strict.ph": null,
+          "strict.or": 455,
+          "confirm.adwin": null,
+          "confirm.ddm": 408,
+          "confirm.ph": 408,
+          "confirm.or": 408,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            38,
+            401,
+            455
+          ],
+          "ph": [
+            390
+          ],
+          "or": [
+            38,
+            390,
+            401,
+            455
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 416,
+            "raw.ddm": 38,
+            "raw.ph": 264,
+            "raw.or": 38,
+            "strict.adwin": 416,
+            "strict.ddm": 366,
+            "strict.ph": 356,
+            "strict.or": 356,
+            "confirm.adwin": 416,
+            "confirm.ddm": 336,
+            "confirm.ph": 336,
+            "confirm.or": 336,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              416
+            ],
+            "ddm": [
+              38,
+              281,
+              366
+            ],
+            "ph": [
+              264,
+              356
+            ],
+            "or": [
+              38,
+              264,
+              281,
+              356,
+              366,
+              416
+            ]
+          },
+          "new_errors": 128,
+          "new_errors_at_241_to_432": 43
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 352,
+            "raw.ddm": 38,
+            "raw.ph": 258,
+            "raw.or": 38,
+            "strict.adwin": 352,
+            "strict.ddm": null,
+            "strict.ph": null,
+            "strict.or": 352,
+            "confirm.adwin": 352,
+            "confirm.ddm": 288,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              352
+            ],
+            "ddm": [
+              38,
+              274
+            ],
+            "ph": [
+              258
+            ],
+            "or": [
+              38,
+              258,
+              274,
+              352
+            ]
+          },
+          "new_errors": 130,
+          "new_errors_at_241_to_432": 44
+        }
+      }
+    },
+    {
+      "source": "Siemens AOI",
+      "address": "0",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "first_fact": "1970-08-01 00:00:39+00:00",
+          "last_fact": "1970-08-02 02:58:01+00:00",
+          "groups": 720,
+          "label_0": 1824,
+          "label_1": 2,
+          "row_errors": 2
+        },
+        "test": {
+          "first_fact": "1970-09-04 23:16:31+00:00",
+          "last_fact": "1970-09-08 04:41:04+00:00",
+          "groups": 720,
+          "label_0": 1778,
+          "label_1": 33,
+          "row_errors": 33
+        },
+        "stress_onset_fact": "1970-09-05 17:14:56+00:00",
+        "stress_deadline_fact": "1970-09-07 21:05:41+00:00"
+      },
+      "reference_errors": 2,
+      "original_errors": 20,
+      "original_errors_at_241_to_432": 13,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 100,
+          "raw.ph": 436,
+          "raw.or": 100,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": 436,
+          "strict.or": 436,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": 436,
+          "confirm.or": 436,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            100,
+            426
+          ],
+          "ph": [
+            436
+          ],
+          "or": [
+            100,
+            426,
+            436
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 100,
+            "raw.ph": 261,
+            "raw.or": 100,
+            "strict.adwin": 288,
+            "strict.ddm": null,
+            "strict.ph": 261,
+            "strict.or": 261,
+            "confirm.adwin": 288,
+            "confirm.ddm": 264,
+            "confirm.ph": 261,
+            "confirm.or": 261,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              100,
+              244
+            ],
+            "ph": [
+              261,
+              398
+            ],
+            "or": [
+              100,
+              244,
+              261,
+              288,
+              398
+            ]
+          },
+          "new_errors": 152,
+          "new_errors_at_241_to_432": 58
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 100,
+            "raw.ph": 260,
+            "raw.or": 100,
+            "strict.adwin": 288,
+            "strict.ddm": null,
+            "strict.ph": 260,
+            "strict.or": 260,
+            "confirm.adwin": 288,
+            "confirm.ddm": 264,
+            "confirm.ph": 260,
+            "confirm.or": 260,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              100,
+              244
+            ],
+            "ph": [
+              260,
+              534
+            ],
+            "or": [
+              100,
+              244,
+              260,
+              288,
+              534
+            ]
+          },
+          "new_errors": 159,
+          "new_errors_at_241_to_432": 53
+        }
+      }
+    },
+    {
+      "source": "Siemens AOI",
+      "address": "1",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "first_fact": "1970-08-01 00:00:39+00:00",
+          "last_fact": "1970-08-05 15:13:07+00:00",
+          "groups": 720,
+          "label_0": 2047,
+          "label_1": 52,
+          "row_errors": 62
+        },
+        "test": {
+          "first_fact": "1970-09-02 13:43:46+00:00",
+          "last_fact": "1970-09-15 01:36:47+00:00",
+          "groups": 720,
+          "label_0": 1115,
+          "label_1": 169,
+          "row_errors": 321
+        },
+        "stress_onset_fact": "1970-09-08 22:15:24+00:00",
+        "stress_deadline_fact": "1970-09-12 01:27:45+00:00"
+      },
+      "reference_errors": 37,
+      "original_errors": 118,
+      "original_errors_at_241_to_432": 86,
+      "original": {
+        "first": {
+          "raw.adwin": 384,
+          "raw.ddm": 351,
+          "raw.ph": 353,
+          "raw.or": 351,
+          "strict.adwin": 384,
+          "strict.ddm": null,
+          "strict.ph": 353,
+          "strict.or": 353,
+          "confirm.adwin": 384,
+          "confirm.ddm": 360,
+          "confirm.ph": 353,
+          "confirm.or": 353,
+          "mean": 720
+        },
+        "flags": {
+          "adwin": [
+            384,
+            480
+          ],
+          "ddm": [
+            351
+          ],
+          "ph": [
+            353
+          ],
+          "or": [
+            351,
+            353,
+            384,
+            480
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 249,
+            "raw.ph": 255,
+            "raw.or": 249,
+            "strict.adwin": 288,
+            "strict.ddm": 363,
+            "strict.ph": 356,
+            "strict.or": 288,
+            "confirm.adwin": 288,
+            "confirm.ddm": 264,
+            "confirm.ph": 264,
+            "confirm.or": 264,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288,
+              416
+            ],
+            "ddm": [
+              249,
+              363
+            ],
+            "ph": [
+              255,
+              356
+            ],
+            "or": [
+              249,
+              255,
+              288,
+              356,
+              363,
+              416
+            ]
+          },
+          "new_errors": 136,
+          "new_errors_at_241_to_432": 44
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 320,
+            "raw.ddm": 263,
+            "raw.ph": 269,
+            "raw.or": 263,
+            "strict.adwin": 320,
+            "strict.ddm": 365,
+            "strict.ph": 357,
+            "strict.or": 320,
+            "confirm.adwin": 320,
+            "confirm.ddm": 288,
+            "confirm.ph": 288,
+            "confirm.or": 288,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              320,
+              576
+            ],
+            "ddm": [
+              263,
+              365
+            ],
+            "ph": [
+              269,
+              357
+            ],
+            "or": [
+              263,
+              269,
+              320,
+              357,
+              365,
+              576
+            ]
+          },
+          "new_errors": 141,
+          "new_errors_at_241_to_432": 35
+        }
+      }
+    },
+    {
+      "source": "Siemens AOI",
+      "address": "2",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "first_fact": "1970-08-01 00:01:12+00:00",
+          "last_fact": "1970-08-03 05:58:10+00:00",
+          "groups": 720,
+          "label_0": 2203,
+          "label_1": 144,
+          "row_errors": 126
+        },
+        "test": {
+          "first_fact": "1970-09-02 13:16:24+00:00",
+          "last_fact": "1970-09-08 22:05:20+00:00",
+          "groups": 720,
+          "label_0": 4389,
+          "label_1": 21,
+          "row_errors": 43
+        },
+        "stress_onset_fact": "1970-09-05 03:15:04+00:00",
+        "stress_deadline_fact": "1970-09-07 18:29:38+00:00"
+      },
+      "reference_errors": 14,
+      "original_errors": 9,
+      "original_errors_at_241_to_432": 0,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 215,
+          "raw.ph": null,
+          "raw.or": 215,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            215,
+            677
+          ],
+          "ph": [],
+          "or": [
+            215,
+            677
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 215,
+            "raw.ph": 257,
+            "raw.or": 215,
+            "strict.adwin": 288,
+            "strict.ddm": null,
+            "strict.ph": 257,
+            "strict.or": 257,
+            "confirm.adwin": 288,
+            "confirm.ddm": 264,
+            "confirm.ph": 257,
+            "confirm.or": 257,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              215,
+              256
+            ],
+            "ph": [
+              257,
+              445,
+              611
+            ],
+            "or": [
+              215,
+              256,
+              257,
+              288,
+              445,
+              611
+            ]
+          },
+          "new_errors": 157,
+          "new_errors_at_241_to_432": 67
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 215,
+            "raw.ph": 260,
+            "raw.or": 215,
+            "strict.adwin": 288,
+            "strict.ddm": null,
+            "strict.ph": 260,
+            "strict.or": 260,
+            "confirm.adwin": 288,
+            "confirm.ddm": 264,
+            "confirm.ph": 260,
+            "confirm.or": 260,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              215,
+              253
+            ],
+            "ph": [
+              260,
+              542,
+              707
+            ],
+            "or": [
+              215,
+              253,
+              260,
+              288,
+              542,
+              707
+            ]
+          },
+          "new_errors": 181,
+          "new_errors_at_241_to_432": 69
+        }
+      }
+    },
+    {
+      "source": "Siemens AOI",
+      "address": "3",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "first_fact": "1970-08-01 05:05:25+00:00",
+          "last_fact": "1970-08-03 06:36:09+00:00",
+          "groups": 720,
+          "label_0": 2732,
+          "label_1": 133,
+          "row_errors": 124
+        },
+        "test": {
+          "first_fact": "1970-09-02 13:20:54+00:00",
+          "last_fact": "1970-09-08 21:41:49+00:00",
+          "groups": 720,
+          "label_0": 1544,
+          "label_1": 26,
+          "row_errors": 26
+        },
+        "stress_onset_fact": "1970-09-05 08:57:08+00:00",
+        "stress_deadline_fact": "1970-09-08 00:18:31+00:00"
+      },
+      "reference_errors": 10,
+      "original_errors": 6,
+      "original_errors_at_241_to_432": 0,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 58,
+          "raw.ph": null,
+          "raw.or": 58,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            58,
+            619
+          ],
+          "ph": [],
+          "or": [
+            58,
+            619
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 320,
+            "raw.ddm": 58,
+            "raw.ph": 262,
+            "raw.or": 58,
+            "strict.adwin": 320,
+            "strict.ddm": 371,
+            "strict.ph": 262,
+            "strict.or": 262,
+            "confirm.adwin": 320,
+            "confirm.ddm": 264,
+            "confirm.ph": 262,
+            "confirm.or": 262,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              320
+            ],
+            "ddm": [
+              58,
+              246,
+              371
+            ],
+            "ph": [
+              262,
+              363,
+              700
+            ],
+            "or": [
+              58,
+              246,
+              262,
+              320,
+              363,
+              371,
+              700
+            ]
+          },
+          "new_errors": 168,
+          "new_errors_at_241_to_432": 77
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 58,
+            "raw.ph": 266,
+            "raw.or": 58,
+            "strict.adwin": 288,
+            "strict.ddm": null,
+            "strict.ph": 266,
+            "strict.or": 266,
+            "confirm.adwin": 288,
+            "confirm.ddm": 264,
+            "confirm.ph": 266,
+            "confirm.or": 264,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              58,
+              245
+            ],
+            "ph": [
+              266
+            ],
+            "or": [
+              58,
+              245,
+              266,
+              288
+            ]
+          },
+          "new_errors": 155,
+          "new_errors_at_241_to_432": 73
+        }
+      }
+    },
+    {
+      "source": "Siemens AOI",
+      "address": "4",
+      "period": 1,
+      "calendar": {
+        "reference": {
+          "first_fact": "1970-08-01 05:07:18+00:00",
+          "last_fact": "1970-08-19 06:07:59+00:00",
+          "groups": 720,
+          "label_0": 1160,
+          "label_1": 0,
+          "row_errors": 0
+        },
+        "test": {
+          "first_fact": "1970-09-07 17:38:57+00:00",
+          "last_fact": "1970-09-29 15:53:16+00:00",
+          "groups": 720,
+          "label_0": 1166,
+          "label_1": 5,
+          "row_errors": 5
+        },
+        "stress_onset_fact": "1970-09-16 12:44:51+00:00",
+        "stress_deadline_fact": "1970-09-22 20:13:57+00:00"
+      },
+      "reference_errors": 0,
+      "original_errors": 4,
+      "original_errors_at_241_to_432": 3,
+      "original": {
+        "first": {
+          "raw.adwin": null,
+          "raw.ddm": 176,
+          "raw.ph": null,
+          "raw.or": 176,
+          "strict.adwin": null,
+          "strict.ddm": null,
+          "strict.ph": null,
+          "strict.or": null,
+          "confirm.adwin": null,
+          "confirm.ddm": null,
+          "confirm.ph": null,
+          "confirm.or": null,
+          "mean": null
+        },
+        "flags": {
+          "adwin": [],
+          "ddm": [
+            176,
+            367
+          ],
+          "ph": [],
+          "or": [
+            176,
+            367
+          ]
+        }
+      },
+      "stress": {
+        "23201": {
+          "first": {
+            "raw.adwin": 320,
+            "raw.ddm": 176,
+            "raw.ph": 269,
+            "raw.or": 176,
+            "strict.adwin": 320,
+            "strict.ddm": 527,
+            "strict.ph": 269,
+            "strict.or": 269,
+            "confirm.adwin": 320,
+            "confirm.ddm": 264,
+            "confirm.ph": 269,
+            "confirm.or": 264,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              320
+            ],
+            "ddm": [
+              176,
+              242,
+              527
+            ],
+            "ph": [
+              269,
+              415,
+              529
+            ],
+            "or": [
+              176,
+              242,
+              269,
+              320,
+              415,
+              527,
+              529
+            ]
+          },
+          "new_errors": 155,
+          "new_errors_at_241_to_432": 51
+        },
+        "23202": {
+          "first": {
+            "raw.adwin": 288,
+            "raw.ddm": 176,
+            "raw.ph": 257,
+            "raw.or": 176,
+            "strict.adwin": 288,
+            "strict.ddm": null,
+            "strict.ph": 257,
+            "strict.or": 257,
+            "confirm.adwin": 288,
+            "confirm.ddm": 264,
+            "confirm.ph": 257,
+            "confirm.or": 257,
+            "mean": 720
+          },
+          "flags": {
+            "adwin": [
+              288
+            ],
+            "ddm": [
+              176,
+              243
+            ],
+            "ph": [
+              257
+            ],
+            "or": [
+              176,
+              243,
+              257,
+              288
+            ]
+          },
+          "new_errors": 174,
+          "new_errors_at_241_to_432": 77
+        }
+      }
+    }
+  ]
+}

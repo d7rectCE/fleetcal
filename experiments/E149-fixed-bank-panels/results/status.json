@@ -1,0 +1,24 @@
+{
+  "artifacts": {
+    "garch-0.npz": "6693a31944d0d55399b7703452ebae74cba87c41cd8c40efaf451d8eb0f18d3f",
+    "garch-1.npz": "6493952158a3279aaf821675b15efa9831fa5c9f400dff11cdc24d3e2222204f",
+    "gaussian-0.npz": "650574797d8cddc3fff298a1619963a8d16b6eaddb226f33195c5c9cc5dfaef1",
+    "gaussian-1.npz": "c3f2c47c2d475f95a1cd83847433e0526d200aaab2a5a23cbb04f5415d2ccf4f",
+    "heavy-0.npz": "14028399bbad6e54d87494cfbc462ede4e9d5920946ca16ff16cfed84a522afd",
+    "heavy-1.npz": "d78d34fbec7b1370095abd4dbc5dac7e1546668c52749a5168cfe3e5954298d9",
+    "summary.json": "bdeebe62e9ece2a3cbd6d9e857e918596b49bd82c9019e7f76247d36f004c6c5"
+  },
+  "seconds": 117.30906649999997,
+  "sources": {
+    "README.md": "7c14bd25fc0257827155a2219c3ed3e5893c2902861bab6eafc0beafce8839e9",
+    "period.py": "a54c0174ff526e5aadd5ac08416f1405932c63a13b31c5ee899c6b35935a5670",
+    "run.py": "dca9e30b44a8c9c3adb73149cb2a691967824b54707f9c97809fc84fdce8f2da"
+  },
+  "state": "complete",
+  "versions": [
+    "3.12.10",
+    "2.3.5",
+    "1.18.1",
+    "0.68.1"
+  ]
+}

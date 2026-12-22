@@ -1,0 +1,122 @@
+{
+  "toy": [
+    {
+      "index": 13920,
+      "raw_index": 499209,
+      "time_seconds": 1392.0,
+      "end_exclusive": 14112,
+      "before": [
+        0,
+        192
+      ],
+      "after": [
+        0,
+        192
+      ],
+      "hits": {},
+      "status": "no_native_flag"
+    },
+    {
+      "index": 13920,
+      "raw_index": 499209,
+      "time_seconds": 1392.0,
+      "end_exclusive": 14112,
+      "before": [
+        0,
+        192
+      ],
+      "after": [
+        192,
+        192
+      ],
+      "hits": {
+        "adwin": {
+          "lag": 15,
+          "seconds": 1.5
+        },
+        "continuous": {
+          "lag": 31,
+          "seconds": 3.1000000000001364
+        },
+        "ddm": {
+          "lag": 0,
+          "seconds": 0.0
+        },
+        "ph": {
+          "lag": 8,
+          "seconds": 0.8000000000001819
+        },
+        "change": {
+          "lag": 15,
+          "seconds": 1.5,
+          "direction": "higher_error"
+        },
+        "worsening": {
+          "lag": 15,
+          "seconds": 1.5
+        },
+        "binary": {
+          "lag": 15,
+          "seconds": 1.5
+        },
+        "higher_only": {
+          "lag": 15,
+          "seconds": 1.5
+        }
+      },
+      "status": "matched"
+    },
+    {
+      "index": 13920,
+      "raw_index": 499209,
+      "time_seconds": 1392.0,
+      "end_exclusive": 14112,
+      "before": [
+        192,
+        192
+      ],
+      "after": [
+        0,
+        192
+      ],
+      "hits": {
+        "adwin": {
+          "lag": 15,
+          "seconds": 1.5
+        },
+        "continuous": {
+          "lag": 31,
+          "seconds": 3.1000000000001364
+        },
+        "change": {
+          "lag": 15,
+          "seconds": 1.5,
+          "direction": "lower_error"
+        },
+        "worsening": {
+          "lag": 15,
+          "seconds": 1.5
+        },
+        "binary": {
+          "lag": 15,
+          "seconds": 1.5
+        }
+      },
+      "status": "matched"
+    }
+  ],
+  "grid": {
+    "raw_rows": 3053,
+    "ties": 0,
+    "raw_tail": 5,
+    "first_selected_time": 20.57,
+    "last_selected_time": 30.47,
+    "train_end": 20.47,
+    "test_rows": 100,
+    "selected_gap_seconds_min_median_max": [
+      0.09999999999999787,
+      0.10000000000000142,
+      0.10000000000000142
+    ]
+  }
+}

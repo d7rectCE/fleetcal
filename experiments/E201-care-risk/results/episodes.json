@@ -1,0 +1,5700 @@
+[
+  {
+    "address": "power_6_avg",
+    "asset": 53,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "by_common_96": true,
+        "first_close": "2023-10-02 07:00:00",
+        "first_delay": null,
+        "first_hour": 31.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2107,
+    "episode": 1,
+    "event_end": "2023-10-13 00:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-06-06 00:00:00",
+    "fit_pairs": 1993,
+    "label": "normal",
+    "last_reference_close": "2023-09-18 00:00:00",
+    "native_flags": 0,
+    "onset": "2023-10-02 00:00:00",
+    "power_target": null,
+    "prediction_hours": 360,
+    "prediction_start": "2023-10-01 00:00:00",
+    "reference_clipped": 6,
+    "reference_count": 720,
+    "reference_mean": 0.30456001522825243,
+    "scale": 0.40280451896955494,
+    "study_clipped": 2,
+    "study_end": "2023-10-16 00:00:00",
+    "study_facts": 360,
+    "study_hours": 360
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 34,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-23 13:00:00",
+        "first_delay": 555.0,
+        "first_hour": 627.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-22 23:00:00",
+        "first_delay": 541.0,
+        "first_hour": 613.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-23 13:00:00",
+        "first_delay": 555.0,
+        "first_hour": 627.0
+      }
+    },
+    "effect_mae_unclipped": 0.1335039409212759,
+    "eligible_reference_hours": 2158,
+    "episode": 4,
+    "event_end": "2023-08-19 10:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-03 09:00:00",
+    "fit_pairs": 1622,
+    "label": "anomaly",
+    "last_reference_close": "2023-07-28 10:00:00",
+    "native_flags": 1,
+    "onset": "2023-07-31 10:00:00",
+    "power_target": false,
+    "prediction_hours": 648,
+    "prediction_start": "2023-07-28 10:00:00",
+    "reference_clipped": 37,
+    "reference_count": 720,
+    "reference_mean": 0.327671658633916,
+    "scale": 0.4738049966198645,
+    "study_clipped": 26,
+    "study_end": "2023-08-24 10:00:00",
+    "study_facts": 648,
+    "study_hours": 648
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 32,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": 0.15632608230697528,
+    "eligible_reference_hours": 2400,
+    "episode": 5,
+    "event_end": "2023-02-05 15:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-10-31 01:00:00",
+    "fit_pairs": 1958,
+    "label": "anomaly",
+    "last_reference_close": "2023-01-30 00:00:00",
+    "native_flags": 0,
+    "onset": "2023-02-02 00:00:00",
+    "power_target": false,
+    "prediction_hours": 111,
+    "prediction_start": "2023-02-01 00:00:00",
+    "reference_clipped": 163,
+    "reference_count": 720,
+    "reference_mean": 0.5352131763002543,
+    "scale": 0.32518744083618284,
+    "study_clipped": 44,
+    "study_end": "2023-02-05 15:00:00",
+    "study_facts": 111,
+    "study_hours": 111
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 38,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": "2023-12-17 01:50:00",
+        "first_delay": null,
+        "first_hour": 363.0
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-12-08 19:50:00",
+        "first_delay": null,
+        "first_hour": 165.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-12-08 17:50:00",
+        "first_delay": null,
+        "first_hour": 163.0
+      },
+      "standalone": {
+        "by_common_96": true,
+        "first_close": "2023-12-05 04:50:00",
+        "first_delay": null,
+        "first_hour": 78.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2640,
+    "episode": 6,
+    "event_end": "2023-12-15 22:50:00",
+    "exclusion": null,
+    "first_reference_close": "2023-09-24 23:50:00",
+    "fit_pairs": 1476,
+    "label": "normal",
+    "last_reference_close": "2023-11-30 22:50:00",
+    "native_flags": 2,
+    "onset": "2023-12-01 22:50:00",
+    "power_target": null,
+    "prediction_hours": 384,
+    "prediction_start": "2023-12-01 22:50:00",
+    "reference_clipped": 3,
+    "reference_count": 720,
+    "reference_mean": 0.28500967223760504,
+    "scale": 0.46460723497677026,
+    "study_clipped": 25,
+    "study_end": "2023-12-17 22:50:00",
+    "study_facts": 384,
+    "study_hours": 384
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 50,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2856,
+    "episode": 8,
+    "event_end": "2023-09-06 06:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-06-14 18:00:00",
+    "fit_pairs": 2030,
+    "label": "normal",
+    "last_reference_close": "2023-08-23 17:00:00",
+    "native_flags": 0,
+    "onset": "2023-08-23 17:00:00",
+    "power_target": null,
+    "prediction_hours": 373,
+    "prediction_start": "2023-08-23 17:00:00",
+    "reference_clipped": 44,
+    "reference_count": 720,
+    "reference_mean": 0.4164109796825201,
+    "scale": 0.3405500728304507,
+    "study_clipped": 6,
+    "study_end": "2023-09-08 06:00:00",
+    "study_facts": 373,
+    "study_hours": 373
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 55,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-13 07:30:00",
+        "first_delay": 192.0,
+        "first_hour": 264.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-08-06 15:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-06 15:30:00",
+        "first_delay": 32.0,
+        "first_hour": 104.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-13 07:30:00",
+        "first_delay": 192.0,
+        "first_hour": 264.0
+      }
+    },
+    "effect_mae_unclipped": 0.17430892474170268,
+    "eligible_reference_hours": 2423,
+    "episode": 9,
+    "event_end": "2023-08-26 09:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-04-19 07:30:00",
+    "fit_pairs": 1798,
+    "label": "anomaly",
+    "last_reference_close": "2023-07-30 07:30:00",
+    "native_flags": 3,
+    "onset": "2023-08-05 07:30:00",
+    "power_target": false,
+    "prediction_hours": 578,
+    "prediction_start": "2023-08-02 07:30:00",
+    "reference_clipped": 22,
+    "reference_count": 720,
+    "reference_mean": 0.30096981472506723,
+    "scale": 0.44689793858281296,
+    "study_clipped": 22,
+    "study_end": "2023-08-26 09:30:00",
+    "study_facts": 578,
+    "study_hours": 578
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 43,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-24 06:30:00",
+        "first_delay": 162.0,
+        "first_hour": 162.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-24 06:30:00",
+        "first_delay": 162.0,
+        "first_hour": 162.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-10-19 09:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-10-19 09:30:00",
+        "first_delay": 45.0,
+        "first_hour": 45.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-24 06:30:00",
+        "first_delay": 162.0,
+        "first_hour": 162.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-10-18 21:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-10-18 21:30:00",
+        "first_delay": 33.0,
+        "first_hour": 33.0
+      }
+    },
+    "effect_mae_unclipped": 0.25356728532908834,
+    "eligible_reference_hours": 1913,
+    "episode": 11,
+    "event_end": "2023-11-08 10:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-25 10:30:00",
+    "fit_pairs": 1945,
+    "label": "anomaly",
+    "last_reference_close": "2023-10-04 12:30:00",
+    "native_flags": 4,
+    "onset": "2023-10-17 12:30:00",
+    "power_target": true,
+    "prediction_hours": 670,
+    "prediction_start": "2023-10-17 12:30:00",
+    "reference_clipped": 21,
+    "reference_count": 720,
+    "reference_mean": 0.47390433055761266,
+    "scale": 0.32178019978969497,
+    "study_clipped": 183,
+    "study_end": "2023-11-14 10:30:00",
+    "study_facts": 666,
+    "study_hours": 670
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 2,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-06-29 14:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-06-29 14:00:00",
+        "first_delay": 62.0,
+        "first_hour": 62.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-06-29 14:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-06-29 14:00:00",
+        "first_delay": 62.0,
+        "first_hour": 62.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-07-05 16:00:00",
+        "first_delay": 208.0,
+        "first_hour": 208.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-06-29 14:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-06-29 14:00:00",
+        "first_delay": 62.0,
+        "first_hour": 62.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-06-29 12:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-06-29 12:00:00",
+        "first_delay": 60.0,
+        "first_hour": 60.0
+      }
+    },
+    "effect_mae_unclipped": 0.10245422984490238,
+    "eligible_reference_hours": 2592,
+    "episode": 12,
+    "event_end": "2023-07-19 15:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-04-15 01:00:00",
+    "fit_pairs": 1979,
+    "label": "anomaly",
+    "last_reference_close": "2023-06-24 00:00:00",
+    "native_flags": 2,
+    "onset": "2023-06-27 00:00:00",
+    "power_target": false,
+    "prediction_hours": 591,
+    "prediction_start": "2023-06-27 00:00:00",
+    "reference_clipped": 15,
+    "reference_count": 720,
+    "reference_mean": 0.25878028992496266,
+    "scale": 0.48611330678466075,
+    "study_clipped": 51,
+    "study_end": "2023-07-21 15:00:00",
+    "study_facts": 587,
+    "study_hours": 591
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 12,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-02-10 23:00:00",
+        "first_delay": 119.0,
+        "first_hour": 167.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": 0.04580577241199024,
+    "eligible_reference_hours": 2662,
+    "episode": 15,
+    "event_end": "2023-02-23 00:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-14 01:00:00",
+    "fit_pairs": 1805,
+    "label": "anomaly",
+    "last_reference_close": "2023-02-04 00:00:00",
+    "native_flags": 3,
+    "onset": "2023-02-06 00:00:00",
+    "power_target": false,
+    "prediction_hours": 456,
+    "prediction_start": "2023-02-04 00:00:00",
+    "reference_clipped": 142,
+    "reference_count": 720,
+    "reference_mean": 0.5045043580631311,
+    "scale": 0.33445884919278024,
+    "study_clipped": 19,
+    "study_end": "2023-02-23 00:00:00",
+    "study_facts": 456,
+    "study_hours": 456
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 53,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-24 22:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-24 22:00:00",
+        "first_delay": 46.0,
+        "first_hour": 46.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-24 22:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-24 22:00:00",
+        "first_delay": 46.0,
+        "first_hour": 46.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-25 01:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-25 01:00:00",
+        "first_delay": 49.0,
+        "first_hour": 49.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-24 22:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-24 22:00:00",
+        "first_delay": 46.0,
+        "first_hour": 46.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-24 11:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-24 11:00:00",
+        "first_delay": 35.0,
+        "first_hour": 35.0
+      }
+    },
+    "effect_mae_unclipped": 0.16532643857981613,
+    "eligible_reference_hours": 2252,
+    "episode": 16,
+    "event_end": "2024-01-06 23:50:00",
+    "exclusion": null,
+    "first_reference_close": "2023-10-06 01:00:00",
+    "fit_pairs": 2128,
+    "label": "anomaly",
+    "last_reference_close": "2023-12-21 00:00:00",
+    "native_flags": 3,
+    "onset": "2023-12-23 00:00:00",
+    "power_target": true,
+    "prediction_hours": 384,
+    "prediction_start": "2023-12-23 00:00:00",
+    "reference_clipped": 4,
+    "reference_count": 720,
+    "reference_mean": 0.2453337329968345,
+    "scale": 0.44415906499068897,
+    "study_clipped": 54,
+    "study_end": "2024-01-08 00:00:00",
+    "study_facts": 384,
+    "study_hours": 384
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 34,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-17 11:00:00",
+        "first_delay": 107.0,
+        "first_hour": 155.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-17 11:00:00",
+        "first_delay": 107.0,
+        "first_hour": 155.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-19 10:00:00",
+        "first_delay": 154.0,
+        "first_hour": 202.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-17 11:00:00",
+        "first_delay": 107.0,
+        "first_hour": 155.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-17 11:00:00",
+        "first_delay": 107.0,
+        "first_hour": 155.0
+      }
+    },
+    "effect_mae_unclipped": 0.12096763045831306,
+    "eligible_reference_hours": 2183,
+    "episode": 18,
+    "event_end": "2023-09-16 23:50:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-21 01:00:00",
+    "fit_pairs": 1977,
+    "label": "anomaly",
+    "last_reference_close": "2023-09-05 00:00:00",
+    "native_flags": 1,
+    "onset": "2023-09-13 00:00:00",
+    "power_target": false,
+    "prediction_hours": 288,
+    "prediction_start": "2023-09-11 00:00:00",
+    "reference_clipped": 6,
+    "reference_count": 720,
+    "reference_mean": 0.3141722071883677,
+    "scale": 0.39891150672645753,
+    "study_clipped": 82,
+    "study_end": "2023-09-23 00:00:00",
+    "study_facts": 288,
+    "study_hours": 288
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 53,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-07-21 04:10:00",
+        "first_delay": null,
+        "first_hour": 219.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2251,
+    "episode": 20,
+    "event_end": "2023-07-24 01:10:00",
+    "exclusion": null,
+    "first_reference_close": "2023-04-23 00:10:00",
+    "fit_pairs": 1929,
+    "label": "normal",
+    "last_reference_close": "2023-07-12 01:10:00",
+    "native_flags": 1,
+    "onset": "2023-07-14 01:10:00",
+    "power_target": null,
+    "prediction_hours": 432,
+    "prediction_start": "2023-07-12 01:10:00",
+    "reference_clipped": 5,
+    "reference_count": 720,
+    "reference_mean": 0.21270212496792032,
+    "scale": 0.44756752861952853,
+    "study_clipped": 4,
+    "study_end": "2023-07-30 01:10:00",
+    "study_facts": 432,
+    "study_hours": 432
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 52,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-06-04 16:00:00",
+        "first_delay": 171.0,
+        "first_hour": 195.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-06-04 07:00:00",
+        "first_delay": 162.0,
+        "first_hour": 186.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-06-04 16:00:00",
+        "first_delay": 171.0,
+        "first_hour": 195.0
+      }
+    },
+    "effect_mae_unclipped": 0.07441909906424994,
+    "eligible_reference_hours": 2295,
+    "episode": 28,
+    "event_end": "2023-06-17 20:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-03-14 13:00:00",
+    "fit_pairs": 1821,
+    "label": "anomaly",
+    "last_reference_close": "2023-05-25 13:00:00",
+    "native_flags": 1,
+    "onset": "2023-05-28 13:00:00",
+    "power_target": false,
+    "prediction_hours": 559,
+    "prediction_start": "2023-05-27 13:00:00",
+    "reference_clipped": 49,
+    "reference_count": 720,
+    "reference_mean": 0.32102439981144953,
+    "scale": 0.5086318974358972,
+    "study_clipped": 15,
+    "study_end": "2023-06-19 20:00:00",
+    "study_facts": 555,
+    "study_hours": 559
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 13,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": true,
+        "first_close": "2023-03-10 19:00:00",
+        "first_delay": null,
+        "first_hour": 65.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": true,
+        "first_close": "2023-03-10 10:00:00",
+        "first_delay": null,
+        "first_hour": 56.0
+      },
+      "standalone": {
+        "by_common_96": true,
+        "first_close": "2023-03-10 19:00:00",
+        "first_delay": null,
+        "first_hour": 65.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2040,
+    "episode": 29,
+    "event_end": "2023-03-23 02:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-29 03:00:00",
+    "fit_pairs": 1764,
+    "label": "normal",
+    "last_reference_close": "2023-02-23 02:00:00",
+    "native_flags": 3,
+    "onset": "2023-03-09 02:00:00",
+    "power_target": null,
+    "prediction_hours": 384,
+    "prediction_start": "2023-03-08 02:00:00",
+    "reference_clipped": 151,
+    "reference_count": 720,
+    "reference_mean": 0.507959471888884,
+    "scale": 0.33054019284653174,
+    "study_clipped": 80,
+    "study_end": "2023-03-24 02:00:00",
+    "study_facts": 384,
+    "study_hours": 384
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 16,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-17 17:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-17 17:00:00",
+        "first_delay": 65.0,
+        "first_hour": 65.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-17 17:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-17 17:00:00",
+        "first_delay": 65.0,
+        "first_hour": 65.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-17 14:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-17 14:00:00",
+        "first_delay": 62.0,
+        "first_hour": 62.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-17 17:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-17 17:00:00",
+        "first_delay": 65.0,
+        "first_hour": 65.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-15 21:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-12-15 21:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-12-15 21:00:00",
+        "first_delay": 21.0,
+        "first_hour": 21.0
+      }
+    },
+    "effect_mae_unclipped": 0.2397149395843525,
+    "eligible_reference_hours": 2443,
+    "episode": 30,
+    "event_end": "2024-01-06 15:40:00",
+    "exclusion": null,
+    "first_reference_close": "2023-10-17 00:00:00",
+    "fit_pairs": 2138,
+    "label": "anomaly",
+    "last_reference_close": "2023-12-13 00:00:00",
+    "native_flags": 2,
+    "onset": "2023-12-15 00:00:00",
+    "power_target": true,
+    "prediction_hours": 591,
+    "prediction_start": "2023-12-15 00:00:00",
+    "reference_clipped": 5,
+    "reference_count": 720,
+    "reference_mean": 0.2605818676104379,
+    "scale": 0.4513421770744932,
+    "study_clipped": 188,
+    "study_end": "2024-01-08 15:00:00",
+    "study_facts": 591,
+    "study_hours": 591
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 35,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-18 18:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-18 18:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-18 18:00:00",
+        "first_delay": 18.0,
+        "first_hour": 66.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-20 02:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-01-20 02:00:00",
+        "first_delay": 50.0,
+        "first_hour": 98.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-18 14:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-18 14:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-18 14:00:00",
+        "first_delay": 14.0,
+        "first_hour": 62.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-18 18:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-18 18:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-18 18:00:00",
+        "first_delay": 18.0,
+        "first_hour": 66.0
+      }
+    },
+    "effect_mae_unclipped": 0.32085893321550946,
+    "eligible_reference_hours": 2230,
+    "episode": 31,
+    "event_end": "2023-01-25 02:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-11 23:00:00",
+    "fit_pairs": 2082,
+    "label": "anomaly",
+    "last_reference_close": "2023-01-15 00:00:00",
+    "native_flags": 1,
+    "onset": "2023-01-18 00:00:00",
+    "power_target": true,
+    "prediction_hours": 338,
+    "prediction_start": "2023-01-16 00:00:00",
+    "reference_clipped": 55,
+    "reference_count": 720,
+    "reference_mean": 0.41237883357962446,
+    "scale": 0.3868055174482758,
+    "study_clipped": 62,
+    "study_end": "2023-01-30 02:00:00",
+    "study_facts": 338,
+    "study_hours": 338
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 42,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-10-07 10:20:00",
+        "first_delay": null,
+        "first_hour": 197.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 1992,
+    "episode": 32,
+    "event_end": "2023-10-12 05:20:00",
+    "exclusion": null,
+    "first_reference_close": "2023-06-04 06:20:00",
+    "fit_pairs": 1990,
+    "label": "normal",
+    "last_reference_close": "2023-09-21 05:20:00",
+    "native_flags": 1,
+    "onset": "2023-09-29 05:20:00",
+    "power_target": null,
+    "prediction_hours": 408,
+    "prediction_start": "2023-09-29 05:20:00",
+    "reference_clipped": 23,
+    "reference_count": 720,
+    "reference_mean": 0.37748701464392853,
+    "scale": 0.3858365851943755,
+    "study_clipped": 15,
+    "study_end": "2023-10-16 05:20:00",
+    "study_facts": 408,
+    "study_hours": 408
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 43,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-09 02:00:00",
+        "first_delay": 325.0,
+        "first_hour": 373.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-04 18:00:00",
+        "first_delay": 221.0,
+        "first_hour": 269.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-12 03:00:00",
+        "first_delay": 398.0,
+        "first_hour": 446.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-04 17:00:00",
+        "first_delay": 220.0,
+        "first_hour": 268.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-09-04 18:00:00",
+        "first_delay": 221.0,
+        "first_hour": 269.0
+      }
+    },
+    "effect_mae_unclipped": 0.11502374563578954,
+    "eligible_reference_hours": 2611,
+    "episode": 33,
+    "event_end": "2023-09-15 13:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-19 12:00:00",
+    "fit_pairs": 1659,
+    "label": "anomaly",
+    "last_reference_close": "2023-08-21 13:00:00",
+    "native_flags": 2,
+    "onset": "2023-08-26 13:00:00",
+    "power_target": false,
+    "prediction_hours": 552,
+    "prediction_start": "2023-08-24 13:00:00",
+    "reference_clipped": 23,
+    "reference_count": 720,
+    "reference_mean": 0.29757025083001987,
+    "scale": 0.4137794057507987,
+    "study_clipped": 98,
+    "study_end": "2023-09-16 13:00:00",
+    "study_facts": 552,
+    "study_hours": 552
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 53,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": true,
+          "first_opportunity": "2023-09-24 01:00:00",
+          "late": false,
+          "stolen": true,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": true,
+          "first_opportunity": "2023-09-24 01:00:00",
+          "late": false,
+          "stolen": true,
+          "timely": false
+        },
+        "by_common_96": true,
+        "first_close": "2023-09-23 04:00:00",
+        "first_delay": -20.0,
+        "first_hour": 28.0
+      }
+    },
+    "effect_mae_unclipped": 0.15100198229273376,
+    "eligible_reference_hours": 2227,
+    "episode": 35,
+    "event_end": "2023-09-30 09:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-06-06 00:00:00",
+    "fit_pairs": 1986,
+    "label": "anomaly",
+    "last_reference_close": "2023-09-18 00:00:00",
+    "native_flags": 0,
+    "onset": "2023-09-24 00:00:00",
+    "power_target": false,
+    "prediction_hours": 201,
+    "prediction_start": "2023-09-22 00:00:00",
+    "reference_clipped": 14,
+    "reference_count": 720,
+    "reference_mean": 0.32905755463822683,
+    "scale": 0.37856887767643743,
+    "study_clipped": 2,
+    "study_end": "2023-09-30 09:00:00",
+    "study_facts": 197,
+    "study_hours": 201
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 2,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-08-23 02:50:00",
+        "first_delay": null,
+        "first_hour": 175.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-08-22 20:50:00",
+        "first_delay": null,
+        "first_hour": 169.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-08-23 02:50:00",
+        "first_delay": null,
+        "first_hour": 175.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2208,
+    "episode": 36,
+    "event_end": "2023-08-29 21:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-04-19 20:50:00",
+    "fit_pairs": 2104,
+    "label": "normal",
+    "last_reference_close": "2023-08-11 19:50:00",
+    "native_flags": 1,
+    "onset": "2023-08-16 19:50:00",
+    "power_target": null,
+    "prediction_hours": 505,
+    "prediction_start": "2023-08-15 19:50:00",
+    "reference_clipped": 33,
+    "reference_count": 720,
+    "reference_mean": 0.33363705613279004,
+    "scale": 0.34741623584139614,
+    "study_clipped": 18,
+    "study_end": "2023-09-05 20:50:00",
+    "study_facts": 452,
+    "study_hours": 505
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 23,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-03-04 13:00:00",
+        "first_delay": null,
+        "first_hour": 139.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2109,
+    "episode": 37,
+    "event_end": "2023-03-12 18:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-15 16:00:00",
+    "fit_pairs": 1895,
+    "label": "normal",
+    "last_reference_close": "2023-01-31 18:00:00",
+    "native_flags": 3,
+    "onset": "2023-02-28 18:00:00",
+    "power_target": null,
+    "prediction_hours": 408,
+    "prediction_start": "2023-02-26 18:00:00",
+    "reference_clipped": 199,
+    "reference_count": 720,
+    "reference_mean": 0.5963708580920207,
+    "scale": 0.3321214815573771,
+    "study_clipped": 61,
+    "study_end": "2023-03-15 18:00:00",
+    "study_facts": 408,
+    "study_hours": 408
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 52,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-10-22 01:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-22 01:00:00",
+        "first_delay": 60.0,
+        "first_hour": 108.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-10-22 01:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-22 01:00:00",
+        "first_delay": 60.0,
+        "first_hour": 108.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-10-22 13:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-22 13:00:00",
+        "first_delay": 72.0,
+        "first_hour": 120.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-10-22 01:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-22 01:00:00",
+        "first_delay": 60.0,
+        "first_hour": 108.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": true,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": true,
+          "first_opportunity": "2023-10-21 22:00:00",
+          "late": false,
+          "stolen": true,
+          "timely": false
+        },
+        "by_common_96": true,
+        "first_close": "2023-10-18 15:00:00",
+        "first_delay": -22.0,
+        "first_hour": 26.0
+      }
+    },
+    "effect_mae_unclipped": 0.13145172466982766,
+    "eligible_reference_hours": 2157,
+    "episode": 39,
+    "event_end": "2023-10-24 15:20:00",
+    "exclusion": null,
+    "first_reference_close": "2023-07-29 12:00:00",
+    "fit_pairs": 1894,
+    "label": "anomaly",
+    "last_reference_close": "2023-10-17 13:00:00",
+    "native_flags": 1,
+    "onset": "2023-10-19 13:00:00",
+    "power_target": false,
+    "prediction_hours": 194,
+    "prediction_start": "2023-10-17 13:00:00",
+    "reference_clipped": 61,
+    "reference_count": 720,
+    "reference_mean": 0.4418951525888793,
+    "scale": 0.31933314151952885,
+    "study_clipped": 78,
+    "study_end": "2023-10-25 15:00:00",
+    "study_facts": 194,
+    "study_hours": 194
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 33,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-02-01 12:00:00",
+        "first_delay": null,
+        "first_hour": 415.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-01-19 17:00:00",
+        "first_delay": null,
+        "first_hour": 108.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2616,
+    "episode": 41,
+    "event_end": "2023-02-12 18:30:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-14 06:00:00",
+    "fit_pairs": 1943,
+    "label": "normal",
+    "last_reference_close": "2023-01-15 05:00:00",
+    "native_flags": 1,
+    "onset": "2023-01-16 05:00:00",
+    "power_target": null,
+    "prediction_hours": 709,
+    "prediction_start": "2023-01-15 05:00:00",
+    "reference_clipped": 55,
+    "reference_count": 720,
+    "reference_mean": 0.4023403370224931,
+    "scale": 0.39802636486307835,
+    "study_clipped": 46,
+    "study_end": "2023-02-13 18:00:00",
+    "study_facts": 709,
+    "study_hours": 709
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 52,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-08-23 04:10:00",
+        "first_delay": null,
+        "first_hour": 217.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-08-22 18:10:00",
+        "first_delay": null,
+        "first_hour": 207.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-08-23 04:10:00",
+        "first_delay": null,
+        "first_hour": 217.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2112,
+    "episode": 43,
+    "event_end": "2023-08-30 03:10:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-02 04:10:00",
+    "fit_pairs": 1730,
+    "label": "normal",
+    "last_reference_close": "2023-08-13 03:10:00",
+    "native_flags": 1,
+    "onset": "2023-08-17 03:10:00",
+    "power_target": null,
+    "prediction_hours": 432,
+    "prediction_start": "2023-08-14 03:10:00",
+    "reference_clipped": 21,
+    "reference_count": 720,
+    "reference_mean": 0.2964754737314578,
+    "scale": 0.43819562171893145,
+    "study_clipped": 18,
+    "study_end": "2023-09-01 03:10:00",
+    "study_facts": 432,
+    "study_hours": 432
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 44,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-23 11:00:00",
+        "first_delay": 477.0,
+        "first_hour": 501.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-23 02:00:00",
+        "first_delay": 468.0,
+        "first_hour": 492.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-23 11:00:00",
+        "first_delay": 477.0,
+        "first_hour": 501.0
+      }
+    },
+    "effect_mae_unclipped": 0.09501247158581316,
+    "eligible_reference_hours": 2784,
+    "episode": 44,
+    "event_end": "2023-10-08 02:20:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-11 15:00:00",
+    "fit_pairs": 2033,
+    "label": "anomaly",
+    "last_reference_close": "2023-07-30 14:00:00",
+    "native_flags": 1,
+    "onset": "2023-08-03 14:00:00",
+    "power_target": false,
+    "prediction_hours": 1740,
+    "prediction_start": "2023-08-02 14:00:00",
+    "reference_clipped": 26,
+    "reference_count": 720,
+    "reference_mean": 0.3497213910067777,
+    "scale": 0.38394548323471406,
+    "study_clipped": 16,
+    "study_end": "2023-09-01 14:00:00",
+    "study_facts": 716,
+    "study_hours": 720
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 16,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-05-25 05:50:00",
+        "first_delay": null,
+        "first_hour": 335.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2880,
+    "episode": 46,
+    "event_end": "2023-05-25 03:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-02-08 07:50:00",
+    "fit_pairs": 2052,
+    "label": "normal",
+    "last_reference_close": "2023-05-07 06:50:00",
+    "native_flags": 1,
+    "onset": "2023-05-11 06:50:00",
+    "power_target": null,
+    "prediction_hours": 428,
+    "prediction_start": "2023-05-11 06:50:00",
+    "reference_clipped": 36,
+    "reference_count": 720,
+    "reference_mean": 0.3984434284374683,
+    "scale": 0.44409783352458104,
+    "study_clipped": 10,
+    "study_end": "2023-05-29 02:50:00",
+    "study_facts": 428,
+    "study_hours": 428
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 21,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-12-28 14:00:00",
+        "first_delay": 143.0,
+        "first_hour": 143.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-12-28 14:00:00",
+        "first_delay": 143.0,
+        "first_hour": 143.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2024-01-01 22:00:00",
+        "first_delay": 247.0,
+        "first_hour": 247.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-12-28 14:00:00",
+        "first_delay": 143.0,
+        "first_hour": 143.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-12-28 07:00:00",
+        "first_delay": 136.0,
+        "first_hour": 136.0
+      }
+    },
+    "effect_mae_unclipped": 0.15194070518158106,
+    "eligible_reference_hours": 2348,
+    "episode": 47,
+    "event_end": "2023-12-27 13:40:00",
+    "exclusion": null,
+    "first_reference_close": "2023-10-20 16:00:00",
+    "fit_pairs": 2136,
+    "label": "anomaly",
+    "last_reference_close": "2023-12-22 15:00:00",
+    "native_flags": 2,
+    "onset": "2023-12-22 15:00:00",
+    "power_target": false,
+    "prediction_hours": 262,
+    "prediction_start": "2023-12-22 15:00:00",
+    "reference_clipped": 15,
+    "reference_count": 720,
+    "reference_mean": 0.2791667974418183,
+    "scale": 0.4541559385888502,
+    "study_clipped": 15,
+    "study_end": "2024-01-02 13:00:00",
+    "study_facts": 262,
+    "study_hours": 262
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 35,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": true,
+        "first_close": "2023-04-25 05:00:00",
+        "first_delay": null,
+        "first_hour": 41.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 1560,
+    "episode": 48,
+    "event_end": "2023-05-08 12:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-30 13:00:00",
+    "fit_pairs": 1929,
+    "label": "normal",
+    "last_reference_close": "2023-04-16 12:00:00",
+    "native_flags": 2,
+    "onset": "2023-04-25 12:00:00",
+    "power_target": null,
+    "prediction_hours": 456,
+    "prediction_start": "2023-04-23 12:00:00",
+    "reference_clipped": 224,
+    "reference_count": 720,
+    "reference_mean": 0.5942706475440647,
+    "scale": 0.31372781374378067,
+    "study_clipped": 24,
+    "study_end": "2023-05-12 12:00:00",
+    "study_facts": 456,
+    "study_hours": 456
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 33,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-04-02 04:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-04-02 04:00:00",
+        "first_delay": 28.0,
+        "first_hour": 100.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-04-02 03:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-04-02 03:00:00",
+        "first_delay": 27.0,
+        "first_hour": 99.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": true,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": true,
+          "first_opportunity": "2023-04-02 04:00:00",
+          "late": false,
+          "stolen": true,
+          "timely": false
+        },
+        "by_common_96": true,
+        "first_close": "2023-03-30 18:00:00",
+        "first_delay": -30.0,
+        "first_hour": 42.0
+      }
+    },
+    "effect_mae_unclipped": 0.41917014606580194,
+    "eligible_reference_hours": 2664,
+    "episode": 49,
+    "event_end": "2023-04-05 03:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-01-10 01:00:00",
+    "fit_pairs": 1643,
+    "label": "anomaly",
+    "last_reference_close": "2023-03-29 00:00:00",
+    "native_flags": 2,
+    "onset": "2023-04-01 00:00:00",
+    "power_target": true,
+    "prediction_hours": 267,
+    "prediction_start": "2023-03-29 00:00:00",
+    "reference_clipped": 109,
+    "reference_count": 720,
+    "reference_mean": 0.44964593310374423,
+    "scale": 0.3739498839053118,
+    "study_clipped": 42,
+    "study_end": "2023-04-09 03:00:00",
+    "study_facts": 267,
+    "study_hours": 267
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 12,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-11-17 14:00:00",
+        "first_delay": null,
+        "first_hour": 374.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-11-17 11:00:00",
+        "first_delay": null,
+        "first_hour": 371.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-11-17 14:00:00",
+        "first_delay": null,
+        "first_hour": 374.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2683,
+    "episode": 50,
+    "event_end": "2023-11-19 00:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-08-30 23:00:00",
+    "fit_pairs": 1977,
+    "label": "normal",
+    "last_reference_close": "2023-11-02 00:00:00",
+    "native_flags": 2,
+    "onset": "2023-11-05 00:00:00",
+    "power_target": null,
+    "prediction_hours": 576,
+    "prediction_start": "2023-11-02 00:00:00",
+    "reference_clipped": 14,
+    "reference_count": 720,
+    "reference_mean": 0.30052093764353033,
+    "scale": 0.39429518173493155,
+    "study_clipped": 17,
+    "study_end": "2023-11-26 00:00:00",
+    "study_facts": 576,
+    "study_hours": 576
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 52,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": "2023-02-08 21:20:00",
+        "first_delay": null,
+        "first_hour": 204.0
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-02-08 21:20:00",
+        "first_delay": null,
+        "first_hour": 204.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": "2023-02-20 22:20:00",
+        "first_delay": null,
+        "first_hour": 493.0
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-02-08 21:20:00",
+        "first_delay": null,
+        "first_hour": 204.0
+      },
+      "standalone": {
+        "by_common_96": true,
+        "first_close": "2023-02-01 12:20:00",
+        "first_delay": null,
+        "first_hour": 27.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 1632,
+    "episode": 54,
+    "event_end": "2023-02-14 09:20:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-24 10:20:00",
+    "fit_pairs": 1907,
+    "label": "normal",
+    "last_reference_close": "2023-01-31 09:20:00",
+    "native_flags": 3,
+    "onset": "2023-02-03 09:20:00",
+    "power_target": null,
+    "prediction_hours": 504,
+    "prediction_start": "2023-01-31 09:20:00",
+    "reference_clipped": 22,
+    "reference_count": 720,
+    "reference_mean": 0.4020193119267862,
+    "scale": 0.3856424682369736,
+    "study_clipped": 48,
+    "study_end": "2023-02-21 09:20:00",
+    "study_facts": 504,
+    "study_hours": 504
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 50,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-12 05:30:00",
+        "first_delay": 330.0,
+        "first_hour": 378.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-03 19:30:00",
+        "first_delay": 128.0,
+        "first_hour": 176.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-03 17:30:00",
+        "first_delay": 126.0,
+        "first_hour": 174.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-03 19:30:00",
+        "first_delay": 128.0,
+        "first_hour": 176.0
+      }
+    },
+    "effect_mae_unclipped": 0.3106586214430987,
+    "eligible_reference_hours": 2442,
+    "episode": 55,
+    "event_end": "2023-11-15 15:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-08-20 11:30:00",
+    "fit_pairs": 2002,
+    "label": "anomaly",
+    "last_reference_close": "2023-10-26 11:30:00",
+    "native_flags": 2,
+    "onset": "2023-10-29 11:30:00",
+    "power_target": true,
+    "prediction_hours": 532,
+    "prediction_start": "2023-10-27 11:30:00",
+    "reference_clipped": 64,
+    "reference_count": 720,
+    "reference_mean": 0.4690166223596519,
+    "scale": 0.35078011373835133,
+    "study_clipped": 68,
+    "study_end": "2023-11-18 15:30:00",
+    "study_facts": 532,
+    "study_hours": 532
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 34,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-08-02 16:50:00",
+        "first_delay": null,
+        "first_hour": 131.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2298,
+    "episode": 56,
+    "event_end": "2023-08-11 04:20:00",
+    "exclusion": null,
+    "first_reference_close": "2023-04-21 00:50:00",
+    "fit_pairs": 2106,
+    "label": "normal",
+    "last_reference_close": "2023-07-27 05:50:00",
+    "native_flags": 1,
+    "onset": "2023-07-28 05:50:00",
+    "power_target": null,
+    "prediction_hours": 382,
+    "prediction_start": "2023-07-28 05:50:00",
+    "reference_clipped": 13,
+    "reference_count": 720,
+    "reference_mean": 0.30646370696870967,
+    "scale": 0.40547073546931894,
+    "study_clipped": 4,
+    "study_end": "2023-08-13 03:50:00",
+    "study_facts": 382,
+    "study_hours": 382
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 55,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-05-05 00:40:00",
+        "first_delay": null,
+        "first_hour": 211.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2808,
+    "episode": 57,
+    "event_end": "2023-05-11 05:40:00",
+    "exclusion": null,
+    "first_reference_close": "2023-02-23 06:40:00",
+    "fit_pairs": 1984,
+    "label": "normal",
+    "last_reference_close": "2023-04-26 05:40:00",
+    "native_flags": 1,
+    "onset": "2023-04-29 05:40:00",
+    "power_target": null,
+    "prediction_hours": 408,
+    "prediction_start": "2023-04-26 05:40:00",
+    "reference_clipped": 161,
+    "reference_count": 720,
+    "reference_mean": 0.5298475034786272,
+    "scale": 0.3239738648920122,
+    "study_clipped": 15,
+    "study_end": "2023-05-13 05:40:00",
+    "study_facts": 408,
+    "study_hours": 408
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 35,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-10-25 04:40:00",
+        "first_delay": null,
+        "first_hour": 308.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2520,
+    "episode": 58,
+    "event_end": "2023-10-25 08:40:00",
+    "exclusion": null,
+    "first_reference_close": "2023-07-27 09:40:00",
+    "fit_pairs": 2024,
+    "label": "normal",
+    "last_reference_close": "2023-10-12 08:40:00",
+    "native_flags": 1,
+    "onset": "2023-10-15 08:40:00",
+    "power_target": null,
+    "prediction_hours": 312,
+    "prediction_start": "2023-10-12 08:40:00",
+    "reference_clipped": 136,
+    "reference_count": 720,
+    "reference_mean": 0.48796810794586903,
+    "scale": 0.4046873870246084,
+    "study_clipped": 19,
+    "study_end": "2023-10-25 08:40:00",
+    "study_facts": 312,
+    "study_hours": 312
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 32,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-02-25 18:00:00",
+        "first_delay": null,
+        "first_hour": 234.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-02-20 13:00:00",
+        "first_delay": null,
+        "first_hour": 109.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-02-25 18:00:00",
+        "first_delay": null,
+        "first_hour": 234.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2376,
+    "episode": 59,
+    "event_end": "2023-03-02 00:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-12-01 01:00:00",
+    "fit_pairs": 1958,
+    "label": "normal",
+    "last_reference_close": "2023-02-11 00:00:00",
+    "native_flags": 3,
+    "onset": "2023-02-16 00:00:00",
+    "power_target": null,
+    "prediction_hours": 456,
+    "prediction_start": "2023-02-16 00:00:00",
+    "reference_clipped": 183,
+    "reference_count": 720,
+    "reference_mean": 0.5568596416475395,
+    "scale": 0.32174521476510054,
+    "study_clipped": 78,
+    "study_end": "2023-03-07 00:00:00",
+    "study_facts": 456,
+    "study_hours": 456
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 53,
+    "available": false,
+    "common_facts": null,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 0,
+    "episode": 60,
+    "event_end": "2023-02-28 05:30:00",
+    "exclusion": "insufficient_fit_pairs",
+    "first_reference_close": null,
+    "fit_pairs": 961,
+    "label": "normal",
+    "last_reference_close": null,
+    "native_flags": 0,
+    "onset": "2023-02-17 05:30:00",
+    "power_target": null,
+    "prediction_hours": 408,
+    "prediction_start": "2023-02-14 05:30:00",
+    "reference_clipped": null,
+    "reference_count": 0,
+    "reference_mean": null,
+    "scale": null,
+    "study_clipped": null,
+    "study_end": "2023-03-03 05:30:00",
+    "study_facts": null,
+    "study_hours": 408
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 43,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-05-12 11:00:00",
+        "first_delay": null,
+        "first_hour": 179.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-05-12 06:00:00",
+        "first_delay": null,
+        "first_hour": 174.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-05-12 11:00:00",
+        "first_delay": null,
+        "first_hour": 179.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2518,
+    "episode": 61,
+    "event_end": "2023-05-22 00:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-02-27 23:00:00",
+    "fit_pairs": 1960,
+    "label": "normal",
+    "last_reference_close": "2023-05-04 00:00:00",
+    "native_flags": 2,
+    "onset": "2023-05-08 00:00:00",
+    "power_target": null,
+    "prediction_hours": 504,
+    "prediction_start": "2023-05-05 00:00:00",
+    "reference_clipped": 21,
+    "reference_count": 720,
+    "reference_mean": 0.31976575318138356,
+    "scale": 0.4705815827338128,
+    "study_clipped": 19,
+    "study_end": "2023-05-26 00:00:00",
+    "study_facts": 504,
+    "study_hours": 504
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 21,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2009,
+    "episode": 62,
+    "event_end": "2023-11-13 14:50:00",
+    "exclusion": null,
+    "first_reference_close": "2023-08-13 09:00:00",
+    "fit_pairs": 2116,
+    "label": "normal",
+    "last_reference_close": "2023-11-06 11:00:00",
+    "native_flags": 0,
+    "onset": "2023-11-06 11:00:00",
+    "power_target": null,
+    "prediction_hours": 172,
+    "prediction_start": "2023-11-06 11:00:00",
+    "reference_clipped": 19,
+    "reference_count": 720,
+    "reference_mean": 0.34859767417168946,
+    "scale": 0.41281017400163,
+    "study_clipped": 1,
+    "study_end": "2023-11-13 15:00:00",
+    "study_facts": 172,
+    "study_hours": 172
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 56,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": true,
+        "first_close": "2023-07-06 09:10:00",
+        "first_delay": null,
+        "first_hour": 10.0
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "by_common_96": true,
+        "first_close": "2023-07-06 08:10:00",
+        "first_delay": null,
+        "first_hour": 9.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2303,
+    "episode": 63,
+    "event_end": "2023-07-16 23:10:00",
+    "exclusion": null,
+    "first_reference_close": "2023-04-04 00:10:00",
+    "fit_pairs": 1912,
+    "label": "normal",
+    "last_reference_close": "2023-07-05 23:10:00",
+    "native_flags": 0,
+    "onset": "2023-07-06 23:10:00",
+    "power_target": null,
+    "prediction_hours": 384,
+    "prediction_start": "2023-07-05 23:10:00",
+    "reference_clipped": 52,
+    "reference_count": 720,
+    "reference_mean": 0.2936111224756117,
+    "scale": 0.43237715609756083,
+    "study_clipped": 31,
+    "study_end": "2023-07-21 23:10:00",
+    "study_facts": 384,
+    "study_hours": 384
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 15,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-09-29 07:30:00",
+        "first_delay": null,
+        "first_hour": 151.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-09-28 19:30:00",
+        "first_delay": null,
+        "first_hour": 139.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-09-29 07:30:00",
+        "first_delay": null,
+        "first_hour": 151.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2444,
+    "episode": 64,
+    "event_end": "2023-10-03 00:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-07-04 00:30:00",
+    "fit_pairs": 2074,
+    "label": "normal",
+    "last_reference_close": "2023-09-20 00:30:00",
+    "native_flags": 1,
+    "onset": "2023-09-23 00:30:00",
+    "power_target": null,
+    "prediction_hours": 312,
+    "prediction_start": "2023-09-23 00:30:00",
+    "reference_clipped": 6,
+    "reference_count": 720,
+    "reference_mean": 0.3284359418499951,
+    "scale": 0.41406838418079095,
+    "study_clipped": 4,
+    "study_end": "2023-10-06 00:30:00",
+    "study_facts": 312,
+    "study_hours": 312
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 16,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-11-17 13:20:00",
+        "first_delay": null,
+        "first_hour": 369.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-11-17 08:20:00",
+        "first_delay": null,
+        "first_hour": 364.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-11-17 13:20:00",
+        "first_delay": null,
+        "first_hour": 369.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2374,
+    "episode": 65,
+    "event_end": "2023-11-19 11:50:00",
+    "exclusion": null,
+    "first_reference_close": "2023-09-01 05:20:00",
+    "fit_pairs": 2023,
+    "label": "normal",
+    "last_reference_close": "2023-11-02 04:20:00",
+    "native_flags": 1,
+    "onset": "2023-11-05 04:20:00",
+    "power_target": null,
+    "prediction_hours": 559,
+    "prediction_start": "2023-11-02 04:20:00",
+    "reference_clipped": 15,
+    "reference_count": 720,
+    "reference_mean": 0.3356339256365927,
+    "scale": 0.37902189964253774,
+    "study_clipped": 17,
+    "study_end": "2023-11-25 11:20:00",
+    "study_facts": 559,
+    "study_hours": 559
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 12,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-19 05:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-19 05:00:00",
+        "first_delay": 53.0,
+        "first_hour": 53.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-19 05:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-19 05:00:00",
+        "first_delay": 53.0,
+        "first_hour": 53.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-19 04:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-19 04:00:00",
+        "first_delay": 52.0,
+        "first_hour": 52.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-19 05:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-19 05:00:00",
+        "first_delay": 53.0,
+        "first_hour": 53.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-18 16:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-18 16:00:00",
+        "first_delay": 40.0,
+        "first_hour": 40.0
+      }
+    },
+    "effect_mae_unclipped": 0.22391117244179348,
+    "eligible_reference_hours": 2710,
+    "episode": 66,
+    "event_end": "2023-01-23 13:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-06 01:00:00",
+    "fit_pairs": 1805,
+    "label": "anomaly",
+    "last_reference_close": "2023-01-13 00:00:00",
+    "native_flags": 1,
+    "onset": "2023-01-17 00:00:00",
+    "power_target": true,
+    "prediction_hours": 301,
+    "prediction_start": "2023-01-17 00:00:00",
+    "reference_clipped": 67,
+    "reference_count": 720,
+    "reference_mean": 0.4162122253246786,
+    "scale": 0.3860603905803594,
+    "study_clipped": 61,
+    "study_end": "2023-01-29 13:00:00",
+    "study_facts": 301,
+    "study_hours": 301
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 35,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-02-20 11:00:00",
+        "first_delay": 443.0,
+        "first_hour": 467.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": 0.15623588556718557,
+    "eligible_reference_hours": 2158,
+    "episode": 67,
+    "event_end": "2023-04-01 00:00:00",
+    "exclusion": null,
+    "first_reference_close": "2022-11-16 23:00:00",
+    "fit_pairs": 2053,
+    "label": "anomaly",
+    "last_reference_close": "2023-02-01 00:00:00",
+    "native_flags": 2,
+    "onset": "2023-02-02 00:00:00",
+    "power_target": false,
+    "prediction_hours": 1488,
+    "prediction_start": "2023-02-01 00:00:00",
+    "reference_clipped": 106,
+    "reference_count": 720,
+    "reference_mean": 0.5251874438038995,
+    "scale": 0.347676675631704,
+    "study_clipped": 58,
+    "study_end": "2023-03-03 00:00:00",
+    "study_facts": 720,
+    "study_hours": 720
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 23,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-30 09:00:00",
+        "first_delay": 475.0,
+        "first_hour": 475.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-28 11:00:00",
+        "first_delay": 429.0,
+        "first_hour": 429.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-28 04:00:00",
+        "first_delay": 422.0,
+        "first_hour": 422.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-11-12 02:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-11-12 02:00:00",
+        "first_delay": 36.0,
+        "first_hour": 36.0
+      }
+    },
+    "effect_mae_unclipped": 0.20522093489921467,
+    "eligible_reference_hours": 2112,
+    "episode": 70,
+    "event_end": "2023-11-30 17:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-08-01 15:00:00",
+    "fit_pairs": 2135,
+    "label": "anomaly",
+    "last_reference_close": "2023-11-07 14:00:00",
+    "native_flags": 2,
+    "onset": "2023-11-10 14:00:00",
+    "power_target": false,
+    "prediction_hours": 579,
+    "prediction_start": "2023-11-10 14:00:00",
+    "reference_clipped": 39,
+    "reference_count": 720,
+    "reference_mean": 0.46458571079618916,
+    "scale": 0.32051899736147765,
+    "study_clipped": 36,
+    "study_end": "2023-12-04 17:00:00",
+    "study_facts": 575,
+    "study_hours": 579
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 44,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-05-12 21:10:00",
+        "first_delay": null,
+        "first_hour": 274.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-05-12 07:10:00",
+        "first_delay": null,
+        "first_hour": 260.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-05-12 21:10:00",
+        "first_delay": null,
+        "first_hour": 274.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2781,
+    "episode": 75,
+    "event_end": "2023-05-23 11:10:00",
+    "exclusion": null,
+    "first_reference_close": "2023-02-27 12:10:00",
+    "fit_pairs": 2012,
+    "label": "normal",
+    "last_reference_close": "2023-04-29 11:10:00",
+    "native_flags": 2,
+    "onset": "2023-05-04 11:10:00",
+    "power_target": null,
+    "prediction_hours": 600,
+    "prediction_start": "2023-05-01 11:10:00",
+    "reference_clipped": 42,
+    "reference_count": 720,
+    "reference_mean": 0.39468119058470863,
+    "scale": 0.42363191414141416,
+    "study_clipped": 24,
+    "study_end": "2023-05-26 11:10:00",
+    "study_facts": 600,
+    "study_hours": 600
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 53,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-08 10:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-01-08 10:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-08 10:00:00",
+        "first_delay": 10.0,
+        "first_hour": 58.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-08 10:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-01-08 10:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-08 10:00:00",
+        "first_delay": 10.0,
+        "first_hour": 58.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-08 07:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-01-08 07:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-08 07:00:00",
+        "first_delay": 7.0,
+        "first_hour": 55.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-01-08 10:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-01-08 10:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-08 10:00:00",
+        "first_delay": 10.0,
+        "first_hour": 58.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": true,
+          "first_opportunity": "2023-01-08 01:00:00",
+          "late": false,
+          "stolen": true,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": true,
+          "first_opportunity": "2023-01-08 01:00:00",
+          "late": false,
+          "stolen": true,
+          "timely": false
+        },
+        "by_common_96": true,
+        "first_close": "2023-01-07 12:00:00",
+        "first_delay": -12.0,
+        "first_hour": 36.0
+      }
+    },
+    "effect_mae_unclipped": 0.3412161789196879,
+    "eligible_reference_hours": 2156,
+    "episode": 76,
+    "event_end": "2023-01-09 16:50:00",
+    "exclusion": null,
+    "first_reference_close": "2022-10-06 01:00:00",
+    "fit_pairs": 2115,
+    "label": "anomaly",
+    "last_reference_close": "2022-12-21 00:00:00",
+    "native_flags": 1,
+    "onset": "2023-01-08 00:00:00",
+    "power_target": true,
+    "prediction_hours": 137,
+    "prediction_start": "2023-01-06 00:00:00",
+    "reference_clipped": 9,
+    "reference_count": 720,
+    "reference_mean": 0.310870243299616,
+    "scale": 0.37716115391191724,
+    "study_clipped": 40,
+    "study_end": "2023-01-11 17:00:00",
+    "study_facts": 133,
+    "study_hours": 137
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 15,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": 0.10957237894554421,
+    "eligible_reference_hours": 2396,
+    "episode": 78,
+    "event_end": "2023-08-01 14:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-12 13:00:00",
+    "fit_pairs": 2113,
+    "label": "anomaly",
+    "last_reference_close": "2023-07-30 13:00:00",
+    "native_flags": 0,
+    "onset": "2023-07-30 13:00:00",
+    "power_target": false,
+    "prediction_hours": 97,
+    "prediction_start": "2023-07-30 13:00:00",
+    "reference_clipped": 51,
+    "reference_count": 720,
+    "reference_mean": 0.39262596883126183,
+    "scale": 0.34883984013605424,
+    "study_clipped": 1,
+    "study_end": "2023-08-03 14:00:00",
+    "study_facts": 97,
+    "study_hours": 97
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 16,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-07-27 22:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-07-27 22:00:00",
+        "first_delay": 37.0,
+        "first_hour": 61.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-07-27 18:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-07-27 18:00:00",
+        "first_delay": 33.0,
+        "first_hour": 57.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-07-27 22:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-07-27 22:00:00",
+        "first_delay": 37.0,
+        "first_hour": 61.0
+      }
+    },
+    "effect_mae_unclipped": 0.15162163265595582,
+    "eligible_reference_hours": 2688,
+    "episode": 79,
+    "event_end": "2023-07-28 09:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-05 10:00:00",
+    "fit_pairs": 2131,
+    "label": "anomaly",
+    "last_reference_close": "2023-07-25 09:00:00",
+    "native_flags": 1,
+    "onset": "2023-07-26 09:00:00",
+    "power_target": false,
+    "prediction_hours": 120,
+    "prediction_start": "2023-07-25 09:00:00",
+    "reference_clipped": 21,
+    "reference_count": 720,
+    "reference_mean": 0.3312584465235199,
+    "scale": 0.4009426041666666,
+    "study_clipped": 20,
+    "study_end": "2023-07-30 09:00:00",
+    "study_facts": 120,
+    "study_hours": 120
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 23,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-10-23 10:10:00",
+        "first_delay": null,
+        "first_hour": 392.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-10-23 06:10:00",
+        "first_delay": null,
+        "first_hour": 388.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-10-18 13:10:00",
+        "first_delay": null,
+        "first_hour": 275.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2229,
+    "episode": 80,
+    "event_end": "2023-10-21 10:10:00",
+    "exclusion": null,
+    "first_reference_close": "2023-07-03 02:10:00",
+    "fit_pairs": 2094,
+    "label": "normal",
+    "last_reference_close": "2023-10-03 02:10:00",
+    "native_flags": 1,
+    "onset": "2023-10-07 02:10:00",
+    "power_target": null,
+    "prediction_hours": 392,
+    "prediction_start": "2023-10-07 02:10:00",
+    "reference_clipped": 22,
+    "reference_count": 720,
+    "reference_mean": 0.3879179376333649,
+    "scale": 0.35025489559164735,
+    "study_clipped": 20,
+    "study_end": "2023-10-23 10:10:00",
+    "study_facts": 392,
+    "study_hours": 392
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 38,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 1,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-11-17 13:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-11-17 13:30:00",
+        "first_delay": 36.0,
+        "first_hour": 60.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-11-17 13:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-11-17 13:30:00",
+        "first_delay": 36.0,
+        "first_hour": 60.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-11-18 05:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-11-18 05:30:00",
+        "first_delay": 52.0,
+        "first_hour": 76.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-11-17 13:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-11-17 13:30:00",
+        "first_delay": 36.0,
+        "first_hour": 60.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": false,
+          "early": false,
+          "first_opportunity": "2023-11-17 10:30:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": true,
+        "first_close": "2023-11-17 10:30:00",
+        "first_delay": 33.0,
+        "first_hour": 57.0
+      }
+    },
+    "effect_mae_unclipped": 0.15173574618502864,
+    "eligible_reference_hours": 2496,
+    "episode": 81,
+    "event_end": "2023-11-18 14:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-09-02 02:30:00",
+    "fit_pairs": 1503,
+    "label": "anomaly",
+    "last_reference_close": "2023-11-15 01:30:00",
+    "native_flags": 1,
+    "onset": "2023-11-16 01:30:00",
+    "power_target": false,
+    "prediction_hours": 228,
+    "prediction_start": "2023-11-15 01:30:00",
+    "reference_clipped": 9,
+    "reference_count": 720,
+    "reference_mean": 0.3074564410496151,
+    "scale": 0.4343930998389688,
+    "study_clipped": 40,
+    "study_end": "2023-11-24 13:30:00",
+    "study_facts": 228,
+    "study_hours": 228
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 14,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "standalone": {
+        "by_common_96": true,
+        "first_close": "2023-01-15 17:10:00",
+        "first_delay": null,
+        "first_hour": 76.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2132,
+    "episode": 85,
+    "event_end": "2023-01-22 13:10:00",
+    "exclusion": null,
+    "first_reference_close": "2022-10-31 14:10:00",
+    "fit_pairs": 2030,
+    "label": "normal",
+    "last_reference_close": "2023-01-09 13:10:00",
+    "native_flags": 0,
+    "onset": "2023-01-12 13:10:00",
+    "power_target": null,
+    "prediction_hours": 264,
+    "prediction_start": "2023-01-12 13:10:00",
+    "reference_clipped": 63,
+    "reference_count": 720,
+    "reference_mean": 0.42151498422128636,
+    "scale": 0.42295103747384155,
+    "study_clipped": 29,
+    "study_end": "2023-01-23 13:10:00",
+    "study_facts": 264,
+    "study_hours": 264
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 55,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-10-08 21:00:00",
+        "first_delay": null,
+        "first_hour": 165.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-10-08 20:00:00",
+        "first_delay": null,
+        "first_hour": 164.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-10-08 21:00:00",
+        "first_delay": null,
+        "first_hour": 165.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2205,
+    "episode": 88,
+    "event_end": "2023-10-17 00:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-24 01:00:00",
+    "fit_pairs": 2059,
+    "label": "normal",
+    "last_reference_close": "2023-10-02 00:00:00",
+    "native_flags": 1,
+    "onset": "2023-10-03 00:00:00",
+    "power_target": null,
+    "prediction_hours": 480,
+    "prediction_start": "2023-10-02 00:00:00",
+    "reference_clipped": 51,
+    "reference_count": 720,
+    "reference_mean": 0.39578874377575707,
+    "scale": 0.3556586445497629,
+    "study_clipped": 56,
+    "study_end": "2023-10-22 00:00:00",
+    "study_facts": 480,
+    "study_hours": 480
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 5,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": "2023-03-13 05:10:00",
+        "first_delay": null,
+        "first_hour": 172.0
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-03-10 17:10:00",
+        "first_delay": null,
+        "first_hour": 112.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-03-10 14:10:00",
+        "first_delay": null,
+        "first_hour": 109.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": "2023-03-10 17:10:00",
+        "first_delay": null,
+        "first_hour": 112.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2736,
+    "episode": 89,
+    "event_end": "2023-03-19 01:10:00",
+    "exclusion": null,
+    "first_reference_close": "2023-01-05 02:10:00",
+    "fit_pairs": 1951,
+    "label": "normal",
+    "last_reference_close": "2023-03-05 01:10:00",
+    "native_flags": 3,
+    "onset": "2023-03-06 01:10:00",
+    "power_target": null,
+    "prediction_hours": 456,
+    "prediction_start": "2023-03-06 01:10:00",
+    "reference_clipped": 124,
+    "reference_count": 720,
+    "reference_mean": 0.46949596745159883,
+    "scale": 0.32520902733395984,
+    "study_clipped": 108,
+    "study_end": "2023-03-25 01:10:00",
+    "study_facts": 456,
+    "study_hours": 456
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 56,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-08-14 01:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-14 01:00:00",
+        "first_delay": 82.0,
+        "first_hour": 130.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": false,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-08-13 21:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-13 21:00:00",
+        "first_delay": 78.0,
+        "first_hour": 126.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": "2023-08-14 01:00:00",
+          "late": false,
+          "stolen": false,
+          "timely": true
+        },
+        "by_common_96": false,
+        "first_close": "2023-08-14 01:00:00",
+        "first_delay": 82.0,
+        "first_hour": 130.0
+      }
+    },
+    "effect_mae_unclipped": 0.08640090035291154,
+    "eligible_reference_hours": 2463,
+    "episode": 90,
+    "event_end": "2023-08-22 17:30:00",
+    "exclusion": null,
+    "first_reference_close": "2023-05-18 12:00:00",
+    "fit_pairs": 1956,
+    "label": "anomaly",
+    "last_reference_close": "2023-08-07 15:00:00",
+    "native_flags": 2,
+    "onset": "2023-08-10 15:00:00",
+    "power_target": false,
+    "prediction_hours": 386,
+    "prediction_start": "2023-08-08 15:00:00",
+    "reference_clipped": 29,
+    "reference_count": 720,
+    "reference_mean": 0.3479893725501686,
+    "scale": 0.3890551051051051,
+    "study_clipped": 44,
+    "study_end": "2023-08-24 17:00:00",
+    "study_facts": 386,
+    "study_hours": 386
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 42,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-28 14:30:00",
+        "first_delay": 389.0,
+        "first_hour": 413.0
+      },
+      "followup96": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-23 09:30:00",
+        "first_delay": 264.0,
+        "first_hour": 288.0
+      },
+      "mean": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-11-03 04:30:00",
+        "first_delay": 523.0,
+        "first_hour": 547.0
+      },
+      "raw": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-23 01:30:00",
+        "first_delay": 256.0,
+        "first_hour": 280.0
+      },
+      "standalone": {
+        "at_24": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "at_96": {
+          "complete": true,
+          "early": false,
+          "first_opportunity": null,
+          "late": true,
+          "stolen": false,
+          "timely": false
+        },
+        "by_common_96": false,
+        "first_close": "2023-10-23 09:30:00",
+        "first_delay": 264.0,
+        "first_hour": 288.0
+      }
+    },
+    "effect_mae_unclipped": 0.11358623892420079,
+    "eligible_reference_hours": 1992,
+    "episode": 91,
+    "event_end": "2023-11-01 12:00:00",
+    "exclusion": null,
+    "first_reference_close": "2023-07-02 10:30:00",
+    "fit_pairs": 1999,
+    "label": "anomaly",
+    "last_reference_close": "2023-10-11 09:30:00",
+    "native_flags": 3,
+    "onset": "2023-10-12 09:30:00",
+    "power_target": false,
+    "prediction_hours": 674,
+    "prediction_start": "2023-10-11 09:30:00",
+    "reference_clipped": 24,
+    "reference_count": 720,
+    "reference_mean": 0.41728332616255454,
+    "scale": 0.35449553101736975,
+    "study_clipped": 86,
+    "study_end": "2023-11-08 11:30:00",
+    "study_facts": 674,
+    "study_hours": 674
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 43,
+    "available": true,
+    "common_facts": 96,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-08-09 08:50:00",
+        "first_delay": null,
+        "first_hour": 185.0
+      },
+      "standalone": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2679,
+    "episode": 93,
+    "event_end": "2023-08-24 15:50:00",
+    "exclusion": null,
+    "first_reference_close": "2023-04-30 11:50:00",
+    "fit_pairs": 1507,
+    "label": "normal",
+    "last_reference_close": "2023-07-28 15:50:00",
+    "native_flags": 3,
+    "onset": "2023-08-02 15:50:00",
+    "power_target": null,
+    "prediction_hours": 552,
+    "prediction_start": "2023-08-01 15:50:00",
+    "reference_clipped": 34,
+    "reference_count": 720,
+    "reference_mean": 0.3957828841780617,
+    "scale": 0.3813291475409836,
+    "study_clipped": 15,
+    "study_end": "2023-08-24 15:50:00",
+    "study_facts": 552,
+    "study_hours": 552
+  },
+  {
+    "address": "power_6_avg",
+    "asset": 34,
+    "available": true,
+    "common_facts": 92,
+    "common_native_flags": 0,
+    "decisions": {
+      "flags": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "followup96": {
+        "by_common_96": false,
+        "first_close": "2023-06-27 16:40:00",
+        "first_delay": null,
+        "first_hour": 414.0
+      },
+      "mean": {
+        "by_common_96": false,
+        "first_close": null,
+        "first_delay": null,
+        "first_hour": null
+      },
+      "raw": {
+        "by_common_96": false,
+        "first_close": "2023-06-20 18:40:00",
+        "first_delay": null,
+        "first_hour": 248.0
+      },
+      "standalone": {
+        "by_common_96": true,
+        "first_close": "2023-06-11 22:40:00",
+        "first_delay": null,
+        "first_hour": 36.0
+      }
+    },
+    "effect_mae_unclipped": null,
+    "eligible_reference_hours": 2472,
+    "episode": 94,
+    "event_end": "2023-06-22 10:40:00",
+    "exclusion": null,
+    "first_reference_close": "2023-03-29 11:40:00",
+    "fit_pairs": 1956,
+    "label": "normal",
+    "last_reference_close": "2023-06-08 10:40:00",
+    "native_flags": 2,
+    "onset": "2023-06-12 10:40:00",
+    "power_target": null,
+    "prediction_hours": 456,
+    "prediction_start": "2023-06-10 10:40:00",
+    "reference_clipped": 94,
+    "reference_count": 720,
+    "reference_mean": 0.4153224244411414,
+    "scale": 0.3370488112745098,
+    "study_clipped": 47,
+    "study_end": "2023-06-29 10:40:00",
+    "study_facts": 452,
+    "study_hours": 456
+  }
+]

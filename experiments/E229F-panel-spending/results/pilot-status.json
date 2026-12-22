@@ -1,0 +1,12 @@
+{
+  "state": "complete",
+  "pilot": true,
+  "source": {
+    "protocol.json": "7978a3da641d8fe4ab41d975ecb4204ec7b1bb606c38422ed8521d513324eccf",
+    "run.py": "73ec8bfd4b4e632ef9de14f44432e79571ba9c3f1f959bd81c1739d868cf0852",
+    "spending.py": "a709d1d32833a7e7ab4222429fa8beabfd6c1114f2a82aa776e9cc37a50f815d",
+    "../../fleetcal/fleet.py": "a018e6ce6aec7aa6a4b7b3db5893bad61edf97e465978183d2c9a9a3c7d39174",
+    "../../fleetcal/period.py": "b6403abe7f3ba4f01f84d37213ffe95c0969cbf473d775b636b930a15c16b42d"
+  },
+  "sha256": "834aa18285f5f6e60e51ebf38b2701dbedd5b0d45e9879f3a185fbf0234e63f9"
+}

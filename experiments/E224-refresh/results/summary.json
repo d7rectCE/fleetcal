@@ -1,0 +1,1589 @@
+{
+  "status": "research",
+  "error_rate_on_real_data_known": false,
+  "field_ready": false,
+  "scope": "Nominal alpha=0.05 per fixed source and policy. Labels represent external events, not tests of the statistical null. Missing matches do not establish false alarms.",
+  "acceptance": "At least five marks, match >=50% of marks and >=50% of releases, exceed mean hit count under all circular shifts. One release per forward window. No pipeline selection across sources.",
+  "arms": {
+    "original_standalone": "frozen predictor",
+    "standalone": "shadow promoted after alert, no budget reset",
+    "original_PH24": "frozen, flags +24",
+    "PH24": "promotion, flags +24"
+  },
+  "sources": {
+    "tcpd": {
+      "name": "TCPD",
+      "source": "https://arxiv.org/abs/2003.06222",
+      "annotations": "Consensus of at least three human reviewers, five forward samples.",
+      "slots": 27,
+      "missing_slots": 0,
+      "artifact_sha256": "d053e57041851ad21fb2c45c1ff5208284712dd17cfc33f6da5f8a0f50329407",
+      "stats": {
+        "standalone": {
+          "streams": 27,
+          "marks": 55,
+          "hits": 0,
+          "flags": 0,
+          "releases": 24,
+          "unmatched": 24,
+          "rotation_hits": 1.2626750047280253,
+          "blocked_at_mark": 5,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "consensus": {
+              "hits": 0,
+              "marks": 55
+            }
+          }
+        },
+        "PH24": {
+          "streams": 27,
+          "marks": 55,
+          "hits": 0,
+          "flags": 0,
+          "releases": 0,
+          "unmatched": 0,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "consensus": {
+              "hits": 0,
+              "marks": 55
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 27,
+          "marks": 55,
+          "hits": 0,
+          "flags": 0,
+          "releases": 23,
+          "unmatched": 23,
+          "rotation_hits": 1.1790331626663928,
+          "blocked_at_mark": 37,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "consensus": {
+              "hits": 0,
+              "marks": 55
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 27,
+          "marks": 55,
+          "hits": 0,
+          "flags": 0,
+          "releases": 0,
+          "unmatched": 0,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "consensus": {
+              "hits": 0,
+              "marks": 55
+            }
+          }
+        }
+      }
+    },
+    "has": {
+      "name": "HAS private",
+      "source": "https://ecml-aaltd.github.io/aaltd2023/papers/has_challenge_ecml.pdf",
+      "annotations": "Activity transitions, 5 s. Related recordings can occur in both splits.",
+      "slots": 125,
+      "missing_slots": 0,
+      "artifact_sha256": "82adec7fafa98b47563e4ea627e5aef1e4f8c272f7f5a6c623c4f71ad7b55090",
+      "stats": {
+        "standalone": {
+          "streams": 125,
+          "marks": 428,
+          "hits": 49,
+          "flags": 0,
+          "releases": 296,
+          "unmatched": 247,
+          "rotation_hits": 37.78316352661231,
+          "blocked_at_mark": 40,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": 163.0,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 49,
+              "marks": 428
+            }
+          }
+        },
+        "PH24": {
+          "streams": 125,
+          "marks": 428,
+          "hits": 0,
+          "flags": 0,
+          "releases": 0,
+          "unmatched": 0,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 0,
+              "marks": 428
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 125,
+          "marks": 428,
+          "hits": 33,
+          "flags": 0,
+          "releases": 232,
+          "unmatched": 199,
+          "rotation_hits": 29.15358269820598,
+          "blocked_at_mark": 174,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": 165.0,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 33,
+              "marks": 428
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 125,
+          "marks": 428,
+          "hits": 0,
+          "flags": 0,
+          "releases": 0,
+          "unmatched": 0,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 0,
+              "marks": 428
+            }
+          }
+        }
+      }
+    },
+    "pronto": {
+      "name": "PRONTO",
+      "source": "https://doi.org/10.5281/zenodo.1341583",
+      "annotations": "Logged rig interventions and returns. First two minutes after the reported minute.",
+      "slots": 4,
+      "missing_slots": 0,
+      "artifact_sha256": "b1734cc0bd0b49a46a30d866e5e199fc972b6a6bb57f9ee3e48b3ad7a4e41757",
+      "stats": {
+        "standalone": {
+          "streams": 4,
+          "marks": 71,
+          "hits": 0,
+          "flags": 0,
+          "releases": 10,
+          "unmatched": 10,
+          "rotation_hits": 1.4651769481520531,
+          "blocked_at_mark": 71,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "air_and_water_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "air_blockage": {
+              "hits": 0,
+              "marks": 17
+            },
+            "air_leakage": {
+              "hits": 0,
+              "marks": 16
+            },
+            "air_leakage+airflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint": {
+              "hits": 0,
+              "marks": 12
+            },
+            "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 3
+            },
+            "diverted_flow": {
+              "hits": 0,
+              "marks": 14
+            },
+            "waterflow_setpoint": {
+              "hits": 0,
+              "marks": 6
+            }
+          }
+        },
+        "PH24": {
+          "streams": 4,
+          "marks": 71,
+          "hits": 5,
+          "flags": 38,
+          "releases": 26,
+          "unmatched": 21,
+          "rotation_hits": 3.1255815812985968,
+          "blocked_at_mark": 27,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 14.0,
+          "by_kind": {
+            "air_and_water_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "air_blockage": {
+              "hits": 0,
+              "marks": 17
+            },
+            "air_leakage": {
+              "hits": 1,
+              "marks": 16
+            },
+            "air_leakage+airflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint": {
+              "hits": 2,
+              "marks": 12
+            },
+            "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 3
+            },
+            "diverted_flow": {
+              "hits": 0,
+              "marks": 14
+            },
+            "waterflow_setpoint": {
+              "hits": 2,
+              "marks": 6
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 4,
+          "marks": 71,
+          "hits": 0,
+          "flags": 0,
+          "releases": 4,
+          "unmatched": 4,
+          "rotation_hits": 0.4847883114162579,
+          "blocked_at_mark": 71,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "air_and_water_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "air_blockage": {
+              "hits": 0,
+              "marks": 17
+            },
+            "air_leakage": {
+              "hits": 0,
+              "marks": 16
+            },
+            "air_leakage+airflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint": {
+              "hits": 0,
+              "marks": 12
+            },
+            "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 3
+            },
+            "diverted_flow": {
+              "hits": 0,
+              "marks": 14
+            },
+            "waterflow_setpoint": {
+              "hits": 0,
+              "marks": 6
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 4,
+          "marks": 71,
+          "hits": 0,
+          "flags": 5,
+          "releases": 3,
+          "unmatched": 3,
+          "rotation_hits": 0.31798536783490056,
+          "blocked_at_mark": 45,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "air_and_water_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "air_blockage": {
+              "hits": 0,
+              "marks": 17
+            },
+            "air_leakage": {
+              "hits": 0,
+              "marks": 16
+            },
+            "air_leakage+airflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint": {
+              "hits": 0,
+              "marks": 12
+            },
+            "airflow_setpoint+diverted_flow+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 1
+            },
+            "airflow_setpoint+waterflow_setpoint": {
+              "hits": 0,
+              "marks": 3
+            },
+            "diverted_flow": {
+              "hits": 0,
+              "marks": 14
+            },
+            "waterflow_setpoint": {
+              "hits": 0,
+              "marks": 6
+            }
+          }
+        }
+      }
+    },
+    "damadics": {
+      "name": "DAMADICS",
+      "source": "https://iair.mchtr.pw.edu.pl/Damadics",
+      "annotations": "Factory actuator tests, 10 min at most, clipped at event end.",
+      "slots": 75,
+      "missing_slots": 0,
+      "artifact_sha256": "d22ba2dabd13e5c1a657ea707152561b06a2b103b40ee7171472d6781102cbe7",
+      "stats": {
+        "standalone": {
+          "streams": 75,
+          "marks": 19,
+          "hits": 1,
+          "flags": 0,
+          "releases": 793,
+          "unmatched": 792,
+          "rotation_hits": 0.35770515267175573,
+          "blocked_at_mark": 8,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 149.0,
+          "by_kind": {
+            "f16": {
+              "hits": 0,
+              "marks": 6
+            },
+            "f17": {
+              "hits": 0,
+              "marks": 4
+            },
+            "f18": {
+              "hits": 0,
+              "marks": 5
+            },
+            "f19": {
+              "hits": 1,
+              "marks": 4
+            }
+          }
+        },
+        "PH24": {
+          "streams": 75,
+          "marks": 19,
+          "hits": 0,
+          "flags": 136,
+          "releases": 87,
+          "unmatched": 87,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "f16": {
+              "hits": 0,
+              "marks": 6
+            },
+            "f17": {
+              "hits": 0,
+              "marks": 4
+            },
+            "f18": {
+              "hits": 0,
+              "marks": 5
+            },
+            "f19": {
+              "hits": 0,
+              "marks": 4
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 75,
+          "marks": 19,
+          "hits": 0,
+          "flags": 0,
+          "releases": 264,
+          "unmatched": 264,
+          "rotation_hits": 0.1334685114503817,
+          "blocked_at_mark": 18,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "f16": {
+              "hits": 0,
+              "marks": 6
+            },
+            "f17": {
+              "hits": 0,
+              "marks": 4
+            },
+            "f18": {
+              "hits": 0,
+              "marks": 5
+            },
+            "f19": {
+              "hits": 0,
+              "marks": 4
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 75,
+          "marks": 19,
+          "hits": 0,
+          "flags": 21,
+          "releases": 18,
+          "unmatched": 18,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "f16": {
+              "hits": 0,
+              "marks": 6
+            },
+            "f17": {
+              "hits": 0,
+              "marks": 4
+            },
+            "f18": {
+              "hits": 0,
+              "marks": 5
+            },
+            "f19": {
+              "hits": 0,
+              "marks": 4
+            }
+          }
+        }
+      }
+    },
+    "wells": {
+      "name": "3W 1-3",
+      "source": "https://doi.org/10.1038/s41597-026-07225-z",
+      "annotations": "Expert class changes on real well data, 10 min.",
+      "slots": 30,
+      "missing_slots": 0,
+      "artifact_sha256": "6d1acde6b11e0728d18fc31e7f101d77023ddce032283abe851c4207ae51236d",
+      "stats": {
+        "standalone": {
+          "streams": 30,
+          "marks": 35,
+          "hits": 3,
+          "flags": 0,
+          "releases": 172,
+          "unmatched": 169,
+          "rotation_hits": 3.3106405669620145,
+          "blocked_at_mark": 16,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 392.0,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 2,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            }
+          }
+        },
+        "PH24": {
+          "streams": 30,
+          "marks": 35,
+          "hits": 2,
+          "flags": 22,
+          "releases": 17,
+          "unmatched": 15,
+          "rotation_hits": 0.7862290693687135,
+          "blocked_at_mark": 4,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 204.5,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 1,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 30,
+          "marks": 35,
+          "hits": 0,
+          "flags": 0,
+          "releases": 45,
+          "unmatched": 45,
+          "rotation_hits": 1.0953238000889634,
+          "blocked_at_mark": 34,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 30,
+          "marks": 35,
+          "hits": 0,
+          "flags": 14,
+          "releases": 10,
+          "unmatched": 10,
+          "rotation_hits": 0.4300229232117852,
+          "blocked_at_mark": 11,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            }
+          }
+        }
+      }
+    },
+    "insects": {
+      "name": "INSECTS",
+      "source": "https://arxiv.org/pdf/2005.00113",
+      "annotations": "Table 2 temperature regimes, 1000 examples. Observed data arranged by the authors. Includes an incremental stream with no point markers.",
+      "slots": 5,
+      "missing_slots": 0,
+      "artifact_sha256": "c0342965b0fbe0eab5f16843b095b84ac47bd7838ef65f7f2b75ef4f1a433955",
+      "stats": {
+        "standalone": {
+          "streams": 5,
+          "marks": 10,
+          "hits": 10,
+          "flags": 0,
+          "releases": 122,
+          "unmatched": 112,
+          "rotation_hits": 3.85839317288956,
+          "blocked_at_mark": 0,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 169.5,
+          "by_kind": {
+            "abrupt": {
+              "hits": 5,
+              "marks": 5
+            },
+            "gradual": {
+              "hits": 1,
+              "marks": 1
+            },
+            "incremental_abrupt": {
+              "hits": 2,
+              "marks": 2
+            },
+            "incremental_reoccurring": {
+              "hits": 2,
+              "marks": 2
+            }
+          }
+        },
+        "PH24": {
+          "streams": 5,
+          "marks": 10,
+          "hits": 4,
+          "flags": 164,
+          "releases": 56,
+          "unmatched": 52,
+          "rotation_hits": 2.0733579286402315,
+          "blocked_at_mark": 1,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 33.0,
+          "by_kind": {
+            "abrupt": {
+              "hits": 2,
+              "marks": 5
+            },
+            "gradual": {
+              "hits": 0,
+              "marks": 1
+            },
+            "incremental_abrupt": {
+              "hits": 0,
+              "marks": 2
+            },
+            "incremental_reoccurring": {
+              "hits": 2,
+              "marks": 2
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 5,
+          "marks": 10,
+          "hits": 5,
+          "flags": 0,
+          "releases": 281,
+          "unmatched": 276,
+          "rotation_hits": 5.393687139269114,
+          "blocked_at_mark": 8,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 655.0,
+          "by_kind": {
+            "abrupt": {
+              "hits": 2,
+              "marks": 5
+            },
+            "gradual": {
+              "hits": 1,
+              "marks": 1
+            },
+            "incremental_abrupt": {
+              "hits": 2,
+              "marks": 2
+            },
+            "incremental_reoccurring": {
+              "hits": 0,
+              "marks": 2
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 5,
+          "marks": 10,
+          "hits": 2,
+          "flags": 174,
+          "releases": 93,
+          "unmatched": 91,
+          "rotation_hits": 3.142268573208327,
+          "blocked_at_mark": 7,
+          "no_opportunity": 0,
+          "screen_pass": false,
+          "median_hit_lag_samples": 431.0,
+          "by_kind": {
+            "abrupt": {
+              "hits": 1,
+              "marks": 5
+            },
+            "gradual": {
+              "hits": 0,
+              "marks": 1
+            },
+            "incremental_abrupt": {
+              "hits": 1,
+              "marks": 2
+            },
+            "incremental_reoccurring": {
+              "hits": 0,
+              "marks": 2
+            }
+          }
+        }
+      },
+      "classification": {
+        "abrupt_balanced": {
+          "score_count": 50800,
+          "initial_half_brier": 0.34442519685051387,
+          "promotion_half_brier": 0.24659055118117618,
+          "adaptive_half_brier": 0.22141181102367374,
+          "releases": 28,
+          "delays": [
+            153,
+            216,
+            186,
+            420,
+            640
+          ]
+        },
+        "gradual_balanced": {
+          "score_count": 22102,
+          "initial_half_brier": 0.626439236268249,
+          "promotion_half_brier": 0.22633064881005222,
+          "adaptive_half_brier": 0.2067143244955125,
+          "releases": 14,
+          "delays": [
+            148
+          ]
+        },
+        "incremental_abrupt_balanced": {
+          "score_count": 77938,
+          "initial_half_brier": 0.46975442018011726,
+          "promotion_half_brier": 0.24866586260884513,
+          "adaptive_half_brier": 0.2118535245965777,
+          "releases": 40,
+          "delays": [
+            81,
+            52
+          ]
+        },
+        "incremental_reoccurring_balanced": {
+          "score_count": 77938,
+          "initial_half_brier": 0.5415781775257029,
+          "promotion_half_brier": 0.34684852061897326,
+          "adaptive_half_brier": 0.19508840360295246,
+          "releases": 36,
+          "delays": [
+            195,
+            124
+          ]
+        },
+        "incremental_balanced": {
+          "score_count": 54970,
+          "initial_half_brier": 0.567091140622104,
+          "promotion_half_brier": 0.2920844096781514,
+          "adaptive_half_brier": 0.26390831362573336,
+          "releases": 4,
+          "delays": []
+        }
+      }
+    },
+    "has_public": {
+      "name": "HAS public",
+      "source": "https://ecml-aaltd.github.io/aaltd2023/papers/has_challenge_ecml.pdf",
+      "annotations": "Previously unused HAS split. Same source, 5 s.",
+      "slots": 125,
+      "missing_slots": 0,
+      "artifact_sha256": "38dab2a493043c4a84e25826ba76f2c1997b2a4addb813934faf9b247f70ace1",
+      "stats": {
+        "standalone": {
+          "streams": 125,
+          "marks": 357,
+          "hits": 51,
+          "flags": 0,
+          "releases": 219,
+          "unmatched": 168,
+          "rotation_hits": 29.24563822015178,
+          "blocked_at_mark": 20,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": 169.0,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 51,
+              "marks": 357
+            }
+          }
+        },
+        "PH24": {
+          "streams": 125,
+          "marks": 357,
+          "hits": 0,
+          "flags": 0,
+          "releases": 0,
+          "unmatched": 0,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 0,
+              "marks": 357
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 125,
+          "marks": 357,
+          "hits": 35,
+          "flags": 0,
+          "releases": 187,
+          "unmatched": 152,
+          "rotation_hits": 23.119389773774635,
+          "blocked_at_mark": 117,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": 147.0,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 35,
+              "marks": 357
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 125,
+          "marks": 357,
+          "hits": 0,
+          "flags": 0,
+          "releases": 0,
+          "unmatched": 0,
+          "rotation_hits": 0.0,
+          "blocked_at_mark": 0,
+          "no_opportunity": 12,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "activity_transition": {
+              "hits": 0,
+              "marks": 357
+            }
+          }
+        }
+      }
+    },
+    "wells_extra": {
+      "name": "3W 4-6",
+      "source": "https://github.com/petrobras/3W/releases/tag/v.1.70.0",
+      "annotations": "28 additional files, 30 address slots, 10 min. Four files share 11963 observations with 3W 1-3. One new transition is inside the overlap, with no simultaneous label in 1-3.",
+      "slots": 30,
+      "missing_slots": 2,
+      "artifact_sha256": "0bf43479b326e7a796f6d42829ffd0b857c7d38eed9913ade235c35dc5646949",
+      "stats": {
+        "standalone": {
+          "streams": 28,
+          "marks": 31,
+          "hits": 3,
+          "flags": 0,
+          "releases": 164,
+          "unmatched": 161,
+          "rotation_hits": 3.2788473564289404,
+          "blocked_at_mark": 11,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": 283.0,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_6": {
+              "hits": 1,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "transient_2": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        },
+        "PH24": {
+          "streams": 28,
+          "marks": 31,
+          "hits": 0,
+          "flags": 7,
+          "releases": 5,
+          "unmatched": 5,
+          "rotation_hits": 0.12903225806451613,
+          "blocked_at_mark": 2,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 28,
+          "marks": 31,
+          "hits": 1,
+          "flags": 0,
+          "releases": 43,
+          "unmatched": 42,
+          "rotation_hits": 1.246264738870629,
+          "blocked_at_mark": 29,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": 16.0,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 28,
+          "marks": 31,
+          "hits": 0,
+          "flags": 4,
+          "releases": 4,
+          "unmatched": 4,
+          "rotation_hits": 0.12903225806451613,
+          "blocked_at_mark": 2,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "event_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_1": {
+              "hits": 0,
+              "marks": 1
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        }
+      },
+      "excluding_all_overlapping_files": {
+        "standalone": {
+          "streams": 24,
+          "marks": 27,
+          "hits": 3,
+          "flags": 0,
+          "releases": 149,
+          "unmatched": 146,
+          "rotation_hits": 2.9633335947205874,
+          "blocked_at_mark": 9,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": 283.0,
+          "by_kind": {
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 1,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "transient_6": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        },
+        "PH24": {
+          "streams": 24,
+          "marks": 27,
+          "hits": 0,
+          "flags": 4,
+          "releases": 3,
+          "unmatched": 3,
+          "rotation_hits": 0.12903225806451613,
+          "blocked_at_mark": 2,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        },
+        "original_standalone": {
+          "streams": 24,
+          "marks": 27,
+          "hits": 1,
+          "flags": 0,
+          "releases": 39,
+          "unmatched": 38,
+          "rotation_hits": 1.0838680023172154,
+          "blocked_at_mark": 25,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": 16.0,
+          "by_kind": {
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "transient_6": {
+              "hits": 1,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        },
+        "original_PH24": {
+          "streams": 24,
+          "marks": 27,
+          "hits": 0,
+          "flags": 2,
+          "releases": 2,
+          "unmatched": 2,
+          "rotation_hits": 0.12903225806451613,
+          "blocked_at_mark": 2,
+          "no_opportunity": 1,
+          "screen_pass": false,
+          "median_hit_lag_samples": null,
+          "by_kind": {
+            "event_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "event_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "event_7": {
+              "hits": 0,
+              "marks": 1
+            },
+            "event_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_2": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_5": {
+              "hits": 0,
+              "marks": 2
+            },
+            "transient_6": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_7": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_8": {
+              "hits": 0,
+              "marks": 3
+            },
+            "transient_9": {
+              "hits": 0,
+              "marks": 1
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "toy": [
+    {
+      "anchor": 15968,
+      "until_exclusive": 16160,
+      "error_before": [
+        0,
+        192
+      ],
+      "error_after": [
+        0,
+        192
+      ],
+      "observed_direction": "neutral",
+      "first": {
+        "cold": null,
+        "continuous": null,
+        "change": null,
+        "worsening": null,
+        "binary": null
+      }
+    },
+    {
+      "anchor": 15968,
+      "until_exclusive": 16160,
+      "error_before": [
+        0,
+        192
+      ],
+      "error_after": [
+        192,
+        192
+      ],
+      "observed_direction": "higher_error",
+      "first": {
+        "cold": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "higher_error",
+          "agrees": true
+        },
+        "continuous": {
+          "index": 15999,
+          "lag": 31
+        },
+        "change": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "higher_error",
+          "agrees": true
+        },
+        "worsening": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "higher_error",
+          "agrees": true
+        },
+        "binary": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "higher_error",
+          "agrees": true
+        }
+      }
+    },
+    {
+      "anchor": 15968,
+      "until_exclusive": 16160,
+      "error_before": [
+        192,
+        192
+      ],
+      "error_after": [
+        0,
+        192
+      ],
+      "observed_direction": "lower_error",
+      "first": {
+        "cold": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "lower_error",
+          "agrees": true
+        },
+        "continuous": {
+          "index": 15999,
+          "lag": 31
+        },
+        "change": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "lower_error",
+          "agrees": true
+        },
+        "worsening": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "lower_error",
+          "agrees": true
+        },
+        "binary": {
+          "index": 15983,
+          "lag": 15,
+          "direction": "lower_error",
+          "agrees": true
+        }
+      }
+    }
+  ]
+}

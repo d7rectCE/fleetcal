@@ -1,0 +1,14 @@
+{
+  "state": "complete",
+  "pilot": true,
+  "source": {
+    "run.py": "865928bd2c95b86a4103367b37bf8e5dc5b433e493ae2315988a73a5c6f0d7ed",
+    "replay.py": "f7451b707e2162a53fc6b5b835486ef5c4446bc6be7eed4cf48e1f8173fdbdbc",
+    "protocol.json": "2bd883945a95808c0d6710af6702edddb8c32c9cf6fcd216187f7378756570cb",
+    "../../fleetcal/native.py": "fdc7175ae6d17fb91248c4563169cfc7effff95b12d86430d8f227fe20e50472"
+  },
+  "input": {},
+  "outputs": {
+    "pilot.json": "173bd9a7fd5d50936c1ab39dfbeb9b629e4ea622c6af196b2077519b8dd62c96"
+  }
+}

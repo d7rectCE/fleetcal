@@ -1,0 +1,826 @@
+{
+  "cusum": {
+    "comparison": {
+      "equal_false": {
+        "context_more": 0,
+        "pooled_more": 0,
+        "same": 0,
+        "total": 0
+      },
+      "joint": {
+        "both": 0,
+        "context_only": 0,
+        "neither": 1980,
+        "pooled_only": 0
+      }
+    },
+    "context": {
+      "by_id": {
+        "05": {
+          "distribution": [
+            {
+              "false": 2,
+              "found": 0,
+              "positions": 1980
+            }
+          ],
+          "range": {
+            "false": [
+              2,
+              2
+            ],
+            "found": [
+              0,
+              0
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 0,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        },
+        "08": {
+          "distribution": [
+            {
+              "false": 0,
+              "found": 0,
+              "positions": 1782
+            },
+            {
+              "false": 1,
+              "found": 17,
+              "positions": 198
+            }
+          ],
+          "range": {
+            "false": [
+              0,
+              1
+            ],
+            "found": [
+              0,
+              17
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 1782,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 198
+          }
+        },
+        "13": {
+          "distribution": [
+            {
+              "false": 0,
+              "found": 1,
+              "positions": 1320
+            },
+            {
+              "false": 1,
+              "found": 1,
+              "positions": 220
+            },
+            {
+              "false": 2,
+              "found": 1,
+              "positions": 440
+            }
+          ],
+          "range": {
+            "false": [
+              0,
+              2
+            ],
+            "found": [
+              1,
+              1
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 1320,
+            "grid_ok": 110,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        }
+      },
+      "coverage_per_bank": 100,
+      "distribution": [
+        {
+          "false": 2,
+          "found": 1,
+          "positions": 1188
+        },
+        {
+          "false": 3,
+          "found": 1,
+          "positions": 198
+        },
+        {
+          "false": 3,
+          "found": 18,
+          "positions": 132
+        },
+        {
+          "false": 4,
+          "found": 1,
+          "positions": 396
+        },
+        {
+          "false": 4,
+          "found": 18,
+          "positions": 22
+        },
+        {
+          "false": 5,
+          "found": 18,
+          "positions": 44
+        }
+      ],
+      "first": {
+        "both_ok": false,
+        "budget_ok": false,
+        "by_id": {
+          "05": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 2,
+            "first_violation": 1,
+            "found": 0,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": false
+          },
+          "08": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 1,
+            "first_violation": 1,
+            "found": 17,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": true
+          },
+          "13": {
+            "both_ok": false,
+            "budget_ok": true,
+            "false": 0,
+            "first_violation": null,
+            "found": 1,
+            "grid_ok": true,
+            "joint_ok": false,
+            "power_ok": false
+          }
+        },
+        "false": 3,
+        "first_violation": 1,
+        "found": 18,
+        "grid_ok": false,
+        "joint_ok": false,
+        "power_ok": false
+      },
+      "inspection": {
+        "186001": {
+          "hits": 3,
+          "interval": [
+            3,
+            13
+          ]
+        },
+        "186002": {
+          "hits": 2,
+          "interval": [
+            2,
+            10
+          ]
+        }
+      },
+      "positions": 1980,
+      "range": {
+        "false": [
+          2,
+          5
+        ],
+        "found": [
+          1,
+          18
+        ]
+      },
+      "totals": {
+        "both_ok": 0,
+        "budget_ok": 1188,
+        "grid_ok": 0,
+        "joint_ok": 0,
+        "power_ok": 0
+      }
+    },
+    "pooled": {
+      "by_id": {
+        "05": {
+          "distribution": [
+            {
+              "false": 1,
+              "found": 0,
+              "positions": 825
+            },
+            {
+              "false": 2,
+              "found": 0,
+              "positions": 1155
+            }
+          ],
+          "range": {
+            "false": [
+              1,
+              2
+            ],
+            "found": [
+              0,
+              0
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 0,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        },
+        "08": {
+          "distribution": [
+            {
+              "false": 2,
+              "found": 17,
+              "positions": 1980
+            }
+          ],
+          "range": {
+            "false": [
+              2,
+              2
+            ],
+            "found": [
+              17,
+              17
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 0,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 1980
+          }
+        },
+        "13": {
+          "distribution": [
+            {
+              "false": 0,
+              "found": 1,
+              "positions": 660
+            },
+            {
+              "false": 1,
+              "found": 1,
+              "positions": 165
+            },
+            {
+              "false": 2,
+              "found": 1,
+              "positions": 1155
+            }
+          ],
+          "range": {
+            "false": [
+              0,
+              2
+            ],
+            "found": [
+              1,
+              1
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 660,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        }
+      },
+      "coverage_per_bank": 100,
+      "distribution": [
+        {
+          "false": 3,
+          "found": 18,
+          "positions": 660
+        },
+        {
+          "false": 4,
+          "found": 18,
+          "positions": 165
+        },
+        {
+          "false": 6,
+          "found": 18,
+          "positions": 1155
+        }
+      ],
+      "first": {
+        "both_ok": false,
+        "budget_ok": false,
+        "by_id": {
+          "05": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 1,
+            "first_violation": 1,
+            "found": 0,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": false
+          },
+          "08": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 2,
+            "first_violation": 1,
+            "found": 17,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": true
+          },
+          "13": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 1,
+            "first_violation": 3,
+            "found": 1,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": false
+          }
+        },
+        "false": 4,
+        "first_violation": 1,
+        "found": 18,
+        "grid_ok": false,
+        "joint_ok": false,
+        "power_ok": false
+      },
+      "inspection": {
+        "186001": {
+          "hits": 2,
+          "interval": [
+            2,
+            10
+          ]
+        },
+        "186002": {
+          "hits": 1,
+          "interval": [
+            1,
+            7
+          ]
+        }
+      },
+      "positions": 1980,
+      "range": {
+        "false": [
+          3,
+          6
+        ],
+        "found": [
+          18,
+          18
+        ]
+      },
+      "totals": {
+        "both_ok": 0,
+        "budget_ok": 0,
+        "grid_ok": 0,
+        "joint_ok": 0,
+        "power_ok": 0
+      }
+    },
+    "target": {
+      "augmented": {
+        "coverage": 0,
+        "false": 0,
+        "found": 0,
+        "matches": {
+          "00": 4,
+          "02": 3,
+          "11": 3
+        }
+      },
+      "missing": {
+        "coverage": 0,
+        "false": 0,
+        "found": 0,
+        "matches": {
+          "00": 0,
+          "02": 0,
+          "11": 0
+        }
+      }
+    }
+  },
+  "mean": {
+    "comparison": {
+      "equal_false": {
+        "context_more": 0,
+        "pooled_more": 0,
+        "same": 0,
+        "total": 0
+      },
+      "joint": {
+        "both": 0,
+        "context_only": 0,
+        "neither": 1980,
+        "pooled_only": 0
+      }
+    },
+    "context": {
+      "by_id": {
+        "05": {
+          "distribution": [
+            {
+              "false": 2,
+              "found": 0,
+              "positions": 1260
+            },
+            {
+              "false": 5,
+              "found": 3,
+              "positions": 720
+            }
+          ],
+          "range": {
+            "false": [
+              2,
+              5
+            ],
+            "found": [
+              0,
+              3
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 0,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        },
+        "08": {
+          "distribution": [
+            {
+              "false": 0,
+              "found": 0,
+              "positions": 1782
+            },
+            {
+              "false": 1,
+              "found": 17,
+              "positions": 198
+            }
+          ],
+          "range": {
+            "false": [
+              0,
+              1
+            ],
+            "found": [
+              0,
+              17
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 1782,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 198
+          }
+        },
+        "13": {
+          "distribution": [
+            {
+              "false": 0,
+              "found": 0,
+              "positions": 1320
+            },
+            {
+              "false": 0,
+              "found": 1,
+              "positions": 660
+            }
+          ],
+          "range": {
+            "false": [
+              0,
+              0
+            ],
+            "found": [
+              0,
+              1
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 1980,
+            "grid_ok": 1870,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        }
+      },
+      "coverage_per_bank": 100,
+      "distribution": [
+        {
+          "false": 2,
+          "found": 0,
+          "positions": 756
+        },
+        {
+          "false": 2,
+          "found": 1,
+          "positions": 378
+        },
+        {
+          "false": 3,
+          "found": 17,
+          "positions": 84
+        },
+        {
+          "false": 3,
+          "found": 18,
+          "positions": 42
+        },
+        {
+          "false": 5,
+          "found": 3,
+          "positions": 432
+        },
+        {
+          "false": 5,
+          "found": 4,
+          "positions": 216
+        },
+        {
+          "false": 6,
+          "found": 20,
+          "positions": 48
+        },
+        {
+          "false": 6,
+          "found": 21,
+          "positions": 24
+        }
+      ],
+      "first": {
+        "both_ok": false,
+        "budget_ok": false,
+        "by_id": {
+          "05": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 2,
+            "first_violation": 1,
+            "found": 0,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": false
+          },
+          "08": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 1,
+            "first_violation": 1,
+            "found": 17,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": true
+          },
+          "13": {
+            "both_ok": false,
+            "budget_ok": true,
+            "false": 0,
+            "first_violation": null,
+            "found": 0,
+            "grid_ok": true,
+            "joint_ok": false,
+            "power_ok": false
+          }
+        },
+        "false": 3,
+        "first_violation": 1,
+        "found": 17,
+        "grid_ok": false,
+        "joint_ok": false,
+        "power_ok": false
+      },
+      "positions": 1980,
+      "range": {
+        "false": [
+          2,
+          6
+        ],
+        "found": [
+          0,
+          21
+        ]
+      },
+      "totals": {
+        "both_ok": 0,
+        "budget_ok": 1134,
+        "grid_ok": 0,
+        "joint_ok": 0,
+        "power_ok": 0
+      }
+    },
+    "pooled": {
+      "by_id": {
+        "05": {
+          "distribution": [
+            {
+              "false": 0,
+              "found": 0,
+              "positions": 1980
+            }
+          ],
+          "range": {
+            "false": [
+              0,
+              0
+            ],
+            "found": [
+              0,
+              0
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 1980,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        },
+        "08": {
+          "distribution": [
+            {
+              "false": 1,
+              "found": 17,
+              "positions": 1980
+            }
+          ],
+          "range": {
+            "false": [
+              1,
+              1
+            ],
+            "found": [
+              17,
+              17
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 0,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 1980
+          }
+        },
+        "13": {
+          "distribution": [
+            {
+              "false": 0,
+              "found": 1,
+              "positions": 1980
+            }
+          ],
+          "range": {
+            "false": [
+              0,
+              0
+            ],
+            "found": [
+              1,
+              1
+            ]
+          },
+          "totals": {
+            "both_ok": 0,
+            "budget_ok": 1980,
+            "grid_ok": 0,
+            "joint_ok": 0,
+            "power_ok": 0
+          }
+        }
+      },
+      "coverage_per_bank": 100,
+      "distribution": [
+        {
+          "false": 1,
+          "found": 18,
+          "positions": 1980
+        }
+      ],
+      "first": {
+        "both_ok": false,
+        "budget_ok": true,
+        "by_id": {
+          "05": {
+            "both_ok": false,
+            "budget_ok": true,
+            "false": 0,
+            "first_violation": 30,
+            "found": 0,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": false
+          },
+          "08": {
+            "both_ok": false,
+            "budget_ok": false,
+            "false": 1,
+            "first_violation": 1,
+            "found": 17,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": true
+          },
+          "13": {
+            "both_ok": false,
+            "budget_ok": true,
+            "false": 0,
+            "first_violation": 22,
+            "found": 1,
+            "grid_ok": false,
+            "joint_ok": false,
+            "power_ok": false
+          }
+        },
+        "false": 1,
+        "first_violation": 1,
+        "found": 18,
+        "grid_ok": false,
+        "joint_ok": false,
+        "power_ok": false
+      },
+      "positions": 1980,
+      "range": {
+        "false": [
+          1,
+          1
+        ],
+        "found": [
+          18,
+          18
+        ]
+      },
+      "totals": {
+        "both_ok": 0,
+        "budget_ok": 1980,
+        "grid_ok": 0,
+        "joint_ok": 0,
+        "power_ok": 0
+      }
+    },
+    "target": {
+      "augmented": {
+        "coverage": 0,
+        "false": 0,
+        "found": 0,
+        "matches": {
+          "00": 4,
+          "02": 3,
+          "11": 3
+        }
+      },
+      "missing": {
+        "coverage": 0,
+        "false": 0,
+        "found": 0,
+        "matches": {
+          "00": 0,
+          "02": 0,
+          "11": 0
+        }
+      }
+    }
+  },
+  "passed": false
+}

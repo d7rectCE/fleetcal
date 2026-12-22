@@ -1,0 +1,40 @@
+{
+  "post_hoc": true,
+  "tiny_checks": 64,
+  "E251_sha256": "7fd9cec11f22da8b1cdfe72fa5a1d6bd651ea93ba6bd21c16193e24c94caac3c",
+  "E256_sha256": "c0048fe1ee45f76dd1c03801f413e4b6a58bab62ecf41ff3bb53746bc4a1fe44",
+  "shortage": {
+    "92": 0.9327693707789669,
+    "93": 0.03429066126736269,
+    "94": 2.4867721593047065e-07
+  },
+  "absolute_reserve": 1e-08,
+  "gate_veto_high": 0.0002937544991946323,
+  "shortage_inside_gate_low_93": 0.033996896768168056,
+  "series": [
+    {
+      "seed": 25111,
+      "n": 800000,
+      "ideal_mean": 0.8104449156592134,
+      "radius": 0.0031739365558372565,
+      "minimum_power_low": 0.6749021279334536,
+      "up_to_93_power_high": 0.7906742842430802,
+      "from_94_power_low": 0.8072707104261602
+    },
+    {
+      "seed": 25112,
+      "n": 800000,
+      "ideal_mean": 0.8105421495718109,
+      "radius": 0.0031739365558372565,
+      "minimum_power_low": 0.6752002789502504,
+      "up_to_93_power_high": 0.7907613819463384,
+      "from_94_power_low": 0.8073679443387577
+    }
+  ],
+  "EV_high": 0.04692066257101693,
+  "failure_per_bound": 1e-07,
+  "additional_bounds": 72,
+  "E256_with_appendix_bounds": 74174,
+  "E256_with_appendix_coverage_low": 0.9925826,
+  "minimum_if_confirmed": 94
+}

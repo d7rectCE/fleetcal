@@ -13,6 +13,7 @@ import numba as nb
 import numpy as np
 
 from fleetcal.detectors import DETECTORS, _path_max_row, spec_arrays
+from fleetcal.period import _rank_at_level
 
 SCHEMES = ("iid", "mbb", "sb", "sieve", "sieve_t", "smbb")
 
@@ -280,18 +281,48 @@ def calibrate(
     return out
 
 
+def _rank_array(values, name: str, ndim: int) -> np.ndarray:
+    """Validate numeric arrays on the binary64 scale used by first_cross."""
+    if np.ma.is_masked(values):
+        raise ValueError(f"{name} must not contain masked values")
+    array = np.asarray(values)
+    if array.ndim != ndim or array.dtype.kind not in "fiu":
+        raise ValueError(f"{name} must be a {ndim}-dimensional real array")
+    if not np.all(array < np.inf):
+        raise ValueError(f"{name} must contain only finite values or -inf for an empty period")
+    with np.errstate(over="ignore", invalid="ignore"):
+        numeric = array.astype(np.float64, copy=False)
+        if (
+            numeric is not array
+            and array.dtype.itemsize >= numeric.dtype.itemsize
+            and not np.array_equal(numeric.astype(array.dtype), array)
+        ):
+            raise ValueError(f"{name} must be exactly representable in binary64")
+    return numeric
+
+
 def pvalues_from_max(boot_max: np.ndarray, obs_max: np.ndarray) -> np.ndarray:
-    """p = (1 + #{M* >= M}) / (B + 1) для каждого детектора."""
+    """Compute one upper rank per detector; -inf denotes a complete empty period."""
+    boot_max = _rank_array(boot_max, "boot_max", ndim=2)
+    obs_max = _rank_array(obs_max, "obs_max", ndim=1)
+    if boot_max.shape[1] != obs_max.size:
+        raise ValueError("obs_max must contain one maximum per boot_max column")
     b = boot_max.shape[0]
     return (1.0 + (boot_max >= obs_max[None, :]).sum(axis=0)) / (b + 1.0)
 
 
 def thresholds(boot_max: np.ndarray, levels) -> np.ndarray:
-    """Пороги (len(levels), D): тревога при скоре строго выше порога даёт p <= level."""
+    """Return inclusive first_cross cutoffs equivalent to rank <= level."""
+    boot_max = _rank_array(boot_max, "boot_max", ndim=2)
+    levels = _rank_array(levels, "levels", ndim=1)
+    if np.any((levels < 0) | (levels >= 1)):
+        raise ValueError("levels must be in [0, 1)")
     b = boot_max.shape[0]
-    desc = -np.sort(-boot_max, axis=0)
-    out = np.empty((len(levels), boot_max.shape[1]))
-    for i, a in enumerate(levels):
-        k = math.floor(a * (b + 1)) - 1
-        out[i] = np.inf if k < 0 else np.nextafter(desc[k], np.inf)
+    ordered = np.sort(boot_max, axis=0)
+    out = np.full((len(levels), boot_max.shape[1]), np.inf)
+    with np.errstate(over="ignore"):
+        for i, level in enumerate(levels):
+            rank = _rank_at_level(float(level), b + 1)
+            if rank:
+                out[i] = np.nextafter(ordered[-rank], np.inf)
     return out

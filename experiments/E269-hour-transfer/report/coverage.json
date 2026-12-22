@@ -1,0 +1,29 @@
+{
+  "sdwpf": {
+    "all": 864000,
+    "eligible": 864000,
+    "brier_eligible": {
+      "full": 0.06186271413889708,
+      "adaptive": 0.06186271413889708
+    },
+    "sha256": "3abad3841046039327b922e58fbde0f2b2cdb5785c6017ad7959f6a87eda8a94"
+  },
+  "bdg2": {
+    "all": 775839,
+    "eligible": 506497,
+    "brier_eligible": {
+      "full": 0.10597986120038624,
+      "adaptive": 0.10048718570116112
+    },
+    "sha256": "a12812f19a0b152850e637d025bd597398d795711e4574878957cc16320940ec"
+  },
+  "dwd": {
+    "all": 864000,
+    "eligible": 849600,
+    "brier_eligible": {
+      "full": 0.09841242533237618,
+      "adaptive": 0.09786744369781758
+    },
+    "sha256": "554efe94fde4af3c784e865a41ff083c4f94cf8d90a6cc4b60c5f95dbf56bea8"
+  }
+}

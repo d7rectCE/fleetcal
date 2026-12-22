@@ -1,0 +1,13 @@
+{
+  "state": "complete",
+  "pilot": true,
+  "source": {
+    "run.py": "ed867f0b0a37cb4a25cbb6a0295c29f0e3c9d6dbbd010dc8d46c1979a156726c",
+    "output_rank.py": "9f0ed6c577d564d7061b3307f833610e113a308af7a0e4b750c12cc1c7628a3c",
+    "protocol.json": "c7f4e939026583af0cc3cde6abc530aee2a21b82f806a0084d508362267b5a21"
+  },
+  "input": {},
+  "outputs": {
+    "pilot.json": "2027639c8b0a94b1d9d4d99c1907f436b586a774521d6cd6b39651fd0e49d31d"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "previous": "E218 tuned clipped excess-risk monitoring. E219 found repeated alerting on 7/12 stations during one sustained +2 C fault, and two alerts in their correct windows on only 1/12 for +8 C with a 12 h gap. The next question is whether a second, observable recovery condition helps with both. No changes to the first rejection, clipping cap, tolerance or horizon. Only decisions after an alert can change.",
+  "data": "Same E218 forecast and time protocol. Use 30 E216/E217/E218 sites for development only. Two unused fleets K=6, same calendar 6-15 December 2026 UTC. No model/sensor failure labels. Autonomous primary rule. PH+24 secondary. No retuning on new sites. Filter by receipt timestamp as in E218, keep missing facts absent, count COR, first receipt present per routine hour.",
+  "cohorts": [
+    [
+      "KSJC",
+      "KOAK",
+      "KSMF",
+      "KABQ",
+      "KSAT",
+      "KMSY"
+    ],
+    [
+      "KPIT",
+      "KBUF",
+      "KIND",
+      "KMKE",
+      "KORF",
+      "KJAX"
+    ]
+  ],
+  "parameters": "Use E218 scale 4 C, delta=.025, fixed90, first_mass=.5, step=6, H=240 facts per address, K=6, alpha=.05. Keep E218 operational rearm after mean excess D <=delta on a complete rolling post-release window. Now also require abs(mean(Z))<=limit in that very window, with Z=clip((forecast-actual)/4,-1,1) for bias and Z=clip((forecast-control)/4,-1,1) for contrast. No access to interventions or labels before receipt. Recovery lengths 4,6,8,10,12,15,18,24,30,36. Limits .025,.05,.075,.10,.125,.15,.175,.20,.25,.30,.40,.50. 240 settings plus E218 as diagnostic. No reset of wealth or time grid to initial values.",
+  "cases": "Natural, sustained +2,-2,+4,+8 from hour 12, two shocks of +2,-2,+4 or +8 on [12,84) and [144,216), plus two +8 with second [96,168) or [120,192). Both the target and the receipt of first and second alerts must be within their own windows. Sustained duplicates = stations with >1 alert. Count every alert.",
+  "selection": "On old 30 require natural alerts on <=6, >=24 two8, >=20 two4, at most 5 each with duplicates on sustained +/-2, <=2 each on +4,+8. Maximize minimum of two8_gap12 and two8_gap36 then sum of both, then smaller and sum of timely two2/negative2, then two4, two8, then fewer duplicates summed across all sustained cases, then longer recovery. Ties in listed iteration order (length,mode,limit). Fallback minimizes total failed constraint counts then same score.",
+  "test": "12 validation stations. Require >=200 observations each, <=3 with natural alerts. <=2/12 with >1 alert for each sustained +/-2, <=1/12 for sustained +4 and +8. Timely pairs >=8/12 with gap12 and >=10/12 with gap36 for +8. On standard gap require >=10/12 for +8 and >=8/12 for +4. Report original weak targets >=6/12 for each sign separately even if missed. Same nominal alpha. E219 first-crossing simulation cells and conditional geometric bound unchanged because pre-first decisions agree for every input and the unused mass never renews. This does not transfer E219 empirical magnitudes to fresh sites.",
+  "checks": "Before opening validation data run an API vs kernel pilot on natural, sustained and repeated cases, for both guards. Public API is authoritative for holdout, compare every standalone release time incl E218 baseline. Keep per-station arrival times. No writes except JSON. Run from code via python -X utf8 experiments/E220-rearm/run.py --pilot, fetch.py then run.py [--verify]."
+}

@@ -1,0 +1,41 @@
+{
+  "empty": [
+    []
+  ],
+  "ties_and_first": [
+    [],
+    [
+      2,
+      725
+    ],
+    [
+      3,
+      725
+    ]
+  ],
+  "mixtures": [
+    {
+      "upper_hits_rounded_up": 2.0,
+      "excludes_half": true,
+      "certificate": {
+        "y": [
+          "1"
+        ],
+        "z": "2",
+        "bound": "2"
+      }
+    },
+    {
+      "upper_hits_rounded_up": 1.75,
+      "excludes_half": true,
+      "certificate": {
+        "y": [
+          "0",
+          "3/80"
+        ],
+        "z": "1",
+        "bound": "7/4"
+      }
+    }
+  ]
+}

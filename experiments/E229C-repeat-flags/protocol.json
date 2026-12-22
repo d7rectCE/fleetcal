@@ -1,0 +1,21 @@
+{
+  "id": "E229C",
+  "purpose": "E229B excludes 80% by 192 facts for the E212 score on DDM and PH. Change what is measured, not thresholds. Use the ordinal number of each native flag in a period, including nonrecords. No raw inputs, reconstruction of hidden times or external score at prediction time. Only one first issue per detector policy.",
+  "settings": "Fixed B=60 complete periods, H=720, q=.0005, K=100, E[V]<=.05. First 100 non-overlapping banks from existing E212 bank. Conditioning on one bank differs from marginal validity. Seeds 21201 and 21202, ADWIN, DDM, PH. Each is a separate policy. No pooling of detector decisions or selecting the smallest p. Same previously seen null (40000) and alternatives step25,step45,ramp45 (4000 each), conditional intervals for bank 1, all banks descriptive sharing same queries.",
+  "model": "Historical K0=k nonempty periods from B. Under an iid null with P(nonempty)=pi, independent query and a fresh detector after every flag, it suffices that Pr(N>=r|k)<=pi^r. E.g. iid inputs with identical restart, since the residual horizon is shorter. This is a restriction on repeated outputs, not implied by exchangeable period totals. River 0.26.1 in E212 resets these three detectors before the next update. Bursty clustered flags may violate it. For the sparse hybrid below additionally assume iid query and bank totals for ordinary ranks.",
+  "primary": {
+    "adwin": "empty",
+    "ddm": "restart",
+    "ph": "restart"
+  },
+  "methods": {
+    "restart": "p at native flag r is product over j=1..r of (k+j)/(B+j). For q in (0,1), take first r(k) with p<=q. Ignore impossible crossings. The probability of any crossing is at most sum_k BinPMF(k;B,pi) pi^r(k). Each term is p times Pr(Bin(B+r(k),pi)=k+r(k)). In one infinite Bernoulli sequence those count events are disjoint, since length is nondecreasing with k but the required number B-k of failures strictly decreases. Hence <=q.",
+    "empty": "If k>0 use ordinary plus-one rank of the total flag count. If k=0 use min(1/(B+1), B^B*r^r/(B+r)^(B+r)). For q>=1/(B+1) decisions match rank. Below this value the only possible crossing is k=0 and N>=r_min. Supremum of (1-pi)^B*pi^r_min occurs at r_min/(B+r_min). A separate policy, not combined with restart. At B=60, can the second flag rescue rare ADWIN?",
+    "poisson": "Secondary diagnostic under a different explicit model, iid Poisson totals. Given their aggregate, the current total has Binomial(C_history+r,1/(B+1)) tail >=r. This is decreasing in r and is valid for the period under that model. River totals need not be Poisson.",
+    "rank": "Raw plus-one count rank, valid under exchangeability of complete totals. Unattainable here."
+  },
+  "timing": "E212 stores the count N, the first flag, and subsequent strict score record times only. For t=240,432 the number by t is at least the number of records by t and at most that number plus N minus all records if the first record occurred by t, else zero. Necessary for success are upper432>=r and lower240<r. Sufficient are lower432>=r and upper240<r. By end N>=r is exact for any crossing. Do not equate any crossing with timely detection.",
+  "criteria": "Per detector in both seeds first bank, step45 primary. Lower one-sided CP95 of sufficient fraction >=.80 AND upper CP95 of 100*null chance <=.05 to advance. Refute if upper CP95 of necessary fraction <.8 or lower CP95 of 100*null chance >.05. Else unresolved. Cellwise intervals only. For secondary policies and all 100 banks give raw counts and separate diagnostic verdicts without selection. Unknown field applicability.",
+  "counterexample": "Counterexample to using the two primary p rules under mere exchangeability of totals. With probability pi=2/62 emit a burst of two consecutive flags, else none, independently per period. Compute exact false probabilities at B=60 and q=.0005 or with pi=3/63 and a burst of three. No stochastic simulation necessary.",
+  "execution": "From code, .venv/Scripts/python.exe -B -X utf8 experiments/E229C-repeat-flags/run.py --pilot then no argument then --verify. Pilot three detectors, fixed arithmetic oracles, verify timing brackets. Validate E212 hashes. Python 3.12.10, numpy 2.3.5, scipy 1.18.1, under 1 minute. JSON only."
+}
